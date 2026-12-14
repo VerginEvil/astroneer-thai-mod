@@ -1,0 +1,89 @@
+{
+  "namespace": "U38_MegatechCustomGameMenu",
+  "entries": [
+    {
+      "key": "SectionTitle_BaseGameMegastructures",
+      "source": "\nBase Game Megastructures ",
+      "target": "\nสิ่งปลูกสร้างขนาดยักษ์เกมหลัก",
+      "status": "reviewed"
+    },
+    {
+      "key": "SettingsTitle_Museum_DonationMilestone",
+      "source": "Donation Milestone {number}",
+      "target": "เป้าหมายการบริจาคที่ {number}",
+      "status": "reviewed"
+    },
+    {
+      "key": "SettingsTitle_Biodome_PlantModifier_TimeToWilt",
+      "source": "Fully Grown Duration",
+      "target": "ระยะเวลาโตเต็มที่",
+      "status": "reviewed"
+    },
+    {
+      "key": "SectionTitle_GeneralSettings",
+      "source": "General",
+      "target": "ทั่วไป",
+      "status": "reviewed"
+    },
+    {
+      "key": "SettingsTitle_OrbitalPlatform_Gravity",
+      "source": "Gravity",
+      "target": "แรงโน้มถ่วง",
+      "status": "reviewed"
+    },
+    {
+      "key": "SettingsTitle_Biodome_PlantModifier_GrowthRate",
+      "source": "Growth Rate",
+      "target": "อัตราการเติบโต",
+      "status": "reviewed"
+    },
+    {
+      "key": "SettingsTitle_LogisticsComplex_InfiniteFuel",
+      "source": "Infinite Hydrazine",
+      "target": "ไฮดราซีนไม่จำกัด",
+      "status": "reviewed"
+    },
+    {
+      "key": "SettingsTitle_General_MaxIngredientTypes",
+      "source": "MAXIMUM UNIQUE RECIPE INGREDIENTS",
+      "target": "จำนวนชนิดวัตถุดิบสูงสุดต่อสูตร",
+      "status": "reviewed"
+    },
+    {
+      "key": "SettingsTitle_OrbitalPlatform_MTPChainLength",
+      "source": "MEGA-TERRAIN PLATFORM MAXIMUM CHAIN LENGTH",
+      "target": "ความยาวสายเชื่อมต่อ MTP สูงสุด",
+      "status": "reviewed"
+    },
+    {
+      "key": "TabTitle_MegastructureSettings",
+      "source": "Megastructure Gameplay Settings",
+      "target": "ตั้งค่าการเล่นสิ่งปลูกสร้างขนาดยักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "SectionTitle_MegastructurePrinter",
+      "source": "Megastructure Printer",
+      "target": "เครื่องพิมพ์สิ่งปลูกสร้างขนาดยักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "SettingsTitle_General_PrintSpeed",
+      "source": "Print Speed",
+      "target": "ความเร็วในการพิมพ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "SettingsTitle_General_RecipeMultiplier",
+      "source": "RECIPE INGREDIENT AMOUNT MULTIPLIER",
+      "target": "ตัวคูณจำนวนวัตถุดิบในสูตร",
+      "status": "reviewed"
+    },
+    {
+      "key": "SettingsTitle_Biodome_PlantModifier_TimeToDie",
+      "source": "Wilting Duration",
+      "target": "ระยะเวลาเหี่ยวเฉา",
+      "status": "reviewed"
+    }
+  ]
+}

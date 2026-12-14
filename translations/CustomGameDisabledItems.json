@@ -1,0 +1,857 @@
+{
+  "namespace": "CustomGameDisabledItems",
+  "entries": [
+    {
+      "key": "ResearchCat_DisableAlignmentMod",
+      "source": "DISABLE ALIGNMENT MOD",
+      "target": "ปิดใช้งานมอดจัดแนว",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableAtmosphericCondenser",
+      "source": "DISABLE ATMOSPHERIC CONDENSER",
+      "target": "ปิดใช้งานเครื่องควบแน่นบรรยากาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableAutoArm",
+      "source": "DISABLE AUTO ARM",
+      "target": "ปิดใช้งานแขนกลอัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableAutoExtractor",
+      "source": "DISABLE AUTO EXTRACTOR",
+      "target": "ปิดใช้งานเครื่องขุดเจาะอัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableBatterySensor",
+      "source": "DISABLE BATTERY SENSOR",
+      "target": "ปิดใช้งานเซนเซอร์แบตเตอรี่",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableBeacon",
+      "source": "DISABLE BEACON",
+      "target": "ปิดใช้งานบีคอน",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableBoostMod",
+      "source": "DISABLE BOOST MOD",
+      "target": "ปิดใช้งานมอดเร่งความเร็ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableBuggy",
+      "source": "DISABLE BUGGY",
+      "target": "ปิดใช้งานรถบักกี้",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableButtonRepeater",
+      "source": "DISABLE BUTTON REPEATER",
+      "target": "ปิดใช้งานตัวทวนสัญญาณปุ่มกด",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableCOLE",
+      "source": "DISABLE C.O.L.E.",
+      "target": "ปิดใช้งาน C.O.L.E.",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableChemistryLab",
+      "source": "DISABLE CHEMISTRY LAB",
+      "target": "ปิดใช้งานห้องแล็บเคมี",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableCountRepeater",
+      "source": "DISABLE COUNT REPEATER",
+      "target": "ปิดใช้งานตัวทวนสัญญาณนับจำนวน",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableCrane",
+      "source": "DISABLE CRANE",
+      "target": "ปิดใช้งานเครน",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableDelayRepeater",
+      "source": "DISABLE DELAY REPEATER",
+      "target": "ปิดใช้งานตัวทวนสัญญาณหน่วงเวลา",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableDrillMod1",
+      "source": "DISABLE DRILL MOD 1",
+      "target": "ปิดใช้งานหัวเจาะเสริมระดับ 1",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableDrillMod2",
+      "source": "DISABLE DRILL MOD 2",
+      "target": "ปิดใช้งานหัวเจาะเสริมระดับ 2",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableDrillMod3",
+      "source": "DISABLE DRILL MOD 3",
+      "target": "ปิดใช้งานหัวเจาะเสริมระดับ 3",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableDrillStrength1",
+      "source": "DISABLE DRILL STRENGTH 1",
+      "target": "ปิดใช้งานหัวเจาะยานพาหนะระดับ 1",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableDrillStrength2",
+      "source": "DISABLE DRILL STRENGTH 2",
+      "target": "ปิดใช้งานหัวเจาะยานพาหนะระดับ 2",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableDrillStrength3",
+      "source": "DISABLE DRILL STRENGTH 3",
+      "target": "ปิดใช้งานหัวเจาะยานพาหนะระดับ 3",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableDynamite",
+      "source": "DISABLE DYNAMITE",
+      "target": "ปิดใช้งานไดนาไมต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableExoRequestPlatform",
+      "source": "DISABLE EXO REQUEST PLATFORM",
+      "target": "ปิดใช้งานแพลตฟอร์มส่งของ EXO",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableExtraLargeCurvedPlatform",
+      "source": "DISABLE EXTRA LARGE CURVED PLATFORM",
+      "target": "ปิดใช้งานแพลตฟอร์มโค้ง XL",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableExtraLargePlatformA",
+      "source": "DISABLE EXTRA LARGE PLATFORM A",
+      "target": "ปิดใช้งานแพลตฟอร์ม XL แบบ A",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableExtraLargePlatformB",
+      "source": "DISABLE EXTRA LARGE PLATFORM B",
+      "target": "ปิดใช้งานแพลตฟอร์ม XL แบบ B",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableExtraLargePlatformC",
+      "source": "DISABLE EXTRA LARGE PLATFORM C",
+      "target": "ปิดใช้งานแพลตฟอร์ม XL แบบ C",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableExtraLargeShredder",
+      "source": "DISABLE EXTRA LARGE SHREDDER",
+      "target": "ปิดใช้งานเครื่องย่อยสลาย XL",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableExtraLargeStorage",
+      "source": "DISABLE EXTRA LARGE STORAGE",
+      "target": "ปิดใช้งานช่องเก็บของ XL",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableFaultFinder",
+      "source": "DISABLE FAULT FINDER",
+      "target": "ปิดใช้งานเครื่องตรวจหาจุดบกพร่อง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableFieldShelter",
+      "source": "DISABLE FIELD SHELTER",
+      "target": "ปิดใช้งานที่พักพิงสนาม",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableFigurinePlatform",
+      "source": "DISABLE FIGURINE PLATFORM",
+      "target": "ปิดใช้งานแพลตฟอร์มฟิกเกอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableFireworks",
+      "source": "DISABLE FIREWORKS",
+      "target": "ปิดใช้งานดอกไม้ไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableFloodlight",
+      "source": "DISABLE FLOODLIGHT",
+      "target": "ปิดใช้งานสปอตไลท์",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableGlowsticks",
+      "source": "DISABLE GLOWSTICKS",
+      "target": "ปิดใช้งานแท่งเรืองแสง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableGravityGlobe",
+      "source": "DISABLE GRAVITY GLOBE",
+      "target": "ปิดใช้งานลูกโลกแรงโน้มถ่วง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableHolographicFigurine",
+      "source": "DISABLE HOLOGRAPHIC FIGURINE",
+      "target": "ปิดใช้งานฟิกเกอร์โฮโลแกรม",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableHoverboard",
+      "source": "DISABLE HOVERBOARD",
+      "target": "ปิดใช้งานโฮเวอร์บอร์ด",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableHydrazineJetPack",
+      "source": "DISABLE HYDRAZINE JET PACK",
+      "target": "ปิดใช้งานเจ็ตแพ็กไฮดราซีน",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableHydrazineThruster",
+      "source": "DISABLE HYDRAZINE THRUSTER",
+      "target": "ปิดใช้งานเครื่องขับดันไฮดราซีน",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableInhibitorMod",
+      "source": "DISABLE INHIBITOR MOD",
+      "target": "ปิดใช้งานมอดยับยั้งการขุด",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableLandingPad",
+      "source": "DISABLE LANDING PAD",
+      "target": "ปิดใช้งานลานจอดยาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableLargeActiveStorage",
+      "source": "DISABLE LARGE ACTIVE STORAGE",
+      "target": "ปิดใช้งานช่องเก็บของขนาดใหญ่แบบทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableLargeCurvedPlatform",
+      "source": "DISABLE LARGE CURVED PLATFORM",
+      "target": "ปิดใช้งานแพลตฟอร์มโค้งขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableLargeExtendedPlatform",
+      "source": "DISABLE LARGE EXTENDED PLATFORM",
+      "target": "ปิดใช้งานแพลตฟอร์มขยายขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableLargeFogHorn",
+      "source": "DISABLE LARGE FOG HORN",
+      "target": "ปิดใช้งานแตรหมอกขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableLargePlatformA",
+      "source": "DISABLE LARGE PLATFORM A",
+      "target": "ปิดใช้งานแพลตฟอร์มขนาดใหญ่ A",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableLargePlatformB",
+      "source": "DISABLE LARGE PLATFORM B",
+      "target": "ปิดใช้งานแพลตฟอร์มขนาดใหญ่ B",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableLargePlatformC",
+      "source": "DISABLE LARGE PLATFORM C",
+      "target": "ปิดใช้งานแพลตฟอร์มขนาดใหญ่ C",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableLargePrinter",
+      "source": "DISABLE LARGE PRINTER",
+      "target": "ปิดใช้งานเครื่องพิมพ์ขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableLargeResourceCanister",
+      "source": "DISABLE LARGE RESOURCE CANISTER",
+      "target": "ปิดใช้งานถังบรรจุทรัพยากรขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableLargeRover",
+      "source": "DISABLE LARGE ROVER",
+      "target": "ปิดใช้งานรถสำรวจขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableLargeRoverSeat",
+      "source": "DISABLE LARGE ROVER SEAT",
+      "target": "ปิดใช้งานเบาะรถสำรวจขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableLargeSensorHoopA",
+      "source": "DISABLE LARGE SENSOR HOOP A",
+      "target": "ปิดใช้งานห่วงเซนเซอร์ขนาดใหญ่ A",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableLargeSensorHoopB",
+      "source": "DISABLE LARGE SENSOR HOOP B",
+      "target": "ปิดใช้งานห่วงเซนเซอร์ขนาดใหญ่ B",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableLargeSensorRing",
+      "source": "DISABLE LARGE SENSOR RING",
+      "target": "ปิดใช้งานวงแหวนเซนเซอร์ขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableLargeShredder",
+      "source": "DISABLE LARGE SHREDDER",
+      "target": "ปิดใช้งานเครื่องย่อยสลายขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableLargeShuttle",
+      "source": "DISABLE LARGE SHUTTLE",
+      "target": "ปิดใช้งานกระสวยอวกาศขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableLargeSolarPanel",
+      "source": "DISABLE LARGE SOLAR PANEL",
+      "target": "ปิดใช้งานแผงโซลาร์เซลล์ขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableLargeStorageSiloA",
+      "source": "DISABLE LARGE STORAGE SILO A",
+      "target": "ปิดใช้งานไซโลเก็บของขนาดใหญ่ A",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableLargeStorageSiloB",
+      "source": "DISABLE LARGE STORAGE SILO B",
+      "target": "ปิดใช้งานไซโลเก็บของขนาดใหญ่ B",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableLargeTPlatform",
+      "source": "DISABLE LARGE T-PLATFORM",
+      "target": "ปิดใช้งานแพลตฟอร์มตัว T ขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableLargeWindTurbine",
+      "source": "DISABLE LARGE WIND TURBINE",
+      "target": "ปิดใช้งานกังหันลมขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableLevelingBlock",
+      "source": "DISABLE LEVELING BLOCK",
+      "target": "ปิดใช้งานบล็อกปรับระดับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableMediumBattery",
+      "source": "DISABLE MEDIUM BATTERY",
+      "target": "ปิดใช้งานแบตเตอรี่ขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableMediumBuggyHorn",
+      "source": "DISABLE MEDIUM BUGGY HORN",
+      "target": "ปิดใช้งานแตรรถบักกี้ขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableMediumFluidCanister",
+      "source": "DISABLE MEDIUM FLUID & SOIL CANISTER",
+      "target": "ปิดใช้งานถังบรรจุดินและของเหลวขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableMediumGasCanister",
+      "source": "DISABLE MEDIUM GAS CANISTER",
+      "target": "ปิดใช้งานถังบรรจุก๊าซขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableMediumGenerator",
+      "source": "DISABLE MEDIUM GENERATOR",
+      "target": "ปิดใช้งานเครื่องปั่นไฟขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableMediumPlatformA",
+      "source": "DISABLE MEDIUM PLATFORM A",
+      "target": "ปิดใช้งานแพลตฟอร์มขนาดกลาง A",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableMediumPlatformB",
+      "source": "DISABLE MEDIUM PLATFORM B",
+      "target": "ปิดใช้งานแพลตฟอร์มขนาดกลาง B",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableMediumPlatformC",
+      "source": "DISABLE MEDIUM PLATFORM C",
+      "target": "ปิดใช้งานแพลตฟอร์มขนาดกลาง C",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableMediumPrinter",
+      "source": "DISABLE MEDIUM PRINTER",
+      "target": "ปิดใช้งานเครื่องพิมพ์ขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableMediumResourceCanister",
+      "source": "DISABLE MEDIUM RESOURCE CANISTER",
+      "target": "ปิดใช้งานถังบรรจุทรัพยากรขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableMediumRover",
+      "source": "DISABLE MEDIUM ROVER",
+      "target": "ปิดใช้งานรถสำรวจขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableMediumSensorArch",
+      "source": "DISABLE MEDIUM SENSOR ARCH",
+      "target": "ปิดใช้งานซุ้มเซนเซอร์ขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableMediumShredder",
+      "source": "DISABLE MEDIUM SHREDDER",
+      "target": "ปิดใช้งานเครื่องย่อยสลายขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableMediumShuttle",
+      "source": "DISABLE MEDIUM SHUTTLE",
+      "target": "ปิดใช้งานกระสวยอวกาศขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableMediumSolarPanel",
+      "source": "DISABLE MEDIUM SOLAR PANEL",
+      "target": "ปิดใช้งานแผงโซลาร์เซลล์ขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableMediumStorage",
+      "source": "DISABLE MEDIUM STORAGE",
+      "target": "ปิดใช้งานช่องเก็บของขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableMediumStorageSilo",
+      "source": "DISABLE MEDIUM STORAGE SILO",
+      "target": "ปิดใช้งานไซโลเก็บของขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableMediumTPlatform",
+      "source": "DISABLE MEDIUM T-PLATFORM",
+      "target": "ปิดใช้งานแพลตฟอร์มตัว T ขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableMediumWindTurbine",
+      "source": "DISABLE MEDIUM WIND TURBINE",
+      "target": "ปิดใช้งานกังหันลมขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableNarrowMod",
+      "source": "DISABLE NARROW MOD",
+      "target": "ปิดใช้งานมอดหัวแคบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableOxygenFilters",
+      "source": "DISABLE OXYGEN FILTERS",
+      "target": "ปิดใช้งานไส้กรองออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableOxygenTank",
+      "source": "DISABLE OXYGEN TANK",
+      "target": "ปิดใช้งานถังออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableOxygenator",
+      "source": "DISABLE OXYGENATOR",
+      "target": "ปิดใช้งานเครื่องผลิตออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisablePackager",
+      "source": "DISABLE PACKAGER",
+      "target": "ปิดใช้งานเครื่องแพ็กเก็บ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisablePaver",
+      "source": "DISABLE PAVER",
+      "target": "ปิดใช้งานเครื่องปูทาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisablePortableOxygenator",
+      "source": "DISABLE PORTABLE OXYGENATOR",
+      "target": "ปิดใช้งานเครื่องผลิตออกซิเจนพกพา",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisablePortableSmeltingDevice",
+      "source": "DISABLE PORTABLE SMELTING FURNACE",
+      "target": "ปิดใช้งานเตาหลอมพกพา",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisablePowerCells",
+      "source": "DISABLE POWER CELLS",
+      "target": "ปิดใช้งานเซลล์พลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisablePowerExtenders",
+      "source": "DISABLE POWER EXTENDERS",
+      "target": "ปิดใช้งานสายพ่วงพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisablePowerSensor",
+      "source": "DISABLE POWER SENSOR",
+      "target": "ปิดใช้งานเซนเซอร์พลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisablePowerSwitch",
+      "source": "DISABLE POWER SWITCH",
+      "target": "ปิดใช้งานสวิตช์พลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableProbeScanner",
+      "source": "DISABLE PROBE SCANNER",
+      "target": "ปิดใช้งานเครื่องสแกนโพรบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableProximityRepeater",
+      "source": "DISABLE PROXIMITY REPEATER",
+      "target": "ปิดใช้งานตัวทวนสัญญาณระยะใกล้",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableQTRTG",
+      "source": "DISABLE QT-RTG",
+      "target": "ปิดใช้งาน QT-RTG",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableRailCar",
+      "source": "DISABLE RAIL CAR",
+      "target": "ปิดใช้งานตู้รถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableRailEngine",
+      "source": "DISABLE RAIL ENGINE",
+      "target": "ปิดใช้งานหัวรถจักร",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableRailJunctionBundle",
+      "source": "DISABLE RAIL JUNCTION BUNDLE",
+      "target": "ปิดใช้งานชุดทางแยกรางรถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableRailPostBundle",
+      "source": "DISABLE RAIL POST BUNDLE",
+      "target": "ปิดใช้งานชุดเสารางรถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableRailStation",
+      "source": "DISABLE RAIL STATION",
+      "target": "ปิดใช้งานสถานีรถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableRecreationalSphere",
+      "source": "DISABLE RECREATIONAL SPHERE",
+      "target": "ปิดใช้งานลูกบอลสันทนาการ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableResearchChamber",
+      "source": "DISABLE RESEARCH CHAMBER",
+      "target": "ปิดใช้งานห้องวิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableRoverSeat",
+      "source": "DISABLE ROVER SEAT",
+      "target": "ปิดใช้งานเบาะรถสำรวจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableRTG",
+      "source": "DISABLE RTG",
+      "target": "ปิดใช้งาน RTG",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableShelter",
+      "source": "DISABLE SHELTER",
+      "target": "ปิดใช้งานที่พักพิง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableSmallBattery",
+      "source": "DISABLE SMALL BATTERY",
+      "target": "ปิดใช้งานแบตเตอรี่ขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableSmallCamera",
+      "source": "DISABLE SMALL CAMERA",
+      "target": "ปิดใช้งานกล้องขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableSmallCanister",
+      "source": "DISABLE SMALL CANISTER",
+      "target": "ปิดใช้งานถังบรรจุขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableSmallGenerator",
+      "source": "DISABLE SMALL GENERATOR",
+      "target": "ปิดใช้งานเครื่องปั่นไฟขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableSmallPrinter",
+      "source": "DISABLE SMALL PRINTER",
+      "target": "ปิดใช้งานเครื่องพิมพ์ขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableSmallShuttle",
+      "source": "DISABLE SMALL SHUTTLE",
+      "target": "ปิดใช้งานกระสวยอวกาศขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableSmallSolar",
+      "source": "DISABLE SMALL SOLAR",
+      "target": "ปิดใช้งานแผงโซลาร์เซลล์ขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableSmallTrumpetHorn",
+      "source": "DISABLE SMALL TRUMPET HORN",
+      "target": "ปิดใช้งานแตรทรัมเป็ตขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableSmallWindTurbine",
+      "source": "DISABLE SMALL WIND TURBINE",
+      "target": "ปิดใช้งานกังหันลมขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableSmeltingFurnace",
+      "source": "DISABLE SMELTING FURNACE",
+      "target": "ปิดใช้งานเตาหลอม",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableSoilCentrifuge",
+      "source": "DISABLE SOIL CENTRIFUGE",
+      "target": "ปิดใช้งานเครื่องปั่นแยกดิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableSolarArray",
+      "source": "DISABLE SOLAR ARRAY",
+      "target": "ปิดใช้งานชุดแผงโซลาร์เซลล์",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableSolidFuelJumpJet",
+      "source": "DISABLE SOLID-FUEL JUMP JET",
+      "target": "ปิดใช้งานเครื่องพ่นกระโดดเชื้อเพลิงแข็ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableSolidFuelThruster",
+      "source": "DISABLE SOLID-FUEL THRUSTER",
+      "target": "ปิดใช้งานเครื่องขับดันเชื้อเพลิงแข็ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableSplitter",
+      "source": "DISABLE SPLITTER",
+      "target": "ปิดใช้งานตัวแบ่งพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableStorageSensor",
+      "source": "DISABLE STORAGE SENSOR",
+      "target": "ปิดใช้งานเซนเซอร์ช่องเก็บของ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableTallPlatform",
+      "source": "DISABLE TALL PLATFORM",
+      "target": "ปิดใช้งานแพลตฟอร์มทรงสูง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableTallRailPostBundle",
+      "source": "DISABLE TALL RAIL POST BUNDLE",
+      "target": "ปิดใช้งานชุดเสารางรถไฟสูง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableTallStorage",
+      "source": "DISABLE TALL STORAGE",
+      "target": "ปิดใช้งานชั้นเก็บของทรงสูง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableTerrainAnalyzer",
+      "source": "DISABLE TERRAIN ANALYZER",
+      "target": "ปิดใช้งานเครื่องวิเคราะห์ภูมิประเทศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableTerrainAnchor",
+      "source": "DISABLE TERRAIN ANCHOR",
+      "target": "ปิดใช้งานสมอภูมิประเทศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableTethers",
+      "source": "DISABLE TETHERS",
+      "target": "ปิดใช้งานสายเชื่อมออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableTractor",
+      "source": "DISABLE TRACTOR",
+      "target": "ปิดใช้งานรถแทรกเตอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableTradePlatform",
+      "source": "DISABLE TRADE PLATFORM",
+      "target": "ปิดใช้งานแพลตฟอร์มการค้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableTrailer",
+      "source": "DISABLE TRAILER",
+      "target": "ปิดใช้งานรถพ่วง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableVTOL",
+      "source": "DISABLE VTOL",
+      "target": "ปิดใช้งานยาน VTOL",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableWideMod",
+      "source": "DISABLE WIDE MOD",
+      "target": "ปิดใช้งานมอดหัวกว้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableWinch",
+      "source": "DISABLE WINCH",
+      "target": "ปิดใช้งานรอกสลิง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableWorklight",
+      "source": "DISABLE WORKLIGHT",
+      "target": "ปิดใช้งานไฟทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableXLExtendedPlatform",
+      "source": "DISABLE XL EXTENDED PLATFORM",
+      "target": "ปิดใช้งานแพลตฟอร์มขยาย XL",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableXLSensorArch",
+      "source": "DISABLE XL SENSOR ARCH",
+      "target": "ปิดใช้งานซุ้มเซนเซอร์ XL",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableXLSensorCanopy",
+      "source": "DISABLE XL SENSOR CANOPY",
+      "target": "ปิดใช้งานซุ้มโค้งเซนเซอร์ XL",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableXLSensorHoopA",
+      "source": "DISABLE XL SENSOR HOOP A",
+      "target": "ปิดใช้งานห่วงเซนเซอร์ XL แบบ A",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableXLSensorHoopB",
+      "source": "DISABLE XL SENSOR HOOP B",
+      "target": "ปิดใช้งานห่วงเซนเซอร์ XL แบบ B",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableXLWindTurbine",
+      "source": "DISABLE XL WIND TURBINE",
+      "target": "ปิดใช้งานกังหันลม XL",
+      "status": "reviewed"
+    }
+  ]
+}

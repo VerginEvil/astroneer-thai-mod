@@ -1,0 +1,1559 @@
+{
+  "namespace": "Missions",
+  "entries": [
+    {
+      "key": "Missions_MissionData_2.1.1.1._Title",
+      "source": "A Core Concept ",
+      "target": "แก่นแท้แห่งแนวคิด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionItem_DataCache._Description",
+      "source": "A hardened container of sensors and circuitry used to gather complex experimental data.",
+      "target": "ภาชนะเสริมแกร่งบรรจุเซนเซอร์และวงจรไฟฟ้า สำหรับเก็บข้อมูลการทดลองอันซับซ้อน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_3.1.1.1.1._Description",
+      "source": "A visitor wants to take your picture",
+      "target": "มีผู้มาเยือนอยากถ่ายรูปคุณ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle4._Objective1",
+      "source": "Activate MAT on Desolo",
+      "target": "เปิดใช้งาน MAT บนเดโซโล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle10._Objective1",
+      "source": "Activate MAT on Vesania",
+      "target": "เปิดใช้งาน MAT บนเวซาเนีย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_2.1.1._Objective1",
+      "source": "Activate a Gateway Chamber",
+      "target": "เปิดใช้งานประตูเกตเวย์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_2.1.1.1._Objective1",
+      "source": "Activate a Planet’s Core ",
+      "target": "เปิดใช้งานแกนกลางของดาวเคราะห์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_2.1.1.1.2._Objective1",
+      "source": "Activate the Cores of Every Planet ",
+      "target": "เปิดใช้งานแกนกลางของดาวเคราะห์ทุกดวง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_3.1.1._Description",
+      "source": "Activate the Probe Scanner to narrow in on the location of a Vintage Probe",
+      "target": "เปิดใช้งานเครื่องสแกนโพรบเพื่อระบุตำแหน่งของโพรบโบราณให้แคบลง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_2.1.1.1.1.1._Objective1",
+      "source": "Activate the Unidentified Satellite ",
+      "target": "เปิดใช้งานดาวเทียมไม่ทราบชื่อ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_UI_ListTitleActive",
+      "source": "Active",
+      "target": "กำลังทำ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.3.1.1._Title",
+      "source": "Advanced Explorer Kit",
+      "target": "ชุดนักสำรวจขั้นสูง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle9._Title",
+      "source": "Analysis Paralysis",
+      "target": "วิเคราะห์จนค้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.4._Title",
+      "source": "Arm Yourself! ",
+      "target": "ติดแขนกลซะ!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1._Objective1",
+      "source": "Arrived on Sylva",
+      "target": "เดินทางถึงซิลวาแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1._Title",
+      "source": "Astroneering Bas(e)ics",
+      "target": "พื้นฐานการสร้างฐาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.4._Description",
+      "source": "Automate some of your work ",
+      "target": "ทำให้การทำงานบางส่วนเป็นอัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_UI_ListTitleAvailable",
+      "source": "Available",
+      "target": "พร้อมรับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.1.1._Description",
+      "source": "Batteries store power and can help keep production going ",
+      "target": "แบตเตอรี่ช่วยกักเก็บพลังงานเพื่อให้การผลิตดำเนินต่อได้ไม่สะดุด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.1.1._Title",
+      "source": "Battery Backup",
+      "target": "พลังงานสำรอง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle1._Objective2",
+      "source": "Blow up Data Recorder",
+      "target": "ระเบิดเครื่องบันทึกข้อมูล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle5._Objective2",
+      "source": "Blow up Data Recorder",
+      "target": "ระเบิดเครื่องบันทึกข้อมูล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_UI_LabelBonus",
+      "source": "Bonus",
+      "target": "โบนัส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_UI_Reward_EntryPrefix",
+      "source": "Bonus",
+      "target": "โบนัส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle6._Title",
+      "source": "Bootstrapping",
+      "target": "ตั้งไข่ระบบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1a._Title",
+      "source": "Breathing Space",
+      "target": "พื้นที่หายใจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_UI_Reward_EntryBytesType",
+      "source": "Bytes",
+      "target": "ไบต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.3.1._Description",
+      "source": "Bytes are used to unlock Schematics via the Catalog",
+      "target": "ใช้ไบต์เพื่อปลดล็อกพิมพ์เขียวผ่านแค็ตตาล็อก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1c._Description",
+      "source": "Canisters can store soil for terrain filling and flattening",
+      "target": "ถังบรรจุใช้เก็บดินสำหรับถมและปรับระดับพื้นผิว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.1.1.1.1._Description",
+      "source": "Charge forward toward power mastery",
+      "target": "เดินหน้าเต็มกำลังสู่ความเชี่ยวชาญด้านพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_3.1.1._Title",
+      "source": "Chasing Signals ",
+      "target": "ไล่ล่าสัญญาณ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_UI_NotificationCheck",
+      "source": "Check Mission Log",
+      "target": "ตรวจดูบันทึกภารกิจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_UI_Reward_StatusCollectAtLandingPad",
+      "source": "Collect at Any Landing Pad",
+      "target": "รับได้ที่ลานจอดยานใดก็ได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_UI_ListTitleComplete",
+      "source": "Complete",
+      "target": "สำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_UI_NotificationComplete",
+      "source": "Completed",
+      "target": "สำเร็จแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.2.1.1.2._Title",
+      "source": "Composite Perfection ",
+      "target": "สังเคราะห์ขั้นสุดยอด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1._Objective3",
+      "source": "Connect Printer Power to Shelter ",
+      "target": "ต่อสายไฟเครื่องพิมพ์เข้ากับที่พักพิง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1a._Objective1",
+      "source": "Connect a Tether to Oxygenator",
+      "target": "เชื่อมสายเชื่อมออกซิเจนเข้ากับเครื่องผลิตออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_UI_Reward_EntryCosmeticType",
+      "source": "Cosmetic",
+      "target": "ของตกแต่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.3.3._Title",
+      "source": "Cracking Caches",
+      "target": "งัดคลังลับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.2.1.1.2._Description",
+      "source": "Craft this Composite Resource to show your production mastery",
+      "target": "สร้างทรัพยากรสังเคราะห์นี้เพื่อพิสูจน์ความเชี่ยวชาญด้านการผลิต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.1.1.1._Description",
+      "source": "Crafting larger Batteries will require Lithium from Vesania or Novus",
+      "target": "การสร้างแบตเตอรี่ขนาดใหญ่ขึ้นต้องใช้ลิเทียมจากเวซาเนียหรือโนวัส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.2.1._Objective2",
+      "source": "Create Rubber or Plastic",
+      "target": "สร้างยางหรือพลาสติก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_3.1._Description",
+      "source": "Create a Probe Scanner  ",
+      "target": "สร้างเครื่องสแกนโพรบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.2.1.1.1._Objective1",
+      "source": "Create Hydrazine",
+      "target": "สร้างไฮดราซีน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle3-1._Description",
+      "source": "Desolo MAT: Crafting materials are needed for analysis of decrypted prototype data",
+      "target": "MAT เดโซโล: ต้องการวัสดุสร้างสำหรับวิเคราะห์ข้อมูลต้นแบบที่ถอดรหัสแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle3-2._Description",
+      "source": "Desolo MAT: Resources are needed for internal power and wiring evaluation",
+      "target": "MAT เดโซโล: ต้องการทรัพยากรสำหรับประเมินระบบไฟและสายวงจรภายใน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_UI_TitleDetails",
+      "source": "Details",
+      "target": "รายละเอียด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_2.1.1.1._Description",
+      "source": "Dig deep, find the planet core, and figure out how to turn it on",
+      "target": "ขุดลงไปให้ลึก ค้นหาแกนกลางดาวเคราะห์ แล้วหาวิธีเปิดใช้งานมัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_2.1._Objective1",
+      "source": "Discover a Gateway Chamber ",
+      "target": "ค้นพบประตูเกตเวย์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_UI_NotificationDiscover",
+      "source": "Discovered",
+      "target": "ค้นพบแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_3.1._Title",
+      "source": "Echoes of the Past ",
+      "target": "เสียงสะท้อนจากอดีต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle3-2._Title",
+      "source": "Electrical Engineering",
+      "target": "วิศวกรรมไฟฟ้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.2.1.1._Description",
+      "source": "Expand your resource collection using the Atmospheric Condenser ",
+      "target": "ขยายการเก็บทรัพยากรด้วยเครื่องควบแน่นบรรยากาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.1._Description",
+      "source": "Explore other planets to locate new resources ",
+      "target": "ออกสำรวจดาวเคราะห์ดวงอื่นเพื่อค้นหาทรัพยากรใหม่ๆ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_3.1.1.1._Description",
+      "source": "Explore the solar system for more signals from the past - each planet has a unique Probe",
+      "target": "สำรวจระบบสุริยะเพื่อค้นหาสัญญาณจากอดีตเพิ่มเติม - ดาวแต่ละดวงมีโพรบเฉพาะตัว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.4.1.1._Objective2",
+      "source": "Extract a Resource Nugget ",
+      "target": "สกัดก้อนทรัพยากร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.4.1.1._Description",
+      "source": "Extractors automatically dig up resource nuggets ",
+      "target": "เครื่องสกัดแร่อัตโนมัติจะขุดก้อนทรัพยากรขึ้นมาให้โดยอัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.1.1.1._Title",
+      "source": "Eyes On Lithium",
+      "target": "เป้าหมายคือลิเทียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1c._Objective1",
+      "source": "Fill a Small Canister with Soil",
+      "target": "เก็บดินใส่ถังขนาดเล็กให้เต็ม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle2._Objective1",
+      "source": "Find MAT on Desolo",
+      "target": "ค้นหา MAT บนเดโซโล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle6._Objective1",
+      "source": "Find MAT on Vesania",
+      "target": "ค้นหา MAT บนเวซาเนีย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.1.1.1._Description",
+      "source": "Find Shelter no matter where you land  ",
+      "target": "มีที่พักพิงอุ่นใจไม่ว่าจะลงจอดที่ใด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle1._Objective1",
+      "source": "Find Vehicle Data Recorder on Desolo",
+      "target": "ค้นหาเครื่องบันทึกข้อมูลยานพาหนะบนเดโซโล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle5._Objective1",
+      "source": "Find Vehicle Data Recorder on Vesania",
+      "target": "ค้นหาเครื่องบันทึกข้อมูลยานพาหนะบนเวซาเนีย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_3.1.1._Objective1",
+      "source": "Find Vintage Probe and Attach Probe Scanner",
+      "target": "ค้นหาโพรบโบราณแล้วติดเครื่องสแกนโพรบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_2.1.1._Description",
+      "source": "Find a way to power the strange structure",
+      "target": "หาวิธีจ่ายพลังงานให้โครงสร้างประหลาดนี้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.3.2._Objective1",
+      "source": "Find and Use Research Samples",
+      "target": "ค้นหาและใช้ตัวอย่างวิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.3.3._Objective1",
+      "source": "Find and explode an EXO Cache",
+      "target": "ค้นหาและระเบิดคลังลับ EXO",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle2._Description",
+      "source": "Find the MAT (Material Analysis Transmitter) and decode data from an EXO Chip // Compass Nav Updated",
+      "target": "ตามหา MAT (เครื่องส่งสัญญาณวิเคราะห์วัตถุ) และถอดรหัสข้อมูลจากชิป EXO // อัปเดตนำทางเข็มทิศแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle6._Description",
+      "source": "Find the MAT (Material Analysis Transmittor) and decode data from an EXO Chip // Compass Nav Updated",
+      "target": "ตามหา MAT (เครื่องส่งสัญญาณวิเคราะห์วัตถุ) และถอดรหัสข้อมูลจากชิป EXO // อัปเดตนำทางเข็มทิศแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle10._Title",
+      "source": "Finished Product",
+      "target": "ผลงานสำเร็จรูป",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.3._Title",
+      "source": "For Science! ",
+      "target": "เพื่อวิทยาศาสตร์!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.1.1._Title",
+      "source": "Forward Progress ",
+      "target": "ก้าวไปข้างหน้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.2.1.1._Title",
+      "source": "From Thin Air ",
+      "target": "จากอากาศธาตุ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.2.1.1.1._Title",
+      "source": "Fuel for Thought",
+      "target": "เชื้อเพลิงขับเคลื่อน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.1.1._Objective1",
+      "source": "Fully Charge a Battery ",
+      "target": "ชาร์จแบตเตอรี่ให้เต็ม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle8._Title",
+      "source": "Further Refinement",
+      "target": "ขัดเกลาก้าวต่อไป",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.3.1._Objective1",
+      "source": "Gain 2000 More Bytes  ",
+      "target": "เก็บไบต์เพิ่มอีก 2000 หน่วย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1b._Objective1",
+      "source": "Gather Compound",
+      "target": "เก็บคอมพาวด์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.1.1.1._Objective1",
+      "source": "Gather Lithium",
+      "target": "เก็บลิเทียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1b._Objective2",
+      "source": "Gather Resin",
+      "target": "เก็บเรซิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.1._Description",
+      "source": "Generate enough power to sustain your projects ",
+      "target": "ผลิตพลังงานให้เพียงพอต่อการขับเคลื่อนโครงการของคุณ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.1.1.1.1.1._Description",
+      "source": "Get more done with this reliable generator ",
+      "target": "ลุยงานได้มากขึ้นด้วยเครื่องผลิตพลังงานสุดอึดนี้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_VehicleGlobe1._Title",
+      "source": "Globe Trotting",
+      "target": "กลิ้งรอบโลก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_3.1.1.1.1._Objective1",
+      "source": "Greet the Wanderer",
+      "target": "ทักทายนักพเนจร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.3.2._Title",
+      "source": "Here We Go A Sampling",
+      "target": "ออกสุ่มตัวอย่างกันเถอะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.1.1.1.1.1._Title",
+      "source": "High Tech Spec ",
+      "target": "สเปกระดับไฮเทค",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_UI_RecallNotification",
+      "source": "ITEM WILL BE TRANSFERRED TO THIS LANDING PAD",
+      "target": "ไอเทมจะถูกส่งมายังลานจอดยานนี้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle3-1._Title",
+      "source": "Ingredient Investigations",
+      "target": "สืบเสาะส่วนผสม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1._Objective2",
+      "source": "Install Oxygenator on Shelter ",
+      "target": "ติดตั้งเครื่องผลิตออกซิเจนบนที่พักพิง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_2.1.1.1.1._Objective1",
+      "source": "Investigate the Unidentified Satellite ",
+      "target": "สำรวจดาวเทียมไม่ทราบชื่อ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_UI_Reward_EntryItemType",
+      "source": "Item",
+      "target": "ไอเทม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.2._Description",
+      "source": "Journey to Desolo or Calidor to locate Wolframite",
+      "target": "เดินทางไปยังเดโซโลหรือคาลิดอร์เพื่อค้นหาวุลแฟรไมต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1c._Title",
+      "source": "Landfilling",
+      "target": "ถมปรับพื้นที่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_2.1._Title",
+      "source": "Lights in the Distance",
+      "target": "แสงสว่างในระยะไกล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_2.1._Description",
+      "source": "Locate one of the strange structures emitting a pillar of light",
+      "target": "ค้นหาหนึ่งในโครงสร้างประหลาดที่ปล่อยลำแสงพุ่งขึ้นฟ้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionItem_MAT._Name",
+      "source": "MAT",
+      "target": "MAT",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionItem_MAT._Name_AllCaps",
+      "source": "MAT",
+      "target": "MAT",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionItem_Subtitle",
+      "source": "MISSION OBJECT",
+      "target": "วัตถุภารกิจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.1.1._Description",
+      "source": "Make a Home away from Home ",
+      "target": "สร้างบ้านหลังใหม่ในต่างแดน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.3.2.1._Title",
+      "source": "Master of Unboxing",
+      "target": "เซียนเปิดกล่อง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.2.1._Title",
+      "source": "Materials Matters ",
+      "target": "วัสดุคือเรื่องสำคัญ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.1.1.1.1._Title",
+      "source": "Medium Battery ",
+      "target": "แบตเตอรี่ขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2._Description",
+      "source": "Minerals are often found underground or in rocky areas and can be refined using a smelter ",
+      "target": "แร่ธาตุมักพบใต้ดินหรือตามพื้นที่โขดหิน และนำไปหลอมได้ด้วยเตาหลอม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_UI_Reward_StatusCompletionRequired",
+      "source": "Mission Completion Reward",
+      "target": "รางวัลเมื่อจบภารกิจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_UI_LabelMissionItems",
+      "source": "Mission Item",
+      "target": "ไอเทมภารกิจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_UI_Reward_EntryMissionItem",
+      "source": "Mission Item",
+      "target": "ไอเทมภารกิจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_UI_TitleGeneric",
+      "source": "Mission Log",
+      "target": "บันทึกภารกิจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_UI_LabelGeneric",
+      "source": "Missions",
+      "target": "ภารกิจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_UI_NotificationAvailable",
+      "source": "Missions Available",
+      "target": "มีภารกิจใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_UI_CreativeMode",
+      "source": "Missions Progress is Disabled",
+      "target": "ปิดความคืบหน้าภารกิจในโหมดสร้างสรรค์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.3._Title",
+      "source": "Movin' & Haulin'",
+      "target": "ขนย้ายทันใจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_2.1.1.1.2._Title",
+      "source": "Multi-Core Processing ",
+      "target": "ประมวลผลหลายแกน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_UI_NotificationNew",
+      "source": "New Mission",
+      "target": "ภารกิจใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_UI_NotificationNewMultiple",
+      "source": "New Missions",
+      "target": "ภารกิจใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_UI_LabelObjectives",
+      "source": "Objectives",
+      "target": "เป้าหมาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_2.1.1.1.2._Description",
+      "source": "On every planet, activate at least one Gateway Chamber and the Core",
+      "target": "บนดาวเคราะห์ทุกดวง ให้เปิดใช้งานประตูเกตเวย์อย่างน้อยหนึ่งแห่งและแกนกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle4._Title",
+      "source": "Onboarding",
+      "target": "เตรียมพร้อมลงสนาม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.3.1._Description",
+      "source": "Packagers can be used to condense objects into crates that are easier to transport",
+      "target": "เครื่องแพ็กเก็บใช้ห่อวัตถุเป็นลังเพื่อให้ขนส่งได้ง่ายขึ้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.1.1._Objective2",
+      "source": "Place a Landing Pad on Another Planet",
+      "target": "ตั้งลานจอดยานบนดาวเคราะห์ดวงอื่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.1.1._Objective1",
+      "source": "Place a Shelter on Another Planet ",
+      "target": "ตั้งที่พักพิงบนดาวเคราะห์ดวงอื่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.1.1.1._Objective7",
+      "source": "Place a Shelter or Landing Pad on Atrox",
+      "target": "ตั้งที่พักพิงหรือลานจอดยานบนอาทรอกซ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.1.1.1._Objective3",
+      "source": "Place a Shelter or Landing Pad on Calidor",
+      "target": "ตั้งที่พักพิงหรือลานจอดยานบนคาลิดอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.1.1.1._Objective2",
+      "source": "Place a Shelter or Landing Pad on Desolo",
+      "target": "ตั้งที่พักพิงหรือลานจอดยานบนเดโซโล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.1.1.1._Objective6",
+      "source": "Place a Shelter or Landing Pad on Glacio",
+      "target": "ตั้งที่พักพิงหรือลานจอดยานบนกลาซิโอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.1.1.1._Objective5",
+      "source": "Place a Shelter or Landing Pad on Novus",
+      "target": "ตั้งที่พักพิงหรือลานจอดยานบนโนวัส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.1.1.1._Objective1",
+      "source": "Place a Shelter or Landing Pad on Sylva",
+      "target": "ตั้งที่พักพิงหรือลานจอดยานบนซิลวา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.1.1.1._Objective4",
+      "source": "Place a Shelter or Landing Pad on Vesania",
+      "target": "ตั้งที่พักพิงหรือลานจอดยานบนเวซาเนีย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_2.1.1.1.1.1._Description",
+      "source": "Place the Geometric Triptych from each planet on the Unidentified Satellite ",
+      "target": "นำวัตถุเรขาคณิตสามส่วนจากดาวเคราะห์แต่ละดวงไปวางบนดาวเทียมไม่ทราบชื่อ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1._Title",
+      "source": "Planetfall!",
+      "target": "ลงจอด!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.1._Title",
+      "source": "Powerful Problems ",
+      "target": "โจทย์พลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.3.1.1._Description",
+      "source": "Prepare yourself for every situation",
+      "target": "เตรียมตัวให้พร้อมสำหรับทุกสถานการณ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1._Objective1",
+      "source": "Print Medium Printer",
+      "target": "พิมพ์เครื่องพิมพ์ขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.1._Objective1",
+      "source": "Print Small Shuttle ",
+      "target": "พิมพ์กระสวยอวกาศขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.2.1._Objective1",
+      "source": "Print a Chemistry Lab ",
+      "target": "พิมพ์ห้องแล็บเคมี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.1.1.1.1._Objective1",
+      "source": "Print a Medium Battery",
+      "target": "พิมพ์แบตเตอรี่ขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.3._Objective1",
+      "source": "Print a Tractor",
+      "target": "พิมพ์รถแทรกเตอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.4._Objective1",
+      "source": "Print an Auto Arm ",
+      "target": "พิมพ์แขนกลอัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.4.1.1._Objective1",
+      "source": "Print an Extractor ",
+      "target": "พิมพ์เครื่องสกัดแร่อัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.1.1.1.1.1._Objective1",
+      "source": "Print an RTG ",
+      "target": "พิมพ์ RTG",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.1._Objective3",
+      "source": "Print and Attach Solid-Fuel Thruster ",
+      "target": "พิมพ์และติดตั้งเครื่องขับดันเชื้อเพลิงแข็ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.1._Objective1",
+      "source": "Print and Connect Small Generator to Power Network",
+      "target": "พิมพ์และต่อเครื่องปั่นไฟขนาดเล็กเข้ากับเครือข่ายพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.4.1._Objective1",
+      "source": "Print and Fill a Medium Resource Canister",
+      "target": "พิมพ์และบรรจุถังเก็บทรัพยากรขนาดกลางให้เต็ม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.1._Objective2",
+      "source": "Print and Install Oxygenator in Shuttle ",
+      "target": "พิมพ์และติดตั้งเครื่องผลิตออกซิเจนในกระสวยอวกาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.3._Objective1",
+      "source": "Print and Use Research Chamber",
+      "target": "พิมพ์และใช้งานห้องวิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1._Description",
+      "source": "Printers are used to make larger and more complex modules",
+      "target": "เครื่องพิมพ์ใช้สร้างโมดูลที่มีขนาดใหญ่และซับซ้อนขึ้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1._Title",
+      "source": "Printing Up",
+      "target": "อัปไซส์การพิมพ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.2.1.1._Objective1",
+      "source": "Print an Atmospheric Condenser ",
+      "target": "พิมพ์เครื่องควบแน่นบรรยากาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.3.1.1._Objective1",
+      "source": "Produce Scrap",
+      "target": "ผลิตเศษวัสดุ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.2.1.1._Objective2",
+      "source": "Produce a Full Gas Resource",
+      "target": "ผลิตทรัพยากรก๊าซจนเต็มถัง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.2.1.1.1._Description",
+      "source": "Produce a resource to fuel further exploration",
+      "target": "ผลิตทรัพยากรเพื่อใช้เป็นเชื้อเพลิงสำหรับการสำรวจที่ไกลขึ้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle1._Title",
+      "source": "Prototype Recovery",
+      "target": "กู้คืนต้นแบบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle3-1._Objective2",
+      "source": "Provide MAT with Aluminum Alloy",
+      "target": "ส่งอะลูมิเนียมอัลลอยให้ MAT",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle3-2._Objective1",
+      "source": "Provide MAT with Copper",
+      "target": "ส่งทองแดงให้ MAT",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle7-1._Objective1",
+      "source": "Provide MAT with Graphite",
+      "target": "ส่งแกรไฟต์ให้ MAT",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle3-1._Objective1",
+      "source": "Provide MAT with Plastic",
+      "target": "ส่งพลาสติกให้ MAT",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle8._Objective1",
+      "source": "Provide MAT with Silicone",
+      "target": "ส่งซิลิโคนให้ MAT",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle7-1._Objective2",
+      "source": "Provide MAT with Titanium",
+      "target": "ส่งไทเทเนียมให้ MAT",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle7-1._Objective3",
+      "source": "Provide MAT with Tungsten",
+      "target": "ส่งทังสเตนให้ MAT",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle8._Objective2",
+      "source": "Provide MAT with Tungsten Carbide",
+      "target": "ส่งทังสเตนคาร์ไบด์ให้ MAT",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle3-2._Objective2",
+      "source": "Provide MAT with Zinc",
+      "target": "ส่งสังกะสีให้ MAT",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle7-2._Objective1",
+      "source": "Provide MAT with full Hydrogen Canister",
+      "target": "ส่งถังไฮโดรเจนเต็มถังให้ MAT",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle7-2._Objective2",
+      "source": "Provide MAT with full Nitrogen Canister",
+      "target": "ส่งถังไนโตรเจนเต็มถังให้ MAT",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_UI_RecallPrompt",
+      "source": "RECALL ITEM?",
+      "target": "เรียกคืนไอเทม?",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1d._Title",
+      "source": "Re-Tooling ",
+      "target": "ปรับแต่งเครื่องมือ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_VehicleGlobe1._Objective1",
+      "source": "Reach Top Speed in a Gravity Globe",
+      "target": "เร่งความเร็วสูงสุดในลูกบอลแรงโน้มถ่วง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_UI_Reward_StatusReadyToCollect",
+      "source": "Ready to Collect",
+      "target": "พร้อมรับรางวัล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_UI_Reward_StatusReadyToRecall",
+      "source": "Ready to Recall",
+      "target": "พร้อมเรียกคืน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_UI_Reward_StatusRecallAtLandingPad",
+      "source": "Recall at any Landing Pad",
+      "target": "เรียกคืนได้ที่ลานจอดยานใดก็ได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_UI_ListTitleReclaimable",
+      "source": "Reclaimable",
+      "target": "เรียกคืนได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2._Objective2",
+      "source": "Refine Aluminum from Laterite",
+      "target": "หลอมอะลูมิเนียมจากแลเทอไรต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.2._Objective1",
+      "source": "Refine Tungsten from Wolframite",
+      "target": "หลอมทังสเตนจากวุลแฟรไมต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.2.1.1.2._Objective1",
+      "source": "Refine Nanocarbon Alloy ",
+      "target": "ผลิตนาโนคาร์บอนอัลลอย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.3.1._Title",
+      "source": "Relocation Package",
+      "target": "แพ็กเกจย้ายฐาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.3._Description",
+      "source": "Research Chambers deconstruct objects to generate a steady stream of Bytes",
+      "target": "ห้องวิจัยจะแยกสลายวัตถุเพื่อผลิตไบต์ออกมาอย่างต่อเนื่อง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.3.2._Description",
+      "source": "Research samples appear naturally on flora and rock formations",
+      "target": "ตัวอย่างวิจัยเกิดขึ้นตามธรรมชาติบนพืชพรรณและโขดหิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1b._Title",
+      "source": "Resourcing",
+      "target": "จัดหาทรัพยากร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1._Description",
+      "source": "Retrieve Starting Gear from Landing Pad ",
+      "target": "รับอุปกรณ์เริ่มต้นจากลานจอดยาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle1._Objective3",
+      "source": "Retrieve an EXO Chip",
+      "target": "ค้นหาชิป EXO",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle5._Objective3",
+      "source": "Retrieve an EXO Chip",
+      "target": "ค้นหาชิป EXO",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle1._Description",
+      "source": "Retrieve data from a busted EXO prototype vehicle - Codename: HVR // Compass Nav Added",
+      "target": "กู้ข้อมูลจากยานพาหนะต้นแบบของ EXO ที่พังเสียหาย - รหัส: HVR // เพิ่มนำทางเข็มทิศแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle5._Description",
+      "source": "Retrieve the test data of EXO prototype vehicle - Codename: VERT // Compass Nav Added",
+      "target": "กู้ข้อมูลทดสอบของยานพาหนะต้นแบบของ EXO - รหัส: VERT // เพิ่มนำทางเข็มทิศแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_UI_LabelReward",
+      "source": "Reward",
+      "target": "รางวัล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_UI_ListTitlePending",
+      "source": "Rewards",
+      "target": "รางวัล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_UI_Reward_StatusRewardClaimed",
+      "source": "Rewards Claimed",
+      "target": "รับรางวัลแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.1.1.1._Title",
+      "source": "Safe as Houses",
+      "target": "ปลอดภัยเหมือนอยู่บ้าน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_3.1.1.1._Objective5",
+      "source": "Scan Novus Vintage Probe",
+      "target": "สแกนโพรบโบราณโนวัส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_3.1.1.1._Objective7",
+      "source": "Scan Atrox Vintage Probe",
+      "target": "สแกนโพรบโบราณอาทรอกซ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_3.1.1.1._Objective3",
+      "source": "Scan Calidor Vintage Probe",
+      "target": "สแกนโพรบโบราณคาลิดอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_3.1.1.1._Objective2",
+      "source": "Scan Desolo Vintage Probe",
+      "target": "สแกนโพรบโบราณเดโซโล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_3.1.1.1._Objective6",
+      "source": "Scan Glacio Vintage Probe",
+      "target": "สแกนโพรบโบราณกลาซิโอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_3.1.1.1._Objective1",
+      "source": "Scan Sylva Vintage Probe",
+      "target": "สแกนโพรบโบราณซิลวา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_3.1.1.1._Objective4",
+      "source": "Scan Vesania Vintage Probe",
+      "target": "สแกนโพรบโบราณเวซาเนีย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_UI_Reward_EntryUnlockSchematicType",
+      "source": "Schematic",
+      "target": "พิมพ์เขียว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.3.2.1._Description",
+      "source": "Seek out and unlock EXO Dynamics Research Aid units ",
+      "target": "ออกค้นหาและปลดล็อกกล่องช่วยวิจัยของ EXO Dynamics",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle10._Description",
+      "source": "Send off the compiled data for a new schematic",
+      "target": "ส่งข้อมูลที่รวบรวมได้เพื่อรับพิมพ์เขียวใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle4._Description",
+      "source": "Send off the compiled data for a new schematic",
+      "target": "ส่งข้อมูลที่รวบรวมได้เพื่อรับพิมพ์เขียวใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.3.1.1._Title",
+      "source": "Shred, Scrap, Trade",
+      "target": "ย่อย เศษ แลก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.3.1.1._Description",
+      "source": "Shredders produce Scrap nuggets which can be used to trade for other resources via Trade Platforms",
+      "target": "เครื่องย่อยสลายผลิตก้อนเศษวัสดุซึ่งใช้แลกทรัพยากรอื่นผ่านแพลตฟอร์มการค้าได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle9._Objective1",
+      "source": "Slot EXO Chips in MAT",
+      "target": "ใส่ชิป EXO ลงใน MAT",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1._Objective2",
+      "source": "Slot Medium Printer to Platform",
+      "target": "ติดตั้งเครื่องพิมพ์ขนาดกลางบนแพลตฟอร์ม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle2._Objective2",
+      "source": "Slot an EXO Chip in MAT",
+      "target": "ใส่ชิป EXO ลงใน MAT",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle6._Objective2",
+      "source": "Slot an EXO Chip in MAT",
+      "target": "ใส่ชิป EXO ลงใน MAT",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2._Title",
+      "source": "Smelteringly Hot ",
+      "target": "ร้อนแรงพร้อมหลอม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.4.1._Description",
+      "source": "Storage can be used to hold your resources",
+      "target": "ช่องเก็บของใช้จัดเก็บทรัพยากรของคุณได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.4._Objective2",
+      "source": "Store a Resource with an Auto Arm ",
+      "target": "จัดเก็บทรัพยากรด้วยแขนกลอัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.4.1._Title",
+      "source": "Stuffed Storage ",
+      "target": "เก็บให้เต็มถัง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle7-1._Title",
+      "source": "Substance Selection",
+      "target": "คัดเลือกสสาร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1._Description",
+      "source": "Survive the landing on Sylva",
+      "target": "เอาชีวิตรอดจากการลงจอดบนซิลวา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.3.1._Title",
+      "source": "Take a Byte ",
+      "target": "รับสักไบต์ไหม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.2._Title",
+      "source": "Talking Tungsten",
+      "target": "ว่าด้วยเรื่องทังสเตน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1a._Description",
+      "source": "Tethers are placed to  extend oxygen access from an Oxygenator and can be printed from the Backpack",
+      "target": "สายเชื่อมออกซิเจนใช้ต่อขยายระยะออกซิเจนจากเครื่องผลิตออกซิเจน และพิมพ์ได้จากเป้สะพายหลัง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_2.1.1.1.1._Title",
+      "source": "There’s Something Out There ",
+      "target": "มีบางอย่างอยู่ตรงนั้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_3.1.1.1._Title",
+      "source": "Things to Remember ",
+      "target": "ความทรงจำที่ควรค่า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionItem_MAT_Inactive._Description",
+      "source": "This Material Analysis Transmitter compiles data from a paired Vehicle Data Recorder. When complete, it produces a schematic for transmission to EXO Dynamics.",
+      "target": "เครื่องส่งสัญญาณวิเคราะห์วัตถุนี้จะรวบรวมข้อมูลจากเครื่องบันทึกข้อมูลยานพาหนะที่จับคู่กัน เมื่อเสร็จสิ้นจะสร้างพิมพ์เขียวเพื่อส่งกลับไปยัง EXO Dynamics",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionItem_MAT_Active._Description",
+      "source": "This Material Analysis Transmitter is in resource sample request mode. Desired resources will be consumed to determine schematic information.\n\nDETAILS UPLOADED TO MISSION LOG",
+      "target": "เครื่องส่งสัญญาณวิเคราะห์วัตถุนี้อยู่ในโหมดร้องขอตัวอย่างทรัพยากร ทรัพยากรที่ต้องการจะถูกใช้ไปเพื่อคำนวณข้อมูลพิมพ์เขียว\n\nอัปโหลดรายละเอียดไปยังบันทึกภารกิจแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionItem_MAT_Finished._Description",
+      "source": "This Material Analysis Transmitter is ready to broadcast its schematic findings to EXO Dynamics.\n\nWARNING: REACTOR OVERLOAD LIKELY",
+      "target": "เครื่องส่งสัญญาณวิเคราะห์วัตถุนี้พร้อมส่งข้อมูลพิมพ์เขียวที่ค้นพบไปยัง EXO Dynamics แล้ว\n\nคำเตือน: มีโอกาสสูงที่เตาปฏิกรณ์จะโอเวอร์โหลด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionItem_MAT_Waiting._Description",
+      "source": "This Material Analysis Transmitter is waiting for its paired Vehicle Data Recorder to be deactivated.\n\nDETAILS UPLOADED TO MISSION LOG",
+      "target": "เครื่องส่งสัญญาณวิเคราะห์วัตถุนี้กำลังรอให้ปิดการทำงานของเครื่องบันทึกข้อมูลยานพาหนะที่จับคู่กัน\n\nอัปโหลดรายละเอียดไปยังบันทึกภารกิจแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_2.1.1.1.1.1._Title",
+      "source": "Through the Looking Glass ",
+      "target": "ทะลุผ่านกระจกเงา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.1._Title",
+      "source": "To Parts Unknown ",
+      "target": "สู่ดินแดนนิรนาม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle2._Title",
+      "source": "Tracing the Transmission",
+      "target": "แกะรอยสัญญาณ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_UI_ListTitleTracked",
+      "source": "Tracked",
+      "target": "ติดตามอยู่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.3._Description",
+      "source": "Tractors and trailers are good for transporting items and resources",
+      "target": "รถแทรกเตอร์และรถพ่วงเหมาะสำหรับขนย้ายไอเทมและทรัพยากร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.4.1.1._Title",
+      "source": "Unearthed ",
+      "target": "ขุดค้นพบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_VehicleGlobe1._Description",
+      "source": "Unexpected experimental traversal device identified -- just roll with it",
+      "target": "ตรวจพบอุปกรณ์เคลื่อนที่เชิงทดลองที่ไม่คาดคิด -- ก็ลองกลิ้งตามน้ำไปเลย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.3.1.1.1._Objective1",
+      "source": "Unlock 100 Schematics in the Catalog",
+      "target": "ปลดล็อก 100 พิมพ์เขียวในแค็ตตาล็อก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.3.1.1._Objective4",
+      "source": "Unlock Dynamite",
+      "target": "ปลดล็อกไดนาไมต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.3.1.1._Objective3",
+      "source": "Unlock Glowsticks",
+      "target": "ปลดล็อกชุดแท่งเรืองแสง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.3.1.1._Objective1",
+      "source": "Unlock Oxygen Tank",
+      "target": "ปลดล็อกถังออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.3.1.1._Objective2",
+      "source": "Unlock Power Cells",
+      "target": "ปลดล็อกเซลล์พลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.3.2.1._Objective1",
+      "source": "Unlock an EXO Research Aid Unit",
+      "target": "ปลดล็อกกล่องช่วยวิจัย EXO",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.3.1._Objective1",
+      "source": "Unlock and Print a Packager",
+      "target": "ปลดล็อกและพิมพ์เครื่องแพ็กเก็บ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_3.1._Objective1",
+      "source": "Unlock and Print a Probe Scanner ",
+      "target": "ปลดล็อกและพิมพ์เครื่องสแกนโพรบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2._Objective1",
+      "source": "Unlock and Print a Smelting Furnace",
+      "target": "ปลดล็อกและพิมพ์เตาหลอม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.3.1.1.1._Description",
+      "source": "Unlock your potential for adventure",
+      "target": "ปลดล็อกศักยภาพแห่งการผจญภัยของคุณ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1d._Objective1",
+      "source": "Unlock, Print, and Attach Boost Mod to Terrain Tool",
+      "target": "ปลดล็อก พิมพ์ และติดมอดเร่งความเร็วเข้ากับเครื่องปรับภูมิประเทศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1d._Objective2",
+      "source": "Unlock, Print, and Attach Drill Mod to Terrain Tool",
+      "target": "ปลดล็อก พิมพ์ และติดมอดเจาะเข้ากับเครื่องปรับภูมิประเทศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.3.1.1.1._Title",
+      "source": "Unlocked Potential ",
+      "target": "ปลดล็อกศักยภาพ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1._Objective1",
+      "source": "Unpack Oxygenator",
+      "target": "แกะใช้งานเครื่องผลิตออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_UI_NotificationObjUpdated",
+      "source": "Updated",
+      "target": "อัปเดตแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1d._Description",
+      "source": "Upgrade to dig deeper, faster, and better ",
+      "target": "อัปเกรดเพื่อขุดให้ลึกขึ้น เร็วขึ้น และดีขึ้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.3.1.1._Objective2",
+      "source": "Use a Trade Platform to Obtain Resources",
+      "target": "ใช้แพลตฟอร์มการค้าเพื่อรับทรัพยากร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.2.2.1._Description",
+      "source": "Use the Chemistry Lab to mix new materials ",
+      "target": "ใช้ห้องแล็บเคมีเพื่อผสมวัสดุชนิดใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1b._Description",
+      "source": "Use the Terrain Tool to gather resources as you excavate",
+      "target": "ใช้เครื่องปรับภูมิประเทศเก็บทรัพยากรขณะขุดเจาะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_1.1.1.1.3.3._Description",
+      "source": "Use your Compass to locate an EXO Cache and destroy it with Dynamite",
+      "target": "ใช้เข็มทิศค้นหาคลังลับ EXO แล้วทำลายด้วยไดนาไมต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionItem_DataCache._Name_AllCaps",
+      "source": "VEHICLE DATA RECORDER",
+      "target": "เครื่องบันทึกข้อมูลยานพาหนะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionItem_DataCache._Name",
+      "source": "Vehicle Data Recorder",
+      "target": "เครื่องบันทึกข้อมูลยานพาหนะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle5._Title",
+      "source": "Vertical Thinking",
+      "target": "แนวคิดแนวตั้ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle9._Description",
+      "source": "Vesania MAT: Boost the MAT with more EXO Chips",
+      "target": "MAT เวซาเนีย: เสริมกำลัง MAT ด้วยชิป EXO เพิ่มเติม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle7-1._Description",
+      "source": "Vesania MAT: Crafting materials are needed for analysis of decrypted prototype data",
+      "target": "MAT เวซาเนีย: ต้องการวัสดุสร้างสำหรับวิเคราะห์ข้อมูลต้นแบบที่ถอดรหัสแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle8._Description",
+      "source": "Vesania MAT: Create higher quality ingredients for prototype consideration",
+      "target": "MAT เวซาเนีย: สร้างวัตถุดิบคุณภาพสูงขึ้นเพื่อใช้พิจารณายานต้นแบบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle7-2._Description",
+      "source": "Vesania MAT: Gases are needed to determine proper fuel and thrust generation",
+      "target": "MAT เวซาเนีย: ต้องการก๊าซเพื่อคำนวณเชื้อเพลิงและแรงขับดันที่เหมาะสม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_UI_DescriptionMissionLog",
+      "source": "View and track the status of EXO training and exploration missions.",
+      "target": "ดูและติดตามสถานะภารกิจฝึกอบรมและการสำรวจของ EXO",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_2.1.1.1.1._Description",
+      "source": "Visit the Unidentified Satellite that has been revealed in the solar system",
+      "target": "เดินทางไปยังดาวเทียมไม่ทราบชื่อที่ปรากฏขึ้นในระบบสุริยะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_2.1.1._Title",
+      "source": "Well, That’s  Weird",
+      "target": "เอ๊ะ แปลกแฮะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_Vehicle7-2._Title",
+      "source": "What The Thrust?",
+      "target": "แรงขับดันอะไรเนี่ย?",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_MissionData_3.1.1.1.1._Title",
+      "source": "When and Where?",
+      "target": "เมื่อไรและที่ไหน?",
+      "status": "reviewed"
+    },
+    {
+      "key": "Missions_UI_Reward_EntryQuantityWrapper",
+      "source": "{reward} x{quantity}",
+      "target": "{reward} x{quantity}",
+      "status": "reviewed"
+    }
+  ]
+}

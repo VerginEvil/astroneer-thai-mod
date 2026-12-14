@@ -1,0 +1,257 @@
+{
+  "namespace": "PreExpansion01",
+  "entries": [
+    {
+      "key": "Mission_XLPOIRiddle_Objective",
+      "source": "(Optional) Feed Usagi to pinpoint the Mega-X Platform location on Glacio",
+      "target": "(ไม่บังคับ) ให้อาหาร Usagi เพื่อระบุตำแหน่งแพลตฟอร์มเมกะ-X บนกลาซิโอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_XLPOIRiddle_Description",
+      "source": "A new provisional EXO design is now available to discover for Astroneers enrolled in the Astroneer Training Program.\nNavigation assistance is now available via Snail_Desolo%00Usa//.\n\nMega-X Platform instance Error found on Glacio: Unidentified data in area detected.",
+      "target": "แบบแปลนชั่วคราวใหม่จาก EXO พร้อมให้ค้นพบแล้วสำหรับแอสโทรเนียร์ที่ลงทะเบียนในโปรแกรมฝึกอบรมแอสโทรเนียร์\nระบบช่วยนำทางพร้อมใช้งานแล้วผ่าน Snail_Desolo%00Usa//.\n\nพบข้อผิดพลาดอินสแตนซ์แพลตฟอร์มเมกะ-X บนกลาซิโอ: ตรวจพบข้อมูลไม่ระบุชนิดในพื้นที่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Schematic1Collect_Description",
+      "source": "A new schematic is now available to Astroneer Training Program participants. Data retrieval is requested before schematics can be authorized. Relevant Data Circuits can be found alongside Mega-X Platform structures across the Sylva System.\nNavigation assistance is available via Snail_Desolo%00Usa//.",
+      "target": "แบบแปลนใหม่พร้อมใช้งานแล้วสำหรับผู้เข้าร่วมโปรแกรมฝึกอบรมแอสโทรเนียร์ จำเป็นต้องกู้คืนข้อมูลก่อนจึงจะอนุมัติแบบแปลนได้ สามารถพบวงจรข้อมูลที่เกี่ยวข้องได้บริเวณโครงสร้างแพลตฟอร์มเมกะ-X ทั่วระบบดาวซิลวา\nระบบช่วยนำทางพร้อมใช้งานผ่าน Snail_Desolo%00Usa//.",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Schematic2Collect_Name",
+      "source": "Alert: Additional Schematic Available",
+      "target": "แจ้งเตือน: มีแบบแปลนเพิ่มเติม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Schematic1Collect_Name",
+      "source": "Alert: New Schematic Available",
+      "target": "แจ้งเตือน: มีแบบแปลนใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_XLPOIRiddle_Name",
+      "source": "Alert: New Structures Detected",
+      "target": "แจ้งเตือน: ตรวจพบโครงสร้างใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Schematic2Collect_Description",
+      "source": "Another new schematic is available to Astroneer Training Program participants. Data retrieval is requested before schematics can be authorized. Relevant Data Circuits can be found alongside Vehicle Port structures across the Sylva System.\nNavigation assistance is available via Snail_Desolo%00Usa//.",
+      "target": "มีแบบแปลนใหม่อีกชุดพร้อมใช้งานแล้วสำหรับผู้เข้าร่วมโปรแกรมฝึกอบรมแอสโทรเนียร์ จำเป็นต้องกู้คืนข้อมูลก่อนจึงจะอนุมัติแบบแปลนได้ สามารถพบวงจรข้อมูลที่เกี่ยวข้องได้บริเวณโครงสร้างท่าจอดยานพาหนะทั่วระบบดาวซิลวา\nระบบช่วยนำทางพร้อมใช้งานผ่าน Snail_Desolo%00Usa//.",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack004_Description",
+      "source": "Anyhoo, we got us a situation.\n\nThere's a hacker that's been messin' with the ATP...calls themself “Bl!tZ.”\n\nNormally, EVA'd be handling this kinda trouble as she's our new Caretaker AI, but Bl!tZ took her offline.\n\nBl!tZ has been destabilizing the ATP all over the place, and I really need your help. If we don't do something, the whole simulation could collapse! That'd be the end of all of us!",
+      "target": "เอาเป็นว่า ตอนนี้เราเจอเรื่องใหญ่เข้าให้แล้วล่ะ\n\nมีแฮกเกอร์เข้ามาป่วน ATP... เรียกตัวเองว่า “Bl!tZ”\n\nปกติแล้ว EVA จะเป็นคนจัดการปัญหาแบบนี้เพราะเธอเป็น AI ผู้ดูแลคนใหม่ของเรา แต่ Bl!tZ ดันปิดระบบเธอไปซะก่อน\n\nBl!tZ กำลังทำให้ ATP ปั่นป่วนไปทั่ว และฉันต้องการความช่วยเหลือจากนายจริง ๆ ถ้าเราไม่ทำอะไรสักอย่าง ระบบจำลองทั้งหมดอาจพังทลายลงได้! และนั่นหมายถึงจุดจบของพวกเราทุกคน!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack007_Name",
+      "source": "Bootstrapped for Cache",
+      "target": "บูตสแตรปหาแคช",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Schematic1Collect_Objective1",
+      "source": "Collect Data Circuit Model A 1/5 in Glacio North Pole",
+      "target": "เก็บวงจรข้อมูลรุ่น A 1/5 ที่ขั้วเหนือกลาซิโอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Schematic1Collect_Objective2",
+      "source": "Collect Data Circuit Model A 2/5 in Desolo Hills",
+      "target": "เก็บวงจรข้อมูลรุ่น A 2/5 ที่เนินเขาเดโซโล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Schematic1Collect_Objective3",
+      "source": "Collect Data Circuit Model A 3/5 in Calidor Fissures",
+      "target": "เก็บวงจรข้อมูลรุ่น A 3/5 ที่รอยแยกคาลิดอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Schematic1Collect_Objective4",
+      "source": "Collect Data Circuit Model A 4/5 in Vesania Mountains",
+      "target": "เก็บวงจรข้อมูลรุ่น A 4/5 ที่ภูเขาเวซาเนีย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Schematic1Collect_Objective5",
+      "source": "Collect Data Circuit Model A 5/5 in Atrox Equator",
+      "target": "เก็บวงจรข้อมูลรุ่น A 5/5 ที่เส้นศูนย์สูตรอาทรอกซ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Schematic2Collect_Objective1",
+      "source": "Collect Data Circuit Model B 1/5 in Calidor Valleys",
+      "target": "เก็บวงจรข้อมูลรุ่น B 1/5 ที่หุบเขาคาลิดอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Schematic2Collect_Objective2",
+      "source": "Collect Data Circuit Model B 2/5 in Novus Flats",
+      "target": "เก็บวงจรข้อมูลรุ่น B 2/5 ที่ที่ราบเรียบโนวัส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Schematic2Collect_Objective3",
+      "source": "Collect Data Circuit Model B 3/5 in Sylva Plains",
+      "target": "เก็บวงจรข้อมูลรุ่น B 3/5 ที่ที่ราบซิลวา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Schematic2Collect_Objective4",
+      "source": "Collect Data Circuit Model B 4/5 in Vesania Valleys",
+      "target": "เก็บวงจรข้อมูลรุ่น B 4/5 ที่หุบเขาเวซาเนีย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Schematic2Collect_Objective5",
+      "source": "Collect Data Circuit Model B 5/5 in Atrox Equator",
+      "target": "เก็บวงจรข้อมูลรุ่น B 5/5 ที่เส้นศูนย์สูตรอาทรอกซ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_ThankyouExpansion01_Objective1",
+      "source": "Complete mission A Core Concept",
+      "target": "ทำภารกิจแนวคิดแกนหลักให้สำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack009_Name",
+      "source": "Fools Rush In",
+      "target": "บุ่มบ่ามบุกเดี่ยว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_ThankyouExpansion01_Name",
+      "source": "GLITCHWALKERS",
+      "target": "GLITCHWALKERS",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack009_Objective1",
+      "source": "Go through the Glitch Portal",
+      "target": "เดินผ่านกลิตช์พอร์ทัล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack003_Name",
+      "source": "Heya",
+      "target": "หวัดดี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack005_Objective1",
+      "source": "Interact with a Landing Pad terminal",
+      "target": "โต้ตอบกับเทอร์มินัลของลานจอดยาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack006_Description",
+      "source": "Introducing...RUBY. Don’t ask what it stands for ‘cause I’m still workshoppin’ it.\n\nI'm seeing Storms on all the planets but Sylva. Inside a Storm, look for Hotspots, points where the data is swirlin' around all condensed-like. Place RUBY in one of those and turn her on. She’ll grab us the info we need. After that, pop the data she collects into a Research Chamber, and I'll see what I can do.\n\nBe careful. Those Storms look dangerous. I don't know what they might do to ya.\n\nGood luck, pal.",
+      "target": "ขอแนะนำ... RUBY ไม่ต้องถามนะว่าย่อมาจากอะไร เพราะฉันยังคิดชื่อเต็มอยู่\n\nฉันเห็นพายุเกิดขึ้นบนดาวทุกดวงยกเว้นซิลวา ข้างในพายุ ให้มองหาจุดศูนย์กลางพายุ ซึ่งเป็นจุดที่ข้อมูลหมุนวนรวมตัวกันหนาแน่น วาง RUBY ลงในจุดนั้นแล้วเปิดใช้งาน เธอจะดึงข้อมูลที่เราต้องการมาให้ จากนั้นให้นำข้อมูลที่เธอเก็บได้ใส่ลงในห้องวิจัย แล้วฉันจะดูต่อเองว่าทำอะไรได้บ้าง\n\nระวังตัวด้วย พายุพวกนั้นดูอันตรายมาก ฉันไม่รู้ว่ามันจะทำอะไรนายได้บ้าง\n\nโชคดีนะเพื่อน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack001_Name",
+      "source": "Is This Thing On?",
+      "target": "เครื่องนี้ติดอยู่ไหมเนี่ย?",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_XLPOIRiddle_Objective2",
+      "source": "Locate the Mega-X Platform at Glacio’s north pole",
+      "target": "ค้นหาแพลตฟอร์มเมกะ-X ที่ขั้วเหนือของกลาซิโอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack004_Name",
+      "source": "Maintenance Issue",
+      "target": "ปัญหาการบำรุงรักษา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack006_Name",
+      "source": "No Place Like Home",
+      "target": "ไม่มีที่ไหนเหมือนบ้าน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack003_Description",
+      "source": "Oh good, glad my messages are getting to ya.\n\nI’m Frank Capiano, by the way. Used to be Head of Maintenance for the ESS Elysium. I got stuck in the Astroneer Training Program like the rest of the crew.\n\nUh...really hope you already knew that. That little rabbit, EVA, does a way better job of explainin' this stuff.",
+      "target": "โอ้ ดีเลย ข้อความของฉันส่งไปถึงนายแล้ว\n\nว่าแต่ ฉันชื่อ Frank Capiano เคยเป็นหัวหน้าฝ่ายซ่อมบำรุงของยาน ESS Elysium แล้วก็ดันมาติดอยู่ในโปรแกรมฝึกอบรมแอสโทรเนียร์เหมือนลูกเรือคนอื่น ๆ\n\nเอ่อ... หวังว่านายจะรู้อยู่แล้วนะ เจ้ากระต่ายน้อย EVA อธิบายเรื่องพวกนี้ได้เก่งกว่าฉันเยอะเลย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack007_Description",
+      "source": "Oof! Those Storms are brutal! If I had a little time, I could cook up some way to keep you safe from their effects...\n\nBut hey, you did it! We got a lead on the hacker thanks to that Storm Data.\n\nI found Bl!tZ’s ATP address, but it’s all squirrelly. While it seems to be a legit instance, the ID keeps changing. Security seems tight... We're gonna need a backdoor to get in.\n\nGimme a sec.",
+      "target": "โอ๊ย! พายุพวกนั้นโหดเป็นบ้า! ถ้ามีเวลาอีกสักหน่อย ฉันคงทำอะไรสักอย่างมาช่วยป้องกันผลกระทบของมันให้นายได้...\n\nแต่ก็นะ นายทำสำเร็จแล้ว! เราได้เบาะแสของแฮกเกอร์แล้วจากข้อมูลพายุนั้น\n\nฉันเจอที่อยู่ ATP ของ Bl!tZ แล้ว แต่มันไม่นิ่งเลย ถึงจะดูเป็นอินสแตนซ์จริง แต่รหัส ID ดันเปลี่ยนตลอด ระบบป้องกันแน่นหนาน่าดู... เราคงต้องสร้างช่องทางลับเพื่อเจาะเข้าไป\n\nรอฉันแป๊บนะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack008_Objective1",
+      "source": "Plant and Deploy the Glitch Portal Anchor",
+      "target": "ติดตั้งและกางสมอกลิตช์พอร์ทัล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack006_Objective2",
+      "source": "Process Encrypted Data using Research Chamber",
+      "target": "ประมวลผลข้อมูลเข้ารหัสด้วยห้องวิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack008_Description",
+      "source": "So, I've been goin’ through some backend code and found a thing. It’s the blueprint for the Mind File transfer portal and... Ah, the short version is that it allows Astros to travel between instances.\n\nI think I can piggyback off this system and create a backdoor for you to enter into Bl!tZ's instance. You know, hack the hacker?\n\nI can send you a portal on your Landing Pad.",
+      "target": "คือฉันเข้าไปไล่ดูโค้ดหลังบ้านมาแล้วเจอของดีเข้า มันคือแบบแปลนของพอร์ทัลโอนย้ายไฟล์จิตใจ และ... อ่า สรุปสั้น ๆ คือมันช่วยให้แอสโทรเดินทางข้ามระหว่างอินสแตนซ์ได้\n\nฉันคิดว่าฉันน่าจะอาศัยระบบนี้สร้างช่องทางลับให้นายแทรกเข้าไปในอินสแตนซ์ของ Bl!tZ ได้ แบบว่าแฮกกลับใส่แฮกเกอร์ไงล่ะ?\n\nเดี๋ยวฉันส่งพอร์ทัลไปให้ที่ลานจอดยานของนายนะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack005_Name",
+      "source": "Storm’s a Brewing",
+      "target": "พายุกำลังก่อตัว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack001_Description",
+      "source": "Testing, testing... Heya, pal. Am I comin’ through okay?\n\nCan you believe this is the only way we can talk inside the simulation? Not the easiest way to communicate...\n\nPush the green button on your PDA so I know you're readin’ me.",
+      "target": "ทดสอบ ทดสอบ... หวัดดีเพื่อน เสียงฉันส่งไปถึงชัดไหม?\n\nไม่อยากเชื่อเลยว่านี่เป็นวิธีเดียวที่เราจะคุยกันในระบบจำลองได้ ไม่ใช่ช่องทางสื่อสารที่สะดวกเท่าไหร่เลย...\n\nกดปุ่มสีเขียวบน PDA ของนายให้ฉันรู้หน่อยว่านายอ่านข้อความอยู่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_ThankyouExpansion01_Description",
+      "source": "Thank you for purchasing Astroneer:Glitchwalkers. Start your Glitchwalkers journey after completing the mission A Core Concept.",
+      "target": "ขอขอบคุณที่สั่งซื้อ Astroneer: Glitchwalkers เริ่มการเดินทาง Glitchwalkers ของคุณได้หลังทำภารกิจแนวคิดแกนหลักสำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack008_Name",
+      "source": "Thinking with Portals",
+      "target": "คิดแบบพอร์ทัล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack005_Description",
+      "source": "To make things worse,\nBl!tZ brought the Storm System back online.\n\nStorms have been outta commission ever since the Elysium crash. The system ain't designed to handle Storms anymore, and they're causing power surges that strain the sim's infrastructure.\n\nIf we knew the hacker's location, I might be able to do something to stabilize the Storm Code. Problem is, I can't find their instance.\n\nBut if we can grab data from one of the Storms and trace the signal back—BAM!\nWe got Bl!tZ's ATP address.\n\nI made a gadget that'll help you with that. I'll send it to your Landing Pad.",
+      "target": "แถมเรื่องมันยังแย่ลงไปอีก\nBl!tZ ดันเปิดระบบพายุกลับมาทำงานอีกครั้ง\n\nพายุพวกนี้ถูกปิดระบบไปตั้งแต่เหตุการณ์ยาน Elysium ตก ระบบไม่ได้ออกแบบมาให้รองรับพายุอีกต่อไปแล้ว และมันกำลังทำให้เกิดไฟกระชากจนโครงสร้างพื้นฐานของระบบจำลองรับภาระหนัก\n\nถ้ารู้ตำแหน่งของแฮกเกอร์ ฉันอาจจะพอทำอะไรเพื่อทำให้โค้ดพายุเสถียรขึ้นได้ ปัญหาคือฉันหาอินสแตนซ์ของหมอนั่นไม่เจอ\n\nแต่ถ้าเราดึงข้อมูลจากพายุลูกหนึ่งมาแล้วย้อนรอยสัญญาณกลับไปได้—ปัง!\nเราก็จะได้ที่อยู่ ATP ของ Bl!tZ ทันที\n\nฉันสร้างอุปกรณ์ที่จะช่วยนายเรื่องนี้ไว้แล้ว เดี๋ยวจะส่งไปให้ที่ลานจอดยานของนาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack009_Description",
+      "source": "Uh...hey. I'm gonna be straight with you here: I got no idea what’s on the other side of that thing. The security around Bl!tZ's instance is intense! My sync with it ain’t great... We might have trouble communicating. To be honest, I ain't even sure if any of your gear will survive the trip.\n\nNot what you wanna hear, I know, but Franky always tells it like it is.\n\nYou can back out if you want to. No pressure...just the fate of the entire ATP at stake here.",
+      "target": "เอ่อ... เฮ้ ฉันขอพูดตรง ๆ เลยนะ: ฉันไม่รู้เหมือนกันว่าอีกฝั่งของพอร์ทัลนั่นมีอะไรรออยู่ ระบบป้องกันรอบอินสแตนซ์ของ Bl!tZ แน่นหนามาก! การซิงค์ของฉันกับฝั่งนั้นไม่ค่อยดีนัก... เราอาจติดต่อสื่อสารกันลำบาก และพูดตามตรง ฉันยังไม่แน่ใจด้วยซ้ำว่าอุปกรณ์ของนายจะรอดข้ามไปได้ไหม\n\nรู้ว่าไม่ใช่อย่างที่นายอยากได้ยินหรอก แต่คนอย่าง Frank ก็พูดตรงไปตรงมาแบบนี้แหละ\n\nนายจะถอนตัวตอนนี้ก็ได้นะ ไม่กดดันหรอก... ก็แค่ชะตากรรมของ ATP ทั้งหมดแขวนอยู่บนเส้นด้ายเท่านั้นเอง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack006_Objective1",
+      "source": "Use RUBY in a Storm found on any planet other than Sylva to collect Encrypted Data from a Hotspot",
+      "target": "ใช้ RUBY ในพายุที่พบบนดาวเคราะห์ใดก็ได้ที่ไม่ใช่ซิลวาเพื่อเก็บข้อมูลเข้ารหัสจากจุดศูนย์กลางพายุ",
+      "status": "reviewed"
+    }
+  ]
+}

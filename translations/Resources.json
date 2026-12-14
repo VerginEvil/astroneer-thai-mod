@@ -1,0 +1,857 @@
+{
+  "namespace": "Resources",
+  "entries": [
+    {
+      "key": "Name_AllCaps_Aluminum",
+      "source": "ALUMINUM",
+      "target": "อะลูมิเนียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_AluminumAlloy",
+      "source": "ALUMINUM ALLOY",
+      "target": "อะลูมิเนียมอัลลอย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Laterite",
+      "source": "ALUMINUM MATERIAL",
+      "target": "วัตถุดิบอะลูมิเนียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Ammonium",
+      "source": "AMMONIUM",
+      "target": "แอมโมเนียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Argon",
+      "source": "ARGON",
+      "target": "อาร์กอน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Astronium",
+      "source": "ASTRONIUM",
+      "target": "แอสโทรเนียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_AtmosphericResource",
+      "source": "ATMOSPHERIC RESOURCE",
+      "target": "ทรัพยากรบรรยากาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Aluminum",
+      "source": "Aluminum",
+      "target": "อะลูมิเนียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AluminumAlloy",
+      "source": "Aluminum Alloy",
+      "target": "อะลูมิเนียมอัลลอย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ammonium",
+      "source": "Ammonium",
+      "target": "แอมโมเนียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Argon",
+      "source": "Argon",
+      "target": "อาร์กอน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Astronium",
+      "source": "Astronium",
+      "target": "แอสโทรเนียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_AvailableOn",
+      "source": "Available On",
+      "target": "พบได้บน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_AvailableOnAnyPlanet",
+      "source": "Available On: \n- Any Planet",
+      "target": "พบได้บน: \n- ดาวเคราะห์ทุกดวง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_AvailableOnMostPlanets",
+      "source": "Available On: \n- Most Planets",
+      "target": "พบได้บน: \n- ดาวเคราะห์ส่วนใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Carbon",
+      "source": "CARBON",
+      "target": "คาร์บอน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Organic",
+      "source": "CARBON MATERIAL",
+      "target": "วัตถุดิบคาร์บอน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Ceramic",
+      "source": "CERAMIC",
+      "target": "เซรามิก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Clay",
+      "source": "CERAMIC MATERIAL",
+      "target": "วัตถุดิบเซรามิก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Clay",
+      "source": "CLAY",
+      "target": "ดินเหนียว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_CommonResource",
+      "source": "COMMON RESOURCE",
+      "target": "ทรัพยากรทั่วไป",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_CompositeResource",
+      "source": "COMPOSITE RESOURCE",
+      "target": "ทรัพยากรสังเคราะห์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Compound",
+      "source": "COMPOUND",
+      "target": "คอมพาวด์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Copper",
+      "source": "COPPER",
+      "target": "ทองแดง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Malachite",
+      "source": "COPPER MATERIAL",
+      "target": "วัตถุดิบทองแดง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Carbon",
+      "source": "Carbon",
+      "target": "คาร์บอน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ceramic",
+      "source": "Ceramic",
+      "target": "เซรามิก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Clay",
+      "source": "Clay",
+      "target": "ดินเหนียว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_CollectedAtmo",
+      "source": "Collected with an Atmospheric Condenser",
+      "target": "เก็บด้วยเครื่องควบแน่นบรรยากาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Compound",
+      "source": "Compound",
+      "target": "คอมพาวด์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Copper",
+      "source": "Copper",
+      "target": "ทองแดง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_CreatedChemLab",
+      "source": "Created with a Chemistry Lab",
+      "target": "สร้างด้วยห้องแล็บเคมี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Diamond",
+      "source": "DIAMOND",
+      "target": "เพชร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Diamond",
+      "source": "Diamond",
+      "target": "เพชร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_EXOChip",
+      "source": "EXO CHIP",
+      "target": "ชิป EXO",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_EXOChip",
+      "source": "EXO Chip",
+      "target": "ชิป EXO",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_ExplosivePowder",
+      "source": "EXPLOSIVE POWDER",
+      "target": "ดินระเบิด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_ExplosivePowder",
+      "source": "Explosive Powder",
+      "target": "ดินระเบิด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Extracted",
+      "source": "Extracted from terrain",
+      "target": "ขุดสกัดจากภูมิประเทศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Fuel",
+      "source": "FUEL",
+      "target": "เชื้อเพลิง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_FoundIn",
+      "source": "Found In:\n- EXO Caches\n- Wrecked Stations",
+      "target": "พบใน:\n- กล่องเก็บของ EXO\n- ซากสถานีอวกาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_FoundOn",
+      "source": "Found on",
+      "target": "พบได้บน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Fuel",
+      "source": "Fuel",
+      "target": "เชื้อเพลิง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Glass",
+      "source": "GLASS",
+      "target": "แก้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Quartz",
+      "source": "GLASS MATERIAL",
+      "target": "วัตถุดิบแก้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Graphene",
+      "source": "GRAPHENE",
+      "target": "กราฟีน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_GrapheneAlloy",
+      "source": "GRAPHENE ALLOY",
+      "target": "กราฟีนอัลลอย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Graphite",
+      "source": "GRAPHITE",
+      "target": "แกรไฟต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Glass",
+      "source": "Glass",
+      "target": "แก้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Graphene",
+      "source": "Graphene",
+      "target": "กราฟีน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_GrapheneAlloy",
+      "source": "Graphene Alloy",
+      "target": "กราฟีนอัลลอย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Graphite",
+      "source": "Graphite",
+      "target": "แกรไฟต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Helium",
+      "source": "HELIUM",
+      "target": "ฮีเลียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hematite",
+      "source": "HEMATITE",
+      "target": "ฮีมาไทต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_FuelStored",
+      "source": "HYDRAZINE",
+      "target": "ไฮดราซีน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hydrogen",
+      "source": "HYDROGEN",
+      "target": "ไฮโดรเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Helium",
+      "source": "Helium",
+      "target": "ฮีเลียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Hematite",
+      "source": "Hematite",
+      "target": "ฮีมาไทต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_FuelStored",
+      "source": "Hydrazine",
+      "target": "ไฮดราซีน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Hydrogen",
+      "source": "Hydrogen",
+      "target": "ไฮโดรเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Iron",
+      "source": "IRON",
+      "target": "เหล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Hematite",
+      "source": "IRON MATERIAL",
+      "target": "วัตถุดิบเหล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ingredients",
+      "source": "Ingredients",
+      "target": "ส่วนประกอบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Iron",
+      "source": "Iron",
+      "target": "เหล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Laterite",
+      "source": "LATERITE",
+      "target": "แลเทอไรต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Lithium",
+      "source": "LITHIUM",
+      "target": "ลิเทียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Laterite",
+      "source": "Laterite",
+      "target": "แลเทอไรต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Lithium",
+      "source": "Lithium",
+      "target": "ลิเทียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Malachite",
+      "source": "MALACHITE",
+      "target": "มาลาไคต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Methane",
+      "source": "METHANE",
+      "target": "มีเทน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Malachite",
+      "source": "Malachite",
+      "target": "มาลาไคต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Methane",
+      "source": "Methane",
+      "target": "มีเทน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_NanocarbonAlloy",
+      "source": "NANOCARBON ALLOY",
+      "target": "นาโนคาร์บอนอัลลอย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_NaturalResource",
+      "source": "NATURAL RESOURCE",
+      "target": "ทรัพยากรธรรมชาติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Nitrogen",
+      "source": "NITROGEN",
+      "target": "ไนโตรเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_NanocarbonAlloy",
+      "source": "Nanocarbon Alloy",
+      "target": "นาโนคาร์บอนอัลลอย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Nitrogen",
+      "source": "Nitrogen",
+      "target": "ไนโตรเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Organic",
+      "source": "ORGANIC",
+      "target": "สารอินทรีย์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Oxygen",
+      "source": "OXYGEN",
+      "target": "ออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Organic",
+      "source": "Organic",
+      "target": "สารอินทรีย์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Oxygen",
+      "source": "Oxygen",
+      "target": "ออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Plastic",
+      "source": "PLASTIC",
+      "target": "พลาสติก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Power",
+      "source": "POWER",
+      "target": "พลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_FuelStored",
+      "source": "PROCESSED AMMONIUM",
+      "target": "แอมโมเนียมแปรรูป",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Plastic",
+      "source": "Plastic",
+      "target": "พลาสติก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Power",
+      "source": "Power",
+      "target": "พลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_ProducedBy",
+      "source": "Produced By",
+      "target": "ผลิตโดย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Quartz",
+      "source": "QUARTZ",
+      "target": "ควอตซ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Quartz",
+      "source": "Quartz",
+      "target": "ควอตซ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_RareResource",
+      "source": "RARE RESOURCE",
+      "target": "ทรัพยากรหายาก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Ceramic",
+      "source": "REFINED CLAY",
+      "target": "ดินเหนียวหลอม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Iron",
+      "source": "REFINED HEMATITE",
+      "target": "ฮีมาไทต์หลอม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Aluminum",
+      "source": "REFINED LATERITE",
+      "target": "แลเทอไรต์หลอม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Copper",
+      "source": "REFINED MALACHITE",
+      "target": "มาลาไคต์หลอม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Carbon",
+      "source": "REFINED ORGANIC",
+      "target": "สารอินทรีย์หลอม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Glass",
+      "source": "REFINED QUARTZ",
+      "target": "ควอตซ์หลอม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Refined",
+      "source": "REFINED RESOURCE",
+      "target": "ทรัพยากรหลอม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Zinc",
+      "source": "REFINED SPHALERITE",
+      "target": "สฟาเลอไรต์หลอม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Titanium",
+      "source": "REFINED TITANITE",
+      "target": "ไททาไนต์หลอม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Tungsten",
+      "source": "REFINED WOLFRAMITE",
+      "target": "วุลแฟรไมต์หลอม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Resin",
+      "source": "RESIN",
+      "target": "เรซิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Resources",
+      "source": "RESOURCES",
+      "target": "ทรัพยากร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Rubber",
+      "source": "RUBBER",
+      "target": "ยาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_RefinedFrom",
+      "source": "Refined from",
+      "target": "หลอมจาก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_RefinedSmelter",
+      "source": "Refined with a Smelting Furnace",
+      "target": "หลอมด้วยเตาหลอม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Resin",
+      "source": "Resin",
+      "target": "เรซิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Rubber",
+      "source": "Rubber",
+      "target": "ยาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Scrap",
+      "source": "SCRAP",
+      "target": "เศษวัสดุ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Silicone",
+      "source": "SILICONE",
+      "target": "ซิลิโคน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LiquidCanister",
+      "source": "SMALL CANISTER",
+      "target": "ถังขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Sediment",
+      "source": "SOIL",
+      "target": "ดิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Sphalerite",
+      "source": "SPHALERITE",
+      "target": "สฟาเลอไรต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Steel",
+      "source": "STEEL",
+      "target": "เหล็กกล้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Sulfur",
+      "source": "SULFUR",
+      "target": "ซัลเฟอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Scrap",
+      "source": "Scrap",
+      "target": "เศษวัสดุ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Silicone",
+      "source": "Silicone",
+      "target": "ซิลิโคน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_LiquidCanister",
+      "source": "Small Canister",
+      "target": "ถังขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Smeltable",
+      "source": "Smeltable",
+      "target": "หลอมได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Sediment",
+      "source": "Soil",
+      "target": "ดิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Sphalerite",
+      "source": "Sphalerite",
+      "target": "สฟาเลอไรต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Steel",
+      "source": "Steel",
+      "target": "เหล็กกล้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Sulfur",
+      "source": "Sulfur",
+      "target": "ซัลเฟอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Titanite",
+      "source": "TITANITE",
+      "target": "ไททาไนต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Titanium",
+      "source": "TITANIUM",
+      "target": "ไทเทเนียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_TitaniumAlloy",
+      "source": "TITANIUM ALLOY",
+      "target": "ไทเทเนียมอัลลอย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Titanite",
+      "source": "TITANIUM MATERIAL",
+      "target": "วัตถุดิบไทเทเนียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_LiquidCanister",
+      "source": "TOOL",
+      "target": "เครื่องมือ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_TradeResource",
+      "source": "TRADE RESOURCE",
+      "target": "ทรัพยากรแลกเปลี่ยน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Tungsten",
+      "source": "TUNGSTEN",
+      "target": "ทังสเตน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_TungstenCarbide",
+      "source": "TUNGSTEN CARBIDE",
+      "target": "ทังสเตนคาร์ไบด์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Wolframite",
+      "source": "TUNGSTEN MATERIAL",
+      "target": "วัตถุดิบทังสเตน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Titanite",
+      "source": "Titanite",
+      "target": "ไททาไนต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Titanium",
+      "source": "Titanium",
+      "target": "ไทเทเนียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_TitaniumAlloy",
+      "source": "Titanium Alloy",
+      "target": "ไทเทเนียมอัลลอย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Tungsten",
+      "source": "Tungsten",
+      "target": "ทังสเตน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_TungstenCarbide",
+      "source": "Tungsten Carbide",
+      "target": "ทังสเตนคาร์ไบด์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_UncommonResource",
+      "source": "UNCOMMON RESOURCE",
+      "target": "ทรัพยากรพบยาก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Wolframite",
+      "source": "WOLFRAMITE",
+      "target": "วุลแฟรไมต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Wolframite",
+      "source": "Wolframite",
+      "target": "วุลแฟรไมต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Zinc",
+      "source": "ZINC",
+      "target": "สังกะสี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Sphalerite",
+      "source": "ZINC MATERIAL",
+      "target": "วัตถุดิบสังกะสี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Zinc",
+      "source": "Zinc",
+      "target": "สังกะสี",
+      "status": "reviewed"
+    }
+  ]
+}

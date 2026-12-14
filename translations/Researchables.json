@@ -1,0 +1,95 @@
+{
+  "namespace": "Researchables",
+  "entries": [
+    {
+      "key": "Description_ResearchChest",
+      "source": "Compatible with Research Chamber.",
+      "target": "ใช้กับห้องวิจัยได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Mineral",
+      "source": "MINERAL",
+      "target": "แร่ธาตุ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Organic",
+      "source": "ORGANIC",
+      "target": "สารอินทรีย์",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchModule_ControlPanel_Waiting",
+      "source": "Place an item in the chamber",
+      "target": "วางวัตถุลงในห้องวิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchModule_ControlPanel_Ready",
+      "source": "Press button to start research",
+      "target": "กดปุ่มเพื่อเริ่มการวิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchModule_ControlPanel_Pause",
+      "source": "Press button to stop research",
+      "target": "กดปุ่มเพื่อหยุดการวิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_ResearchChest",
+      "source": "RESEARCH ITEM",
+      "target": "วัตถุวิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Generic",
+      "source": "RESEARCH SAMPLE",
+      "target": "ตัวอย่างวิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_ResearchChest",
+      "source": "Research Item",
+      "target": "วัตถุวิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Generic",
+      "source": "Research Sample",
+      "target": "ตัวอย่างวิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchModule_ControlPanel_Complete",
+      "source": "Research complete, disposing of subject",
+      "target": "วิจัยเสร็จสิ้น กำลังกำจัดตัวอย่าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Generic",
+      "source": "Scan or research to gain Bytes.",
+      "target": "สแกนหรือวิจัยเพื่อรับไบต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Exo",
+      "source": "TECHNOLOGY",
+      "target": "เทคโนโลยี",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchModule_ControlPanel_InvalidSubject",
+      "source": "This item is not researchable",
+      "target": "วัตถุนี้ไม่สามารถวิจัยได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Hazard",
+      "source": "UNKNOWN",
+      "target": "ไม่ทราบประเภท",
+      "status": "reviewed"
+    }
+  ]
+}

@@ -1,0 +1,2525 @@
+{
+  "namespace": "GameMenu",
+  "entries": [
+    {
+      "key": "Popout_Redeem_EnterCode",
+      "source": "< ENTER CODE >",
+      "target": "< ป้อนโค้ด >",
+      "status": "reviewed"
+    },
+    {
+      "key": "Solo_RenameSavePrompt",
+      "source": "< ENTER SAVE NAME >",
+      "target": "< ป้อนชื่อเซฟ >",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_EnterServerIP",
+      "source": "< ENTER SERVER IP >",
+      "target": "< ป้อน IP เซิร์ฟเวอร์ >",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_EnterServerName",
+      "source": "< ENTER SERVER NAME >",
+      "target": "< ป้อนชื่อเซิร์ฟเวอร์ >",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsBinding_PressButton",
+      "source": "< PRESS BUTTON TO BIND >",
+      "target": "< กดปุ่มเพื่อผูกคำสั่ง >",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsBinding_PressKey",
+      "source": "< PRESS KEY TO BIND >",
+      "target": "< กดคีย์เพื่อผูกคำสั่ง >",
+      "status": "reviewed"
+    },
+    {
+      "key": "Customization_ObfuscatedDisplayName",
+      "source": "??????",
+      "target": "??????",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Action_Wheel",
+      "source": "ACTION WHEEL",
+      "target": "วงล้อคำสั่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsBinding_WheelAction",
+      "source": "ACTION WHEEL",
+      "target": "วงล้อคำสั่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "GeneralOption_Active",
+      "source": "ACTIVE",
+      "target": "ใช้งานอยู่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Coop_AddServer",
+      "source": "ADD DEDICATED SERVER",
+      "target": "เพิ่มเซิร์ฟเวอร์เฉพาะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_AddServer",
+      "source": "ADD SERVER",
+      "target": "เพิ่มเซิร์ฟเวอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Rails_Title2",
+      "source": "ADVANCED RAILWAYS",
+      "target": "ระบบรางขั้นสูง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Hazards_Title2",
+      "source": "AGGRESSIVE FLORA",
+      "target": "พืชจู่โจม",
+      "status": "reviewed"
+    },
+    {
+      "key": "ExperimentalOption_Description_SanitizePartialNuggets",
+      "source": "ALL NUGGETS THAT ARE NOT FULL WILL BE REMOVED FROM THE SAVE.",
+      "target": "ก้อนแร่ที่ยังไม่เต็มหน่วยทั้งหมดจะถูกลบออกจากเซฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_AlternateCrafting",
+      "source": "ALTERNATE CRAFTING",
+      "target": "การสร้างขั้นสูง",
+      "status": "reviewed"
+    },
+    {
+      "key": "AudioOption_AmbientEffectsVoume",
+      "source": "AMBIENT EFFECTS VOLUME",
+      "target": "ระดับเสียงสภาพแวดล้อม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Graphics_AntiAliasingQuality",
+      "source": "ANTI-ALIASING QUALITY",
+      "target": "คุณภาพลบรอยหยัก",
+      "status": "reviewed"
+    },
+    {
+      "key": "ExperimentalOption_Confirmation",
+      "source": "ARE YOU SURE YOU WANT TO DELETE OBJECTS ON LOAD USING THIS SETTING? THIS PREVENTS CERTAIN OBJECT TYPES FROM LOADING AND MAY AFFECT YOUR EXPERIENCE.",
+      "target": "แน่ใจหรือไม่ว่าต้องการลบวัตถุขณะโหลดด้วยการตั้งค่านี้? การทำเช่นนี้จะป้องกันไม่ให้วัตถุบางประเภทโหลดและอาจส่งผลต่อการเล่นของคุณ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_AreYouSure_Title",
+      "source": "ARE YOU SURE?",
+      "target": "แน่ใจหรือไม่?",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_KeybindingReset_Warning",
+      "source": "ARE YOU SURE? \nCURRENT BINDINGS WILL BE LOST.",
+      "target": "แน่ใจหรือไม่?\nการตั้งค่าปุ่มปัจจุบันจะสูญหาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_AreYouSure_MultiplayerModeChange_Host",
+      "source": "ARE YOU SURE? ALL CONNECTED PLAYERS WILL BE DISCONNECTED FROM CURRENT GAME AFTER CHANGING THE MODE.",
+      "target": "แน่ใจหรือไม่? ผู้เล่นทั้งหมดที่เชื่อมต่ออยู่จะถูกตัดการเชื่อมต่อจากเกมปัจจุบันหลังเปลี่ยนโหมด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_AreYouSureCreativeMode_Title",
+      "source": "ARE YOU SURE? ENTERING CREATIVE MODE DISABLES {0} PROGRESSION, MISSIONS, AND EVENTS FOR THIS SAVE.\n\nTHIS CANNOT BE UNDONE.",
+      "target": "แน่ใจหรือไม่? การเข้าสู่โหมดสร้างสรรค์จะปิดความคืบหน้า{0} ภารกิจ และอีเวนต์สำหรับเซฟนี้\n\nการกระทำนี้ไม่สามารถย้อนกลับได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_AreYouSure_MultiplayerModeChange_Client",
+      "source": "ARE YOU SURE? YOU WILL BE DISCONNECTED FROM CURRENT GAME AFTER CHANGING THE MODE.",
+      "target": "แน่ใจหรือไม่? คุณจะถูกตัดการเชื่อมต่อจากเกมปัจจุบันหลังเปลี่ยนโหมด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_AutosaveTriggers_Arriving",
+      "source": "ARRIVING AT A NEW PLANET",
+      "target": "เมื่อเดินทางถึงดาวเคราะห์ใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_AstroBasics",
+      "source": "ASTRONEER BASICS",
+      "target": "พื้นฐาน ASTRONEER",
+      "status": "reviewed"
+    },
+    {
+      "key": "AudioOption_VoiceVolume",
+      "source": "ASTRONEER VOICE VOLUME",
+      "target": "ระดับเสียงแอสโทรเนียร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Submenu_Astropedia",
+      "source": "ASTROPEDIA",
+      "target": "สารานุกรมอวกาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_Audio",
+      "source": "AUDIO",
+      "target": "เสียง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Automation",
+      "source": "AUTOMATION",
+      "target": "ระบบอัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_AutomationItems",
+      "source": "AUTOMATION ITEMS",
+      "target": "อุปกรณ์อัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_SaveHistoryLimit",
+      "source": "AUTOSAVE HISTORY LIMIT",
+      "target": "จำนวนประวัติเซฟอัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Submenu_AutosaveOptions",
+      "source": "AUTOSAVE OPTIONS",
+      "target": "ตัวเลือกเซฟอัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_AutosaveTriggers",
+      "source": "AUTOSAVE TRIGGERS",
+      "target": "เงื่อนไขเซฟอัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Sensors_Description",
+      "source": "Activates items near and far as the monitored item changes",
+      "target": "ส่งสัญญาณเปิดใช้งานไอเทมเมื่อสถานะของสิ่งที่ตรวจจับเปลี่ยนแปลง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_MotionSensors_Description",
+      "source": "Activates items when objects pass through the sensor field",
+      "target": "ส่งสัญญาณเปิดใช้งานไอเทมเมื่อมีวัตถุเคลื่อนผ่านระยะเซนเซอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_ScheduledAutosavePeriod_Description",
+      "source": "Amount of time in between each Autosave, measured in minutes",
+      "target": "ระยะเวลาห่างระหว่างการเซฟอัตโนมัติแต่ละครั้ง (หน่วยเป็นนาที)",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_MissionLog_Description",
+      "source": "Attached to Landing Pads and Astroneer Backpacks for tracking missions and objectives",
+      "target": "ติดตั้งอยู่บนลานจอดยานและเป้สะพายหลังเพื่อใช้ติดตามภารกิจและเป้าหมาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_AutoExtractor_Description",
+      "source": "Automatically extracts Natural Resource deposits",
+      "target": "ขุดเจาะแหล่งแร่ทรัพยากรธรรมชาติโดยอัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "GeneralOption_Back",
+      "source": "BACK",
+      "target": "กลับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsBinding_Backpack",
+      "source": "BACKPACK",
+      "target": "เป้สะพายหลัง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsBinding_Backward",
+      "source": "BACKWARD",
+      "target": "ถอยหลัง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_BaseBuilding",
+      "source": "BASE BUILDING",
+      "target": "การสร้างฐาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_BaseGame",
+      "source": "BASE GAME",
+      "target": "เกมหลัก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_SkipTutorial_Title",
+      "source": "BEFORE STARTING A NEW GAME, \nWE RECOMMEND YOU PLAY THE TUTORIAL. \nWOULD YOU LIKE TO?",
+      "target": "ก่อนเริ่มเกมใหม่\nเราขอแนะนำให้คุณเล่นโหมดฝึกสอน\nต้องการเล่นหรือไม่?",
+      "status": "reviewed"
+    },
+    {
+      "key": "DisplayOption_Brightness",
+      "source": "BRIGHTNESS",
+      "target": "ความสว่าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "CreativeModeOptions_CameraDrone",
+      "source": "CAMERA DRONE",
+      "target": "โดรนกล้อง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlOptions_CameraOrbitSensitivity",
+      "source": "CAMERA ORBIT SENSITIVITY",
+      "target": "ความไวการหมุนกล้อง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsOption_CameraOrbitSensitivity",
+      "source": "CAMERA ORBIT SENSITIVITY",
+      "target": "ความไวการหมุนกล้อง",
+      "status": "reviewed"
+    },
+    {
+      "key": "GeneralOption_Cancel",
+      "source": "CANCEL",
+      "target": "ยกเลิก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Canisters",
+      "source": "CANISTERS",
+      "target": "ถังบรรจุ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsBinding_Catalog",
+      "source": "CATALOG",
+      "target": "แค็ตตาล็อก",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsBinding_ChangeDeformSize",
+      "source": "CHANGE DEFORM SIZE (CREATIVE)",
+      "target": "เปลี่ยนขนาดแปรง (สร้างสรรค์)",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsBinding_ChangeDeformSpeed",
+      "source": "CHANGE DEFORM SPEED (CREATIVE)",
+      "target": "เปลี่ยนความเร็วแปรง (สร้างสรรค์)",
+      "status": "reviewed"
+    },
+    {
+      "key": "GeneralOption_Classic",
+      "source": "CLASSIC",
+      "target": "คลาสสิก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Graphics_CloudQuality",
+      "source": "CLOUD QUALITY",
+      "target": "คุณภาพก้อนเมฆ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Submenu_Co-Op",
+      "source": "CO-OP",
+      "target": "Co-op",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_Redeem_CodeToRedeem",
+      "source": "CODE TO REDEEM",
+      "target": "โค้ดที่ต้องการแลก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Compass",
+      "source": "COMPASS",
+      "target": "เข็มทิศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsOption_CompassCameraTilt",
+      "source": "COMPASS CAMERA TILT",
+      "target": "มุมเอียงกล้องเข็มทิศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsOption_CompassSize",
+      "source": "COMPASS SIZE",
+      "target": "ขนาดเข็มทิศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_AutosaveTriggers_CompletingChamber",
+      "source": "COMPLETING A GATEWAY CHAMBER",
+      "target": "เมื่อเปิดประตูเกตเวย์สำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_AutosaveTriggers_CompletingAchievement_Sony",
+      "source": "COMPLETING A TROPHY",
+      "target": "เมื่อปลดล็อกถ้วยรางวัลสำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_AutosaveTriggers_CompletingVaults",
+      "source": "COMPLETING A VAULT",
+      "target": "เมื่อไขปริศนาห้องนิรภัยสำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_AutosaveTriggers_CompletingAchievement",
+      "source": "COMPLETING AN ACHIEVEMENT",
+      "target": "เมื่อปลดล็อกความสำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_AutosaveTriggers_CompletingEngine",
+      "source": "COMPLETING AN GATEWAY ENGINE",
+      "target": "เมื่อเปิดเครื่องยนต์เกตเวย์สำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_AutosaveTriggers_FinalEncounter",
+      "source": "COMPLETING FINAL MISSION",
+      "target": "เมื่อสำเร็จภารกิจสุดท้าย",
+      "status": "reviewed"
+    },
+    {
+      "key": "GeneralOption_Confirm",
+      "source": "CONFIRM",
+      "target": "ยืนยัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_ConfirmSettings",
+      "source": "CONFIRM SETTINGS",
+      "target": "ยืนยันการตั้งค่า",
+      "status": "reviewed"
+    },
+    {
+      "key": "MenuEntry_ConfirmAndContinue",
+      "source": "CONFIRM SETTINGS AND CONTINUE",
+      "target": "ยืนยันการตั้งค่าและดำเนินการต่อ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_NewGame_Title",
+      "source": "CONFIRM THESE SETTINGS \nAND START YOUR ADVENTURE?",
+      "target": "ยืนยันการตั้งค่าเหล่านี้\nและเริ่มการผจญภัยของคุณ?",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_SwitchConnectionLost",
+      "source": "CONNECTION LOST",
+      "target": "การเชื่อมต่อขาดหาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsBinding_ContextLeft",
+      "source": "CONTEXT LEFT",
+      "target": "คำสั่งบริบทซ้าย",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsBinding_ContextRight",
+      "source": "CONTEXT RIGHT",
+      "target": "คำสั่งบริบทขวา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_Controller",
+      "source": "CONTROLLER",
+      "target": "คอนโทรลเลอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_Controller_PS4",
+      "source": "CONTROLLER",
+      "target": "คอนโทรลเลอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Submenu_Controls_Gamepad",
+      "source": "CONTROLLER SETTINGS",
+      "target": "ตั้งค่าคอนโทรลเลอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Submenu_Controls",
+      "source": "CONTROLS",
+      "target": "การควบคุม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Error_JoinAttemptFailure_LackGWEntitlement",
+      "source": "COULD NOT JOIN THE MULTIPLAYER SESSION BECAUSE YOU DO NOT OWN THE GLITCHWALKERS DLC",
+      "target": "ไม่สามารถเข้าร่วมเซสชันเล่นหลายคนได้เนื่องจากคุณไม่มี DLC GLITCHWALKERS",
+      "status": "reviewed"
+    },
+    {
+      "key": "Error_JoinAttemptFailure_LackMTEntitlement",
+      "source": "COULD NOT JOIN THE MULTIPLAYER SESSION BECAUSE YOU DO NOT OWN THE MEGATECH DLC",
+      "target": "ไม่สามารถเข้าร่วมเซสชันเล่นหลายคนได้เนื่องจากคุณไม่มี DLC MEGATECH",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Crafting",
+      "source": "CRAFTING",
+      "target": "การคราฟต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Customization_CreateOutfit",
+      "source": "CREATE",
+      "target": "สร้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_AutosaveTriggers_CounterhackKeys",
+      "source": "CREATING COUNTERHACK KEYS",
+      "target": "เมื่อสร้างกุญแจต้านแฮ็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "CreativeModeOptions_CreativeMode",
+      "source": "CREATIVE MODE",
+      "target": "โหมดสร้างสรรค์",
+      "status": "reviewed"
+    },
+    {
+      "key": "CreativeModeOptions_CreativeModeSettings",
+      "source": "CREATIVE MODE SETTINGS",
+      "target": "ตั้งค่าโหมดสร้างสรรค์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Submenu_Credits",
+      "source": "CREDITS",
+      "target": "เครดิต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Submenu_Customization",
+      "source": "CUSTOMIZATION",
+      "target": "ปรับแต่งตัวละคร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_MissionRewards_Description",
+      "source": "Claim rewards from completed missions at Landing Pads via their attached Mission Log",
+      "target": "รับรางวัลจากภารกิจที่สำเร็จได้ที่ลานจอดยานผ่านบันทึกภารกิจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Experimental_Option_ClickForMoreInfo",
+      "source": "Click here for more information!",
+      "target": "คลิกที่นี่เพื่อดูข้อมูลเพิ่มเติม!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_AtmoCondenser_Description",
+      "source": "Collects Atmospheric Resources for use in the Chemistry Lab",
+      "target": "รวบรวมก๊าซจากชั้นบรรยากาศเพื่อนำไปใช้ในห้องแล็บเคมี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_ChemLab_Description",
+      "source": "Combines Natural, Refined, and Atmospheric Resources into Composite Resources",
+      "target": "ผสมทรัพยากรธรรมชาติ แร่หลอม และก๊าซในบรรยากาศเป็นวัสดุสังเคราะห์",
+      "status": "reviewed"
+    },
+    {
+      "key": "MenuEntry_DefaultMotd_1",
+      "source": "Connect to the Internet to ensure you are playing the latest version of the game.",
+      "target": "เชื่อมต่ออินเทอร์เน็ตเพื่อให้แน่ใจว่าคุณกำลังเล่นเกมเวอร์ชันล่าสุด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Smelter_Description",
+      "source": "Converts Natural Resources into Refined Resources",
+      "target": "แปรรูปทรัพยากรธรรมชาติให้เป็นวัสดุหลอม",
+      "status": "reviewed"
+    },
+    {
+      "key": "GeneralOption_NewSaveSlot_TooltipDescription",
+      "source": "Create a new Save Slot with this Autosave as the initial save",
+      "target": "สร้างช่องเซฟใหม่โดยใช้เซฟอัตโนมัตินี้เป็นจุดเริ่มต้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_AutosaveTriggers_TooltipDescription",
+      "source": "Customize which important game moments trigger an Autosave",
+      "target": "กำหนดเหตุการณ์สำคัญในเกมที่จะสั่งให้เซฟอัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Damage",
+      "source": "DAMAGE",
+      "target": "ความเสียหาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Hazards_Title1",
+      "source": "DEFENSIVE FLORA",
+      "target": "พืชป้องกันตัว",
+      "status": "reviewed"
+    },
+    {
+      "key": "GeneralOption_Delete",
+      "source": "DELETE",
+      "target": "ลบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "GeneralOption_DeleteAutosave",
+      "source": "DELETE AUTOSAVE",
+      "target": "ลบเซฟอัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ExperimentalOption_SanitizeCompleteMissionPlacements",
+      "source": "DELETE COMPLETED MISSION WORLD OBJECTS  ",
+      "target": "ลบวัตถุภารกิจที่เสร็จสิ้นแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsBinding_DeleteHeldItem",
+      "source": "DELETE HELD ITEM (CREATIVE)",
+      "target": "ลบไอเทมที่ถือ (สร้างสรรค์)",
+      "status": "reviewed"
+    },
+    {
+      "key": "ExperimentalOption_SanitizeInactiveLTEPlacements",
+      "source": "DELETE INACTIVE LTE WORLD OBJECTS",
+      "target": "ลบวัตถุอีเวนต์จำกัดเวลาที่สิ้นสุดแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "ExperimentalOption_SanitizeNonPersistantPlacements",
+      "source": "DELETE NON-PERSISTENT WORLD OBJECTS  ",
+      "target": "ลบวัตถุโลกแบบไม่ถาวร",
+      "status": "reviewed"
+    },
+    {
+      "key": "ExperimentalOption_SanitizePartialNuggets",
+      "source": "DELETE PARTIAL NUGGETS",
+      "target": "ลบแร่ที่ไม่เต็มก้อน",
+      "status": "reviewed"
+    },
+    {
+      "key": "GeneralOption_DeleteSaveSlot",
+      "source": "DELETE SAVE SLOT",
+      "target": "ลบช่องเซฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_SavedGame_Delete",
+      "source": "DELETE THIS SAVE? (WARNING: PERMANENT)",
+      "target": "ลบไฟล์เซฟนี้? (คำเตือน: กู้คืนไม่ได้)",
+      "status": "reviewed"
+    },
+    {
+      "key": "CreativeModeOptions_DisableResourceCollection",
+      "source": "DISABLE RESOURCE COLLECTION",
+      "target": "ปิดการเก็บทรัพยากร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_Display",
+      "source": "DISPLAY",
+      "target": "จอแสดงผล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Submenu_DisplayOptions",
+      "source": "DISPLAY",
+      "target": "จอแสดงผล",
+      "status": "reviewed"
+    },
+    {
+      "key": "DisplayOption_DisplayMode",
+      "source": "DISPLAY MODE",
+      "target": "โหมดแสดงผล",
+      "status": "reviewed"
+    },
+    {
+      "key": "HQMode_DistanceDetail",
+      "source": "DISTANCE DETAIL",
+      "target": "รายละเอียดระยะไกล",
+      "status": "reviewed"
+    },
+    {
+      "key": "CreativeModeOptions_DroneSpeed",
+      "source": "DRONE SPEED",
+      "target": "ความเร็วโดรน",
+      "status": "reviewed"
+    },
+    {
+      "key": "GeneralOption_Duplicate",
+      "source": "DUPLICATE",
+      "target": "ทำสำเนา",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsBinding_DuplicateHeldItem",
+      "source": "DUPLICATE HELD ITEM (CREATIVE)",
+      "target": "ทำสำเนาไอเทมที่ถือ (สร้างสรรค์)",
+      "status": "reviewed"
+    },
+    {
+      "key": "GeneralOption_DuplicateSaveSlot",
+      "source": "DUPLICATE SAVE SLOT",
+      "target": "ทำสำเนาช่องเซฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "GeneralOption_TrimSaveHistory_TooltipDescription",
+      "source": "Delete the oldest Autosaves from this Save Slot’s History until it matches the settings limit",
+      "target": "ลบเซฟอัตโนมัติที่เก่าที่สุดออกจากประวัติของช่องเซฟนี้จนเหลือตามจำนวนที่กำหนด",
+      "status": "reviewed"
+    },
+    {
+      "key": "GeneralOption_DeleteAutosave_TooltipDescription",
+      "source": "Delete this Autosave from the Save Slot’s History",
+      "target": "ลบเซฟอัตโนมัตินี้ออกจากประวัติของช่องเซฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "GeneralOption_DeleteSaveSlot_TooltipDescription",
+      "source": "Delete this Save Slot and its Autosave History",
+      "target": "ลบช่องเซฟนี้และประวัติเซฟอัตโนมัติทั้งหมด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_SaveSlot_SaveAsCopy_TooltipDescription",
+      "source": "Duplicate this Save Slot, including its Autosave History",
+      "target": "ทำสำเนาช่องเซฟนี้ รวมถึงประวัติเซฟอัตโนมัติทั้งหมด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Graphics_EffectsQuality",
+      "source": "EFFECTS QUALITY",
+      "target": "คุณภาพเอฟเฟกต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "CustomizationOption_Emote1",
+      "source": "EMOTE 1",
+      "target": "ท่าทาง 1",
+      "status": "reviewed"
+    },
+    {
+      "key": "CustomizationOption_Emote2",
+      "source": "EMOTE 2",
+      "target": "ท่าทาง 2",
+      "status": "reviewed"
+    },
+    {
+      "key": "CustomizationOption_Emote3",
+      "source": "EMOTE 3",
+      "target": "ท่าทาง 3",
+      "status": "reviewed"
+    },
+    {
+      "key": "CustomizationOption_Emote4",
+      "source": "EMOTE 4",
+      "target": "ท่าทาง 4",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsBinding_WheelEmote",
+      "source": "EMOTE WHEEL",
+      "target": "วงล้อท่าทาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_Emotes",
+      "source": "EMOTES",
+      "target": "ท่าทาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Coop_EnableMultiplayer",
+      "source": "ENABLE MULTIPLAYER",
+      "target": "เปิดใช้งานเล่นหลายคน",
+      "status": "reviewed"
+    },
+    {
+      "key": "HQMode_Enabled",
+      "source": "ENABLED",
+      "target": "เปิดใช้งาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_EnterStore",
+      "source": "ENTER STORE",
+      "target": "เข้าสู่ร้านค้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_AutosaveTriggers_EnteringSeat",
+      "source": "ENTERING A SEAT",
+      "target": "เมื่อขึ้นนั่งบนเบาะยานพาหนะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_AutosaveTriggers_EnterShelter",
+      "source": "ENTERING A SHELTER",
+      "target": "เมื่อเข้าสู่ที่พักพิง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Error_PS5_NoPS4SaveDataForImport",
+      "source": "ERROR: NO SAVE DATA FOUND ON THE LOCAL PS5™ CONSOLE",
+      "target": "ข้อผิดพลาด: ไม่พบข้อมูลเซฟบนเครื่อง PS5™",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsBinding_ExamineBackpack",
+      "source": "EXAMINE/BACKPACK",
+      "target": "ตรวจสอบ/เป้สะพายหลัง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Coop_ExitGame",
+      "source": "EXIT GAME",
+      "target": "ออกจากเกม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Expansion_Title",
+      "source": "EXPANSION",
+      "target": "ภาคเสริม",
+      "status": "reviewed"
+    },
+    {
+      "key": "QualitySetting_Experimental",
+      "source": "EXPERIMENTAL",
+      "target": "ทดลอง",
+      "status": "reviewed"
+    },
+    {
+      "key": "HQMode_ExtraShadowCasters",
+      "source": "EXTRA SHADOW CASTERS",
+      "target": "แหล่งกำเนิดเงาเพิ่มเติม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_PeriodicAutoSaveEnabled_TooltipDescription",
+      "source": "Enable Periodic Autosaves\n\nWARNING: Saving the game may result in a brief negative performance impact",
+      "target": "เปิดใช้งานการเซฟอัตโนมัติเป็นระยะ\n\nคำเตือน: การบันทึกเกมอาจส่งผลให้ประสิทธิภาพลดลงชั่วคราว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Section_Experimental",
+      "source": "Experimental settings are potentially dangerous operations. Saves will automatically be backedup before loading with on experimental settings. Settings are reset after use. FOR ADVANCED USERS ONLY! ",
+      "target": "การตั้งค่าทดลองเป็นการดำเนินการที่อาจมีความเสี่ยง ระบบจะสำรองเซฟให้อัตโนมัติก่อนโหลดด้วยการตั้งค่าทดลอง และจะรีเซ็ตค่าหลังใช้งาน สำหรับผู้ใช้ขั้นสูงเท่านั้น! ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Centrifuge_Description",
+      "source": "Extracts common Natural Resources from canisters of Soil",
+      "target": "สกัดทรัพยากรธรรมชาติทั่วไปจากถังบรรจุดิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Error_JoinGameSessionFull",
+      "source": "FAILED TO JOIN: GAME SESSION IS FULL",
+      "target": "เข้าร่วมไม่สำเร็จ: เซสชันเกมเต็มแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_Redeem_Error",
+      "source": "FAILED TO REDEEM CODE!",
+      "target": "แลกโค้ดไม่สำเร็จ!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_FindGames",
+      "source": "FIND GAMES",
+      "target": "ค้นหาเกม",
+      "status": "reviewed"
+    },
+    {
+      "key": "CreativeModeOptions_FlightSpeed",
+      "source": "FLIGHT SPEED",
+      "target": "ความเร็วการบิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsBinding_Forward",
+      "source": "FORWARD",
+      "target": "เดินหน้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "HQMode_FOVBias",
+      "source": "FOV BIAS",
+      "target": "ปรับระยะ FOV",
+      "status": "reviewed"
+    },
+    {
+      "key": "DisplayOption_FrameRate",
+      "source": "FRAME LIMIT",
+      "target": "จำกัดเฟรมเรต",
+      "status": "reviewed"
+    },
+    {
+      "key": "CreativeModeOptions_FreeOxygen",
+      "source": "FREE OXYGEN",
+      "target": "ออกซิเจนไม่จำกัด",
+      "status": "reviewed"
+    },
+    {
+      "key": "CreativeModeOptions_FreeVehicleFuel",
+      "source": "FREE VEHICLE FUEL",
+      "target": "เชื้อเพลิงยานพาหนะไม่จำกัด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_Friends",
+      "source": "FRIENDS",
+      "target": "เพื่อน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_FriendsInGame",
+      "source": "FRIENDS IN GAME",
+      "target": "เพื่อนในเกม",
+      "status": "reviewed"
+    },
+    {
+      "key": "WindowMode_Fullscreen",
+      "source": "FULLSCREEN",
+      "target": "เต็มหน้าจอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Description",
+      "source": "Find information to help in your journey through the solar system",
+      "target": "ค้นหาข้อมูลเพื่อช่วยในการเดินทางสำรวจระบบสุริยะของคุณ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Submenu_GameMode",
+      "source": "GAME MODE",
+      "target": "โหมดเกม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_General",
+      "source": "GENERAL",
+      "target": "ทั่วไป",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_Graphics",
+      "source": "GRAPHICS",
+      "target": "กราฟิก",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsBinding_Happy",
+      "source": "HAPPY",
+      "target": "ดีใจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_Hats",
+      "source": "HATS",
+      "target": "หมวก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Hazards",
+      "source": "HAZARDS",
+      "target": "สิ่งอันตราย",
+      "status": "reviewed"
+    },
+    {
+      "key": "QualitySetting_High",
+      "source": "HIGH",
+      "target": "สูง",
+      "status": "reviewed"
+    },
+    {
+      "key": "HQMode_HighQualityMode",
+      "source": "HIGH QUALITY MODE",
+      "target": "โหมดคุณภาพสูง",
+      "status": "reviewed"
+    },
+    {
+      "key": "HQMode_HighQualityTerrain",
+      "source": "HIGH QUALITY TERRAIN",
+      "target": "ภูมิประเทศคุณภาพสูง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsOption_HoldToVirtualCursorGamepad",
+      "source": "HOLD FOR CURSOR",
+      "target": "กดค้างเพื่อใช้เคอร์เซอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsOption_HoldToOrbitCamera",
+      "source": "HOLD TO ORBIT CAMERA",
+      "target": "กดค้างเพื่อหมุนกล้อง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsOption_HoldToSprint",
+      "source": "HOLD TO SPRINT",
+      "target": "กดค้างเพื่อวิ่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Canisters_Description",
+      "source": "High capacity storage for resources",
+      "target": "ภาชนะเก็บทรัพยากรความจุสูง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_AreYouSure_QuitInOrbit",
+      "source": "IF YOU QUIT WHILE IN ORBIT THE GAME WILL NOT SAVE AND NEXT LOAD WILL BE WHERE YOU ENTERED THE SHUTTLE.",
+      "target": "หากคุณออกขณะที่อยู่ในวงโคจร เกมจะไม่บันทึก และครั้งต่อไปจะโหลดกลับมาตอนที่คุณขึ้นกระสวย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_AreYouSure_RespawnInOrbit",
+      "source": "IF YOU RESPAWN WHILE IN ORBIT YOUR SHUTTLE AND ALL ITS CONTENTS WILL BE DESTROYED. ARE YOU SURE YOU WANT TO RESPAWN?",
+      "target": "หากคุณเกิดใหม่ขณะที่อยู่ในวงโคจร กระสวยอวกาศและของทั้งหมดข้างในจะถูกทำลาย แน่ใจหรือไม่ว่าต้องการเกิดใหม่?",
+      "status": "reviewed"
+    },
+    {
+      "key": "PS4_PS5_SaveUpgrade",
+      "source": "IMPORT PS4™ CONSOLE SAVE",
+      "target": "นำเข้าเซฟเครื่อง PS4™",
+      "status": "reviewed"
+    },
+    {
+      "key": "GeneralOption_Inactive",
+      "source": "INACTIVE",
+      "target": "ไม่ทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Interact",
+      "source": "INTERACT",
+      "target": "โต้ตอบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Interaction",
+      "source": "INTERACTION",
+      "target": "การโต้ตอบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "GeneralOption_Invalid",
+      "source": "INVALID",
+      "target": "ไม่ถูกต้อง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Inventory",
+      "source": "INVENTORY",
+      "target": "ช่องเก็บของ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsOption_InvertCameraYAxis",
+      "source": "INVERT CAMERA Y-AXIS",
+      "target": "กลับแกน Y ของกล้อง",
+      "status": "reviewed"
+    },
+    {
+      "key": "CreativeModeOptions_Invincible",
+      "source": "INVINCIBLE",
+      "target": "อมตะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "CreativeModeOptions_InvisibleToHazards",
+      "source": "INVISIBLE TO HAZARDS",
+      "target": "สิ่งอันตรายมองไม่เห็น",
+      "status": "reviewed"
+    },
+    {
+      "key": "MenuEntry_InviteFriend",
+      "source": "INVITE FRIEND",
+      "target": "ชวนเพื่อน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Respawning_Description",
+      "source": "If you take too much damage without recovering, you'll be returned to the nearest shelter or shuttle",
+      "target": "หากคุณได้รับความเสียหายมากเกินไปโดยไม่ฟื้นฟู คุณจะถูกส่งกลับไปยังที่พักพิงหรือกระสวยที่ใกล้ที่สุด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_MultiplayerMode_JoinGame",
+      "source": "JOIN",
+      "target": "เข้าร่วม",
+      "status": "reviewed"
+    },
+    {
+      "key": "MenuEntry_JoinGame",
+      "source": "JOIN GAME",
+      "target": "เข้าร่วมเกม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_JoinGame",
+      "source": "JOIN GAME",
+      "target": "เข้าร่วมเกม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Coop_Joinable",
+      "source": "JOINABLE",
+      "target": "เข้าร่วมได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsBinding_Joy",
+      "source": "JOY",
+      "target": "ยินดี",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsBinding_Jump",
+      "source": "JUMP",
+      "target": "กระโดด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_MultiplayerMode_JoinLocalGame",
+      "source": "Join local game",
+      "target": "เข้าร่วมเกมท้องถิ่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_DestructiveSettings_Title",
+      "source": "KEEP THESE SETTINGS?",
+      "target": "คงการตั้งค่านี้ไว้หรือไม่?",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_KeyboardMouse",
+      "source": "KEYBOARD + MOUSE",
+      "target": "คีย์บอร์ด + เมาส์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Submenu_Controls_KeyboardMouse",
+      "source": "KEYBOARD/MOUSE SETTINGS",
+      "target": "ตั้งค่าคีย์บอร์ด/เมาส์",
+      "status": "reviewed"
+    },
+    {
+      "key": "GeneralOption_Language",
+      "source": "LANGUAGE",
+      "target": "ภาษา",
+      "status": "reviewed"
+    },
+    {
+      "key": "GeneralOption_Launch",
+      "source": "LAUNCH",
+      "target": "เริ่มเกม",
+      "status": "reviewed"
+    },
+    {
+      "key": "MenuEntry_Launch",
+      "source": "LAUNCH",
+      "target": "เริ่มเกม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Coop_Leave",
+      "source": "LEAVE",
+      "target": "ออกจากห้อง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsBinding_Left",
+      "source": "LEFT",
+      "target": "ซ้าย",
+      "status": "reviewed"
+    },
+    {
+      "key": "GeneralOption_Load",
+      "source": "LOAD",
+      "target": "โหลด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_MultiplayerMode_Local",
+      "source": "LOCAL",
+      "target": "ท้องถิ่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_MultiplayerMode_LocalGames",
+      "source": "LOCAL GAMES",
+      "target": "เกมท้องถิ่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "GeneralOption_Locked",
+      "source": "LOCKED",
+      "target": "ถูกล็อก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_LogicItems",
+      "source": "LOGIC ITEMS",
+      "target": "อุปกรณ์ตรรกะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "QualitySetting_Low",
+      "source": "LOW",
+      "target": "ต่ำ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_Masks",
+      "source": "MASKS",
+      "target": "หน้ากาก",
+      "status": "reviewed"
+    },
+    {
+      "key": "AudioOption_MasterVolume",
+      "source": "MASTER VOLUME",
+      "target": "ระดับเสียงหลัก",
+      "status": "reviewed"
+    },
+    {
+      "key": "QualitySetting_Medium",
+      "source": "MEDIUM",
+      "target": "กลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_MissionLog",
+      "source": "MISSION LOG",
+      "target": "บันทึกภารกิจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ExperimentalOption_Description_SanitizeCompleteMissionPlacements",
+      "source": "MISSION-SPECIFIC OBJECTS WILL BE REMOVED FROM WORLD GENERATION ON MISSION COMPLETED AND WILL NOT BE LOADED IF THE MISSION IS ALREADY COMPLETED.  ",
+      "target": "วัตถุเฉพาะภารกิจจะถูกลบออกจากการสร้างโลกเมื่อภารกิจเสร็จสิ้น และจะไม่ถูกโหลดหากภารกิจเสร็จสิ้นแล้ว ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Missions",
+      "source": "MISSIONS",
+      "target": "ภารกิจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_MoreOptions",
+      "source": "MORE OPTIONS",
+      "target": "ตัวเลือกเพิ่มเติม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_MotionSensors",
+      "source": "MOTION SENSORS",
+      "target": "เซนเซอร์ตรวจจับการเคลื่อนไหว",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsOption_MouseSensitivity",
+      "source": "MOUSE SENSITIVITY",
+      "target": "ความไวเมาส์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Coop_MultiplayerDisabled",
+      "source": "MULTIPLAYER IS DISABLED",
+      "target": "ปิดใช้งานโหมดเล่นหลายคนอยู่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_MultiplayerMode",
+      "source": "MULTIPLAYER MODE",
+      "target": "โหมดเล่นหลายคน",
+      "status": "reviewed"
+    },
+    {
+      "key": "AudioOption_MusicVolume",
+      "source": "MUSIC VOLUME",
+      "target": "ระดับเสียงเพลง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_MarkEmotesUnseen",
+      "source": "Mark Emotes Unseen",
+      "target": "ทำเครื่องหมายท่าทางว่ายังไม่ได้ดู",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_MarkHatsUnseen",
+      "source": "Mark Hats Unseen",
+      "target": "ทำเครื่องหมายหมวกว่ายังไม่ได้ดู",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_MarkMasksUnseen",
+      "source": "Mark Masks Unseen",
+      "target": "ทำเครื่องหมายหน้ากากว่ายังไม่ได้ดู",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_MarkPalettesUnseen",
+      "source": "Mark Palettes Unseen",
+      "target": "ทำเครื่องหมายชุดสีว่ายังไม่ได้ดู",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_MarkSuitsUnseen",
+      "source": "Mark Suits Unseen",
+      "target": "ทำเครื่องหมายชุดว่ายังไม่ได้ดู",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_MarkVisorsUnseen",
+      "source": "Mark Visors Unseen",
+      "target": "ทำเครื่องหมายกระบังหน้าว่ายังไม่ได้ดู",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Missions_Description",
+      "source": "Missions aid in exploration and provide tools and discoveries to use during journeys",
+      "target": "ภารกิจช่วยในการสำรวจและมอบเครื่องมือรวมถึงการค้นพบใหม่ๆ ระหว่างการเดินทาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Repeaters_Description",
+      "source": "Modifies activation signals; add repeating, delays, and more",
+      "target": "ปรับแต่งสัญญาณเปิดใช้งาน เพิ่มการวนซ้ำ การหน่วงเวลา และอื่นๆ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_AutoArm_Description",
+      "source": "Move resources and small items between storage and modules",
+      "target": "ย้ายทรัพยากรและไอเทมขนาดเล็กระหว่างช่องเก็บของและโมดูล",
+      "status": "reviewed"
+    },
+    {
+      "key": "GeneralOption_New",
+      "source": "NEW",
+      "target": "ใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_NewGame",
+      "source": "NEW GAME",
+      "target": "เกมใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Submenu_NewGame",
+      "source": "NEW GAME",
+      "target": "เกมใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_NewGameSettings",
+      "source": "NEW GAME SETTINGS",
+      "target": "ตั้งค่าเกมใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "GeneralOption_NewSaveSlot",
+      "source": "NEW SAVE SLOT",
+      "target": "ช่องเซฟใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "GeneralOption_No",
+      "source": "NO",
+      "target": "ไม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "ExperimentalOption_Description_SanitizeNonPersistantPlacements",
+      "source": "NON-PERSISTENT WORLD GENERATION OBJECTS HAVE HAD THEIR SPAWN RATES ADJUSTED FROM THEIR ORIGINAL VALUES. AFFECTED OBJECTS WILL BE REMOVED AND REGENERATED AT NEW RATES.  ",
+      "target": "วัตถุโลกแบบไม่ถาวรมีการปรับอัตราการเกิดใหม่จากค่าเดิม วัตถุที่ได้รับผลกระทบจะถูกลบและสร้างใหม่ตามอัตราใหม่ ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Selection_None",
+      "source": "NONE",
+      "target": "ไม่มี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Coop_NotJoinable",
+      "source": "NOT JOINABLE",
+      "target": "เข้าร่วมไม่ได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "MenuEntry_NotOwned",
+      "source": "Not Owned",
+      "target": "ยังไม่มี",
+      "status": "reviewed"
+    },
+    {
+      "key": "HQMode_ObjectDetail",
+      "source": "OBJECT DETAIL",
+      "target": "รายละเอียดวัตถุ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ExperimentalOption_Description_SanitizeInactiveLTEPlacements",
+      "source": "OBJECTS SPECIFIC TO LIMITED TIME EVENTS WILL BE REMOVED FROM WORLD GENERATION ONCE THE EVENT IS NO LONGER ACTIVE.  ",
+      "target": "วัตถุเฉพาะอีเวนต์จำกัดเวลาจะถูกลบออกจากการสร้างโลกเมื่ออีเวนต์สิ้นสุดลง ",
+      "status": "reviewed"
+    },
+    {
+      "key": "GeneralOption_Off",
+      "source": "OFF",
+      "target": "ปิด",
+      "status": "reviewed"
+    },
+    {
+      "key": "GeneralOption_On",
+      "source": "ON",
+      "target": "เปิด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Warning_ExperimentalSettingsOn",
+      "source": "ONE OR MORE EXPERIMENTAL SETTINGS ARE ACTIVE.",
+      "target": "เปิดใช้งานการตั้งค่าทดลองอย่างน้อยหนึ่งรายการอยู่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_MultiplayerMode_Online",
+      "source": "ONLINE",
+      "target": "ออนไลน์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_OnlineConnectionIsRequired",
+      "source": "ONLINE CONNECTION IS REQUIRED",
+      "target": "จำเป็นต้องเชื่อมต่อออนไลน์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Error_FriendJoinAttemptFailed",
+      "source": "ONLINE SESSION INVALID, CANNOT JOIN",
+      "target": "เซสชันออนไลน์ไม่ถูกต้อง ไม่สามารถเข้าร่วมได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "CreativeMode_ClientWarning",
+      "source": "ONLY THE SESSION HOST MAY ENABLE CREATIVE MODE",
+      "target": "เฉพาะโฮสต์ของเซสชันเท่านั้นที่เปิดใช้งานโหมดสร้างสรรค์ได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Action_Wheel_Open",
+      "source": "OPEN",
+      "target": "เปิด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_MultiplayerMode_ShareGame",
+      "source": "OPEN",
+      "target": "เปิดห้อง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Submenu_Options",
+      "source": "OPTIONS",
+      "target": "ตัวเลือก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Customization_DefaultOutfitName",
+      "source": "OUTFIT {0}",
+      "target": "ชุดแต่งกาย {0}",
+      "status": "reviewed"
+    },
+    {
+      "key": "Customization_OverwriteOutfit",
+      "source": "OVERWRITE",
+      "target": "เขียนทับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MenuEntry_Owned",
+      "source": "Owned",
+      "target": "มีแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_Palettes",
+      "source": "PALETTES",
+      "target": "ชุดสี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_PeriodicAutoSaveEnabled",
+      "source": "PERIODIC AUTOSAVE ENABLED",
+      "target": "เปิดใช้งานเซฟอัตโนมัติเป็นระยะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_ScheduledAutosavePeriod",
+      "source": "PERIODIC AUTOSAVE INTERVAL",
+      "target": "ช่วงเวลาเซฟอัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsOption_VehicleAirControls_Roll",
+      "source": "PITCH + ROLL",
+      "target": "ก้มเงย + เอียงข้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsOption_VehicleAirControls_Yaw",
+      "source": "PITCH + YAW",
+      "target": "ก้มเงย + หันซ้ายขวา",
+      "status": "reviewed"
+    },
+    {
+      "key": "PlayTogether_StartGamePrompt",
+      "source": "PLAY TOGETHER:\nSTART A NEW GAME OR LOAD A SAVED GAME\nTO SEND INVITATIONS!",
+      "target": "เล่นด้วยกัน:\nเริ่มเกมใหม่หรือโหลดเกมที่บันทึกไว้\nเพื่อส่งคำเชิญ!",
+      "status": "reviewed"
+    },
+    {
+      "key": "MenuEntry_PlayTutorial",
+      "source": "PLAY TUTORIAL",
+      "target": "เล่นโหมดฝึกสอน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_PlayTutorial",
+      "source": "PLAY TUTORIAL",
+      "target": "เล่นโหมดฝึกสอน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Toast_PlayerJoinedSession",
+      "source": "PLAYER JOINED GAME",
+      "target": "ผู้เล่นเข้าร่วมเกมแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Toast_PlayerMadeLandfall",
+      "source": "PLAYER LANDED: ",
+      "target": "ผู้เล่นลงจอดแล้ว: ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Toast_PlayerLeftSession",
+      "source": "PLAYER LEFT GAME",
+      "target": "ผู้เล่นออกจากเกมแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_PlayersInSession",
+      "source": "PLAYERS IN SESSION",
+      "target": "ผู้เล่นในเซสชัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Graphics_PostProcessQuality",
+      "source": "POST-PROCESS QUALITY",
+      "target": "คุณภาพ Post-Process",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Power",
+      "source": "POWER",
+      "target": "พลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "GeneralOption_Press",
+      "source": "PRESS",
+      "target": "กด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_AutosaveTriggers_PrintMegastructure",
+      "source": "PRINTING A MEGASTRUCTURE STAGE",
+      "target": "เมื่อพิมพ์ขั้นตอนเมกะสตรักเจอร์สำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Printers",
+      "source": "PRINTING ITEMS",
+      "target": "การพิมพ์ไอเทม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_QuickHelp",
+      "source": "QUICK HELP",
+      "target": "คู่มือเร่งด่วน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_QuickHelp",
+      "source": "QUICK HELP",
+      "target": "คู่มือเร่งด่วน",
+      "status": "reviewed"
+    },
+    {
+      "key": "MenuEntry_Quit",
+      "source": "QUIT",
+      "target": "ออก",
+      "status": "reviewed"
+    },
+    {
+      "key": "QuitMenu_Options_QuitGame",
+      "source": "QUIT GAME",
+      "target": "ออกจากเกม",
+      "status": "reviewed"
+    },
+    {
+      "key": "QuitMenu_Options_QuitToMainMenu",
+      "source": "QUIT TO MAIN MENU",
+      "target": "ออกไปยังเมนูหลัก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Rails_Name_Item4",
+      "source": "RAIL JUNCTIONS",
+      "target": "ทางแยกรางรถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Rails_Title1",
+      "source": "RAIL LINES",
+      "target": "เส้นทางรางรถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Rails_Name_Item1",
+      "source": "RAIL POSTS",
+      "target": "เสารางรถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Rails_Name_Item5",
+      "source": "RAIL STATIONS",
+      "target": "สถานีรถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Rails_Name_Item6",
+      "source": "RAILWAY AUTOMATION",
+      "target": "ระบบรางรถไฟอัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Rails_Name_Item2",
+      "source": "RAILWAY VEHICLES",
+      "target": "ยานพาหนะรางรถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Rails",
+      "source": "RAILWAYS",
+      "target": "รางรถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "GeneralOption_Recall",
+      "source": "RECALL",
+      "target": "เรียกกลับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_SwitchReconnect",
+      "source": "RECONNECT",
+      "target": "เชื่อมต่อใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "MenuEntry_RedeemCode",
+      "source": "REDEEM CODE",
+      "target": "แลกโค้ด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_MultiplayerMode_FindGames",
+      "source": "REFRESH",
+      "target": "รีเฟรช",
+      "status": "reviewed"
+    },
+    {
+      "key": "Coop_RefreshServers",
+      "source": "REFRESH SERVER LIST",
+      "target": "รีเฟรชรายชื่อเซิร์ฟเวอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "CreativeModeOptions_RemoveDecorators",
+      "source": "REMOVE DECORATORS WHILE PAINTING",
+      "target": "ลบวัตถุตกแต่งขณะทาสี",
+      "status": "reviewed"
+    },
+    {
+      "key": "GeneralOption_Rename",
+      "source": "RENAME",
+      "target": "เปลี่ยนชื่อ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Repeaters",
+      "source": "REPEATERS",
+      "target": "ตัวทวนสัญญาณ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Research",
+      "source": "RESEARCH",
+      "target": "วิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_ResearchCatalog",
+      "source": "RESEARCH CATALOG",
+      "target": "แค็ตตาล็อกวิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_ResearchPlatform",
+      "source": "RESEARCH PLATFORM",
+      "target": "แพลตฟอร์มวิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "HQMode_Reset",
+      "source": "RESET",
+      "target": "รีเซ็ต",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlslOption_ResetBindings",
+      "source": "RESET INPUT BINDINGS",
+      "target": "รีเซ็ตปุ่มควบคุม",
+      "status": "reviewed"
+    },
+    {
+      "key": "DisplayOption_Resolution",
+      "source": "RESOLUTION",
+      "target": "ความละเอียดหน้าจอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "QuitMenu_Options_RespawnAtStartingShelter",
+      "source": "RESPAWN AT STARTING SHELTER",
+      "target": "เกิดใหม่ที่ที่พักพิงเริ่มต้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_BackpackNavpoint",
+      "source": "RETRIEVING SUPPLIES",
+      "target": "การเก็บคืนเสบียง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_RespawnAtStartingShelter_ConfirmationTitle",
+      "source": "RETURN TO STARTING SHELTER WITHOUT EQUIPMENT? THIS ACTION CANNOT BE UNDONE!",
+      "target": "กลับไปยังที่พักพิงเริ่มต้นโดยไม่มีอุปกรณ์? การกระทำนี้ไม่สามารถย้อนกลับได้!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Respawning",
+      "source": "RETURNING TO SHELTER",
+      "target": "การกลับสู่ที่พักพิง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_MissionRewards",
+      "source": "REWARDS",
+      "target": "รางวัล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Rails_Name_Item3",
+      "source": "RIDING THE RAILS",
+      "target": "การโดยสารรถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsBinding_Right",
+      "source": "RIGHT",
+      "target": "ขวา",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsBinding_VehicleForward",
+      "source": "ROVER FORWARD",
+      "target": "รถสำรวจเดินหน้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsBinding_VehicleReverse",
+      "source": "ROVER REVERSE",
+      "target": "รถสำรวจถอยหลัง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Warning_LowSaveStorageSpace",
+      "source": "RUNNING OUT OF SAVE GAME STORAGE SPACE!",
+      "target": "พื้นที่จัดเก็บไฟล์เซฟใกล้เต็มแล้ว!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Rails_Name_Desc1",
+      "source": "Rail Lines are formed by placing chains of Rail Posts.",
+      "target": "เส้นทางรางรถไฟสร้างขึ้นจากการวางเสารางรถไฟต่อเนื่องกัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Rails_Name_Desc2",
+      "source": "Railway Vehicles are placed directly on a Rail Line. When placed next to each other, they form a train.",
+      "target": "วางยานพาหนะรางรถไฟลงบนรางโดยตรง เมื่อวางติดกันจะเชื่อมต่อเป็นขบวนรถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Shredders_Description",
+      "source": "Recycles debris and unwanted items to create scrap",
+      "target": "แปรรูปซากปรักหักพังและไอเทมที่ไม่ต้องการเป็นเศษเหล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_ResetAllUnlocks",
+      "source": "Reset All Unlocks",
+      "target": "รีเซ็ตการปลดล็อกทั้งหมด",
+      "status": "reviewed"
+    },
+    {
+      "key": "QuitMenu_Options_SaveAndQuit",
+      "source": "SAVE AND QUIT",
+      "target": "บันทึกและออก",
+      "status": "reviewed"
+    },
+    {
+      "key": "QuitMenu_Options_SaveAndQuitToMainMenu",
+      "source": "SAVE AND QUIT TO MAIN MENU",
+      "target": "บันทึกและออกไปยังเมนูหลัก",
+      "status": "reviewed"
+    },
+    {
+      "key": "GeneralOption_SaveAsCopy",
+      "source": "SAVE AS COPY",
+      "target": "บันทึกเป็นสำเนา",
+      "status": "reviewed"
+    },
+    {
+      "key": "SettingSection_Experimental_SaveFileRepair",
+      "source": "SAVE FILE REPAIR  [EXPERIMENTAL]",
+      "target": "ซ่อมแซมไฟล์เซฟ [ทดลอง]",
+      "status": "reviewed"
+    },
+    {
+      "key": "MenuEntry_SaveGame",
+      "source": "SAVE GAME",
+      "target": "บันทึกเกม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_SaveSpaceStorageWarning",
+      "source": "SAVE GAME FAILED: '{0}' IS TOO LARGE TO SAVE. FILE SIZE IS {1}. \nUSE THE 'SOLO' SECTION OF THE GAME MENU TO DELETE SAVES AND FREE UP STORAGE.\n\nDO YOU WISH TO QUIT WITHOUT SAVING?",
+      "target": "บันทึกเกมไม่สำเร็จ: '{0}' ใหญ่เกินไปที่จะบันทึก (ขนาดไฟล์ {1})\nโปรดไปที่เมนู 'เล่นคนเดียว' เพื่อลบเซฟเก่าและเพิ่มพื้นที่ว่าง\n\nต้องการออกโดยไม่บันทึกหรือไม่?",
+      "status": "reviewed"
+    },
+    {
+      "key": "Customization_SaveOutfit",
+      "source": "SAVE NEW OUTFIT",
+      "target": "บันทึกชุดแต่งกายใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_SavedGames",
+      "source": "SAVED GAMES",
+      "target": "เกมที่บันทึกไว้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Action_Wheel_Select",
+      "source": "SELECT",
+      "target": "เลือก",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsOption_SelectionWheelToggle",
+      "source": "SELECTION WHEELS REQUIRE HOLD",
+      "target": "ต้องกดค้างเพื่อเปิดวงล้อเลือก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Sensors",
+      "source": "SENSORS",
+      "target": "เซนเซอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_Servers",
+      "source": "SERVERS",
+      "target": "เซิร์ฟเวอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_ServersSoon",
+      "source": "SERVERS (COMING SOON!)",
+      "target": "เซิร์ฟเวอร์ (เร็วๆ นี้!)",
+      "status": "reviewed"
+    },
+    {
+      "key": "Coop_SessionHost",
+      "source": "SESSION HOST",
+      "target": "โฮสต์เซสชัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_DestructiveSettings_TimerMessage",
+      "source": "SETTINGS WILL REVERT IN: ",
+      "target": "การตั้งค่าจะย้อนกลับใน: ",
+      "status": "reviewed"
+    },
+    {
+      "key": "HQMode_ShadowAndLightingDetail",
+      "source": "SHADOW AND LIGHTING DETAIL",
+      "target": "รายละเอียดเงาและแสง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Graphics_ShadowQuality",
+      "source": "SHADOW QUALITY",
+      "target": "คุณภาพเงา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_ShareGame",
+      "source": "SHARE GAME",
+      "target": "แชร์เกม",
+      "status": "reviewed"
+    },
+    {
+      "key": "MenuEntry_Shop",
+      "source": "SHOP",
+      "target": "ร้านค้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "CreativeModeOptions_ShowCursorLight",
+      "source": "SHOW CURSOR LIGHT",
+      "target": "แสดงไฟเคอร์เซอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "CreativeModeOptions_ShowDroneUI",
+      "source": "SHOW DRONE UI",
+      "target": "แสดง UI โดรน",
+      "status": "reviewed"
+    },
+    {
+      "key": "CreativeModeOptions_ShowLODAnchors",
+      "source": "SHOW TERRAIN ANCHOR STATUS",
+      "target": "แสดงสถานะสมอภูมิประเทศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Shredders",
+      "source": "SHREDDERS",
+      "target": "เครื่องย่อยสลาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_SkipTutorial",
+      "source": "SKIP TUTORIAL AND START ADVENTURE",
+      "target": "ข้ามโหมดฝึกสอนและเริ่มผจญภัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_VersionNumber",
+      "source": "SOFTWARE VERSION",
+      "target": "เวอร์ชันซอฟต์แวร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_SoildExtraction",
+      "source": "SOIL EXTRACTION",
+      "target": "การสกัดดิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "CreativeModeOptions_SolarTimeMultiplier",
+      "source": "SOLAR TIME MULTIPLIER",
+      "target": "ตัวคูณเวลาดวงอาทิตย์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Submenu_Solo",
+      "source": "SOLO",
+      "target": "เล่นคนเดียว",
+      "status": "reviewed"
+    },
+    {
+      "key": "AudioOption_SoundEffectsVoulme",
+      "source": "SOUND EFFECTS VOLUME",
+      "target": "ระดับเสียงเอฟเฟกต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "AudioOption_GamepadSpeakerVolume",
+      "source": "SPEAKER VOLUME",
+      "target": "ระดับเสียงลำโพงจอย",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsBinding_Sprint",
+      "source": "SPRINT",
+      "target": "วิ่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "QualitySetting_Standard",
+      "source": "STANDARD",
+      "target": "มาตรฐาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "MenuEntry_StartANewAdventureGame",
+      "source": "START A NEW ADVENTURE GAME",
+      "target": "เริ่มเกมผจญภัยใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "MenuEntry_StartANewCreativeGame",
+      "source": "START A NEW CREATIVE GAME",
+      "target": "เริ่มเกมสร้างสรรค์ใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "MenuEntry_StartANewCustomGame",
+      "source": "START A NEW CUSTOM GAME",
+      "target": "เริ่มเกมกำหนดเองใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "MenuEntry_StartANewGame",
+      "source": "START A NEW GAME",
+      "target": "เริ่มเกมใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "MenuEntry_StartNewGlitchWalkersAdventure",
+      "source": "START A NEW GLITCHWALKERS ADVENTURE GAME",
+      "target": "เริ่มเกมผจญภัย GLITCHWALKERS ใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "MenuEntry_StartANewGlitchWalkersCreativeGame",
+      "source": "START A NEW GLITCHWALKERS CREATIVE GAME",
+      "target": "เริ่มเกมสร้างสรรค์ GLITCHWALKERS ใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "MenuEntry_StartNewGlitchWalkersGame",
+      "source": "START A NEW GLITCHWALKERS GAME",
+      "target": "เริ่มเกม GLITCHWALKERS ใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Submenu_Store",
+      "source": "STORE",
+      "target": "ร้านค้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_Suit",
+      "source": "SUIT",
+      "target": "ชุดอวกาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "CreativeModeOptions_SunOrbit",
+      "source": "SUN ORBIT",
+      "target": "วงโคจรดวงอาทิตย์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_TakingDamage",
+      "source": "TAKING DAMAGE",
+      "target": "การได้รับความเสียหาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Terrain",
+      "source": "TERRAIN",
+      "target": "ภูมิประเทศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsBinding_TerrainAddModifier",
+      "source": "TERRAIN ADD MODIFIER",
+      "target": "ปุ่มเพิ่มดิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsBinding_TerrainFlattenModifier",
+      "source": "TERRAIN FLATTEN MODIFIER",
+      "target": "ปุ่มปรับเรียบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "HQMode_TerrainLODBlending",
+      "source": "TERRAIN LOD BLENDING",
+      "target": "การผสานความละเอียดภูมิประเทศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_TerrainTool",
+      "source": "TERRAIN TOOL",
+      "target": "เครื่องปรับภูมิประเทศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsBinding_TerrainTool",
+      "source": "TERRAIN TOOL",
+      "target": "เครื่องปรับภูมิประเทศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "GameplaySetting_TerrainToolAddMode",
+      "source": "TERRAIN TOOL ADD MODE",
+      "target": "โหมดเพิ่มดินเครื่องปรับภูมิประเทศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsBinding_Tether",
+      "source": "TETHER",
+      "target": "สายเชื่อมออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Warning_FileTooLargeToSave",
+      "source": "THIS SAVE FILE MAY BE TOO LARGE TO SAVE",
+      "target": "ไฟล์เซฟนี้อาจใหญ่เกินไปที่จะบันทึก",
+      "status": "reviewed"
+    },
+    {
+      "key": "CreativeModeOptions_TimeOfDay",
+      "source": "TIME OF DAY",
+      "target": "ช่วงเวลาของวัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Cinematic_Skip",
+      "source": "TO SKIP",
+      "target": "เพื่อข้าม",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsBinding_ToggleDeformMenu",
+      "source": "TOGGLE DEFORM MENU (CREATIVE)",
+      "target": "เปิด/ปิดเมนูปรับแต่ง (สร้างสรรค์)",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsOption_ToggleHaptics",
+      "source": "TOGGLE HAPTICS",
+      "target": "เปิด/ปิดระบบสั่นละเอียด",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsOption_ToggleLightbar",
+      "source": "TOGGLE LIGHTBAR",
+      "target": "เปิด/ปิดแถบไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsOption_ToggleGamepadAudio",
+      "source": "TOGGLE SPEAKER",
+      "target": "เปิด/ปิดลำโพงจอย",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsOption_ToggleRumble",
+      "source": "TOGGLE VIBRATION",
+      "target": "เปิด/ปิดระบบสั่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "GeneralOption_TrimSaveHistory",
+      "source": "TRIM SAVE HISTORY",
+      "target": "ล้างประวัติเซฟเก่า",
+      "status": "reviewed"
+    },
+    {
+      "key": "MenuEntry_Tutorial",
+      "source": "TUTORIAL",
+      "target": "โหมดฝึกสอน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_Tutorials",
+      "source": "TUTORIALS",
+      "target": "โหมดฝึกสอน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Action_Wheel_Description",
+      "source": "The ACTION WHEEL gives you access to many useful items",
+      "target": "วงล้อคำสั่งช่วยให้คุณเข้าถึงไอเทมที่มีประโยชน์ได้มากมาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_SwitchReconnectMsg",
+      "source": "The connection to the server has been lost. Want to try reconnecting?",
+      "target": "การเชื่อมต่อกับเซิร์ฟเวอร์ขาดหาย ต้องการลองเชื่อมต่อใหม่หรือไม่?",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_SaveHistoryLimit_TooltipDescription",
+      "source": "The maximum number of Autosaves stored per Save Slot",
+      "target": "จำนวนเซฟอัตโนมัติสูงสุดที่เก็บไว้ต่อหนึ่งช่องเซฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_TradePlatform_Description",
+      "source": "Trades for notable resources and items",
+      "target": "แลกเปลี่ยนเพื่อรับทรัพยากรและไอเทมสำคัญ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Option_Expansion_SwitchTo",
+      "source": "Travel to Aeoluz System",
+      "target": "เดินทางไประบบดาวเอโอลุซ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Option_Expansion_SwitchFrom",
+      "source": "Travel to Sylva System",
+      "target": "เดินทางไประบบดาวซิลวา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_AutosaveTriggers_CounterhackKeys_TooltipDescription",
+      "source": "Trigger an Autosave when a Counterhack Key is created",
+      "target": "เซฟอัตโนมัติเมื่อสร้างกุญแจต้านแฮ็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_AutosaveTriggers_PrintMegastructure_TooltipDescription",
+      "source": "Trigger an Autosave when a Megastructure stage finishes printing",
+      "target": "เซฟอัตโนมัติเมื่อพิมพ์ขั้นตอนเมกะสตรักเจอร์เสร็จสิ้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_AutosaveTriggers_CompletingChamber_TooltipDescription",
+      "source": "Trigger an Autosave when completing a Gateway Chamber",
+      "target": "เซฟอัตโนมัติเมื่อเปิดประตูเกตเวย์สำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_AutosaveTriggers_CompletingEngine_TooltipDescription",
+      "source": "Trigger an Autosave when completing a Gateway Engine",
+      "target": "เซฟอัตโนมัติเมื่อเปิดเครื่องยนต์เกตเวย์สำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_AutosaveTriggers_CompletingAchievement_Sony_TooltipDescription",
+      "source": "Trigger an Autosave when completing a Trophy",
+      "target": "เซฟอัตโนมัติเมื่อปลดล็อกถ้วยรางวัลสำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_AutosaveTriggers_CompletingVaults_TooltipDescription",
+      "source": "Trigger an Autosave when completing a Vault puzzle",
+      "target": "เซฟอัตโนมัติเมื่อไขปริศนาห้องนิรภัยสำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_AutosaveTriggers_CompletingAchievement_TooltipDescription",
+      "source": "Trigger an Autosave when completing an Achievement",
+      "target": "เซฟอัตโนมัติเมื่อปลดล็อกความสำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_AutosaveTriggers_FinalEncounter_TooltipDescription",
+      "source": "Trigger an Autosave when completing the Glitchwalkers Final Mission",
+      "target": "เซฟอัตโนมัติเมื่อสำเร็จภารกิจสุดท้ายของ Glitchwalkers",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_AutosaveTriggers_EnterShelter_TooltipDescription",
+      "source": "Trigger an Autosave when entering any Shelter",
+      "target": "เซฟอัตโนมัติเมื่อเข้าสู่ที่พักพิงใดก็ได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_AutosaveTriggers_EnteringSeat_TooltipDescription",
+      "source": "Trigger an Autosave when entering any Vehicle Seat",
+      "target": "เซฟอัตโนมัติเมื่อขึ้นนั่งบนเบาะยานพาหนะใดก็ได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "QualitySetting_Ultra",
+      "source": "ULTRA",
+      "target": "สูงสุด",
+      "status": "reviewed"
+    },
+    {
+      "key": "MOTD_RequreLinkedNintendoAccount",
+      "source": "UNABLE TO ACCESS EXO OUTFITTERS",
+      "target": "ไม่สามารถเข้าถึงร้าน EXO OUTFITTERS",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_UnableToAccessWhileLocal",
+      "source": "UNABLE TO ACCESS THIS FEATURE WHILE IN LOCAL COMMUNICATION MODE",
+      "target": "ไม่สามารถใช้งานฟีเจอร์นี้ขณะอยู่ในโหมดสื่อสารท้องถิ่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "GeneralOption_Unavailable",
+      "source": "UNAVAILABLE",
+      "target": "ไม่พร้อมใช้งาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "CreativeModeOptions_UnlimitedBackpackPower",
+      "source": "UNLIMITED BACKPACK POWER",
+      "target": "พลังงานเป้สะพายหลังไม่จำกัด",
+      "status": "reviewed"
+    },
+    {
+      "key": "GeneralOption_Unlocked",
+      "source": "UNLOCKED",
+      "target": "ปลดล็อกแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Customization_UnlockedByTooltip",
+      "source": "UNLOCKED BY {0}.",
+      "target": "ปลดล็อกโดย {0}",
+      "status": "reviewed"
+    },
+    {
+      "key": "Customization_UnlockedByAchievementTooltip",
+      "source": "UNLOCKED BY: \"{0}\" ACHIEVEMENT.",
+      "target": "ปลดล็อกโดยความสำเร็จ: \"{0}\"",
+      "status": "reviewed"
+    },
+    {
+      "key": "Customization_UnlockedByTrophyTooltip",
+      "source": "UNLOCKED BY: \"{0}\" TROPHY.",
+      "target": "ปลดล็อกโดยถ้วยรางวัล: \"{0}\"",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsBinding_Use",
+      "source": "USE",
+      "target": "ใช้งาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsBinding_UseTerrainTool",
+      "source": "USE/TERRAIN TOOL",
+      "target": "ใช้งาน/เครื่องปรับภูมิประเทศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_UnableToAccessNintendoEShopWhileLocal",
+      "source": "Unable to connect to the Nintendo eShop while in local communication mode",
+      "target": "ไม่สามารถเชื่อมต่อ Nintendo eShop ขณะอยู่ในโหมดสื่อสารท้องถิ่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Rails_Name_Desc4",
+      "source": "Use Rail Junctions to extend your lines in multiple directions.",
+      "target": "ใช้ทางแยกรางรถไฟเพื่อขยายเส้นทางของคุณไปได้หลายทิศทาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Rails_Name_Desc5",
+      "source": "Use Rail Stations to automatically start and stop trains, and load or unload cargo.",
+      "target": "ใช้สถานีรถไฟเพื่อออกรถ หยุดรถ และขนถ่ายสินค้าโดยอัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Rails_Name_Desc6",
+      "source": "Use reaction and pin slots to fully automate your rail lines.",
+      "target": "ใช้สล็อตปฏิกิริยาและสล็อตพินเพื่อควบคุมเส้นทางรถไฟแบบอัตโนมัติเต็มรูปแบบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Compass_Description",
+      "source": "Use the COMPASS to keep track of important landmarks",
+      "target": "ใช้เข็มทิศเพื่อติดตามตำแหน่งสำคัญต่างๆ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsOption_VehicleAirControls",
+      "source": "VEHICLE AIR CONTROLS",
+      "target": "การควบคุมยานพาหนะกลางอากาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsOption_UseAbsoluteSteering",
+      "source": "VEHICLES USE CAMERA STEERING",
+      "target": "ยานพาหนะเลี้ยวตามมุมกล้อง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_ViewCredits",
+      "source": "VIEW CREDITS",
+      "target": "ดูเครดิต",
+      "status": "reviewed"
+    },
+    {
+      "key": "MenuEntry_ViewProfile",
+      "source": "VIEW PROFILE",
+      "target": "ดูโปรไฟล์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Experimental_Option_MoreInfo_Switch",
+      "source": "VISIT THE OFFICIAL ASTRONEER WEBSITE FOR MORE INFORMATION ABOUT THE SAVE FILE REPAIR SETTINGS",
+      "target": "เยี่ยมชมเว็บไซต์ทางการของ ASTRONEER เพื่อดูข้อมูลเพิ่มเติมเกี่ยวกับการตั้งค่าซ่อมแซมไฟล์เซฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_VisorColor",
+      "source": "VISOR COLOR",
+      "target": "สีกระบังหน้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "DisplayOption_VSync",
+      "source": "VSYNC",
+      "target": "VSYNC",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_AutosaveTriggers_ExpandConfirmation",
+      "source": "WARNING!\n\nThis section contains game spoilers. Continue?",
+      "target": "คำเตือน!\n\nส่วนนี้มีข้อมูลสปอยล์เนื้อหาเกม ดำเนินการต่อหรือไม่?",
+      "status": "reviewed"
+    },
+    {
+      "key": "HQMode_Disclaimer",
+      "source": "WARNING: POSSIBILITY OF SIGNIFICANT PERFORMANCE IMPACT!",
+      "target": "คำเตือน: อาจส่งผลกระทบต่อประสิทธิภาพอย่างมาก!",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsBinding_Wave",
+      "source": "WAVE",
+      "target": "โบกมือ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlsBinding_What",
+      "source": "WHAT?",
+      "target": "อะไรนะ?",
+      "status": "reviewed"
+    },
+    {
+      "key": "WindowMode_Windowed",
+      "source": "WINDOWED",
+      "target": "โหมดหน้าต่าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "WIndowMode_WindowedFullscreen",
+      "source": "WINDOWED FULLSCREEN",
+      "target": "หน้าต่างเต็มจอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Submenu_Controls_Gamepad_PS",
+      "source": "WIRELESS CONTROLLER SETTINGS",
+      "target": "ตั้งค่าคอนโทรลเลอร์ไร้สาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Generic_Warning",
+      "source": "Warning!",
+      "target": "คำเตือน!",
+      "status": "reviewed"
+    },
+    {
+      "key": "GeneralOption_Yes",
+      "source": "YES",
+      "target": "ใช่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Error_Kicked_LacksGWEntitlement",
+      "source": "YOU HAVE BEEN REMOVED FROM THE MULTIPLAYER BECAUSE YOU DO NOT OWN THE GLITCHWALKERS DLC",
+      "target": "คุณถูกนำออกจากโหมดเล่นหลายคนเนื่องจากไม่มี DLC GLITCHWALKERS",
+      "status": "reviewed"
+    },
+    {
+      "key": "Error_Kicked_LacksMTEntitlement",
+      "source": "YOU HAVE BEEN REMOVED FROM THE MULTIPLAYER SESSION BECAUSE YOU DO NOT OWN THE MEGATECH DLC",
+      "target": "คุณถูกนำออกจากเซสชันเล่นหลายคนเนื่องจากไม่มี DLC MEGATECH",
+      "status": "reviewed"
+    },
+    {
+      "key": "MenuEntry_DefaultMotd_0",
+      "source": "You are playing ASTRONEER offline.",
+      "target": "คุณกำลังเล่น ASTRONEER แบบออฟไลน์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Rails_Name_Desc3",
+      "source": "You can call the nearest train to you from any Rail Post. Trains move on their own once started, so pick a direction and enjoy the ride!",
+      "target": "คุณสามารถเรียกรถไฟที่ใกล้ที่สุดจากเสารางรถไฟต้นใดก็ได้ รถไฟจะวิ่งเองเมื่อออกตัว แค่เลือกทิศทางแล้วเพลิดเพลินกับการเดินทางได้เลย!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Damage_Description",
+      "source": "You can take temporary damage from things like suffocating, falling, or hazardous flora",
+      "target": "คุณอาจได้รับความเสียหายชั่วคราวจากการขาดอากาศ การตกจากที่สูง หรือพืชอันตราย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_BackpackNavpoint_Description",
+      "source": "Your backpack’s inventory is left behind but can be recovered by returning to it. Look for its navpoint on your compass!",
+      "target": "ของในเป้สะพายหลังจะถูกทิ้งไว้ตรงจุดเดิม แต่สามารถกลับไปเก็บคืนได้ โดยมองหาจุดนำทางบนเข็มทิศของคุณ!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Experimental_SaveFile_Modified_Suffix",
+      "source": "_ExperimentalModified",
+      "target": "_ExperimentalModified",
+      "status": "reviewed"
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+{
+  "namespace": "U37_TestLoc",
+  "entries": [
+    {
+      "key": "TestString1",
+      "source": "JEEEEEEEEEEEEEENKINNNNNNNNNNNNNNNNSSSSSSS!!!!!!",
+      "target": "JEEEEEEEEEEEEEENKINNNNNNNNNNNNNNNNSSSSSSS!!!!!!",
+      "status": "reviewed"
+    },
+    {
+      "key": "TestString0",
+      "source": "LEEEEEEEEEEEEEEEEEEEERRRRRRRRRRROOOOOYYYYY!!!!!",
+      "target": "LEEEEEEEEEEEEEEEEEEEERRRRRRRRRRROOOOOYYYYY!!!!!",
+      "status": "reviewed"
+    },
+    {
+      "key": "TestSting2",
+      "source": "test string 2",
+      "target": "test string 2",
+      "status": "reviewed"
+    },
+    {
+      "key": "TestString3",
+      "source": "test string 3 post setting up ssh on P4 server and github",
+      "target": "test string 3 post setting up ssh on P4 server and github",
+      "status": "reviewed"
+    }
+  ]
+}

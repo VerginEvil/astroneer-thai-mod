@@ -1,0 +1,5315 @@
+{
+  "namespace": "",
+  "entries": [
+    {
+      "key": "13331AE642578B10EFB7A0B3B54ABA7C",
+      "source": " + ",
+      "target": " + ",
+      "status": "reviewed"
+    },
+    {
+      "key": "2322542742DB48F3818BAEB6C15E1B9D",
+      "source": " + ",
+      "target": " + ",
+      "status": "reviewed"
+    },
+    {
+      "key": "3EDC992849C35D6A0BA7FB8308E1EF88",
+      "source": " + ",
+      "target": " + ",
+      "status": "reviewed"
+    },
+    {
+      "key": "CDC49298420C1B5173A66BB74D6ECD6A",
+      "source": " + ",
+      "target": " + ",
+      "status": "reviewed"
+    },
+    {
+      "key": "D567D2DA4DD0542343EE05B4A0D532B5",
+      "source": " + ",
+      "target": " + ",
+      "status": "reviewed"
+    },
+    {
+      "key": "1F9BD16549A7511CAAACBEB5A1A2DF54",
+      "source": " +  ",
+      "target": " +  ",
+      "status": "reviewed"
+    },
+    {
+      "key": "CF2EF2324CB635E02CA3C28DD353EEE6",
+      "source": " to Jason",
+      "target": " to Jason",
+      "status": "reviewed"
+    },
+    {
+      "key": "058598C04ECA98558BAF6FBCC164A3C8",
+      "source": "##",
+      "target": "##",
+      "status": "reviewed"
+    },
+    {
+      "key": "E2464124418664CC7B45DCA9D45ED420_Format0",
+      "source": "$: {1}",
+      "target": "$: {1}",
+      "status": "reviewed"
+    },
+    {
+      "key": "6E56D3D049C6ED6ABED736BDA30D13F6",
+      "source": "${0}.{1}",
+      "target": "${0}.{1}",
+      "status": "reviewed"
+    },
+    {
+      "key": "A5F23CC94E22C3AE2752B2AC8E953475",
+      "source": "${0}.{1}",
+      "target": "${0}.{1}",
+      "status": "reviewed"
+    },
+    {
+      "key": "D360361447431C3A9A8904BEC3D27871",
+      "source": "${0}.{1}",
+      "target": "${0}.{1}",
+      "status": "reviewed"
+    },
+    {
+      "key": "0DD2C5184B5ED4EC9B072D81F5CE61BB",
+      "source": "(HOLD)",
+      "target": "(กดค้าง)",
+      "status": "reviewed"
+    },
+    {
+      "key": "5D466416435EBA1B2DE67B82C0D725B2",
+      "source": "(HOLD)",
+      "target": "(กดค้าง)",
+      "status": "reviewed"
+    },
+    {
+      "key": "07F71FAD4E2EFF9C6455819BE2253A0E",
+      "source": "-",
+      "target": "-",
+      "status": "reviewed"
+    },
+    {
+      "key": "0CD7A86944521A3AFCF60E90178773E8",
+      "source": "-",
+      "target": "-",
+      "status": "reviewed"
+    },
+    {
+      "key": "5EBF777947719B8F9CA9CABDE87F3D0F",
+      "source": "-",
+      "target": "-",
+      "status": "reviewed"
+    },
+    {
+      "key": "74DF7BA842481D309228F092B3BABFEC",
+      "source": "-\n-",
+      "target": "-\n-",
+      "status": "reviewed"
+    },
+    {
+      "key": "62832AE94E3C0DE5A963EB98656D1706",
+      "source": ".................................................................................................",
+      "target": ".................................................................................................",
+      "status": "reviewed"
+    },
+    {
+      "key": "00778A314DE3D05AF26E3EB95FDF0030",
+      "source": "Project-Id-Version: VERSION\nPOT-Creation-Date: 2023-12-18 19:27+0000\nPO-Revision-Date: 2023-12-18 19:27+0000\nLast-Translator: FULL NAME <EMAIL@ADDRESS>\nLanguage-Team: LANGUAGE TEAM <EMAIL@ADDRESS>\nLanguage: en\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n",
+      "target": "Project-Id-Version: VERSION\nPOT-Creation-Date: 2023-12-18 19:27+0000\nPO-Revision-Date: 2023-12-18 19:27+0000\nLast-Translator: FULL NAME <EMAIL@ADDRESS>\nLanguage-Team: LANGUAGE TEAM <EMAIL@ADDRESS>\nLanguage: en\nMIME-Version: 1.0\nContent-Type: text/plain; charset=UTF-8\nContent-Transfer-Encoding: 8bit\nPlural-Forms: nplurals=2; plural=(n != 1);\n",
+      "status": "reviewed"
+    },
+    {
+      "key": "6A56979E4069CD398205B8BE60E57331",
+      "source": "/",
+      "target": "/",
+      "status": "reviewed"
+    },
+    {
+      "key": "7A2282A14B44C6D522B8CCADD68917BC",
+      "source": "//EMPAQUETA BASURA. //UTILIZA EL COHETE DE RECUPERACIÓN PARA LA TRANSFERENCIA.",
+      "target": "//EMPAQUETA BASURA. //UTILIZA EL COHETE DE RECUPERACIÓN PARA LA TRANSFERENCIA.",
+      "status": "reviewed"
+    },
+    {
+      "key": "B6977B2243F569637F2DC1A34CBEFDB5",
+      "source": "//EMPAQUETA BASURA. //UTILIZA EL COHETE DE RECUPERACIÓN PARA LA TRANSFERENCIA.",
+      "target": "//EMPAQUETA BASURA. //UTILIZA EL COHETE DE RECUPERACIÓN PARA LA TRANSFERENCIA.",
+      "status": "reviewed"
+    },
+    {
+      "key": "3AA37366457ACBF64C87AEAE07B6A8AE",
+      "source": "//EMPAQUETEZ LES DÉBRIS. //UTILISEZ LA FUSÉE DE RÉCUPÉRATION POUR LE TRANSPORT.",
+      "target": "//EMPAQUETEZ LES DÉBRIS. //UTILISEZ LA FUSÉE DE RÉCUPÉRATION POUR LE TRANSPORT.",
+      "status": "reviewed"
+    },
+    {
+      "key": "919038284448846ACE7545BD9B44659F",
+      "source": "//PACKAGE DEBRIS. //UTILIZE RECOVERY ROCKET TO TRANSFER.",
+      "target": "//แพ็กเศษซาก //ใช้จรวดกู้คืนเพื่อส่งต่อ",
+      "status": "reviewed"
+    },
+    {
+      "key": "D9D70A9041199474FCB505B77CD78AE4",
+      "source": "//PACOTE DE DETRITOS. //UTILIZE O MÓDULO DE RECUPERAÇÃO PARA TRANSFERI-LOS.",
+      "target": "//PACOTE DE DETRITOS. //UTILIZE O MÓDULO DE RECUPERAÇÃO PARA TRANSFERI-LOS.",
+      "status": "reviewed"
+    },
+    {
+      "key": "16CDE1DB493318506AEC429135806066",
+      "source": "//PAKET ENKAZ. //TRANSFER İÇİN KURTARMA ROKETİ KULLAN.",
+      "target": "//PAKET ENKAZ. //TRANSFER İÇİN KURTARMA ROKETİ KULLAN.",
+      "status": "reviewed"
+    },
+    {
+      "key": "178837E14DFB93BDB75ECD82ABA4604D",
+      "source": "//PAKIET GRUZU. //PRZETRANSPORTUJ PRZY UŻYCIU RAKIETY ODZYSKOWEJ.",
+      "target": "//PAKIET GRUZU. //PRZETRANSPORTUJ PRZY UŻYCIU RAKIETY ODZYSKOWEJ.",
+      "status": "reviewed"
+    },
+    {
+      "key": "1C9E0C554AB25C752D7518995096ED43",
+      "source": "//PUIN VERPAKKEN. //RAKET VOOR BEMACHTIGDE OBJECTEN GEBRUIKEN VOOR OVERDRACHT.",
+      "target": "//PUIN VERPAKKEN. //RAKET VOOR BEMACHTIGDE OBJECTEN GEBRUIKEN VOOR OVERDRACHT.",
+      "status": "reviewed"
+    },
+    {
+      "key": "7D1410E7443D5CFD6BBBB8BDD50FC643",
+      "source": "//SCHUTT VERPACKEN. /ZUM VERSENDEN SAMMELRAKETE BENUTZEN.",
+      "target": "//SCHUTT VERPACKEN. /ZUM VERSENDEN SAMMELRAKETE BENUTZEN.",
+      "status": "reviewed"
+    },
+    {
+      "key": "010C4B894CF361A1826F68844692D747",
+      "source": "//SPAZZATURA IMPACCHETTATA. //UTILIZZA IL RAZZO DI RECUPERO PER IL TRASFERIMENTO.",
+      "target": "//SPAZZATURA IMPACCHETTATA. //UTILIZZA IL RAZZO DI RECUPERO PER IL TRASFERIMENTO.",
+      "status": "reviewed"
+    },
+    {
+      "key": "6C07D06A416F389577EB92A73C5C0B8F",
+      "source": "//УПАКОВЫВАЙТЕ МУСОР; //ИСПОЛЬЗУЙТЕ РАКЕТНЫЕ МОДУЛИ ДЛЯ ЕГО ПЕРЕДАЧИ.",
+      "target": "//УПАКОВЫВАЙТЕ МУСОР; //ИСПОЛЬЗУЙТЕ РАКЕТНЫЕ МОДУЛИ ДЛЯ ЕГО ПЕРЕДАЧИ.",
+      "status": "reviewed"
+    },
+    {
+      "key": "C44189EE416D1A603064D096365DCEE3",
+      "source": "//パッケージごみ。//リカバリロケットを使用して移動してください。",
+      "target": "//パッケージごみ。//リカバリロケットを使用して移動してください。",
+      "status": "reviewed"
+    },
+    {
+      "key": "320148364AB13A5CAD65D4874E4EB263",
+      "source": "//打包碎片。//利用恢复火箭转移。",
+      "target": "//打包碎片。//利用恢复火箭转移。",
+      "status": "reviewed"
+    },
+    {
+      "key": "72CD5FF44F58025F7FFCF495C0254F7A",
+      "source": "//패키지 잔해예요. //복구 로켓을 활용하여 옮기세요.",
+      "target": "//패키지 잔해예요. //복구 로켓을 활용하여 옮기세요.",
+      "status": "reviewed"
+    },
+    {
+      "key": "09BDE2C64940CB3F379508B1E59CFF24",
+      "source": "0",
+      "target": "0",
+      "status": "reviewed"
+    },
+    {
+      "key": "175374FA480B018C276A27BCB49C7B03",
+      "source": "0",
+      "target": "0",
+      "status": "reviewed"
+    },
+    {
+      "key": "286D88B044B013027FA46587B885EFD9",
+      "source": "0",
+      "target": "0",
+      "status": "reviewed"
+    },
+    {
+      "key": "9036B79A488A5FFC673DE09D8B350F24",
+      "source": "0",
+      "target": "0",
+      "status": "reviewed"
+    },
+    {
+      "key": "DE3DE8B54ADB803501D95D82F5036A79",
+      "source": "0",
+      "target": "0",
+      "status": "reviewed"
+    },
+    {
+      "key": "B5304A584750127ED9EBECBF6C61A35D",
+      "source": "0 Meters",
+      "target": "0 เมตร",
+      "status": "reviewed"
+    },
+    {
+      "key": "599F3EBF4794A55B4FD3858FD0A2B6E1",
+      "source": "0,000",
+      "target": "0,000",
+      "status": "reviewed"
+    },
+    {
+      "key": "D81A3B7949B783FC3D848085483B8809",
+      "source": "0,000",
+      "target": "0,000",
+      "status": "reviewed"
+    },
+    {
+      "key": "860DBCCB47A91C667F2D71A8CDDE64CA",
+      "source": "0000000000000",
+      "target": "0000000000000",
+      "status": "reviewed"
+    },
+    {
+      "key": "018C571748EBF33583E47293B5A635D2",
+      "source": "00:00:00",
+      "target": "00:00:00",
+      "status": "reviewed"
+    },
+    {
+      "key": "15882B0D4216488F7176B3B6290BA448",
+      "source": "00:00:00",
+      "target": "00:00:00",
+      "status": "reviewed"
+    },
+    {
+      "key": "0D3B0F764ABD133B1081C8B8A3B329F0",
+      "source": "1",
+      "target": "1",
+      "status": "reviewed"
+    },
+    {
+      "key": "4DC32A9C4DD2B80B456B5EAA7E2F51B8",
+      "source": "1",
+      "target": "1",
+      "status": "reviewed"
+    },
+    {
+      "key": "CBA48A4F410EC6C4D096138E5BF788D7",
+      "source": "1",
+      "target": "1",
+      "status": "reviewed"
+    },
+    {
+      "key": "D0021E9A444989C28AB22396FE48D12E",
+      "source": "1",
+      "target": "1",
+      "status": "reviewed"
+    },
+    {
+      "key": "A305EE7340AE5540056359A3A56500ED",
+      "source": "1,000",
+      "target": "1,000",
+      "status": "reviewed"
+    },
+    {
+      "key": "B2C896BE46149B4B77D45DA22D72A3CA",
+      "source": "1.0 LAUNCH 2/6/19",
+      "target": "เปิดตัว 1.0 วันที่ 2/6/19",
+      "status": "reviewed"
+    },
+    {
+      "key": "0C8B8AFF4854C8AFB6B7CC943D61EF4D",
+      "source": "1.1",
+      "target": "1.1",
+      "status": "reviewed"
+    },
+    {
+      "key": "C0BA080445CBA7673BAFD7A0FF80F04C",
+      "source": "1.1",
+      "target": "1.1",
+      "status": "reviewed"
+    },
+    {
+      "key": "5CBA64644E6BC6CA327E1688F9BB4750",
+      "source": "1.1s",
+      "target": "1.1 วิ",
+      "status": "reviewed"
+    },
+    {
+      "key": "56DBA05445461BC70F8D7FB89EF495D4",
+      "source": "10 Meters",
+      "target": "10 เมตร",
+      "status": "reviewed"
+    },
+    {
+      "key": "04ECF7E7492AEC22E132FE8CA6564FD4",
+      "source": "100",
+      "target": "100",
+      "status": "reviewed"
+    },
+    {
+      "key": "06176C89424032C4FA573FAA6B2D7FBD",
+      "source": "100",
+      "target": "100",
+      "status": "reviewed"
+    },
+    {
+      "key": "86BE6F074676D5A37AE5D59962A74578",
+      "source": "10m",
+      "target": "10 ม.",
+      "status": "reviewed"
+    },
+    {
+      "key": "84385354466CEB0239767E922FA918E7",
+      "source": "150",
+      "target": "150",
+      "status": "reviewed"
+    },
+    {
+      "key": "11A83DD642AE271D0C95CB9233C5AD6F",
+      "source": "1st MISSION",
+      "target": "ภารกิจที่ 1",
+      "status": "reviewed"
+    },
+    {
+      "key": "057A7B56492DE12B9F47229ACE699101",
+      "source": "2",
+      "target": "2",
+      "status": "reviewed"
+    },
+    {
+      "key": "75A7F59F480D27997D83B0990217F587",
+      "source": "2",
+      "target": "2",
+      "status": "reviewed"
+    },
+    {
+      "key": "EEA63E714275423C8A98A7B1ADF9E0BB",
+      "source": "2",
+      "target": "2",
+      "status": "reviewed"
+    },
+    {
+      "key": "41F2D1E744440CF8ED9232881E3EF674",
+      "source": "2 ",
+      "target": "2 ",
+      "status": "reviewed"
+    },
+    {
+      "key": "5AB872A44D43870961F957A9FE1E0AEB",
+      "source": "2 ",
+      "target": "2 ",
+      "status": "reviewed"
+    },
+    {
+      "key": "7A0BE02A4887C7F10690CDB7B23AFC17",
+      "source": "2 ",
+      "target": "2 ",
+      "status": "reviewed"
+    },
+    {
+      "key": "D4C3F0CE475CBDA705E601BD8B18A21F",
+      "source": "2 ",
+      "target": "2 ",
+      "status": "reviewed"
+    },
+    {
+      "key": "040815044970DED033200588C38A7447",
+      "source": "20 Meters",
+      "target": "20 เมตร",
+      "status": "reviewed"
+    },
+    {
+      "key": "4F82DAFD4CE70E910561EA8966544A94",
+      "source": "20m",
+      "target": "20 ม.",
+      "status": "reviewed"
+    },
+    {
+      "key": "1CF008444AB7A58B6E389BA76110D4BB",
+      "source": "3",
+      "target": "3",
+      "status": "reviewed"
+    },
+    {
+      "key": "86691B4B492F07F975B8309BAD8CB9FC",
+      "source": "3",
+      "target": "3",
+      "status": "reviewed"
+    },
+    {
+      "key": "47D0961A4845F7D53F85F4BE609C19BD",
+      "source": "30 Meters",
+      "target": "30 เมตร",
+      "status": "reviewed"
+    },
+    {
+      "key": "98F7B5CE4D3C369EDE9E89901878EC6A",
+      "source": "4",
+      "target": "4",
+      "status": "reviewed"
+    },
+    {
+      "key": "9E8E722B45D7AC39F9B47197AF40D84F",
+      "source": "4",
+      "target": "4",
+      "status": "reviewed"
+    },
+    {
+      "key": "EC3753C84D7FD713BD7B74AFF06FFE48",
+      "source": "4",
+      "target": "4",
+      "status": "reviewed"
+    },
+    {
+      "key": "CD7E2F204207F3882C3198BA1D612A0B",
+      "source": "40 Meters",
+      "target": "40 เมตร",
+      "status": "reviewed"
+    },
+    {
+      "key": "993A5E0E47A53372023A0FBAA1679B6C",
+      "source": "5",
+      "target": "5",
+      "status": "reviewed"
+    },
+    {
+      "key": "E3591BDB450C9ADEBAFACAA0EF7874CE",
+      "source": "5",
+      "target": "5",
+      "status": "reviewed"
+    },
+    {
+      "key": "38F2FDD648B9CE2BCB2D3FA2EFFCE5C1",
+      "source": "50 Meters",
+      "target": "50 เมตร",
+      "status": "reviewed"
+    },
+    {
+      "key": "96032E7F4850789ACBED21BB8F845EEA",
+      "source": "5000.00",
+      "target": "5000.00",
+      "status": "reviewed"
+    },
+    {
+      "key": "BE8902DD4F131CEE22FB38BF5F1D339F",
+      "source": "5m",
+      "target": "5 ม.",
+      "status": "reviewed"
+    },
+    {
+      "key": "1107451D4CF8DBB1C0EA4881CDB7CAD3",
+      "source": "6",
+      "target": "6",
+      "status": "reviewed"
+    },
+    {
+      "key": "8F1EFE39490F71D5D59BAB94838DDE2E",
+      "source": "6",
+      "target": "6",
+      "status": "reviewed"
+    },
+    {
+      "key": "E252F7DD4CB72D91B7D91E85CC03F46C",
+      "source": "6",
+      "target": "6",
+      "status": "reviewed"
+    },
+    {
+      "key": "A8CD111945EF3B2160EAA3865BED465F",
+      "source": "60 Meters",
+      "target": "60 เมตร",
+      "status": "reviewed"
+    },
+    {
+      "key": "8071A827415D5F6B3F70ED9A08ADFA04",
+      "source": "7",
+      "target": "7",
+      "status": "reviewed"
+    },
+    {
+      "key": "80B1787D4858BA7AACE62A85F126B22A",
+      "source": "7",
+      "target": "7",
+      "status": "reviewed"
+    },
+    {
+      "key": "1540289547B5B01ED9A08D91F8C14E1D",
+      "source": "8",
+      "target": "8",
+      "status": "reviewed"
+    },
+    {
+      "key": "CD26C5EB4D785CF4C7A35E99C323ED71",
+      "source": "8",
+      "target": "8",
+      "status": "reviewed"
+    },
+    {
+      "key": "C66E90634830F62246E697A2878C9172",
+      "source": "90000000",
+      "target": "90000000",
+      "status": "reviewed"
+    },
+    {
+      "key": "909885B4404A20A2DC9BA6AD039AE511",
+      "source": "999",
+      "target": "999",
+      "status": "reviewed"
+    },
+    {
+      "key": "F8843B6C40A72A58800DC3817339EE7A",
+      "source": ":",
+      "target": ":",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_DestructiblePlacement_Boulder_Ice",
+      "source": "A dense shard of ice which contains something of interest. Can be cracked with explosives.",
+      "target": "แท่งน้ำแข็งหนาแน่นที่มีบางสิ่งน่าสนใจอยู่ข้างใน สามารถใช้ระเบิดทำให้แตกได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_DebrisPackageLarge",
+      "source": "A great big box of giant junk!",
+      "target": "กล่องใบใหญ่ยักษ์ที่อัดแน่นด้วยขยะชิ้นโต!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_DataCache",
+      "source": "A hardened container that can be opened with explosives.",
+      "target": "ภาชนะนิรภัยเสริมความแข็งแกร่ง สามารถใช้ระเบิดเปิดออกได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_DestructiblePlacement_Boulder_Stone",
+      "source": "A loosely-compacted stone chunk which can be broken apart to reveal its contents.",
+      "target": "ก้อนหินที่จับตัวกันหลวมๆ สามารถทุบให้แตกเพื่อดูสิ่งที่อยู่ข้างในได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_DebrisPackageMedium",
+      "source": "A medium receptacle of rubbish.",
+      "target": "ภาชนะขนาดกลางที่บรรจุเศษขยะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_DebrisPackageSmall",
+      "source": "A tiny trunk of trash.",
+      "target": "หีบจิ๋วที่บรรจุเศษขยะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Backpack_Abandoned",
+      "source": "ABANDONED BACKPACK",
+      "target": "เป้สะพายหลังที่ถูกทิ้ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "2122351442F655D9E831489A11BDED2C",
+      "source": "ADD SERVER",
+      "target": "เพิ่มเซิร์ฟเวอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "66865F7A4B5118CB6153F1B02748D7BF",
+      "source": "ADD SERVER",
+      "target": "เพิ่มเซิร์ฟเวอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "CAE9BA4E4E6DAFC81D3135AAADC62A18",
+      "source": "ADD SERVER",
+      "target": "เพิ่มเซิร์ฟเวอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "27028029470BE970EC0610B0C45AFAFC",
+      "source": "ALLOY",
+      "target": "โลหะผสม",
+      "status": "reviewed"
+    },
+    {
+      "key": "4FFD524C466485B33FB977AA73763EE1",
+      "source": "ALLOY",
+      "target": "โลหะผสม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_ApolloLEM",
+      "source": "APOLLO LUNAR MODULE",
+      "target": "ยานลงจอดดวงจันทร์อะพอลโล",
+      "status": "reviewed"
+    },
+    {
+      "key": "10D47AA048D33D383ADC77B323486727",
+      "source": "ASTRONEER",
+      "target": "ASTRONEER",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Backpack_Abandoned",
+      "source": "ASTRONEER PRINT#",
+      "target": "รหัสพิมพ์แอสโทรเนียร์ #",
+      "status": "reviewed"
+    },
+    {
+      "key": "C7A5C677458D5C3CC613BCAA06E4ABF9",
+      "source": "ATROX FLORA’DAN CAULDRANGEA TÜRÜ ARACILIĞIYLA BİYO YAKIT RAFİNE ET: TRANSFER / ÖDÜL İÇİN ROKET DAĞITILDI.",
+      "target": "ATROX FLORA’DAN CAULDRANGEA TÜRÜ ARACILIĞIYLA BİYO YAKIT RAFİNE ET: TRANSFER / ÖDÜL İÇİN ROKET DAĞITILDI.",
+      "status": "reviewed"
+    },
+    {
+      "key": "DF458C424DD341EAA1715FA180E86788",
+      "source": "ATROX FLORA’DAN CAULDRANGEA TÜRÜ ARACILIĞIYLA BİYO YAKIT RAFİNE ET: TRANSFER / ÖDÜL İÇİN ROKET DAĞITILDI.",
+      "target": "ATROX FLORA’DAN CAULDRANGEA TÜRÜ ARACILIĞIYLA BİYO YAKIT RAFİNE ET: TRANSFER / ÖDÜL İÇİN ROKET DAĞITILDI.",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Puzzle_Item",
+      "source": "ATTACH REQUIRED ITEM TO UNLOCK",
+      "target": "ติดตั้งไอเทมที่กำหนดเพื่อปลดล็อก",
+      "status": "reviewed"
+    },
+    {
+      "key": "8C563C244CD4769F5957A099FA767E5F",
+      "source": "AUTOMATED MASS PRODUCTION PROTOCOL",
+      "target": "โปรโตคอลการผลิตจำนวนมากอัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "967F310C44D24236DCCF55ABDB50EFDC",
+      "source": "AUTOMATISIERTE-MASSENPRODUKTION-PROTOKOL",
+      "target": "AUTOMATISIERTE-MASSENPRODUKTION-PROTOKOL",
+      "status": "reviewed"
+    },
+    {
+      "key": "BA5B2FE4401317B1D533159F25268B5E",
+      "source": "AVAILABLE",
+      "target": "พร้อมใช้งาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Backpack_Abandoned",
+      "source": "Abandoned Backpack",
+      "target": "เป้สะพายหลังที่ถูกทิ้ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_AbandonedMegastructure",
+      "source": "Abandoned Megastructure",
+      "target": "สิ่งปลูกสร้างขนาดยักษ์ที่ถูกทิ้งร้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "94E9992047A98F1AEAAD76BB4D505050",
+      "source": "Action Available (Idle)",
+      "target": "พร้อมดำเนินการ (ว่าง)",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_ReclaimSchematic",
+      "source": "Activate to reclaim schematic.",
+      "target": "เปิดใช้งานเพื่อกู้คืนพิมพ์เขียว",
+      "status": "reviewed"
+    },
+    {
+      "key": "0FAA26CB4D19FE962F40C99694116BBB",
+      "source": "Activated",
+      "target": "เปิดใช้งานแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "6F550B574BA17B28225EB2A40FC20FFC",
+      "source": "Activated",
+      "target": "เปิดใช้งานแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "4F6A736D4377BB444E972695684A77AC",
+      "source": "Active",
+      "target": "ใช้งานอยู่",
+      "status": "reviewed"
+    },
+    {
+      "key": "E3F6A5C242309F195DCC7DAAE74B0C9D",
+      "source": "Add",
+      "target": "เพิ่มดิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "027D7D0743085BD79443C7B55F73882C",
+      "source": "Add/Flatten Terrain",
+      "target": "เพิ่ม/ปรับเรียบภูมิประเทศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "645322EC419A47B904CE4EACE8B10542",
+      "source": "Alignment Mod",
+      "target": "มอดปรับแนวระดับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "717FAA7D4B7190D3112D7F9B5CE6D887",
+      "source": "Ambient Wind Override",
+      "target": "กำหนดค่าลมแวดล้อมทับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_VehiclePort",
+      "source": "An abandoned Megastructure once used for vehicle storage.",
+      "target": "สิ่งปลูกสร้างขนาดยักษ์ที่ถูกทิ้งร้าง เดิมเคยใช้เป็นที่เก็บยานพาหนะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_CrossXLPlatform",
+      "source": "An abandoned prototype Mega-Platform.",
+      "target": "เมกะแพลตฟอร์มต้นแบบที่ถูกทิ้งร้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "7148C373483EA6219F62ECB0BF68DB8D",
+      "source": "Animation Debug",
+      "target": "ดีบักแอนิเมชัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "00E6DF68496E8BD9E1F202B62259BAF4",
+      "source": "Approach to tether to the Rover's Oxygen supply",
+      "target": "เข้าใกล้เพื่อเชื่อมต่อสายออกซิเจนกับรถสำรวจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "4A7F865E4BAEC70E1A670D9BA2B1A196",
+      "source": "AridApproachWreck_Shot01_Take02",
+      "target": "AridApproachWreck_Shot01_Take02",
+      "status": "reviewed"
+    },
+    {
+      "key": "F3A1C64847DB7CE851BA2DA1FD7B4891",
+      "source": "AridApproachWreck_Shot02_Take03",
+      "target": "AridApproachWreck_Shot02_Take03",
+      "status": "reviewed"
+    },
+    {
+      "key": "CFE940C84592CE84A231EF9CADE682F6",
+      "source": "AridApproachWreck_Shot03_Take02",
+      "target": "AridApproachWreck_Shot03_Take02",
+      "status": "reviewed"
+    },
+    {
+      "key": "7741CAB14733D71D732BFD83317CE1C1",
+      "source": "AridShuttleLand_Shot01_Take01",
+      "target": "AridShuttleLand_Shot01_Take01",
+      "status": "reviewed"
+    },
+    {
+      "key": "245E15FB4DDA8BC03A76599D4D9CB479",
+      "source": "AridThreeShot_Shot01_Take01",
+      "target": "AridThreeShot_Shot01_Take01",
+      "status": "reviewed"
+    },
+    {
+      "key": "96AF2871480F03AFCCB028BE2D985F49",
+      "source": "Astroneer",
+      "target": "Astroneer",
+      "status": "reviewed"
+    },
+    {
+      "key": "E9EDB371423C6640D7C1B7856E7010E0",
+      "source": "Attach",
+      "target": "ติดตั้ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "D415E9BE4FC83C419F4804B8A3ED9BDC",
+      "source": "Auto Crane",
+      "target": "เครนอัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "5E0D8F8A4B91B0B47D8E51A1C571952A",
+      "source": "Awaiting Research Sample",
+      "target": "กำลังรอตัวอย่างวิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "1A8A53B64A441377915A65AD50CB3283",
+      "source": "B/m",
+      "target": "ไบต์/นาที",
+      "status": "reviewed"
+    },
+    {
+      "key": "F63FB938456CC057A39A10885A98CA91",
+      "source": "B/m",
+      "target": "ไบต์/นาที",
+      "status": "reviewed"
+    },
+    {
+      "key": "721522B1444FFB8402EAEA9C169C662A",
+      "source": "BIOBRANDSTOF OPERATIONELE EXTRACTIE",
+      "target": "BIOBRANDSTOF OPERATIONELE EXTRACTIE",
+      "status": "reviewed"
+    },
+    {
+      "key": "ECD5F90D40F5504AAAB66DAEB8F8DD12",
+      "source": "BIOBRANDSTOF OPERATIONELE EXTRACTIE",
+      "target": "BIOBRANDSTOF OPERATIONELE EXTRACTIE",
+      "status": "reviewed"
+    },
+    {
+      "key": "E3F5EF6F4AED4288A73E37A909E52DB0",
+      "source": "BIOFUEL OBTAINMENT OPERATION",
+      "target": "ปฏิบัติการเก็บเกี่ยวเชื้อเพลิงชีวภาพ",
+      "status": "reviewed"
+    },
+    {
+      "key": "31B4DB7E413C411F1FFB2FA08671D187",
+      "source": "BIOKRAFTSTOFF AUS DER ATROX-FLORA ÜBER ARTEN: CAULDRANGEA ZU VEREDELN. RAKETE FÜR TRANSFER/BELOHNUNG EINGESETZT.",
+      "target": "BIOKRAFTSTOFF AUS DER ATROX-FLORA ÜBER ARTEN: CAULDRANGEA ZU VEREDELN. RAKETE FÜR TRANSFER/BELOHNUNG EINGESETZT.",
+      "status": "reviewed"
+    },
+    {
+      "key": "38B54A2E42F9D5BB60345BA0BB3BB2CC",
+      "source": "BIOKRAFTSTOFF AUS DER ATROX-FLORA ÜBER ARTEN: CAULDRANGEA ZU VEREDELN. RAKETE FÜR TRANSFER/BELOHNUNG EINGESETZT.",
+      "target": "BIOKRAFTSTOFF AUS DER ATROX-FLORA ÜBER ARTEN: CAULDRANGEA ZU VEREDELN. RAKETE FÜR TRANSFER/BELOHNUNG EINGESETZT.",
+      "status": "reviewed"
+    },
+    {
+      "key": "3FE6D84C48EBF0E52F133F95E9D58B5A",
+      "source": "BIOKRAFTSTOFF-GEWINNUNG",
+      "target": "BIOKRAFTSTOFF-GEWINNUNG",
+      "status": "reviewed"
+    },
+    {
+      "key": "E96B1FCF44EADDCA668DE5AAA4EC95B3",
+      "source": "BIOKRAFTSTOFF-GEWINNUNG",
+      "target": "BIOKRAFTSTOFF-GEWINNUNG",
+      "status": "reviewed"
+    },
+    {
+      "key": "0C88F0A441E7CE6380027D9A6A340A92",
+      "source": "BIOPALIW UTRAPIONE UZYSKIWANIE",
+      "target": "BIOPALIW UTRAPIONE UZYSKIWANIE",
+      "status": "reviewed"
+    },
+    {
+      "key": "F727F38847DCDCE1200A9B9D4073FA20",
+      "source": "BIOPALIW UTRAPIONE UZYSKIWANIE",
+      "target": "BIOPALIW UTRAPIONE UZYSKIWANIE",
+      "status": "reviewed"
+    },
+    {
+      "key": "318C5C6243DF9D720A54978B9BC13A72",
+      "source": "BYTES",
+      "target": "ไบต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "382B75CA418D91F15048EEA42ECA62AB",
+      "source": "BYTES",
+      "target": "ไบต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "79A0BFC0461D7048A8CE74BF540F10DE",
+      "source": "BYTES",
+      "target": "ไบต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "DEF1949443758CF9219F7DB19DE114D2",
+      "source": "Backpack",
+      "target": "เป้สะพายหลัง",
+      "status": "reviewed"
+    },
+    {
+      "key": "F983856F49ED8FE8B721A19E0EDBA40A",
+      "source": "Backpack",
+      "target": "เป้สะพายหลัง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ABE1792C4753344BC7A229B19F47C519",
+      "source": "Backpack Full",
+      "target": "เป้สะพายหลังเต็ม",
+      "status": "reviewed"
+    },
+    {
+      "key": "06A39DD14653C5AD24E775A8A58403A0",
+      "source": "Banner Leaf Set",
+      "target": "ชุดใบไม้แบนเนอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "13C7B97B4E4E395F6A7CB596CEA299FD",
+      "source": "Barren_T2",
+      "target": "Barren_T2",
+      "status": "reviewed"
+    },
+    {
+      "key": "2FE9508D49463916807305A553234BF7",
+      "source": "Barren_T2",
+      "target": "Barren_T2",
+      "status": "reviewed"
+    },
+    {
+      "key": "3D54EA284BD392C17B13819DA3A1CAA1",
+      "source": "Barren_T2",
+      "target": "Barren_T2",
+      "status": "reviewed"
+    },
+    {
+      "key": "62EFCB2D48D6D697D419E89E0B56F030",
+      "source": "Barren_T2",
+      "target": "Barren_T2",
+      "status": "reviewed"
+    },
+    {
+      "key": "7DD83B0745AB5A8D1D52819464D491F2",
+      "source": "Barren_T2",
+      "target": "Barren_T2",
+      "status": "reviewed"
+    },
+    {
+      "key": "A15CBB4D42BE2F471B26B99D4D4F9597",
+      "source": "Barren_T2",
+      "target": "Barren_T2",
+      "status": "reviewed"
+    },
+    {
+      "key": "A63935B64B5B9E7C2F86C9BB11FCFC82",
+      "source": "Barren_T2",
+      "target": "Barren_T2",
+      "status": "reviewed"
+    },
+    {
+      "key": "CAF8D60F4E3C2E9A868CAC9E518929CA",
+      "source": "Barren_T2",
+      "target": "Barren_T2",
+      "status": "reviewed"
+    },
+    {
+      "key": "CD75A69A48DEC379512C71BED554ED07",
+      "source": "Barren_T2",
+      "target": "Barren_T2",
+      "status": "reviewed"
+    },
+    {
+      "key": "D161A99E4EAE36E7423AB78F9A34539C",
+      "source": "Barren_T2",
+      "target": "Barren_T2",
+      "status": "reviewed"
+    },
+    {
+      "key": "D9D955EE4330D866C6EFBB8CDFED3F24",
+      "source": "Battery",
+      "target": "แบตเตอรี่",
+      "status": "reviewed"
+    },
+    {
+      "key": "0F65B04F4097E7870F1D03A23EE474EC",
+      "source": "Beacons",
+      "target": "บีคอน",
+      "status": "reviewed"
+    },
+    {
+      "key": "430F22E146532B3A7AE2B9BDBB93F6EE",
+      "source": "Body",
+      "target": "ตัวเครื่อง",
+      "status": "reviewed"
+    },
+    {
+      "key": "D63B50F74EA8C1C1D0C116B9A86A6BBA",
+      "source": "Brass",
+      "target": "ทองเหลือง",
+      "status": "reviewed"
+    },
+    {
+      "key": "057FFED8481B988CCB3E02A8DDB6743D",
+      "source": "Bronze",
+      "target": "บรอนซ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "94D2FA2841D2ED20E085128FF6574C93",
+      "source": "Brush Size",
+      "target": "ขนาดแปรง",
+      "status": "reviewed"
+    },
+    {
+      "key": "24A99B5C4471EB8D1E7559BACC822D9F",
+      "source": "BÚSQUEDA DE ULTRACOMBUSTIBLES",
+      "target": "BÚSQUEDA DE ULTRACOMBUSTIBLES",
+      "status": "reviewed"
+    },
+    {
+      "key": "D6F803AE4791AE793194FE8A672CD32F",
+      "source": "BÚSQUEDA DE ULTRACOMBUSTIBLES",
+      "target": "BÚSQUEDA DE ULTRACOMBUSTIBLES",
+      "status": "reviewed"
+    },
+    {
+      "key": "08B769B946ED18D1B9C00DBCB32644E2",
+      "source": "BİYO YAKIT EDİNME OPERASYONU",
+      "target": "BİYO YAKIT EDİNME OPERASYONU",
+      "status": "reviewed"
+    },
+    {
+      "key": "C42FB5F646D16933127D1B9EF43E0387",
+      "source": "BİYO YAKIT EDİNME OPERASYONU",
+      "target": "BİYO YAKIT EDİNME OPERASYONU",
+      "status": "reviewed"
+    },
+    {
+      "key": "063C39094099268C62579C8ACCD3E3E6",
+      "source": "CABLE PLUG",
+      "target": "หัวปลั๊กเคเบิล",
+      "status": "reviewed"
+    },
+    {
+      "key": "E83F23A94F4A4903D87B7CAD417DA0AE",
+      "source": "CANCEL",
+      "target": "ยกเลิก",
+      "status": "reviewed"
+    },
+    {
+      "key": "8650DCF14960C13A3F2D1EA89D3004A5",
+      "source": "CARBON FIBER",
+      "target": "คาร์บอนไฟเบอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "ED43DB974D1418D6B1BC3BAE14568EB0",
+      "source": "CHANGE PROFILE",
+      "target": "เปลี่ยนโปรไฟล์",
+      "status": "reviewed"
+    },
+    {
+      "key": "930249CB4F7843024D8DFD894A030FE7",
+      "source": "CONFIRM",
+      "target": "ยืนยัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "D5DBD78B41F7BBF25B37CA91C2AC3203",
+      "source": "CREATIVE MODE AG",
+      "target": "โหมดสร้างสรรค์ AG",
+      "status": "reviewed"
+    },
+    {
+      "key": "0A5A95A54534FD0334EB5FBA2D2C6C3C",
+      "source": "CRITICAL ERROR IN SYSTEM STABILITY",
+      "target": "ข้อผิดพลาดร้ายแรงด้านเสถียรภาพของระบบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "17527A8E4443F1364B03E3A45EB540C3",
+      "source": "CRITICAL ERROR IN SYSTEM STABILITY",
+      "target": "ข้อผิดพลาดร้ายแรงด้านเสถียรภาพของระบบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "53396C3F41C78664D6971E8AB6B7159F",
+      "source": "CRITICAL ERROR IN SYSTEM STABILITY",
+      "target": "ข้อผิดพลาดร้ายแรงด้านเสถียรภาพของระบบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "7CDAE6D844C31AF3854C5B95126B0188",
+      "source": "CRITICAL ERROR IN SYSTEM STABILITY",
+      "target": "ข้อผิดพลาดร้ายแรงด้านเสถียรภาพของระบบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "91F439A14797047E673B6FA288C655A9",
+      "source": "CRITICAL ERROR IN SYSTEM STABILITY",
+      "target": "ข้อผิดพลาดร้ายแรงด้านเสถียรภาพของระบบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "D0B67B934356BBE8B078B09B04289F47",
+      "source": "CRITICAL ERROR IN SYSTEM STABILITY",
+      "target": "ข้อผิดพลาดร้ายแรงด้านเสถียรภาพของระบบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Skybreaker",
+      "source": "CURIOUS ITEM",
+      "target": "วัตถุปริศนา",
+      "status": "reviewed"
+    },
+    {
+      "key": "3619BE2A4EC05F7236DA5DA7DF20AB1A",
+      "source": "Cable Extender",
+      "target": "สายต่อพ่วง",
+      "status": "reviewed"
+    },
+    {
+      "key": "29924B1343E1D0996EBCBA9BFB5BAD28",
+      "source": "Cable Splitter",
+      "target": "ตัวแยกสายเคเบิล",
+      "status": "reviewed"
+    },
+    {
+      "key": "A8C5BAF74CE1A1CADCCD78A0603EF924",
+      "source": "Cam 1",
+      "target": "กล้อง 1",
+      "status": "reviewed"
+    },
+    {
+      "key": "2450C0AC4397C8BA46EA5CBCED688C3B",
+      "source": "Cam 2",
+      "target": "กล้อง 2",
+      "status": "reviewed"
+    },
+    {
+      "key": "3E783BAD4824F038997777A73BBC3E75",
+      "source": "Cam 3",
+      "target": "กล้อง 3",
+      "status": "reviewed"
+    },
+    {
+      "key": "F3CEEE0944682512708E1787E2A87B1B",
+      "source": "Cam 4",
+      "target": "กล้อง 4",
+      "status": "reviewed"
+    },
+    {
+      "key": "9295C6344001C510824669A012C1C32A",
+      "source": "Cam Mode: ",
+      "target": "โหมดกล้อง: ",
+      "status": "reviewed"
+    },
+    {
+      "key": "DA7946324D06040CED9DB7BA8B82BDD4",
+      "source": "Camera",
+      "target": "กล้อง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_DestructScrap",
+      "source": "Can be deconstructed with explosives or recycled into Scrap.",
+      "target": "สามารถรื้อถอนด้วยระเบิดหรือแปรรูปเป็นเศษวัสดุได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Scrap",
+      "source": "Can be recycled into Scrap.",
+      "target": "สามารถแปรรูปเป็นเศษวัสดุได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "87E6F95948CF2CDBAE651DA2695AF2D1",
+      "source": "Canister",
+      "target": "ถังบรรจุ",
+      "status": "reviewed"
+    },
+    {
+      "key": "1A1FA23F4F3C908D233569BB2232415E",
+      "source": "Canister Needed",
+      "target": "ต้องใช้ถังบรรจุ",
+      "status": "reviewed"
+    },
+    {
+      "key": "5BF1161E4DFEC75D3F0431B7B7887834",
+      "source": "Canister Needed",
+      "target": "ต้องใช้ถังบรรจุ",
+      "status": "reviewed"
+    },
+    {
+      "key": "1FFAC0A044A70B1D2C5DA0AA75B80EA0",
+      "source": "Canister is Empty",
+      "target": "ถังบรรจุว่างเปล่า",
+      "status": "reviewed"
+    },
+    {
+      "key": "9DF612744CF479A05C99EAB83FC342DC",
+      "source": "Cassiterite",
+      "target": "แคสซิเทอไรต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "56E227884A97EC1FF945C4BF1D0F0EEB",
+      "source": "Catalog",
+      "target": "แค็ตตาล็อก",
+      "status": "reviewed"
+    },
+    {
+      "key": "5C221EF3476F9966D9E7E3AF6D02911C",
+      "source": "Catalog",
+      "target": "แค็ตตาล็อก",
+      "status": "reviewed"
+    },
+    {
+      "key": "8521DBEC4F18B9A3F9211A903D715641",
+      "source": "Catalog",
+      "target": "แค็ตตาล็อก",
+      "status": "reviewed"
+    },
+    {
+      "key": "192BC6A047AFD793499BC3B913FBB805",
+      "source": "CaveFireflies_Shot01_Take01",
+      "target": "CaveFireflies_Shot01_Take01",
+      "status": "reviewed"
+    },
+    {
+      "key": "2943CE6D4ED93762F7FA9194CC92AA9E",
+      "source": "ChamberLook_Shot01_Take01",
+      "target": "ChamberLook_Shot01_Take01",
+      "status": "reviewed"
+    },
+    {
+      "key": "278667F34357085C25C312A24D2E1F19",
+      "source": "Charging",
+      "target": "กำลังชาร์จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "93F5B12446984E804519CEAF8A1EE8D1",
+      "source": "Chassis Block Tier 2",
+      "target": "บล็อกโครงรถระดับ 2",
+      "status": "reviewed"
+    },
+    {
+      "key": "8BC1FED64F08C2D80EAC8397DC386CF1",
+      "source": "Click to Pick Up",
+      "target": "คลิกเพื่อหยิบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "8230A2B34C862473ACD62EBB3D243280",
+      "source": "Closed",
+      "target": "ปิดอยู่",
+      "status": "reviewed"
+    },
+    {
+      "key": "5E1626F74AD7D139612CE08542E3E805",
+      "source": "Cloud Coverage",
+      "target": "ความหนาแน่นเมฆ",
+      "status": "reviewed"
+    },
+    {
+      "key": "876350D04A64EAC5349C909F0041DD23",
+      "source": "Cloud Height",
+      "target": "ความสูงเมฆ",
+      "status": "reviewed"
+    },
+    {
+      "key": "3B6ABB5F4CEC759151A058976272DD5B",
+      "source": "Cloud Painter",
+      "target": "ตัววาดเมฆ",
+      "status": "reviewed"
+    },
+    {
+      "key": "05AD9CE84DB0A5D84FB2BF83EF1643A5",
+      "source": "Cloud Shadow Density ",
+      "target": "ความเข้มเงาเมฆ ",
+      "status": "reviewed"
+    },
+    {
+      "key": "5F12C6AE48634D987FAD1CB154C110F6",
+      "source": "Clouds {enabled}",
+      "target": "เมฆ {enabled}",
+      "status": "reviewed"
+    },
+    {
+      "key": "3AF5723546D4BC0D56382CAFC36E4C50",
+      "source": "Coal",
+      "target": "ถ่านหิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "858CD53F49E7283D8F8C9C93B4643499",
+      "source": "Complete",
+      "target": "เสร็จสมบูรณ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "BD750F6D44B71E42DC37D283A95BF098",
+      "source": "Completed",
+      "target": "เสร็จสิ้นแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "9114655B4E1E0DC51625898BC3DE9EBA",
+      "source": "Components Safari",
+      "target": "ซาฟารีชิ้นส่วน",
+      "status": "reviewed"
+    },
+    {
+      "key": "644DD046458163F76B7EFDBF5C054826",
+      "source": "Concrete",
+      "target": "คอนกรีต",
+      "status": "reviewed"
+    },
+    {
+      "key": "4C71EBF148A8F9A659D029900AFF90A8",
+      "source": "Condenser",
+      "target": "เครื่องควบแน่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "3FFEC5C744F7A2B82198988D783671F2",
+      "source": "Connect to the Internet to ensure you are playing the latest version of the game.",
+      "target": "เชื่อมต่ออินเทอร์เน็ตเพื่อให้แน่ใจว่าคุณกำลังเล่นเกมเวอร์ชันล่าสุด",
+      "status": "reviewed"
+    },
+    {
+      "key": "8FA39A8049DF61D0DA1BE2AC0E9FEF07",
+      "source": "Construction",
+      "target": "การก่อสร้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "4D11186545883DD54E2DAAB518F2343F",
+      "source": "Craters (NO LOC)",
+      "target": "Craters (NO LOC)",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_DestructiblePlacement_Boulder_Stone",
+      "source": "Crumbling Stone",
+      "target": "ก้อนหินร่วน",
+      "status": "reviewed"
+    },
+    {
+      "key": "9689E16347BB793757311A82341B4F59",
+      "source": "Ctrl / Alt",
+      "target": "Ctrl / Alt",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Skybreaker",
+      "source": "Curious Item",
+      "target": "วัตถุปริศนา",
+      "status": "reviewed"
+    },
+    {
+      "key": "F3CEC5D949BDAB6FA1B3EF957DEBCCED",
+      "source": "Cursor",
+      "target": "เคอร์เซอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_DataLog",
+      "source": "DATA LOG",
+      "target": "บันทึกข้อมูล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Generic",
+      "source": "DEBRIS",
+      "target": "เศษซาก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_DebrisBundle",
+      "source": "DEBRIS BUNDLE",
+      "target": "มัดเศษซาก",
+      "status": "reviewed"
+    },
+    {
+      "key": "5A526B8D420EE5806B5DED87F9E3B939",
+      "source": "DEPLOY STARTUP PACKAGE",
+      "target": "วางชุดอุปกรณ์เริ่มต้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Unscrappable",
+      "source": "DETRITUS",
+      "target": "ซากขยะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_WreckedScrap",
+      "source": "Damaged beyond repair. Can be processed into Scrap.",
+      "target": "เสียหายเกินซ่อมแซม สามารถแปรรูปเป็นเศษวัสดุได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_WreckedDestruct",
+      "source": "Damaged beyond repair. Requires explosive force to deconstruct into component parts.",
+      "target": "เสียหายเกินซ่อมแซม ต้องใช้แรงระเบิดเพื่อแยกออกเป็นชิ้นส่วน",
+      "status": "reviewed"
+    },
+    {
+      "key": "7D3DD3F84378D2ABED05D19E6990D885",
+      "source": "Day Length",
+      "target": "ความยาวกลางวัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Generic",
+      "source": "Debris",
+      "target": "เศษซาก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_DebrisBundle",
+      "source": "Debris Bundle",
+      "target": "มัดเศษซาก",
+      "status": "reviewed"
+    },
+    {
+      "key": "1C5B270446EEB72079E441B61E77DD98",
+      "source": "Debug Amb Sound",
+      "target": "ดีบักเสียงบรรยากาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "1EF0840E45637CF76BCD4DA7E142E24F",
+      "source": "Decorator Gardens",
+      "target": "สวนตกแต่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "5DE32AD7421B3C6DB9A117B05350ECF4",
+      "source": "Default",
+      "target": "ค่าเริ่มต้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "A8154BCA43D61FEECBF2FEBD238E79EF",
+      "source": "Default",
+      "target": "ค่าเริ่มต้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "8594ABDA46BB43A8FC2F1296BC532897",
+      "source": "Default Title",
+      "target": "ชื่อเรื่องเริ่มต้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "0D43B9CB4BFC3B5B33580B9D454EF0BE",
+      "source": "Default title",
+      "target": "ชื่อเรื่องเริ่มต้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "185C79EF4600C2F52D3089BB7FC17AAC",
+      "source": "Default title",
+      "target": "ชื่อเรื่องเริ่มต้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "2A807BB34F9D9CC8668911B4441583F0",
+      "source": "Default title",
+      "target": "ชื่อเรื่องเริ่มต้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "D499A97241144409AE1395ABBBF94975",
+      "source": "Delete This Save?",
+      "target": "ลบเซฟนี้หรือไม่?",
+      "status": "reviewed"
+    },
+    {
+      "key": "7743983F45049E2B209164A97790E9EA",
+      "source": "Description here",
+      "target": "คำอธิบายที่นี่",
+      "status": "reviewed"
+    },
+    {
+      "key": "98AEB7C44CED540842E5ACBD9E187EC2",
+      "source": "Description here",
+      "target": "คำอธิบายที่นี่",
+      "status": "reviewed"
+    },
+    {
+      "key": "A51CF2034E3319398C37698218DDDC4E",
+      "source": "Detach",
+      "target": "ถอดออก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Unscrappable",
+      "source": "Detritus",
+      "target": "ซากขยะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "CFFDB7064921C8C6F72A40AEEA56C9C9",
+      "source": "Do a thing",
+      "target": "ทำบางอย่าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "D99ADB6A4746DE7937F0F39864D3F54B",
+      "source": "DownTriggered",
+      "target": "DownTriggered",
+      "status": "reviewed"
+    },
+    {
+      "key": "5511127844E41DC64FB9509C3D9E57DA",
+      "source": "Drill Head",
+      "target": "หัวเจาะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "23825E2246204BB8CD1AAE9B471FAEDD",
+      "source": "Dropship",
+      "target": "ยานขนส่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "8B6AD79B4B76155B337FF2B7B9343472",
+      "source": "Dropship",
+      "target": "ยานขนส่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "48EB99C84F133FCF00B35C855D95A971",
+      "source": "Dune Blow",
+      "target": "พายุทรายเนิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "EB0B4A7C4C93E17C861F45BA6F8E3231",
+      "source": "Dust Billow",
+      "target": "กลุ่มฝุ่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "9479FCA84CE4888901A8E98A61F30A98",
+      "source": "Dust Billow Thick",
+      "target": "กลุ่มฝุ่นหนา",
+      "status": "reviewed"
+    },
+    {
+      "key": "577ACF7B41D6A50F1AF0BAA397061D36",
+      "source": "Dust Kickup",
+      "target": "ฝุ่นฟุ้ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "5B0691C84359B293EDC65AA0A42D4908",
+      "source": "Dust Kickup\nRandom",
+      "target": "ฝุ่นฟุ้ง\nแบบสุ่ม",
+      "status": "reviewed"
+    },
+    {
+      "key": "062394854F34394C8C34D4BFED5AB420",
+      "source": "E0013_001",
+      "target": "E0013_001",
+      "status": "reviewed"
+    },
+    {
+      "key": "F00000E944D9B89E90382380C1560611",
+      "source": "E0033_001",
+      "target": "E0033_001",
+      "status": "reviewed"
+    },
+    {
+      "key": "CFFAB0DA44A1EC595B919E81F1522EC5",
+      "source": "E3_Shot1",
+      "target": "E3_Shot1",
+      "status": "reviewed"
+    },
+    {
+      "key": "2DE1C5B848D7D4A6D1704EAD71EA27FE",
+      "source": "EARLY ACCESS",
+      "target": "ช่วงระหว่างพัฒนา",
+      "status": "reviewed"
+    },
+    {
+      "key": "09DE5DF74DC027C39FD04396BB5F3F88",
+      "source": "ERROR: Mission-Based Data Log has redundant entry ID: {ID}",
+      "target": "ข้อผิดพลาด: บันทึกข้อมูลภารกิจมีรหัสซ้ำกัน: {ID}",
+      "status": "reviewed"
+    },
+    {
+      "key": "33FD1AB248E41965ECBB57875BCC149D",
+      "source": "EXAMINE",
+      "target": "ตรวจสอบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "514F85ED4617A96B4CFC8A95D4DB2756",
+      "source": "EXAMINE",
+      "target": "ตรวจสอบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "6BCC5B044976A6CBA6453D9EFD022F14",
+      "source": "EXAMINE",
+      "target": "ตรวจสอบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "C3E459DF4BCD43EDA45DE8AB7D04B404",
+      "source": "EXAMINE",
+      "target": "ตรวจสอบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "C8FC9AC34026FFA0245F85B25331CBEF",
+      "source": "EXAMINE",
+      "target": "ตรวจสอบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_DataCache",
+      "source": "EXO CACHE",
+      "target": "กล่องเก็บของ EXO",
+      "status": "reviewed"
+    },
+    {
+      "key": "703E62204A559AD016DDEC9B7621E6AF",
+      "source": "EXO CARE-INITIATIVE",
+      "target": "EXO CARE-INITIATIVE",
+      "status": "reviewed"
+    },
+    {
+      "key": "C22EE2B14ABA8878B2012BA112EEF18B",
+      "source": "EXO CARES GİRİŞİMİ",
+      "target": "EXO CARES GİRİŞİMİ",
+      "status": "reviewed"
+    },
+    {
+      "key": "2AD9610848E37ED209408FAE5EA651BC",
+      "source": "EXO CARES INITIATIVE",
+      "target": "โครงการ EXO ห่วงใย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_DataCache",
+      "source": "EXO Cache",
+      "target": "กล่องเก็บของ EXO",
+      "status": "reviewed"
+    },
+    {
+      "key": "9CDADAF146ABA331B71921A8C56C4B17",
+      "source": "EXO Color",
+      "target": "สี EXO",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Puzzle",
+      "source": "EXO DYNAMICS RESEARCH AID",
+      "target": "เครื่องช่วยวิจัย EXO Dynamics",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Puzzle",
+      "source": "EXO Dynamics Research Aid",
+      "target": "เครื่องช่วยวิจัย EXO Dynamics",
+      "status": "reviewed"
+    },
+    {
+      "key": "740DE5454EFE46AF3F2321852C83E532",
+      "source": "EXO 선물 이벤트 이니셔티브",
+      "target": "EXO 선물 이벤트 이니셔티브",
+      "status": "reviewed"
+    },
+    {
+      "key": "4EDE1BF440A2594DDDCA20A55B492B13",
+      "source": "EXO-ZORGINITIATIEF",
+      "target": "EXO-ZORGINITIATIEF",
+      "status": "reviewed"
+    },
+    {
+      "key": "BE475FB847CA701C6D8394A8E248A35D",
+      "source": "EXOTIC MOON",
+      "target": "ดวงจันทร์แปลกประหลาด",
+      "status": "reviewed"
+    },
+    {
+      "key": "AB3E33F9462946B3AFDE5BA93E2B5656",
+      "source": "EXOケアイニシアティブ",
+      "target": "EXOケアイニシアティブ",
+      "status": "reviewed"
+    },
+    {
+      "key": "73005FDC46111A0DCF0F3199AFAFE0E5",
+      "source": "EXO关怀计划",
+      "target": "EXO关怀计划",
+      "status": "reviewed"
+    },
+    {
+      "key": "A14215644761FE16242B84B2A7CC0FC9",
+      "source": "EXPERIMENTAL",
+      "target": "ทดลอง",
+      "status": "reviewed"
+    },
+    {
+      "key": "A301C1A14F2539FBB4BC6F8B74F547DB",
+      "source": "EXPLOSIVE",
+      "target": "วัตถุระเบิด",
+      "status": "reviewed"
+    },
+    {
+      "key": "C6972B8145E0F5E1272765B4A9E4E24F",
+      "source": "Encountered untagged modifier: ",
+      "target": "Encountered untagged modifier: ",
+      "status": "reviewed"
+    },
+    {
+      "key": "5856957041D6415B5E4B9FB9BBEF52B7",
+      "source": "EngineWave_Shot01_Take02",
+      "target": "EngineWave_Shot01_Take02",
+      "status": "reviewed"
+    },
+    {
+      "key": "3057245B4A90540C508110BEF6A38E5F",
+      "source": "Enter Game Name Here",
+      "target": "ป้อนชื่อเกมที่นี่",
+      "status": "reviewed"
+    },
+    {
+      "key": "13AA97014BA4968687BDE9872278D732",
+      "source": "Enter Seed Here",
+      "target": "ป้อน Seed ที่นี่",
+      "status": "reviewed"
+    },
+    {
+      "key": "FE49CA24401512F547DC508A3E3F2614",
+      "source": "Equipped",
+      "target": "สวมใส่อยู่",
+      "status": "reviewed"
+    },
+    {
+      "key": "DD27BD5447DC4057FDE7E4840CAEAE41",
+      "source": "Examine",
+      "target": "ตรวจสอบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "8B7BC30F4218D8A959AC57A12B761044",
+      "source": "Exobos",
+      "target": "Exobos",
+      "status": "reviewed"
+    },
+    {
+      "key": "8344B8ED4AD162CF4F984B9A47259071",
+      "source": "Exomada",
+      "target": "Exomada",
+      "status": "reviewed"
+    },
+    {
+      "key": "938F28014644C605520634A96FDAA12C",
+      "source": "Exploration",
+      "target": "การสำรวจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "15C8DC724215CA99C77E71B46553A787",
+      "source": "Extend",
+      "target": "ต่อสาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "EDD23056413EF87452F18DB53D413D49",
+      "source": "Extract",
+      "target": "สกัด",
+      "status": "reviewed"
+    },
+    {
+      "key": "52CF052B4423EC266CE5CAA1A7ECE670",
+      "source": "Extractor",
+      "target": "เครื่องสกัด",
+      "status": "reviewed"
+    },
+    {
+      "key": "5BA282EB41A80FB099016E944DE39412",
+      "source": "FALSE",
+      "target": "เท็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Puzzle",
+      "source": "FIELD RESEARCH UNIT",
+      "target": "หน่วยวิจัยภาคสนาม",
+      "status": "reviewed"
+    },
+    {
+      "key": "907A42B74FAB7FCDC6B6F589B102077E",
+      "source": "FILTERED: ",
+      "target": "กรองแล้ว: ",
+      "status": "reviewed"
+    },
+    {
+      "key": "6324DCAC44DC7A77CA45EFB6E83AEF5B",
+      "source": "FLATS (NO LOC)",
+      "target": "FLATS (NO LOC)",
+      "status": "reviewed"
+    },
+    {
+      "key": "66A67F8A4CF54B4DB00EDDBC43E5B94B",
+      "source": "FOSSIL FUEL",
+      "target": "เชื้อเพลิงฟอสซิล",
+      "status": "reviewed"
+    },
+    {
+      "key": "FA7C0B374ED0AD4C5AA0F4975F8B9999",
+      "source": "FUEL",
+      "target": "เชื้อเพลิง",
+      "status": "reviewed"
+    },
+    {
+      "key": "0BB19E0742FDDE6AE6459C85DBBB41CB",
+      "source": "FUEL ACQUISITION RENEWAL MAINTENANCE",
+      "target": "การจัดหา ฟื้นฟู และบำรุงรักษาเชื้อเพลิง",
+      "status": "reviewed"
+    },
+    {
+      "key": "7B2A51C4440BFC30BF20DBB092C9CE0A",
+      "source": "Fly",
+      "target": "บิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "2755431C40892885955F6CA4D41BCA98",
+      "source": "Free Camera",
+      "target": "กล้องอิสระ",
+      "status": "reviewed"
+    },
+    {
+      "key": "7ECF10324956E498C6BD7D956D4942CF",
+      "source": "Free Oxygen",
+      "target": "ออกซิเจนไม่จำกัด",
+      "status": "reviewed"
+    },
+    {
+      "key": "314DD7E0465961DDBC0BAD90A6880FD9",
+      "source": "Free Power",
+      "target": "พลังงานไม่จำกัด",
+      "status": "reviewed"
+    },
+    {
+      "key": "E81BDC0143904247E542069923C3B9D6",
+      "source": "Fuel Condenser",
+      "target": "เครื่องควบแน่นเชื้อเพลิง",
+      "status": "reviewed"
+    },
+    {
+      "key": "0B9B8BE0418EBD7A186A119FED9B323E",
+      "source": "Fuel1",
+      "target": "Fuel1",
+      "status": "reviewed"
+    },
+    {
+      "key": "0DB6CD02442BEEC0C49300800354E4DA",
+      "source": "FullyPowered",
+      "target": "FullyPowered",
+      "status": "reviewed"
+    },
+    {
+      "key": "621605E8462D70364A6F359FA7943884",
+      "source": "Funkytown",
+      "target": "Funkytown",
+      "status": "reviewed"
+    },
+    {
+      "key": "721144AC4A8425F472FA639BA3B4FA06",
+      "source": "Funkytown",
+      "target": "Funkytown",
+      "status": "reviewed"
+    },
+    {
+      "key": "D60EDBA84688B68168746EBBB1EB3251",
+      "source": "Funkytown",
+      "target": "Funkytown",
+      "status": "reviewed"
+    },
+    {
+      "key": "BC5A01D64F1A82DBAE5DD4A95EF23E2A",
+      "source": "GAME PREVIEW",
+      "target": "ตัวอย่างเกม",
+      "status": "reviewed"
+    },
+    {
+      "key": "EA8DAC1946AD90179C62CEA407783B7B",
+      "source": "GAME PREVIEW (ALPHA) - 000.000.00000.0",
+      "target": "ตัวอย่างเกม (ALPHA) - 000.000.00000.0",
+      "status": "reviewed"
+    },
+    {
+      "key": "E9510D1341FD246AAB64B39D7F5F03ED",
+      "source": "GAMERTAG",
+      "target": "เกมเมอร์แท็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "0466D0234A98BD9E18A5228C86B425DD",
+      "source": "GEAUTOMATISEERD MASSAPRODUCTIEPROTOCOL",
+      "target": "GEAUTOMATISEERD MASSAPRODUCTIEPROTOCOL",
+      "status": "reviewed"
+    },
+    {
+      "key": "859937E1447B149E937131A60743A122",
+      "source": "GLITCHWALKERS AVAILABLE NOW!",
+      "target": "GLITCHWALKERS วางจำหน่ายแล้ว!",
+      "status": "reviewed"
+    },
+    {
+      "key": "DC3052BD48A3C594FC6CC79FE3C9D88B",
+      "source": "GLITCHWALKERS AVAILABLE NOW!",
+      "target": "GLITCHWALKERS วางจำหน่ายแล้ว!",
+      "status": "reviewed"
+    },
+    {
+      "key": "ED47B1F54748798BE605389187572012",
+      "source": "Gas Canister",
+      "target": "ถังก๊าซ",
+      "status": "reviewed"
+    },
+    {
+      "key": "CAA83D0541882E5B0487B68F04DF525E",
+      "source": "Gather Organic",
+      "target": "เก็บสารอินทรีย์",
+      "status": "reviewed"
+    },
+    {
+      "key": "03FF799843E48F11F4B9FF9E5C9A5F52",
+      "source": "Generator",
+      "target": "เครื่องปั่นไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "E974C9314A6A25AAF2C38EB0AC7AFAD0",
+      "source": "Generator_Medium",
+      "target": "Generator_Medium",
+      "status": "reviewed"
+    },
+    {
+      "key": "24D908D549634CB7D482B8900876C81B",
+      "source": "Geothermal",
+      "target": "ความร้อนใต้พิภพ",
+      "status": "reviewed"
+    },
+    {
+      "key": "3BBBA1C049C646B9E2A43BBCB719C155",
+      "source": "Geothermal",
+      "target": "ความร้อนใต้พิภพ",
+      "status": "reviewed"
+    },
+    {
+      "key": "5878BD5C43B4ECCD0ECF4EB454F7D3F1",
+      "source": "Geyser",
+      "target": "น้ำพุร้อน",
+      "status": "reviewed"
+    },
+    {
+      "key": "CF840FA6440FF40EDD6CF7878F7B5FF8",
+      "source": "Geyser_Small",
+      "target": "Geyser_Small",
+      "status": "reviewed"
+    },
+    {
+      "key": "B4613E7449EB8F9B060165BD49FD4741",
+      "source": "Gold",
+      "target": "ทองคำ",
+      "status": "reviewed"
+    },
+    {
+      "key": "5AF2750C4C1C9692E3CA8A89D4F9985C",
+      "source": "Grab",
+      "target": "คว้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "296FC95441D8765339CD86B918746E94",
+      "source": "Grab Cable",
+      "target": "จับสายเคเบิล",
+      "status": "reviewed"
+    },
+    {
+      "key": "8BB3A4174E23F8AD6872BDBAE2F7430C",
+      "source": "Grant Points",
+      "target": "มอบคะแนน",
+      "status": "reviewed"
+    },
+    {
+      "key": "76A0564543C4E87341247882CC8F12CA",
+      "source": "GrassBlade Tall",
+      "target": "ใบหญ้าสูง",
+      "status": "reviewed"
+    },
+    {
+      "key": "2A074B4941E79310FFF270AB8C05137E",
+      "source": "Gravity",
+      "target": "แรงโน้มถ่วง",
+      "status": "reviewed"
+    },
+    {
+      "key": "9696E1944C57CBC91CD00AA8546E190F",
+      "source": "HACK",
+      "target": "แฮ็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "CD9DC9DC4EF036F03DA9CEA398CFC030",
+      "source": "Hazards Outback",
+      "target": "เขตอันตรายเอาต์แบ็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "55017B08420C27BC9E628AB4C8DDBCAF",
+      "source": "Header Text here",
+      "target": "ข้อความส่วนหัวที่นี่",
+      "status": "reviewed"
+    },
+    {
+      "key": "5ECABDF044522A683009F5AF4D34B05B",
+      "source": "Header Text here",
+      "target": "ข้อความส่วนหัวที่นี่",
+      "status": "reviewed"
+    },
+    {
+      "key": "3D200A234B7D4B39D85480A21991CB1C",
+      "source": "Hills (NO LOC)",
+      "target": "Hills (NO LOC)",
+      "status": "reviewed"
+    },
+    {
+      "key": "7C4BF16749153F35E2465DAF59B7D670",
+      "source": "Hub",
+      "target": "ฮับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "C3B0A58D4C86D9BF101D4F8A2DCAAA82",
+      "source": "Hydrazine Catalyzer",
+      "target": "เครื่องเร่งปฏิกิริยาไฮดราซีน",
+      "status": "reviewed"
+    },
+    {
+      "key": "AF506A5746362494DF3F5680FA103EB1",
+      "source": "INICIATIVA DE CUIDADOS EXO",
+      "target": "INICIATIVA DE CUIDADOS EXO",
+      "status": "reviewed"
+    },
+    {
+      "key": "EFD2D7414EB2E23099B41FA21BA46135",
+      "source": "INICIATIVA DE CUIDADOS EXO",
+      "target": "INICIATIVA DE CUIDADOS EXO",
+      "status": "reviewed"
+    },
+    {
+      "key": "076EB09F45BCF3614B3401815395B5B9",
+      "source": "INICIATIVA \\\"EXO SE IMPORTA\\\"",
+      "target": "INICIATIVA \\\"EXO SE IMPORTA\\\"",
+      "status": "reviewed"
+    },
+    {
+      "key": "0E158BFB444F1B5F9F00E183D2B5352C",
+      "source": "INICJATYWA EXO POMOC",
+      "target": "INICJATYWA EXO POMOC",
+      "status": "reviewed"
+    },
+    {
+      "key": "B36F0A7C40C9616A8C5BB1833D847EAA",
+      "source": "INITIALIZE CARGO DROP",
+      "target": "เริ่มปล่อยกล่องเสบียง",
+      "status": "reviewed"
+    },
+    {
+      "key": "6AF41EBB41FBE72946C01887E12037B4",
+      "source": "INITIATIVE EXO S'ENGAGE",
+      "target": "INITIATIVE EXO S'ENGAGE",
+      "status": "reviewed"
+    },
+    {
+      "key": "DCE0FE284EADA4B61DE063909B6E5EC2",
+      "source": "INIZIATIVA EXO CARES",
+      "target": "INIZIATIVA EXO CARES",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Puzzle_Consume",
+      "source": "INSERT APPROPRIATE RESOURCE TO UNLOCK",
+      "target": "ใส่ทรัพยากรที่เหมาะสมเพื่อปลดล็อก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Puzzle_FloraKey",
+      "source": "INSERT INTACT  LOCAL FLORA SAMPLE TO UNLOCK",
+      "target": "ใส่ตัวอย่างพืชท้องถิ่นที่สมบูรณ์เพื่อปลดล็อก",
+      "status": "reviewed"
+    },
+    {
+      "key": "E5E203EC41FB0B211EEFFA932FFA3AE3",
+      "source": "INSUFFICIENT CONCENTRATION",
+      "target": "ความเข้มข้นไม่เพียงพอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "7C7553704A1FAA962BF940A108E9553E",
+      "source": "INTERNAL BETA - {Version}",
+      "target": "เบต้าภายใน - {Version}",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_DestructiblePlacement_Boulder_Ice",
+      "source": "Ice Chunk",
+      "target": "ก้อนน้ำแข็ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "AD7F29734DD6512112A5CB935EC0D8EA",
+      "source": "In Memoriam",
+      "target": "ด้วยความอาลัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "CE3DA36142F50530396FB2838A53CCA8",
+      "source": "In Progress",
+      "target": "กำลังดำเนินการ",
+      "status": "reviewed"
+    },
+    {
+      "key": "AFCBBBCB48FC0D08E8006ABC7E0922C5",
+      "source": "Inert",
+      "target": "ไม่ทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "BA102A7043ED4343A994789C8E2001EB",
+      "source": "Inert",
+      "target": "ไม่ทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "B107070D4A8F9084C4E601A9313FFF45",
+      "source": "Inhibitor Mod",
+      "target": "มอดยับยั้ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "0669722E4774AEF4518ABDB8F99FA4DD",
+      "source": "Initialized",
+      "target": "เริ่มต้นระบบแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "D28730A94EC92FFD36F6EB952DD0C842",
+      "source": "Invalid Sample",
+      "target": "ตัวอย่างไม่ถูกต้อง",
+      "status": "reviewed"
+    },
+    {
+      "key": "12B0891A4F41B37C4665289A0E0C0B3D",
+      "source": "Invert Mouse Y",
+      "target": "กลับแกน Y เมาส์",
+      "status": "reviewed"
+    },
+    {
+      "key": "181305524EA6FE9F3A2C8EA5205C9FAE",
+      "source": "Invert Pad Y",
+      "target": "กลับแกน Y จอย",
+      "status": "reviewed"
+    },
+    {
+      "key": "A616D6134C0FD1E00D91D58BD91F6C3D",
+      "source": "Invincible",
+      "target": "อมตะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "F3A6798E401DA84897626398C9E0B4A2",
+      "source": "Invoke Playfab Error",
+      "target": "จำลองข้อผิดพลาด Playfab",
+      "status": "reviewed"
+    },
+    {
+      "key": "685A920844B996B5B04C74B71C354038",
+      "source": "Item",
+      "target": "ไอเทม",
+      "status": "reviewed"
+    },
+    {
+      "key": "5D365D89465707A18356E6A990B6D66B",
+      "source": "Item Description",
+      "target": "คำอธิบายไอเทม",
+      "status": "reviewed"
+    },
+    {
+      "key": "AA007DAB485979CD7DAB559C2F8EBF06",
+      "source": "Item Type",
+      "target": "ประเภทไอเทม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Gamepiece_Bishop_02",
+      "source": "JASPER BISHOP",
+      "target": "บิชอปแจสเปอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Gamepiece_King_02",
+      "source": "JASPER KING",
+      "target": "คิงแจสเปอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Gamepiece_Knight_02",
+      "source": "JASPER KNIGHT",
+      "target": "ม้าแจสเปอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Gamepiece_Pawn_02",
+      "source": "JASPER PAWN",
+      "target": "เบี้ยแจสเปอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Gamepiece_Queen_02",
+      "source": "JASPER QUEEN",
+      "target": "ควีนแจสเปอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Gamepiece_Rook_02",
+      "source": "JASPER ROOK",
+      "target": "เรือแจสเปอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Gamepiece_Bishop_02",
+      "source": "Jasper Bishop",
+      "target": "บิชอปแจสเปอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Gamepiece_King_02",
+      "source": "Jasper King",
+      "target": "คิงแจสเปอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Gamepiece_Knight_02",
+      "source": "Jasper Knight",
+      "target": "ม้าแจสเปอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Gamepiece_Pawn_02",
+      "source": "Jasper Pawn",
+      "target": "เบี้ยแจสเปอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Gamepiece_Queen_02",
+      "source": "Jasper Queen",
+      "target": "ควีนแจสเปอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Gamepiece_Rook_02",
+      "source": "Jasper Rook",
+      "target": "เรือแจสเปอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "06D324DB4F4CAF2D8FFB8F9770F436E1",
+      "source": "Join Game",
+      "target": "เข้าร่วมเกม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Unscrappable",
+      "source": "Junk item. Too large for salvage process.",
+      "target": "ขยะชิ้นโต ใหญ่เกินกว่าจะเข้ากระบวนการกู้ซากได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Gamepiece_Bishop_01",
+      "source": "LAPIS BISHOP",
+      "target": "บิชอปลาพิส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Gamepiece_King_01",
+      "source": "LAPIS KING",
+      "target": "คิงลาพิส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Gamepiece_Knight_01",
+      "source": "LAPIS KNIGHT",
+      "target": "ม้าลาพิส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Gamepiece_Pawn_01",
+      "source": "LAPIS PAWN",
+      "target": "เบี้ยลาพิส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Gamepiece_Queen_01",
+      "source": "LAPIS QUEEN",
+      "target": "ควีนลาพิส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Gamepiece_Rook_01",
+      "source": "LAPIS ROOK",
+      "target": "เรือลาพิส",
+      "status": "reviewed"
+    },
+    {
+      "key": "4602021C497E9BF8830652A07743D6A8",
+      "source": "LARGE",
+      "target": "ใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "84208E4E4867FB5EFA4BBFB72FA6D248",
+      "source": "LARGE",
+      "target": "ใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_DebrisPackageLarge",
+      "source": "LARGE DEBRIS PACK",
+      "target": "ห่อเศษซากขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "19D1AB264C6669D4976B908ACBDD59F4",
+      "source": "LARGE ROVER",
+      "target": "รถสำรวจขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "1C67D8BD49857BB020D59ABE515265B9",
+      "source": "LARGE ROVER",
+      "target": "รถสำรวจขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "7AC26EEC4E503AF0A6C8D5BB4B534F84",
+      "source": "LAUNCH",
+      "target": "ปล่อยตัว",
+      "status": "reviewed"
+    },
+    {
+      "key": "B3A7A92045853F1D832466AAEC5A73A9",
+      "source": "LAUNCH",
+      "target": "ปล่อยตัว",
+      "status": "reviewed"
+    },
+    {
+      "key": "E6EB967C4AAD2A6B97AB70BA85BE61D8",
+      "source": "LEURUS (NO LOC)",
+      "target": "LEURUS (NO LOC)",
+      "status": "reviewed"
+    },
+    {
+      "key": "D527A1C540F8247C975529A900E9C1B7",
+      "source": "Lab",
+      "target": "ห้องแล็บ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Gamepiece_Bishop_01",
+      "source": "Lapis Bishop",
+      "target": "บิชอปลาพิส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Gamepiece_King_01",
+      "source": "Lapis King",
+      "target": "คิงลาพิส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Gamepiece_Knight_01",
+      "source": "Lapis Knight",
+      "target": "ม้าลาพิส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Gamepiece_Pawn_01",
+      "source": "Lapis Pawn",
+      "target": "เบี้ยลาพิส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Gamepiece_Queen_01",
+      "source": "Lapis Queen",
+      "target": "ควีนลาพิส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Gamepiece_Rook_01",
+      "source": "Lapis Rook",
+      "target": "เรือลาพิส",
+      "status": "reviewed"
+    },
+    {
+      "key": "B0B229734F9024874B7DD5872FCC9532",
+      "source": "Large Crane",
+      "target": "เครนขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_DebrisPackageLarge",
+      "source": "Large Debris Pack",
+      "target": "ห่อเศษซากขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "FF6D9A4F4302FC7E61143BBE4115C302",
+      "source": "Large Fabricator",
+      "target": "เครื่องสร้างชิ้นส่วนขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "6AEFA5A243F22F678FF266B7F4DB9DB1",
+      "source": "Large Printer",
+      "target": "เครื่องพิมพ์ขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "825A0B344974CEA816234B8D20676FAF",
+      "source": "Large Rover Chassis",
+      "target": "โครงรถสำรวจขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "D6373EBC42A20C4773B8CEB907D0F836",
+      "source": "Large Storage Rack",
+      "target": "ชั้นเก็บของขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "1903AAA04316E672C8142BB41FC1800B",
+      "source": "Launch",
+      "target": "ปล่อยตัว",
+      "status": "reviewed"
+    },
+    {
+      "key": "42753C924A6231EA0AC292A84FC50153",
+      "source": "Launch",
+      "target": "ปล่อยตัว",
+      "status": "reviewed"
+    },
+    {
+      "key": "0F0426C248E34C546F9207AC99CCB3BF",
+      "source": "Lights",
+      "target": "ไฟส่องสว่าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "01BF5DCE4F1AE063EB394894163B15BC",
+      "source": "Load Game",
+      "target": "โหลดเกม",
+      "status": "reviewed"
+    },
+    {
+      "key": "B63B00DA4C648787AD2A779EADE01F60",
+      "source": "Load Preset",
+      "target": "โหลดค่าที่ตั้งไว้",
+      "status": "reviewed"
+    },
+    {
+      "key": "B5640CE0428B571525D31E83910FCB48",
+      "source": "LoadGame",
+      "target": "LoadGame",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Puzzle_PowerThreshold",
+      "source": "MAINTAIN DESIRED POWER INPUT TO UNLOCK",
+      "target": "จ่ายพลังงานให้ถึงระดับที่กำหนดเพื่อปลดล็อก",
+      "status": "reviewed"
+    },
+    {
+      "key": "39A1B2744363930D4D856685A8BC3E34",
+      "source": "MEDIUM",
+      "target": "กลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "61FDF9634FACAA4299C47CAAA6B40113",
+      "source": "MEDIUM",
+      "target": "กลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "E468648B44BAECD5C9D2A6AFA08D468E",
+      "source": "MEDIUM",
+      "target": "กลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "FACEED4247E9104973AE7C815173FB30",
+      "source": "MEDIUM",
+      "target": "กลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_DebrisPackageMedium",
+      "source": "MEDIUM DEBRIS PACK",
+      "target": "ห่อเศษซากขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "836BB59D404F73CC94A0CAB4C19945E7",
+      "source": "MEDIUM ROVER",
+      "target": "รถสำรวจขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "2C50B22F493D1054DDF45A9C4FC0197E",
+      "source": "MEGATECH AVAILABLE NOW!",
+      "target": "MEGATECH วางจำหน่ายแล้ว!",
+      "status": "reviewed"
+    },
+    {
+      "key": "702AA82947DB2862EEEACABFF7894219",
+      "source": "MESSAGE!",
+      "target": "ข้อความ!",
+      "status": "reviewed"
+    },
+    {
+      "key": "FD4E522A49D10C43AA477C95283A13F6",
+      "source": "MESSAGE!",
+      "target": "ข้อความ!",
+      "status": "reviewed"
+    },
+    {
+      "key": "DC72833240A3269BB10453AC04A4D54F",
+      "source": "MISSING",
+      "target": "สูญหาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "0FAC75F74EDC99E72AEFDABA47F8D7F3",
+      "source": "MODULE",
+      "target": "โมดูล",
+      "status": "reviewed"
+    },
+    {
+      "key": "8BAF0B6142F923EE1DB76CA327438454",
+      "source": "MODULE",
+      "target": "โมดูล",
+      "status": "reviewed"
+    },
+    {
+      "key": "AC93EED64E57F7967FA66C80124DCEE8",
+      "source": "MODULE",
+      "target": "โมดูล",
+      "status": "reviewed"
+    },
+    {
+      "key": "E2AEFE7547682811EBF94F956BA82EBB",
+      "source": "MODULE",
+      "target": "โมดูล",
+      "status": "reviewed"
+    },
+    {
+      "key": "F5C9F84F47E626AA0C0205A4659E6EE9",
+      "source": "MODULE",
+      "target": "โมดูล",
+      "status": "reviewed"
+    },
+    {
+      "key": "F76A7F7645A679427161BDB5DF7B8AE2",
+      "source": "MODULE",
+      "target": "โมดูล",
+      "status": "reviewed"
+    },
+    {
+      "key": "8FF9C70D42EAE6D5727FBE826A16861D",
+      "source": "Marketing Widget for Release: {release}\nfailed to find matching segment",
+      "target": "Marketing Widget for Release: {release}\nfailed to find matching segment",
+      "status": "reviewed"
+    },
+    {
+      "key": "18362ADD4E1A9BDCFBA1DC976F2858C2",
+      "source": "Medium Battery",
+      "target": "แบตเตอรี่ขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_DebrisPackageMedium",
+      "source": "Medium Debris Pack",
+      "target": "ห่อเศษซากขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "26C512714037923DE00772960035F225",
+      "source": "Medium Drill Bit",
+      "target": "หัวเจาะขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "0D35F499471ECE4CE7F29EA127BA3D02",
+      "source": "Medium Fabricator",
+      "target": "เครื่องสร้างชิ้นส่วนขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "58BD9E414D73501B7E08089B0B0B621D",
+      "source": "Medium Geothermal",
+      "target": "เครื่องปั่นไฟความร้อนใต้พิภพขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "34CFA70B4953A99945825BA6D97DD066",
+      "source": "Medium Printer",
+      "target": "เครื่องพิมพ์ขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "3659BBB340D44C6DAE76E198F2E5318E",
+      "source": "Medium Rack",
+      "target": "ชั้นวางของขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "FAD9F9974811AB62206EC09DC9CA0249",
+      "source": "Medium Refinery",
+      "target": "โรงหลอมขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "D7492C544BDD711ED49C5DAEA823D4C6",
+      "source": "Medium Seat",
+      "target": "เบาะนั่งขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "711A48A942F7A0E59590D9AD14178F1E",
+      "source": "Medium Solar",
+      "target": "แผงโซลาร์เซลล์ขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "305EE7D844DDC402A36DF8B248BCC401",
+      "source": "Medium Winch",
+      "target": "รอกลากจูงขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_CrossXLPlatform",
+      "source": "Mega X-Platform",
+      "target": "เมกะแพลตฟอร์ม X",
+      "status": "reviewed"
+    },
+    {
+      "key": "9F82ECF14C7864019BC8939210DD8217",
+      "source": "Mineral Extractor",
+      "target": "เครื่องสกัดแร่",
+      "status": "reviewed"
+    },
+    {
+      "key": "7BCE8D134BCFD2AE648C31B269E3A564",
+      "source": "Modifer",
+      "target": "ตัวปรับแต่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "1434A53C4E80FC184C4972BB84825F72",
+      "source": "ModifierEntry::GetToolTipText was passed invalid modifier tag",
+      "target": "ModifierEntry::GetToolTipText was passed invalid modifier tag",
+      "status": "reviewed"
+    },
+    {
+      "key": "C4F11F664A4A13615DCAD4A8ADF7F5AB",
+      "source": "Montage_LilyJump02",
+      "target": "Montage_LilyJump02",
+      "status": "reviewed"
+    },
+    {
+      "key": "ECFDD64848B3AF75864C78862AD38627",
+      "source": "Montage_LilyJump02_Take02",
+      "target": "Montage_LilyJump02_Take02",
+      "status": "reviewed"
+    },
+    {
+      "key": "E32AE1124E399BC4642CF4B4CA08179D",
+      "source": "Mouse Over",
+      "target": "ชี้เมาส์",
+      "status": "reviewed"
+    },
+    {
+      "key": "8270D57C4D1F7A872FC51D8C1E9835DA",
+      "source": "Movement",
+      "target": "เคลื่อนที่",
+      "status": "reviewed"
+    },
+    {
+      "key": "795BDC974718FE3CF7A1C49CDE508BB5",
+      "source": "MuseumExpansions",
+      "target": "MuseumExpansions",
+      "status": "reviewed"
+    },
+    {
+      "key": "D76EEB8144FA6EB54C2D2EA76D84A69F",
+      "source": "Music Vol",
+      "target": "ระดับเสียงเพลง",
+      "status": "reviewed"
+    },
+    {
+      "key": "79D1E0614596864B043CF89F61FFB604",
+      "source": "NO",
+      "target": "ไม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "4249C2944806A69A57EF89932BC1251A",
+      "source": "NOT ENOUGH BYTES",
+      "target": "ไบต์ไม่เพียงพอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "80664A8E4F785A0E619A71A95BC49801",
+      "source": "Names",
+      "target": "ชื่อ",
+      "status": "reviewed"
+    },
+    {
+      "key": "C6A7AFB7433CEEB428EA38821F30895B",
+      "source": "Need Fuel",
+      "target": "ต้องการเชื้อเพลิง",
+      "status": "reviewed"
+    },
+    {
+      "key": "007D0AE34A9C7F23D24744BEA93228B5",
+      "source": "New Megatech DLC Coming Soon!",
+      "target": "DLC ใหม่ Megatech เร็วๆ นี้!",
+      "status": "reviewed"
+    },
+    {
+      "key": "A87982CD4C0131D2D48ED9BAFAF5DB27",
+      "source": "NewGame",
+      "target": "NewGame",
+      "status": "reviewed"
+    },
+    {
+      "key": "56F061DD4FD9E0023D4AEFBE5E1439F3",
+      "source": "No Power",
+      "target": "ไม่มีพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "E78969AF47A53825A3B6C2981E46101A",
+      "source": "No Power",
+      "target": "ไม่มีพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "7F493B1141D9E64B23787EADBED6D0C6",
+      "source": "NoPower",
+      "target": "NoPower",
+      "status": "reviewed"
+    },
+    {
+      "key": "464774744416FDC7ADAB29B77673ACEE",
+      "source": "NoTargetState",
+      "target": "NoTargetState",
+      "status": "reviewed"
+    },
+    {
+      "key": "78156C644906EA6616DF41A1D534D11F",
+      "source": "None",
+      "target": "ไม่มี",
+      "status": "reviewed"
+    },
+    {
+      "key": "87F4DAF04152F9F21B0593BFEEFE1790",
+      "source": "None",
+      "target": "ไม่มี",
+      "status": "reviewed"
+    },
+    {
+      "key": "F2E6C2EE4A974508F710DC81897E5E5C",
+      "source": "None",
+      "target": "ไม่มี",
+      "status": "reviewed"
+    },
+    {
+      "key": "01D3636048A1E9F1E0C583A10E21474D",
+      "source": "NotYetTriggered",
+      "target": "NotYetTriggered",
+      "status": "reviewed"
+    },
+    {
+      "key": "6E0FC31241DC1DA2E107BEA3EF3AD6F1",
+      "source": "OPERACIÓN DE OBTENCIÓN DE BIOCOMBUSTIBLE",
+      "target": "OPERACIÓN DE OBTENCIÓN DE BIOCOMBUSTIBLE",
+      "status": "reviewed"
+    },
+    {
+      "key": "7FD8316F4CB38A3F76FC04BAF851827B",
+      "source": "OPERACIÓN DE OBTENCIÓN DE BIOCOMBUSTIBLE",
+      "target": "OPERACIÓN DE OBTENCIÓN DE BIOCOMBUSTIBLE",
+      "status": "reviewed"
+    },
+    {
+      "key": "57A4587D47E508AE3063598D5BC3E9A8",
+      "source": "OPERAZIONE PRODUZIONE BIOCARBURANTE",
+      "target": "OPERAZIONE PRODUZIONE BIOCARBURANTE",
+      "status": "reviewed"
+    },
+    {
+      "key": "B74F566A4926D56CBEE4D0B07CDFB456",
+      "source": "OPERAZIONE PRODUZIONE BIOCARBURANTE",
+      "target": "OPERAZIONE PRODUZIONE BIOCARBURANTE",
+      "status": "reviewed"
+    },
+    {
+      "key": "30F51B9A4230A6CD5CD57E84485BFD50",
+      "source": "OPERAÇÃO DE OBTENÇÃO DE BIOCOMBUSTÍVEL",
+      "target": "OPERAÇÃO DE OBTENÇÃO DE BIOCOMBUSTÍVEL",
+      "status": "reviewed"
+    },
+    {
+      "key": "58105110413F4CF0B1A823A91BFD3513",
+      "source": "OPERAÇÃO DE OBTENÇÃO DE BIOCOMBUSTÍVEL",
+      "target": "OPERAÇÃO DE OBTENÇÃO DE BIOCOMBUSTÍVEL",
+      "status": "reviewed"
+    },
+    {
+      "key": "2CC375A84EF702E86ACA9F9F8B49D468",
+      "source": "OPÉRATION PROSPECTION BIOCARBURANT",
+      "target": "OPÉRATION PROSPECTION BIOCARBURANT",
+      "status": "reviewed"
+    },
+    {
+      "key": "46E55F8F4028BDB5B56A1AB910019DDB",
+      "source": "OPÉRATION PROSPECTION BIOCARBURANT",
+      "target": "OPÉRATION PROSPECTION BIOCARBURANT",
+      "status": "reviewed"
+    },
+    {
+      "key": "C06818FC49914B49DD3829AF99FC73C4",
+      "source": "OTOMATİK TOPLU ÜRETİM PROTOKOLÜ",
+      "target": "OTOMATİK TOPLU ÜRETİM PROTOKOLÜ",
+      "status": "reviewed"
+    },
+    {
+      "key": "3A56E40C414CA7FE82B91D81C13FCB0C",
+      "source": "OXYGEN TRANSFER",
+      "target": "ถ่ายโอนออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "B9180DEB475F8FFE0B20F4AA5950E7DD",
+      "source": "OXYGEN TRANSFER",
+      "target": "ถ่ายโอนออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "BA15D66948FB2382DD7405B88C7F0B01",
+      "source": "OXYGEN TRANSFER",
+      "target": "ถ่ายโอนออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "81785C094759EC3B4AC2D8A470350D65",
+      "source": "Once a Platform is unpacked, connect it to a Power Socket to anchor it. To move a Platform again, disconnect its Power Sockets.",
+      "target": "เมื่อแกะแพลตฟอร์มใช้งานแล้ว ให้เสียบสายเข้ากับช่องจ่ายไฟเพื่อยึดฐาน หากต้องการย้ายแพลตฟอร์มอีกครั้ง ให้ถอดปลั๊กสายไฟออก",
+      "status": "reviewed"
+    },
+    {
+      "key": "105CCD0F4326CF69DEF1E0BE0E042618",
+      "source": "Open",
+      "target": "เปิด",
+      "status": "reviewed"
+    },
+    {
+      "key": "5BD9C64249FA432FD16125B7A6BEEC46",
+      "source": "OpeningCrashSite_Shot01_Take01",
+      "target": "OpeningCrashSite_Shot01_Take01",
+      "status": "reviewed"
+    },
+    {
+      "key": "B945A653435C6C72B9F35198E8F04D37",
+      "source": "OpeningCrashSite_Shot02_Take02",
+      "target": "OpeningCrashSite_Shot02_Take02",
+      "status": "reviewed"
+    },
+    {
+      "key": "82A176754178BD662A92CD8996167710",
+      "source": "OpeningSpaceScene_shot01_early",
+      "target": "OpeningSpaceScene_shot01_early",
+      "status": "reviewed"
+    },
+    {
+      "key": "387F2EA14375B6DA3787C391B3EFA146",
+      "source": "OpeningSpaceScene_shot01_take02",
+      "target": "OpeningSpaceScene_shot01_take02",
+      "status": "reviewed"
+    },
+    {
+      "key": "E384CD7C40A3026D22028D942D789DD7",
+      "source": "OpeningSpaceScene_shot02_take01",
+      "target": "OpeningSpaceScene_shot02_take01",
+      "status": "reviewed"
+    },
+    {
+      "key": "05574C6F401AB208B3E072A40643E055",
+      "source": "Option2",
+      "target": "Option2",
+      "status": "reviewed"
+    },
+    {
+      "key": "69170D7C460F8EAAC4267FBDF7C16572",
+      "source": "Option2",
+      "target": "Option2",
+      "status": "reviewed"
+    },
+    {
+      "key": "7A9909C64B7C50FFFA5CD182D4B08EE8",
+      "source": "Option2",
+      "target": "Option2",
+      "status": "reviewed"
+    },
+    {
+      "key": "7EBBC1BC4C8CE3C826DE0790B86CBE7B",
+      "source": "Option2",
+      "target": "Option2",
+      "status": "reviewed"
+    },
+    {
+      "key": "865BFAFA401ED02CEE8EA0BE0AE15C8D",
+      "source": "Option2",
+      "target": "Option2",
+      "status": "reviewed"
+    },
+    {
+      "key": "EBFE959F4990D7357B2C188ABFDA007C",
+      "source": "Option2",
+      "target": "Option2",
+      "status": "reviewed"
+    },
+    {
+      "key": "7F6121244622F47FBD99C2A549B41FFF",
+      "source": "Orbit",
+      "target": "หมุนกล้อง",
+      "status": "reviewed"
+    },
+    {
+      "key": "4DED3C184B5A9F20A562C5BECAD010AC",
+      "source": "Orbit Plane",
+      "target": "ระนาบวงโคจร",
+      "status": "reviewed"
+    },
+    {
+      "key": "CB8D5C4E43A6C81EED89F5B63C2B5742",
+      "source": "Orbital Platform spawned on Planet {planet}. This is irreversible!",
+      "target": "สร้างแพลตฟอร์มวงโคจรบนดาวเคราะห์ {planet} แล้ว การกระทำนี้ย้อนกลับไม่ได้!",
+      "status": "reviewed"
+    },
+    {
+      "key": "5494FB1D498829EDE5FB988F45018453",
+      "source": "Output",
+      "target": "ผลผลิต",
+      "status": "reviewed"
+    },
+    {
+      "key": "06D2FE1D487914E95BB588B75D302ABF",
+      "source": "Ownership_Unknown",
+      "target": "Ownership_Unknown",
+      "status": "reviewed"
+    },
+    {
+      "key": "6F4723AE4D810EE909875F9B7A01F4C1",
+      "source": "Ownership_Unknown",
+      "target": "Ownership_Unknown",
+      "status": "reviewed"
+    },
+    {
+      "key": "EECBE5D14897A4A0C9BE8E9CD7767162",
+      "source": "Oxygen 25%",
+      "target": "ออกซิเจน 25%",
+      "status": "reviewed"
+    },
+    {
+      "key": "3A9927704DA2990322352FBAA38E4AB5",
+      "source": "Oxygen 50%",
+      "target": "ออกซิเจน 50%",
+      "status": "reviewed"
+    },
+    {
+      "key": "E482C6F94F198079FDDD04B07B95F0CB",
+      "source": "Oxygenator",
+      "target": "เครื่องผลิตออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "26875D594F940BD1555020BC64913537",
+      "source": "PLAYING ON INDIVIDUAL DEDICATED SERVER DISABLES PROGRESS TOWARDS {0} IN THIS SAVE",
+      "target": "การเล่นบนเซิร์ฟเวอร์เฉพาะส่วนบุคคลจะปิดความคืบหน้า{0}ในเซฟนี้",
+      "status": "reviewed"
+    },
+    {
+      "key": "4A8211DD42D668A19A8B0A934A610DE7",
+      "source": "PLAYING ON INDIVIDUAL DEDICATED SERVER DISABLES PROGRESS TOWARDS {0} IN THIS SAVE",
+      "target": "การเล่นบนเซิร์ฟเวอร์เฉพาะส่วนบุคคลจะปิดความคืบหน้า{0}ในเซฟนี้",
+      "status": "reviewed"
+    },
+    {
+      "key": "FA74E0D5473EBB4520ED32AA122DD833",
+      "source": "PLAYING ON INDIVIDUAL DEDICATED SERVER DISABLES PROGRESS TOWARDS {0} IN THIS SAVE",
+      "target": "การเล่นบนเซิร์ฟเวอร์เฉพาะส่วนบุคคลจะปิดความคืบหน้า{0}ในเซฟนี้",
+      "status": "reviewed"
+    },
+    {
+      "key": "BC90ED454AE9FE93E546B6AE0E2D2173",
+      "source": "POWER GRAPH",
+      "target": "กราฟพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "FAA241624B29B5AC99AF009FE322A64D",
+      "source": "PPU",
+      "target": "PPU",
+      "status": "reviewed"
+    },
+    {
+      "key": "6874C5D349076409D0D41BACB0F9AE66",
+      "source": "PRESS",
+      "target": "กด",
+      "status": "reviewed"
+    },
+    {
+      "key": "46B0C9AF409E1239485CBE9B2C879121",
+      "source": "PRESS A TO START",
+      "target": "กด A เพื่อเริ่ม",
+      "status": "reviewed"
+    },
+    {
+      "key": "81733E3D44BD51BF141784836C68ABEE",
+      "source": "PROCESSED RESIN",
+      "target": "เรซินแปรรูป",
+      "status": "reviewed"
+    },
+    {
+      "key": "029EE7224711119FA99D5FA05C75D2C1",
+      "source": "PROJECT CHEER DELIVERY",
+      "target": "โครงการส่งมอบความสุข",
+      "status": "reviewed"
+    },
+    {
+      "key": "478691E44019B37D00F48A8D5881C698",
+      "source": "PROTOCOLE DE PRODUCTION MASSIVE AUTOMATISÉE",
+      "target": "PROTOCOLE DE PRODUCTION MASSIVE AUTOMATISÉE",
+      "status": "reviewed"
+    },
+    {
+      "key": "838CEA054EB349CCF5A9A8BF73EC33F6",
+      "source": "PROTOCOLLO PRODUZIONE DI MASSA AUTOMATICA",
+      "target": "PROTOCOLLO PRODUZIONE DI MASSA AUTOMATICA",
+      "status": "reviewed"
+    },
+    {
+      "key": "FC2175C142B508598D2043B5FD476000",
+      "source": "PROTOCOLO DE PRODUCCIÓN EN MASA AUTOMATIZADA",
+      "target": "PROTOCOLO DE PRODUCCIÓN EN MASA AUTOMATIZADA",
+      "status": "reviewed"
+    },
+    {
+      "key": "264BFD94488ED8290800B1AA1380DD3D",
+      "source": "PROTOCOLO DE PRODUCCIÓN MASIVA AUTOMATIZADA",
+      "target": "PROTOCOLO DE PRODUCCIÓN MASIVA AUTOMATIZADA",
+      "status": "reviewed"
+    },
+    {
+      "key": "8C3CA7A640C663E87F0357818A236EF2",
+      "source": "PROTOCOLO DE PRODUÇÃO EM MASSA AUTOMATIZADO",
+      "target": "PROTOCOLO DE PRODUÇÃO EM MASSA AUTOMATIZADO",
+      "status": "reviewed"
+    },
+    {
+      "key": "A7371C334E7097305986AAAD23259ABA",
+      "source": "PROTOKÓŁ ZAUTOMATYZOWANEJ PRODUKCJI MASOWEJ",
+      "target": "PROTOKÓŁ ZAUTOMATYZOWANEJ PRODUKCJI MASOWEJ",
+      "status": "reviewed"
+    },
+    {
+      "key": "35F3AA9E4BB132BD49AFA8B5EC0710C4",
+      "source": "Paint Flow",
+      "target": "อัตราการพ่นสี",
+      "status": "reviewed"
+    },
+    {
+      "key": "EB2DF0964E3E43931E2AAF8E2C4CD3C9",
+      "source": "Paul Pepera\nCo-founder, Artist, and Dear Friend\n1986 - 2017",
+      "target": "Paul Pepera\nผู้ร่วมก่อตั้ง ศิลปิน และเพื่อนรัก\n1986 - 2017",
+      "status": "reviewed"
+    },
+    {
+      "key": "254A890C4574292DF6FEFA9F51AAF61F",
+      "source": "Pick Up",
+      "target": "หยิบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "BE34AC97481B68EDF2F848A84EC42D84",
+      "source": "Pick Up",
+      "target": "หยิบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "99B36E34403C1947CD890F8C42A098CA",
+      "source": "Pits",
+      "target": "หลุมลึก",
+      "status": "reviewed"
+    },
+    {
+      "key": "59A3B0BF430B9FF436A32A91553CAC95",
+      "source": "Place",
+      "target": "วาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "012BA660415307ADB3F50997728B46A5",
+      "source": "Place Tether",
+      "target": "วางสายเชื่อมออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "12FE1F614EBA97CAFCF396BE2ADF2B9A",
+      "source": "Place and rotate Packages as desired before unpacking. Modules must be placed on top of Platforms.",
+      "target": "วางและหมุนกล่องแพ็กเกจตามต้องการก่อนแกะใช้งาน โมดูลต้องวางไว้บนแพลตฟอร์มเท่านั้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "B411B9EA4DC55172A2EAD98D0C71CF52",
+      "source": "Place on Platform",
+      "target": "วางบนแพลตฟอร์ม",
+      "status": "reviewed"
+    },
+    {
+      "key": "EAFC11544B9AFE7F4A370D9E7BF4A663",
+      "source": "Place on Platform",
+      "target": "วางบนแพลตฟอร์ม",
+      "status": "reviewed"
+    },
+    {
+      "key": "81BB85C341AEC5E6CAC83F9B260DE72F",
+      "source": "Place on the Blue Hologram",
+      "target": "วางบนโฮโลแกรมสีน้ำเงิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "355334B94A0B689EE8C8A7946FBB3549",
+      "source": "PlanetPullIn_Deform_Shot01_take02",
+      "target": "PlanetPullIn_Deform_Shot01_take02",
+      "status": "reviewed"
+    },
+    {
+      "key": "B1DAE2E4492406260AA85A9206B58462",
+      "source": "PlanetPullIn_Rover_Shot01_take02",
+      "target": "PlanetPullIn_Rover_Shot01_take02",
+      "status": "reviewed"
+    },
+    {
+      "key": "99D06AC74DCA75AA391C969C09A3532D",
+      "source": "PlanetPullOut_Shot01_Take01",
+      "target": "PlanetPullOut_Shot01_Take01",
+      "status": "reviewed"
+    },
+    {
+      "key": "E8455BDE4F81E922ED0A669BDEC8088F",
+      "source": "Play Sound",
+      "target": "เล่นเสียง",
+      "status": "reviewed"
+    },
+    {
+      "key": "909FCAFE4299F39F17AFDFB615FF9B95",
+      "source": "PlayerNearby",
+      "target": "PlayerNearby",
+      "status": "reviewed"
+    },
+    {
+      "key": "74C5F566400ECA0A3F9B30ADFADDAF90",
+      "source": "Playing {sound}",
+      "target": "กำลังเล่น {sound}",
+      "status": "reviewed"
+    },
+    {
+      "key": "19B4327D4E4F27856EA6B68D5587D40D",
+      "source": "PluggedIn",
+      "target": "PluggedIn",
+      "status": "reviewed"
+    },
+    {
+      "key": "FB14753A45CC370E243E61AF211BF9A8",
+      "source": "PointAtShuttleLaunch_Shot01_Take01",
+      "target": "PointAtShuttleLaunch_Shot01_Take01",
+      "status": "reviewed"
+    },
+    {
+      "key": "25B1EDF04ABC179FFDD6D5B3D8F6EEEE",
+      "source": "Poppers",
+      "target": "พืชป๊อปเปอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "CF8037BC4EB241A003276B9468977125",
+      "source": "Poptent",
+      "target": "ป๊อปเทนต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "6A4D975A450A935C3FB326A6329BE2D1",
+      "source": "Power Hub",
+      "target": "ศูนย์รวมพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "65BBF1C94BEFE8E319AC6C9099F8B947",
+      "source": "Power Output",
+      "target": "กำลังผลิตพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "5F5454334217BA50F971E08DB52BD8F6",
+      "source": "Press Button to Cancel Research\n(Subject will be Destroyed)",
+      "target": "กดปุ่มเพื่อยกเลิกการวิจัย\n(วัตถุจะถูกทำลาย)",
+      "status": "reviewed"
+    },
+    {
+      "key": "994A2A0B4DBE25F77FF9A7BB02B5BC00",
+      "source": "Press Me (Urgent Notification)",
+      "target": "กดฉัน (การแจ้งเตือนด่วน)",
+      "status": "reviewed"
+    },
+    {
+      "key": "E228B10D48CFB9B3A8BF59A0A26B9DEA",
+      "source": "Primary Text PlaceHolder\nLoremIpsum",
+      "target": "ข้อความหลักตัวอย่าง\nLoremIpsum",
+      "status": "reviewed"
+    },
+    {
+      "key": "212034A14201629306681CAC14A047E4",
+      "source": "Print a Canister",
+      "target": "พิมพ์ถังบรรจุ",
+      "status": "reviewed"
+    },
+    {
+      "key": "FA5DC0E14612D531DB64EDA3FEA1D6BE",
+      "source": "Print a {itemName}",
+      "target": "พิมพ์ {itemName}",
+      "status": "reviewed"
+    },
+    {
+      "key": "EB0797B545F2A737BA2ED3A7C3FE8564",
+      "source": "Print {itemName}",
+      "target": "พิมพ์ {itemName}",
+      "status": "reviewed"
+    },
+    {
+      "key": "4724D9304C322884417D738AAFC729CA",
+      "source": "Printer",
+      "target": "เครื่องพิมพ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "0C2E5A9B471EA0E503837D8C2F89F8E0",
+      "source": "Printer Control Panel",
+      "target": "แผงควบคุมเครื่องพิมพ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "B1B932554863221D681E3ABFF9017137",
+      "source": "Printing",
+      "target": "กำลังพิมพ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "A045026548FE9EFC1C19F7918E14DF4D",
+      "source": "Processing Research Sample",
+      "target": "กำลังประมวลผลตัวอย่างวิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "A27B85D04628F60D64EE07AC9404A0C7",
+      "source": "Pumpkins",
+      "target": "ฟักทอง",
+      "status": "reviewed"
+    },
+    {
+      "key": "5A6ECF3E4261CE292E0E08826CBA643C",
+      "source": "Q",
+      "target": "Q",
+      "status": "reviewed"
+    },
+    {
+      "key": "0A39DD4F4775079E0C8A7E8B0E33FDCE",
+      "source": "RAFFINA IL BIOCARBURANTE DALLA VEGETAZIONE DI ATROX TRAMITE LA SPECIE: CAULDRANGEA. RAZZO LANCIATO PER TRASFERIMENTO / PREMIO.",
+      "target": "RAFFINA IL BIOCARBURANTE DALLA VEGETAZIONE DI ATROX TRAMITE LA SPECIE: CAULDRANGEA. RAZZO LANCIATO PER TRASFERIMENTO / PREMIO.",
+      "status": "reviewed"
+    },
+    {
+      "key": "49F3EB594217D02A374BC9B2BD656C64",
+      "source": "RAFFINA IL BIOCARBURANTE DALLA VEGETAZIONE DI ATROX TRAMITE LA SPECIE: CAULDRANGEA. RAZZO LANCIATO PER TRASFERIMENTO / PREMIO.",
+      "target": "RAFFINA IL BIOCARBURANTE DALLA VEGETAZIONE DI ATROX TRAMITE LA SPECIE: CAULDRANGEA. RAZZO LANCIATO PER TRASFERIMENTO / PREMIO.",
+      "status": "reviewed"
+    },
+    {
+      "key": "85C6674F4871431045DCE48840C12432",
+      "source": "RAFFINEER BIOBRANDSTOF VAN ATROX-FLORA VIA SOORT: KETELSTRUIK. RAKET VERSTUURD VOOR OVERDRACHT/BELONING.",
+      "target": "RAFFINEER BIOBRANDSTOF VAN ATROX-FLORA VIA SOORT: KETELSTRUIK. RAKET VERSTUURD VOOR OVERDRACHT/BELONING.",
+      "status": "reviewed"
+    },
+    {
+      "key": "A2979D8D4F4F2F1BFB4CC0881A7A0316",
+      "source": "RAFFINEER BIOBRANDSTOF VAN ATROX-FLORA VIA SOORT: KETELSTRUIK. RAKET VERSTUURD VOOR OVERDRACHT/BELONING.",
+      "target": "RAFFINEER BIOBRANDSTOF VAN ATROX-FLORA VIA SOORT: KETELSTRUIK. RAKET VERSTUURD VOOR OVERDRACHT/BELONING.",
+      "status": "reviewed"
+    },
+    {
+      "key": "24076FAB40D97CD8E1FD37A8C2FD9832",
+      "source": "RAFFINEZ DU BIOCARBURANT À PARTIR DE LA FLORE D'ATROX VIA LES ESPÈCES : CHAUDRENSIA. FUSÉE DÉPLOYÉE EN VUE DU TRANSFERT / RÉCOMPENSE.",
+      "target": "RAFFINEZ DU BIOCARBURANT À PARTIR DE LA FLORE D'ATROX VIA LES ESPÈCES : CHAUDRENSIA. FUSÉE DÉPLOYÉE EN VUE DU TRANSFERT / RÉCOMPENSE.",
+      "status": "reviewed"
+    },
+    {
+      "key": "763BAA944DF0FBEB955B1D876CFBAA15",
+      "source": "RAFFINEZ DU BIOCARBURANT À PARTIR DE LA FLORE D'ATROX VIA LES ESPÈCES : CHAUDRENSIA. FUSÉE DÉPLOYÉE EN VUE DU TRANSFERT / RÉCOMPENSE.",
+      "target": "RAFFINEZ DU BIOCARBURANT À PARTIR DE LA FLORE D'ATROX VIA LES ESPÈCES : CHAUDRENSIA. FUSÉE DÉPLOYÉE EN VUE DU TRANSFERT / RÉCOMPENSE.",
+      "status": "reviewed"
+    },
+    {
+      "key": "6A9BC7B040FFE86CAF2796898669BBC1",
+      "source": "RATE",
+      "target": "อัตรา",
+      "status": "reviewed"
+    },
+    {
+      "key": "0FE785004B0FAAB4ACB98582243BF8CF",
+      "source": "RE-INITIALIZE CARGO DROP",
+      "target": "ปล่อยกล่องเสบียงอีกครั้ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "3B314CF6476CB5C2B6795E83C4E2D534",
+      "source": "RECOVER OR PRODUCE CHEER OBJECTS. ROCKET DEPLOYED FOR TRANSFER / REWARD.",
+      "target": "เก็บกู้หรือผลิตสิ่งของเทศกาล ส่งจรวดเพื่อขนส่ง / รับรางวัลแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Skybreaker",
+      "source": "RECOVERED ENTRY",
+      "target": "ข้อมูลที่กู้คืนได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "5F6944084173D93E7210BB9F8F4D9BCC",
+      "source": "RECYCLE EXTANT STARTUP PACKAGE",
+      "target": "รีไซเคิลชุดอุปกรณ์เริ่มต้นที่เหลือ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Puzzle_PowerFill",
+      "source": "REFILL INTERNAL POWER SUPPLY TO UNLOCK",
+      "target": "เติมพลังงานภายในให้เต็มเพื่อปลดล็อก",
+      "status": "reviewed"
+    },
+    {
+      "key": "3EB86CB24B5C45F06663CD8F84E5AE71",
+      "source": "REFINA BIOFUEL DE FLORA ATROX CON ESPECIE: CALDRANGIA. COHETE DESPLEGADO PARA TRANSFERENCIA/RECOMPENSA.",
+      "target": "REFINA BIOFUEL DE FLORA ATROX CON ESPECIE: CALDRANGIA. COHETE DESPLEGADO PARA TRANSFERENCIA/RECOMPENSA.",
+      "status": "reviewed"
+    },
+    {
+      "key": "4A731ADD41B1259904E835A721671237",
+      "source": "REFINA BIOFUEL DE FLORA ATROX CON ESPECIE: CALDRANGIA. COHETE DESPLEGADO PARA TRANSFERENCIA/RECOMPENSA.",
+      "target": "REFINA BIOFUEL DE FLORA ATROX CON ESPECIE: CALDRANGIA. COHETE DESPLEGADO PARA TRANSFERENCIA/RECOMPENSA.",
+      "status": "reviewed"
+    },
+    {
+      "key": "B0F5DC19409C5ACDB4C4BFBEFE306844",
+      "source": "REFINAR BIOCOMBUSTIBLE DE FLORA ATROX MEDIANTE ESPECIE: CALDORTENSIA. COHETE LANZADO PARA TRANSFERENCIA / RECOMPENSA.",
+      "target": "REFINAR BIOCOMBUSTIBLE DE FLORA ATROX MEDIANTE ESPECIE: CALDORTENSIA. COHETE LANZADO PARA TRANSFERENCIA / RECOMPENSA.",
+      "status": "reviewed"
+    },
+    {
+      "key": "CCF9A73D4690036C41C31D9B83B0044D",
+      "source": "REFINAR BIOCOMBUSTIBLE DE FLORA ATROX MEDIANTE ESPECIE: CALDORTENSIA. COHETE LANZADO PARA TRANSFERENCIA / RECOMPENSA.",
+      "target": "REFINAR BIOCOMBUSTIBLE DE FLORA ATROX MEDIANTE ESPECIE: CALDORTENSIA. COHETE LANZADO PARA TRANSFERENCIA / RECOMPENSA.",
+      "status": "reviewed"
+    },
+    {
+      "key": "FBF8F8CF41F7779931CA36B8859C49DF",
+      "source": "REFINE BIOFUEL FROM ATROX FLORA VIA SPECIES: CAULDRANGEA. ROCKET DEPLOYED FOR TRANSFER / REWARD.",
+      "target": "กลั่นเชื้อเพลิงชีวภาพจากพืชอาทรอกซ์สายพันธุ์: คอลแดรนเจีย ส่งจรวดเพื่อขนส่ง / รับรางวัลแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "126452494FA14D0153EFEA8669DD8535",
+      "source": "REFINE BIOFUEL FROM ATROX SYLVA VIA SPECIES: CAULDRANGEA. ROCKET DEPLOYED FOR TRANSFER / REWARD.",
+      "target": "กลั่นเชื้อเพลิงชีวภาพจากพืชซิลวาอาทรอกซ์สายพันธุ์: คอลแดรนเจีย ส่งจรวดเพื่อขนส่ง / รับรางวัลแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "DC2ACFCC4873691168639194FCF29D2C",
+      "source": "REFINE O BIOCOMBUSTÍVEL DA FLORA DE ATROX ATRAVÉS DA ESPÉCIE: CALDHORTÊNCIA. FOGUETE LANÇADO PARA TRANSFERÊNCIA / RECOMPENSA.",
+      "target": "REFINE O BIOCOMBUSTÍVEL DA FLORA DE ATROX ATRAVÉS DA ESPÉCIE: CALDHORTÊNCIA. FOGUETE LANÇADO PARA TRANSFERÊNCIA / RECOMPENSA.",
+      "status": "reviewed"
+    },
+    {
+      "key": "EB8751AF4A811A82C1A4B3949C267127",
+      "source": "REFINE O BIOCOMBUSTÍVEL DA FLORA DE ATROX ATRAVÉS DA ESPÉCIE: CALDHORTÊNCIA. FOGUETE LANÇADO PARA TRANSFERÊNCIA / RECOMPENSA.",
+      "target": "REFINE O BIOCOMBUSTÍVEL DA FLORA DE ATROX ATRAVÉS DA ESPÉCIE: CALDHORTÊNCIA. FOGUETE LANÇADO PARA TRANSFERÊNCIA / RECOMPENSA.",
+      "status": "reviewed"
+    },
+    {
+      "key": "A96F91824BF6B058842819B43C60F860",
+      "source": "REFINED CASSITERITE",
+      "target": "แคสซิเทอไรต์หลอม",
+      "status": "reviewed"
+    },
+    {
+      "key": "1BB4CB054D9808BAB7FA1D8EBD453D7C",
+      "source": "REQUIRED",
+      "target": "จำเป็น",
+      "status": "reviewed"
+    },
+    {
+      "key": "A54D408847F302113C10E78A9CF6A703",
+      "source": "RESET TO DEFAULTS",
+      "target": "คืนค่าเริ่มต้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "0A0CABF9498017DFBA7A8BA4743B3354",
+      "source": "ROTATE",
+      "target": "หมุน",
+      "status": "reviewed"
+    },
+    {
+      "key": "5D6B985949510E65EA94FB9FA4272B0B",
+      "source": "ROTATE",
+      "target": "หมุน",
+      "status": "reviewed"
+    },
+    {
+      "key": "0E29715D48BD8D065E1638AB64AAB752",
+      "source": "Radiated",
+      "target": "กัมมันตรังสี",
+      "status": "reviewed"
+    },
+    {
+      "key": "B652935443954963BAA838B2C1E8BA3E",
+      "source": "RadiatedShuttle_Shot01_Take01",
+      "target": "RadiatedShuttle_Shot01_Take01",
+      "status": "reviewed"
+    },
+    {
+      "key": "AB79CCC84FD66D242E4E4AB09F763B88",
+      "source": "Rail Hub",
+      "target": "ศูนย์รวมรางรถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "4A6A6F534A8FDAE20FEE97B6681F36D0",
+      "source": "Rand",
+      "target": "สุ่ม",
+      "status": "reviewed"
+    },
+    {
+      "key": "55F66E944622381D0123F5AD115D2B12",
+      "source": "Rationalism",
+      "target": "เหตุผลนิยม",
+      "status": "reviewed"
+    },
+    {
+      "key": "D50671F0475771BEADA708A514584EAF",
+      "source": "Read More",
+      "target": "อ่านเพิ่มเติม",
+      "status": "reviewed"
+    },
+    {
+      "key": "F5298B6C43AD73E34738AFA395A48349",
+      "source": "Ready",
+      "target": "พร้อม",
+      "status": "reviewed"
+    },
+    {
+      "key": "EE04192E42DC56093266B39918FE2A16",
+      "source": "Recipe Token",
+      "target": "โทเค็นสูตรผลิต",
+      "status": "reviewed"
+    },
+    {
+      "key": "F60724934237B116EFABCABAD072F330",
+      "source": "ReclaimableReward",
+      "target": "ReclaimableReward",
+      "status": "reviewed"
+    },
+    {
+      "key": "67751DB74EC2313E856AC19AE18CAF66",
+      "source": "Required",
+      "target": "จำเป็น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Destruct",
+      "source": "Requires explosive force to deconstruct into component parts.",
+      "target": "ต้องใช้แรงระเบิดเพื่อแยกออกเป็นชิ้นส่วน",
+      "status": "reviewed"
+    },
+    {
+      "key": "885F63A54FD3E13BF66DBB80550E8C0B",
+      "source": "Research",
+      "target": "วิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "9E55A4F64EFD3A0F1223CDB53FF8A98B",
+      "source": "Research",
+      "target": "วิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "AD2AA0BD4EE91133D88080BECF81E894",
+      "source": "Research",
+      "target": "วิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "9223333744BFC32F8674E2AEBEA77557",
+      "source": "Research Catalog",
+      "target": "แค็ตตาล็อกวิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "61D0F06F442841A58B49E88CCC3E3AD8",
+      "source": "Research Complete",
+      "target": "วิจัยเสร็จสมบูรณ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "E2BCC12A4ECAE253BB279DAC3B22F4A9",
+      "source": "Research Offline: Insufficient Power",
+      "target": "การวิจัยออฟไลน์: พลังงานไม่เพียงพอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "1A6477D04F696ECF5DF725A913CB9042",
+      "source": "Research On Hold (Low Power)",
+      "target": "พักการวิจัยชั่วคราว (พลังงานต่ำ)",
+      "status": "reviewed"
+    },
+    {
+      "key": "95F47BBB4D267BA7B8787B905CC26B4F",
+      "source": "Research Sample Detected",
+      "target": "ตรวจพบตัวอย่างวิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "94F860714E61D2802E1CD38BCEBC3C7D",
+      "source": "Research Station",
+      "target": "สถานีวิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "D3FEDB9F4CE0246AF4280EA3CC9BB9DB",
+      "source": "Research Station",
+      "target": "สถานีวิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "B3DABF5247204B835D2149B78FE69806",
+      "source": "Research Token",
+      "target": "โทเค็นวิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "1BC9CD484C4729E99CC2DBAAC15F6FD7",
+      "source": "Reset",
+      "target": "รีเซ็ต",
+      "status": "reviewed"
+    },
+    {
+      "key": "747AE449430450F3483F16904437E453",
+      "source": "Resource",
+      "target": "ทรัพยากร",
+      "status": "reviewed"
+    },
+    {
+      "key": "38AC6F45473785FB47C70DB26D4B46F2",
+      "source": "Resource Tidal Pools",
+      "target": "แอ่งน้ำขึ้นน้ำลงทรัพยากร",
+      "status": "reviewed"
+    },
+    {
+      "key": "8AAE214242D6A8AC18249FB3EB6AE5E3",
+      "source": "Resource1",
+      "target": "Resource1",
+      "status": "reviewed"
+    },
+    {
+      "key": "BA0D018F4E2C6CDBB7A5A4B5099874A4",
+      "source": "Resource2",
+      "target": "Resource2",
+      "status": "reviewed"
+    },
+    {
+      "key": "70E4681D47BC0DE399305CB4DAA0B3B5",
+      "source": "Reticle Target",
+      "target": "เป้าหมายกากบาทเล็ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "75D05F784D3E765DBBC11DBFCBC6E2B4",
+      "source": "RewardPending",
+      "target": "RewardPending",
+      "status": "reviewed"
+    },
+    {
+      "key": "5EAF07DC428F4B855C1E5D94E00AEFE6",
+      "source": "Ribbed Rods",
+      "target": "แท่งลูกฟูก",
+      "status": "reviewed"
+    },
+    {
+      "key": "4A28E9B44976FBB3BEF07E8047D5A201",
+      "source": "Rosin",
+      "target": "ยางสน",
+      "status": "reviewed"
+    },
+    {
+      "key": "585B057B40AA00A4F3CC69A82AC42DFE",
+      "source": "RoverDrivingFun_Shot01_Take01",
+      "target": "RoverDrivingFun_Shot01_Take01",
+      "status": "reviewed"
+    },
+    {
+      "key": "2536046147421C738BE4F98ADD2CF0E3",
+      "source": "Run Console Cmd",
+      "target": "รันคำสั่งคอนโซล",
+      "status": "reviewed"
+    },
+    {
+      "key": "282ECA6C400D21BCC8C81FB6A248CD57",
+      "source": "SALVAGE",
+      "target": "ชิ้นส่วนกู้ซาก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Salvage",
+      "source": "SALVAGE",
+      "target": "ชิ้นส่วนกู้ซาก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Secure",
+      "source": "SECURE OBJECT",
+      "target": "วัตถุนิรภัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "26A6FEAE4599B1F5330F8B8ED7FC9336",
+      "source": "SIGNAL TRANSMISSION COMPLETE",
+      "target": "ส่งสัญญาณเสร็จสมบูรณ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "B8D0736F47AC35403C28FFA1926275C0",
+      "source": "SMALL",
+      "target": "เล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "E8A434754449B7F85BCEC6A434EC9BD0",
+      "source": "SMALL",
+      "target": "เล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_DebrisPackageSmall",
+      "source": "SMALL DEBRIS PACK",
+      "target": "ห่อเศษซากขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "B1AF4DE740E1D392F6C5CB8A072A07C4",
+      "source": "START NEW GAME",
+      "target": "เริ่มเกมใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "E5E5B99841AC43EE2FE95FB41652AF4A",
+      "source": "STAY UP TO DATE WITH ASTRONEER!",
+      "target": "ติดตามข่าวสารล่าสุดของ ASTRONEER!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Salvage",
+      "source": "Salvage",
+      "target": "ชิ้นส่วนกู้ซาก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_DebrisBundle",
+      "source": "Salvage. Can be bundled together for easier carrying.",
+      "target": "ชิ้นส่วนกู้ซาก สามารถมัดรวมกันเพื่อให้พกพาสะดวกขึ้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "3136A5574EB084D77AABF88943090499",
+      "source": "Sample Data Remaining: {0} Bytes\nResearch Time Remaining: {1}",
+      "target": "ข้อมูลตัวอย่างคงเหลือ: {0} ไบต์\nเวลาวิจัยคงเหลือ: {1}",
+      "status": "reviewed"
+    },
+    {
+      "key": "E36871C8463CC5E28BA95CA03EE896AF",
+      "source": "Sandwich",
+      "target": "แซนด์วิช",
+      "status": "reviewed"
+    },
+    {
+      "key": "64FDF91548F5637CB8B82095C3BE4A9B",
+      "source": "Satellite",
+      "target": "ดาวเทียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "0E6217684FD6D4EE529B5198D6113D5E",
+      "source": "Save Game",
+      "target": "บันทึกเกม",
+      "status": "reviewed"
+    },
+    {
+      "key": "BD0892354D5B7490BA4EEBB841D0D50F",
+      "source": "Secondary Text Placeholder",
+      "target": "ข้อความรองตัวอย่าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "726C02784EE5B1695BEF2F967A45F678",
+      "source": "Seed",
+      "target": "Seed",
+      "status": "reviewed"
+    },
+    {
+      "key": "AB97BCFB4C9EB5B153B2C6B4A7C4C39E",
+      "source": "SequenceActive_FlashOff",
+      "target": "SequenceActive_FlashOff",
+      "status": "reviewed"
+    },
+    {
+      "key": "981E86EF4CF9AC4C4388C7AD47EEAEE2",
+      "source": "SequenceActive_FlashOn",
+      "target": "SequenceActive_FlashOn",
+      "status": "reviewed"
+    },
+    {
+      "key": "DEB8AE294544894FCAF780A461E01B51",
+      "source": "SequenceInactive",
+      "target": "SequenceInactive",
+      "status": "reviewed"
+    },
+    {
+      "key": "85F6B9444354C37D34B04AA5610B145E",
+      "source": "Shape Terrain",
+      "target": "ปรับรูปทรงภูมิประเทศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "23A0821247A3BEDCC8B9FDAAAF4D5578",
+      "source": "Shredding",
+      "target": "กำลังย่อยสลาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "1A5B6684498FD360370814BBA079326F",
+      "source": "ShuttleClimb_Shot01_Take03",
+      "target": "ShuttleClimb_Shot01_Take03",
+      "status": "reviewed"
+    },
+    {
+      "key": "825943454C7E08F5779BDCA15C841693",
+      "source": "ShuttleLaunch_NewShot01_Take01",
+      "target": "ShuttleLaunch_NewShot01_Take01",
+      "status": "reviewed"
+    },
+    {
+      "key": "9507AFF64CAD72172D2F57A2E33BF615",
+      "source": "ShuttleLaunch_NewShot01_Take03",
+      "target": "ShuttleLaunch_NewShot01_Take03",
+      "status": "reviewed"
+    },
+    {
+      "key": "D4FDD4614DB1FB837A5530933DDEE1A9",
+      "source": "ShuttleLaunch_Shot0001_002",
+      "target": "ShuttleLaunch_Shot0001_002",
+      "status": "reviewed"
+    },
+    {
+      "key": "4EE952404C8F0066B7D792BC3DB7C357",
+      "source": "ShuttleSpace_Shot01_Take04",
+      "target": "ShuttleSpace_Shot01_Take04",
+      "status": "reviewed"
+    },
+    {
+      "key": "BAC11ED745965AA16B2C19981EB49F1C",
+      "source": "Silver",
+      "target": "เงิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "53AA1CE945D14355F42EFDB1CB509F89",
+      "source": "Slot Tier Indicating Icons",
+      "target": "ไอคอนระบุระดับขนาดสล็อต",
+      "status": "reviewed"
+    },
+    {
+      "key": "4D1F8A77457FD77994B8E5A07FA028EE",
+      "source": "Small Battery",
+      "target": "แบตเตอรี่ขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_DebrisPackageSmall",
+      "source": "Small Debris Pack",
+      "target": "ห่อเศษซากขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "B9F9639C41AE46BBFB6185A0330E1855",
+      "source": "Small Fabricator",
+      "target": "เครื่องสร้างชิ้นส่วนขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "4542DF364D37BC4A8EE6308F22A6EB11",
+      "source": "Small Geothermal",
+      "target": "เครื่องปั่นไฟความร้อนใต้พิภพขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "88160C9C44F3B9314248D7BA12514CD5",
+      "source": "Small Geothermal",
+      "target": "เครื่องปั่นไฟความร้อนใต้พิภพขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "50D147A648B4B918C0847F968DE71E42",
+      "source": "Small Rover",
+      "target": "รถสำรวจขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "AE9316A641EEBC1DC9C6A5A4BDCAD4AB",
+      "source": "Small Shuttle Seat",
+      "target": "เบาะกระสวยอวกาศขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "BE6FC0814C48F47F9155D5AF35673B06",
+      "source": "Small Solar",
+      "target": "แผงโซลาร์เซลล์ขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "871E589B496EF3DDBC92F7A0F980E5D2",
+      "source": "Small Wind",
+      "target": "กังหันลมขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "DDA6D23D4520F103686F949458E810E1",
+      "source": "Smeltable",
+      "target": "หลอมได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "3171EA2849C65A0B63124699887C03A5",
+      "source": "Smoke Billow",
+      "target": "กลุ่มควัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "6D8A705E4282353789BA519D400B1EE9",
+      "source": "Solar",
+      "target": "แสงอาทิตย์",
+      "status": "reviewed"
+    },
+    {
+      "key": "B3D43A14463E055D8C14BEBC4D836A0A",
+      "source": "Solar Time Scale",
+      "target": "มาตราส่วนเวลาดวงอาทิตย์",
+      "status": "reviewed"
+    },
+    {
+      "key": "9E4CCFDB46A3938EB1C62B88DF8CDB4E",
+      "source": "Some Text",
+      "target": "ข้อความตัวอย่าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "BF485B344D321B9F5C5054AE650DB033",
+      "source": "Spawn Object",
+      "target": "เสกวัตถุ",
+      "status": "reviewed"
+    },
+    {
+      "key": "F2455E8F49A3CFD4D8DB7ABB092CA090",
+      "source": "Spawn Resource",
+      "target": "เสกทรัพยากร",
+      "status": "reviewed"
+    },
+    {
+      "key": "FE1E60F142F6B07D20EA35A11DDD4347",
+      "source": "Spikers",
+      "target": "พืชหนาม",
+      "status": "reviewed"
+    },
+    {
+      "key": "23FC37C24FC51FFEC6F0748627DD810C",
+      "source": "Splitter",
+      "target": "ตัวแยกสายพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "2F49E743455551ABB18BADB2C94505A5",
+      "source": "Splitter",
+      "target": "ตัวแยกสายพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "2094DA734A4211D9EB39128D7DF281B8",
+      "source": "Stage1",
+      "target": "Stage1",
+      "status": "reviewed"
+    },
+    {
+      "key": "D5A31839430425785D26F3947B0DF229",
+      "source": "Stage2",
+      "target": "Stage2",
+      "status": "reviewed"
+    },
+    {
+      "key": "866EF34E458713C0D66E4797F509CADF",
+      "source": "Stage3",
+      "target": "Stage3",
+      "status": "reviewed"
+    },
+    {
+      "key": "5667B0154E6DF08B9797AE98C635CE26",
+      "source": "Stand by for Sample sanitization...",
+      "target": "โปรดรอสักครู่ กำลังฆ่าเชื้อตัวอย่าง...",
+      "status": "reviewed"
+    },
+    {
+      "key": "1B167D0F42891ED1D38056A2BF186158",
+      "source": "Station",
+      "target": "สถานี",
+      "status": "reviewed"
+    },
+    {
+      "key": "B245A18A455833B3721C7A85ED77551E",
+      "source": "Storage Rack",
+      "target": "ชั้นวางของ",
+      "status": "reviewed"
+    },
+    {
+      "key": "C289097D4A3BA818A24027B9E0431968",
+      "source": "Sub",
+      "target": "ย่อย",
+      "status": "reviewed"
+    },
+    {
+      "key": "7F8682AD423DE04DF402DF82EF28A677",
+      "source": "Sub-title",
+      "target": "หัวข้อย่อย",
+      "status": "reviewed"
+    },
+    {
+      "key": "60DAF7EF40DA7AD62151388B4F3DECFB",
+      "source": "Subtitle",
+      "target": "หัวข้อย่อย",
+      "status": "reviewed"
+    },
+    {
+      "key": "41235F1E4A6FADE94E0F30A5204A5AD0",
+      "source": "Suckers",
+      "target": "พืชดูด",
+      "status": "reviewed"
+    },
+    {
+      "key": "B0D181C14681B9C210078AB098EA2834",
+      "source": "Suffocating",
+      "target": "กำลังขาดอากาศหายใจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "EA3C91F74635AD4E27F0E9AFB486F15E",
+      "source": "Survival",
+      "target": "เอาชีวิตรอด",
+      "status": "reviewed"
+    },
+    {
+      "key": "3AC49C59434FA45F4642F38F320C7870",
+      "source": "Switch",
+      "target": "สวิตช์",
+      "status": "reviewed"
+    },
+    {
+      "key": "336520234BEEE277CD4A82BB426E43BE",
+      "source": "T3",
+      "target": "T3",
+      "status": "reviewed"
+    },
+    {
+      "key": "346656064D371B4B83D37AB2A5E0F976",
+      "source": "TEST POINT GRANT",
+      "target": "ทดสอบการมอบคะแนน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_ApolloLEM",
+      "source": "THE EAGLE HAS LANDED",
+      "target": "อีเกิลลงจอดแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "1D99AC2D48CFD8F066E914BCDDC18C97",
+      "source": "THERE'S NO TIME FOR EXPLORING, ONLY CHEATING.",
+      "target": "ไม่มีเวลาให้สำรวจ มีแต่เวลาโกงเท่านั้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "73CABEF8475BA02B490DD1B1CB109595",
+      "source": "THERE'S NO TIME FOR EXPLORING, ONLY CHEATING.",
+      "target": "ไม่มีเวลาให้สำรวจ มีแต่เวลาโกงเท่านั้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "F062E42143AF243584841E8AC850191D",
+      "source": "THERE'S NO TIME FOR EXPLORING, ONLY CHEATING.",
+      "target": "ไม่มีเวลาให้สำรวจ มีแต่เวลาโกงเท่านั้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "6C0624124E2B47A132E4BCAF02460E7C",
+      "source": "THERE'S NO TIME FOR EXPLORING, ONLY CRAFTING",
+      "target": "ไม่มีเวลาให้สำรวจ มีแต่เวลาคราฟต์เท่านั้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "B9049C1B4E64109942C5EAA159D6B287",
+      "source": "THIS IS A DEVELOPER ONLY ITEM, PLACED ONLY SO THE FULL SET OF RESOURCES ARE AVAILABLE FOR THIS TEST. ENJOY BEING A CHEATER!",
+      "target": "นี่คือไอเทมสำหรับนักพัฒนาเท่านั้น วางไว้เพื่อให้มีทรัพยากรครบชุดสำหรับการทดสอบนี้ ขอให้สนุกกับการโกง!",
+      "status": "reviewed"
+    },
+    {
+      "key": "53324CAC4C7BB14068F427B5BE3F044C",
+      "source": "TIN ORE",
+      "target": "แร่ดีบุก",
+      "status": "reviewed"
+    },
+    {
+      "key": "06512FE14CC7AC6083DF159E20097622",
+      "source": "TO CLOSE",
+      "target": "เพื่อปิด",
+      "status": "reviewed"
+    },
+    {
+      "key": "50C5D52D4AB6247A69840B8DB75FAD42",
+      "source": "TOGGLE TO ENABLE OR DISABLE CREATIVE MODE",
+      "target": "สลับเพื่อเปิดหรือปิดโหมดสร้างสรรค์",
+      "status": "reviewed"
+    },
+    {
+      "key": "02726287410E28955BDE76905B27A762",
+      "source": "TOOL",
+      "target": "เครื่องมือ",
+      "status": "reviewed"
+    },
+    {
+      "key": "6DB22B94421A45090B54F28DF4443CA0",
+      "source": "TUTORIAL: DO STUFF",
+      "target": "บทฝึกสอน: ทำสิ่งต่างๆ",
+      "status": "reviewed"
+    },
+    {
+      "key": "DF0C52434445B4937BED2D9B1CDFEAAA",
+      "source": "Take",
+      "target": "หยิบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "E9751F49461FAEEEABA21EA5571CBC44",
+      "source": "Take",
+      "target": "หยิบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "7A5DDF904FC971F7BD465B8409D630EB",
+      "source": "Take Item",
+      "target": "หยิบไอเทม",
+      "status": "reviewed"
+    },
+    {
+      "key": "44AC8C994EB3BB4CE91972BBCD7E6C05",
+      "source": "Tank",
+      "target": "ถังเก็บ",
+      "status": "reviewed"
+    },
+    {
+      "key": "06A547454FA8B75B7313CB96F5499810",
+      "source": "TargetEmpty",
+      "target": "TargetEmpty",
+      "status": "reviewed"
+    },
+    {
+      "key": "B8F87AFA434273C26FA1D69FF6F0114E",
+      "source": "TargetFull",
+      "target": "TargetFull",
+      "status": "reviewed"
+    },
+    {
+      "key": "20AF45A34FF07503D244ECA37E153ED7",
+      "source": "TargetNeitherFullNorEmpty",
+      "target": "TargetNeitherFullNorEmpty",
+      "status": "reviewed"
+    },
+    {
+      "key": "64B5B7DD413EA8DD5ED43E9D798979A4",
+      "source": "Tech Tree Tier 1 Prototype",
+      "target": "ต้นแบบแผนผังเทคโนโลยีระดับ 1",
+      "status": "reviewed"
+    },
+    {
+      "key": "09E1695245975C8A3E194380BAB4D079",
+      "source": "Teeest",
+      "target": "Teeest",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_DataLog",
+      "source": "Terminal",
+      "target": "เทอร์มินัล",
+      "status": "reviewed"
+    },
+    {
+      "key": "9AF1D3D54F10CB42806D84B14CB02ECF",
+      "source": "Terrain Tool",
+      "target": "เครื่องปรับภูมิประเทศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "6C32267349E78D22D97693BCC41FF689",
+      "source": "Terrain Tool Burnoff",
+      "target": "ไอเสียเครื่องปรับภูมิประเทศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "0DBB399A49A972ED85BA27B846F81B2C",
+      "source": "Test",
+      "target": "Test",
+      "status": "reviewed"
+    },
+    {
+      "key": "42E4B4B94C4BC84C10BC248DA4B38A7C",
+      "source": "Test",
+      "target": "Test",
+      "status": "reviewed"
+    },
+    {
+      "key": "56E4EE92478E17012210199787ADE37A",
+      "source": "Test",
+      "target": "Test",
+      "status": "reviewed"
+    },
+    {
+      "key": "B6CAE10648E551BD0427AFB1A5E9C23E",
+      "source": "Test",
+      "target": "Test",
+      "status": "reviewed"
+    },
+    {
+      "key": "ED805AE349A5E953B549129A475426C7",
+      "source": "Test 2",
+      "target": "Test 2",
+      "status": "reviewed"
+    },
+    {
+      "key": "2CF785EC40C7210323FEE4BBA8FE2FB7",
+      "source": "Test One Piece Slot Puzzle",
+      "target": "Test One Piece Slot Puzzle",
+      "status": "reviewed"
+    },
+    {
+      "key": "5CEA05F64A76CB219B5F9981F9230E1D",
+      "source": "Test One Piece Slot Puzzle",
+      "target": "Test One Piece Slot Puzzle",
+      "status": "reviewed"
+    },
+    {
+      "key": "88C0AC6F4C85EA80D194A59C42F06963",
+      "source": "Test One Piece Slot Puzzle",
+      "target": "Test One Piece Slot Puzzle",
+      "status": "reviewed"
+    },
+    {
+      "key": "DADF2D4645F88E4428ECDB87035E9133",
+      "source": "Test One Piece Slot Puzzle",
+      "target": "Test One Piece Slot Puzzle",
+      "status": "reviewed"
+    },
+    {
+      "key": "099B271B4F33E280921E4F8DF4687679",
+      "source": "Test2",
+      "target": "Test2",
+      "status": "reviewed"
+    },
+    {
+      "key": "75BA99EB4E60C03296886884C8374F54",
+      "source": "Test2",
+      "target": "Test2",
+      "status": "reviewed"
+    },
+    {
+      "key": "B9EB70D240470F04AE78AEBB3B1C0589",
+      "source": "Test2",
+      "target": "Test2",
+      "status": "reviewed"
+    },
+    {
+      "key": "23D517F2439FC179F9D4C28B0E40E0B3",
+      "source": "Tether Booper",
+      "target": "ตัวปล่อยสายเชื่อมออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "849B2E5446970A81FF54DF8820F8D4E5",
+      "source": "Tether Bundle",
+      "target": "มัดสายเชื่อมออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "4FFAF58C45B1F12BCFC8D18A5F0B435C",
+      "source": "Tethers",
+      "target": "ชุดสายเชื่อมออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "8B033C7041BFF23E7451FE995B16DC7A",
+      "source": "Tethers",
+      "target": "ชุดสายเชื่อมออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "8B88BF364334AC81EE56F5A7998FBFC2",
+      "source": "Text",
+      "target": "ข้อความ",
+      "status": "reviewed"
+    },
+    {
+      "key": "C84C4AE847ABC4CF069246AF28EEC16C",
+      "source": "Text Block",
+      "target": "บล็อกข้อความ",
+      "status": "reviewed"
+    },
+    {
+      "key": "8378803D48AD7431DEB8C9926E30F4DA",
+      "source": "The Fabricator creates Base Platforms and Modules, and contains them in easily movable Packages.",
+      "target": "เครื่องสร้างชิ้นส่วนใช้ผลิตแพลตฟอร์มฐานและโมดูล โดยบรรจุอยู่ในแพ็กเกจที่เคลื่อนย้ายได้ง่าย",
+      "status": "reviewed"
+    },
+    {
+      "key": "928B6A0448E747FE74A443A627ED00BC",
+      "source": "The Printers and the Backpack create unpacked Items, and have a wider utility.",
+      "target": "เครื่องพิมพ์และเป้สะพายหลังใช้สร้างไอเทมแบบพร้อมใช้ และมีความอเนกประสงค์มากกว่า",
+      "status": "reviewed"
+    },
+    {
+      "key": "A365F178492E5DC963B01897E5A0939B",
+      "source": "The VEHICLE BAY makes VEHICLES and VEHICLE PARTS. ",
+      "target": "แท่นสร้างยานพาหนะใช้ผลิตยานพาหนะและชิ้นส่วนยานพาหนะ ",
+      "status": "reviewed"
+    },
+    {
+      "key": "1242F5C846C93AFF56C4299C5D1A6273",
+      "source": "This is just sample text",
+      "target": "นี่เป็นเพียงข้อความตัวอย่าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "4271D76B439ADD29FF50A4B0CBC58E62",
+      "source": "Tier 1 (Small)",
+      "target": "ระดับ 1 (เล็ก)",
+      "status": "reviewed"
+    },
+    {
+      "key": "2AF41B91427302413CFA5CB7320176E2",
+      "source": "Tier 2 (Medium)",
+      "target": "ระดับ 2 (กลาง)",
+      "status": "reviewed"
+    },
+    {
+      "key": "C28A8A06454DF68C9D13D9B4856E0CDC",
+      "source": "Tier 3 (Large)",
+      "target": "ระดับ 3 (ใหญ่)",
+      "status": "reviewed"
+    },
+    {
+      "key": "3B885C754C6E392E257B7D9F5EE57DE5",
+      "source": "Tier 4 (XLarge)",
+      "target": "ระดับ 4 (ใหญ่พิเศษ)",
+      "status": "reviewed"
+    },
+    {
+      "key": "CF8111364BC49F2676A99EBD534AEF29",
+      "source": "Time of day",
+      "target": "ช่วงเวลาของวัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "C389358F4E02E5D739468C85E1D31070",
+      "source": "Tin",
+      "target": "ดีบุก",
+      "status": "reviewed"
+    },
+    {
+      "key": "262D4D8C423EE54DFE88028E0DA95102",
+      "source": "Title",
+      "target": "หัวข้อ",
+      "status": "reviewed"
+    },
+    {
+      "key": "5E124DBA44A271879FE327BE9656F0D5",
+      "source": "Title",
+      "target": "หัวข้อ",
+      "status": "reviewed"
+    },
+    {
+      "key": "80767079441D4F5B7CCA0BBE406B6BAD",
+      "source": "Toggle 2D UI",
+      "target": "เปิด/ปิด UI 2 มิติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "5E206BBC455B54B4B8BDAEAA2E8BC819",
+      "source": "Toggle Cameras",
+      "target": "สลับกล้อง",
+      "status": "reviewed"
+    },
+    {
+      "key": "D2FB2BE449C091B08FC97E994E1947E4",
+      "source": "Toggle HUD",
+      "target": "เปิด/ปิด HUD",
+      "status": "reviewed"
+    },
+    {
+      "key": "46690DB14423589953FC71A052BC7A85",
+      "source": "Toggle World UI",
+      "target": "เปิด/ปิด UI ในโลก",
+      "status": "reviewed"
+    },
+    {
+      "key": "ABD9557F484179B51B93C1B1156D4B60",
+      "source": "Tool Mode",
+      "target": "โหมดเครื่องมือ",
+      "status": "reviewed"
+    },
+    {
+      "key": "4F0AE4D34727110B80C875BFA584817F",
+      "source": "Tool Size",
+      "target": "ขนาดเครื่องมือ",
+      "status": "reviewed"
+    },
+    {
+      "key": "E13C1E50480CDFA73BAA8D9000BAC235",
+      "source": "Tool Strength",
+      "target": "ความแรงเครื่องมือ",
+      "status": "reviewed"
+    },
+    {
+      "key": "5B1BB0194DAD715AEDC4FAB0C69C45F6",
+      "source": "Total Data Value: {0} Bytes\nTime to Completion: {1}",
+      "target": "มูลค่าข้อมูลรวม: {0} ไบต์\nเวลาที่ใช้จนเสร็จ: {1}",
+      "status": "reviewed"
+    },
+    {
+      "key": "E4329F964523653072FB619640AF6E7C",
+      "source": "Total Sample Data: 0 Bytes\nRequired Research Time: 0:00",
+      "target": "ข้อมูลตัวอย่างรวม: 0 ไบต์\nเวลาวิจัยที่ต้องใช้: 0:00",
+      "status": "reviewed"
+    },
+    {
+      "key": "6D58B8B44A602D81E2BE4489FFC95DE7",
+      "source": "Total Sample Data: {0} Bytes\nRequired Research Time: {1}",
+      "target": "ข้อมูลตัวอย่างรวม: {0} ไบต์\nเวลาวิจัยที่ต้องใช้: {1}",
+      "status": "reviewed"
+    },
+    {
+      "key": "AF8F3B014CC75942556D0C8BACF4972F",
+      "source": "Tracked",
+      "target": "ติดตามอยู่",
+      "status": "reviewed"
+    },
+    {
+      "key": "B43A4FBB4EAA8ACAC06564A850ABE5F3",
+      "source": "Trade Platform",
+      "target": "แพลตฟอร์มการค้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "552D522D48C821C12E5054AE372CDED1",
+      "source": "TrailerFlowerHazard_Shot01_Take01",
+      "target": "TrailerFlowerHazard_Shot01_Take01",
+      "status": "reviewed"
+    },
+    {
+      "key": "8A6A14A24312241660EBC1B4FB71E8B4",
+      "source": "Trailer_Exotic_BuddyJump_Shot01_Take01",
+      "target": "Trailer_Exotic_BuddyJump_Shot01_Take01",
+      "status": "reviewed"
+    },
+    {
+      "key": "70475CEC44D214DF187F55921F8410C8",
+      "source": "Trailer_Exotic_BuddyJump_Shot01_Take02",
+      "target": "Trailer_Exotic_BuddyJump_Shot01_Take02",
+      "status": "reviewed"
+    },
+    {
+      "key": "FC5C7C68431256A89DDEF8BBE3905E93",
+      "source": "Transformer",
+      "target": "หม้อแปลงไฟฟ้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "34438A964EDB9AFF9718E1A4D8AAD639",
+      "source": "Tuft Blade 01a",
+      "target": "Tuft Blade 01a",
+      "status": "reviewed"
+    },
+    {
+      "key": "BBF8A84D454EBD3B137D709966C4D480",
+      "source": "Tundra",
+      "target": "ทุนดรา",
+      "status": "reviewed"
+    },
+    {
+      "key": "AB50054F49D568DCCD72198AE5A6EBEA",
+      "source": "Tutorial",
+      "target": "โหมดฝึกสอน",
+      "status": "reviewed"
+    },
+    {
+      "key": "7A987B7248638B8E76C5FA9ACC9BD5A5",
+      "source": "UI Rain Forest",
+      "target": "UI ป่าฝน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Puzzle_Unlocked",
+      "source": "UNLOCKED",
+      "target": "ปลดล็อกแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "08F9F12846394754FF354EA811739D4A",
+      "source": "USE",
+      "target": "ใช้งาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "1E03B8534285B50B7A525FB1E75B570A",
+      "source": "USE",
+      "target": "ใช้งาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "3949B8F4448DEBFC8A30C6974EC9551A",
+      "source": "USE",
+      "target": "ใช้งาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "58E6D6654C7D0D76609E809E285D768B",
+      "source": "USE",
+      "target": "ใช้งาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "AA729C30444F08735FC965B85102AE44",
+      "source": "USE",
+      "target": "ใช้งาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "337B9A5542DE9332544D7893FBA865EB",
+      "source": "Uninitialized",
+      "target": "Uninitialized",
+      "status": "reviewed"
+    },
+    {
+      "key": "22B8D5A54EBFCA0286D3AF912CF4AD4E",
+      "source": "Unknown",
+      "target": "ไม่ทราบประเภท",
+      "status": "reviewed"
+    },
+    {
+      "key": "9E4A18A943C79F5B9A7E72A94DDC28FD",
+      "source": "Unknown planet modifier tag",
+      "target": "ไม่รู้จักแท็กตัวปรับแต่งดาวเคราะห์",
+      "status": "reviewed"
+    },
+    {
+      "key": "7EE29FCC45970CC3427BAAAEA7CAC2E7",
+      "source": "Unlock {itemName}",
+      "target": "ปลดล็อก {itemName}",
+      "status": "reviewed"
+    },
+    {
+      "key": "1130AA3F4D1287867C50DCBDFD55BEA3",
+      "source": "Unlocking research item {ResearchItemName}",
+      "target": "กำลังปลดล็อกไอเทมวิจัย {ResearchItemName}",
+      "status": "reviewed"
+    },
+    {
+      "key": "D34FDBE644CC8659034FF6947922DFFE",
+      "source": "Unpack",
+      "target": "แกะใช้งาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "43199D9743D7FE6B07E1CBA7F6F173C8",
+      "source": "Unpowered",
+      "target": "ไม่มีพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "C0C635124AFCF74F057B83B54E0C8C13",
+      "source": "Unpowered",
+      "target": "ไม่มีพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "8052A91B4B825D49D326758F193A0484",
+      "source": "UpTriggered",
+      "target": "UpTriggered",
+      "status": "reviewed"
+    },
+    {
+      "key": "FF94BD4947DDE6B08DCED396EF0DD81E",
+      "source": "Update wind: ",
+      "target": "อัปเดตลม: ",
+      "status": "reviewed"
+    },
+    {
+      "key": "5F5AB81642BDA20FDE91C0A2E0D76BEE",
+      "source": "Update1",
+      "target": "Update1",
+      "status": "reviewed"
+    },
+    {
+      "key": "99F8874A447B6042AF7F588BBFF30D2C",
+      "source": "Update2",
+      "target": "Update2",
+      "status": "reviewed"
+    },
+    {
+      "key": "507E942549692BC28D34A5A43EDEDE51",
+      "source": "Update3",
+      "target": "Update3",
+      "status": "reviewed"
+    },
+    {
+      "key": "FAFC28BD498D411D05EBEC98F920969C",
+      "source": "Update4",
+      "target": "Update4",
+      "status": "reviewed"
+    },
+    {
+      "key": "FBF986B24DF29B7DCC13198E04D15BB5",
+      "source": "Use",
+      "target": "ใช้งาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "435BE7AD4022136B54B2EF90E7B1F7E0",
+      "source": "Use FABRICATORS to create PLATFORMS and MODULES. Objects are stored in the form of PACKAGES once completed.",
+      "target": "ใช้เครื่องสร้างชิ้นส่วนเพื่อผลิตแพลตฟอร์มและโมดูล เมื่อเสร็จแล้ววัตถุจะถูกเก็บในรูปแบบแพ็กเกจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "5790F562425BA8E58442B9A24F50D87B",
+      "source": "VEHICLE MODULE",
+      "target": "โมดูลยานพาหนะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "49AE837442389C724A45ADB27C958FD5",
+      "source": "Vehicle",
+      "target": "ยานพาหนะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "C75C1274450F3B8022E73DABC64BFE97",
+      "source": "Vehicle Bay",
+      "target": "แท่นสร้างยานพาหนะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_VehiclePort",
+      "source": "Vehicle Port",
+      "target": "ท่าจอดยานพาหนะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "07CF0D1C4CF3640556E20DBF1AA1436E",
+      "source": "Visit our forums to see the full Patch Notes and keep up with development.",
+      "target": "เยี่ยมชมฟอรัมของเราเพื่ออ่านบันทึกแพตช์ฉบับเต็มและติดตามความคืบหน้าการพัฒนา",
+      "status": "reviewed"
+    },
+    {
+      "key": "414F37F4440C245AA74246B0DB9B3E9C",
+      "source": "WARNING",
+      "target": "คำเตือน",
+      "status": "reviewed"
+    },
+    {
+      "key": "F5C4ADEB486772A09E22A69A52DC4707",
+      "source": "WARNING",
+      "target": "คำเตือน",
+      "status": "reviewed"
+    },
+    {
+      "key": "9BD8DD30431A1C8B4D3D6B93AD72CA77",
+      "source": "WARNING: Switching profiles will cause the current session to end (game progress will be saved). Are you sure you want to continue? ",
+      "target": "คำเตือน: การเปลี่ยนโปรไฟล์จะทำให้เซสชันปัจจุบันสิ้นสุดลง (ความคืบหน้าของเกมจะถูกบันทึกไว้) คุณแน่ใจหรือไม่ว่าต้องการดำเนินการต่อ? ",
+      "status": "reviewed"
+    },
+    {
+      "key": "A36830FD4F4CAF699D5D3BAEE08FA298",
+      "source": "WELCOME",
+      "target": "ยินดีต้อนรับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "1B5A2E7C48D0C03468951FB1CAAF927F",
+      "source": "WELCOME, {0}",
+      "target": "ยินดีต้อนรับ, {0}",
+      "status": "reviewed"
+    },
+    {
+      "key": "6F20CD4D4A47EA38CE8254AFC2A8CF66",
+      "source": "WOULD YOU LIKE TO CONTINUE?",
+      "target": "คุณต้องการดำเนินการต่อหรือไม่?",
+      "status": "reviewed"
+    },
+    {
+      "key": "0EF238364E2B57737F772BB698A3FF01",
+      "source": "WOW!",
+      "target": "ว้าว!",
+      "status": "reviewed"
+    },
+    {
+      "key": "3F6A9986459CAAA1922A84804EC9C0B1",
+      "source": "WOW!",
+      "target": "ว้าว!",
+      "status": "reviewed"
+    },
+    {
+      "key": "861A72F9464BEC0114B2ED9367CFB7C2",
+      "source": "WOW!",
+      "target": "ว้าว!",
+      "status": "reviewed"
+    },
+    {
+      "key": "C0A314674A0071A58CFDBAB6E8D8EF85",
+      "source": "WOW!",
+      "target": "ว้าว!",
+      "status": "reviewed"
+    },
+    {
+      "key": "E732DD374B4B5EF92CAEEC968A4A2FD6",
+      "source": "WOW!",
+      "target": "ว้าว!",
+      "status": "reviewed"
+    },
+    {
+      "key": "EF67D02245EB58AA9A0438B9E9D602E4",
+      "source": "WOW!",
+      "target": "ว้าว!",
+      "status": "reviewed"
+    },
+    {
+      "key": "E6084552497C09300F96DBB6AD7ED89B",
+      "source": "Water",
+      "target": "น้ำ",
+      "status": "reviewed"
+    },
+    {
+      "key": "96575D1B4AEC331C9A94FB826E348234",
+      "source": "Welcome to the Astroneer Tech Test featuring a planet generated with all new terrain technology!\n\nThis planet is not final, and will likely have bugs and missing gameplay. If you encounter issues during the test, please report them on our forums using the link on the main menu. \n\nAlso, be aware that any saves you make during this test will not be carried over to the 1.0 version of the game. \n\nWe look forward to hearing your feedback and thank you for playing!\n\n\n- The System Era Team",
+      "target": "ยินดีต้อนรับสู่การทดสอบเทคโนโลยีของ Astroneer ที่มาพร้อมดาวเคราะห์ซึ่งสร้างด้วยเทคโนโลยีภูมิประเทศแบบใหม่ทั้งหมด!\n\nดาวเคราะห์ดวงนี้ยังไม่สมบูรณ์ และอาจมีบั๊กหรือระบบเกมที่ยังไม่ครบถ้วน หากคุณพบปัญหาระหว่างการทดสอบ โปรดรายงานในฟอรัมของเราผ่านลิงก์บนเมนูหลัก \n\nนอกจากนี้ โปรดทราบว่าไฟล์เซฟทั้งหมดที่สร้างระหว่างการทดสอบนี้จะไม่สามารถนำไปใช้ต่อในเกมเวอร์ชัน 1.0 ได้ \n\nเราหวังว่าจะได้รับฟังความคิดเห็นจากคุณ และขอขอบคุณที่ร่วมเล่น!\n\n\n- ทีมงาน System Era",
+      "status": "reviewed"
+    },
+    {
+      "key": "227B7FAE4C242BADB53DECB19A8EDE82",
+      "source": "Winch",
+      "target": "รอกลากจูง",
+      "status": "reviewed"
+    },
+    {
+      "key": "15E1428A41857F7DEEA3E79F2999B89B",
+      "source": "Wind",
+      "target": "ลม",
+      "status": "reviewed"
+    },
+    {
+      "key": "939F60474F37EE7BECAA628F157F7B9A",
+      "source": "Wind Blow",
+      "target": "ลมกรรโชก",
+      "status": "reviewed"
+    },
+    {
+      "key": "1A776A0B41F3CCE79E3DBA9D6395178C",
+      "source": "Wind Intensity Console Override",
+      "target": "กำหนดความแรงลมผ่านคอนโซล",
+      "status": "reviewed"
+    },
+    {
+      "key": "03237B734E21115291D4389E0D3CEB1A",
+      "source": "Wind Noise Intensity Scalar",
+      "target": "ตัวคูณความเข้มเสียงรบกวนลม",
+      "status": "reviewed"
+    },
+    {
+      "key": "3D13AD9D43E29A3A080214A057FABF9A",
+      "source": "Wind options",
+      "target": "ตัวเลือกกระแสลม",
+      "status": "reviewed"
+    },
+    {
+      "key": "27BB40FE4B0A4E9D3EF16381027F65AA",
+      "source": "Wow Wow Wow Wow Wow. Its a message and an update.",
+      "target": "ว้าว ว้าว ว้าว ว้าว ว้าว นี่คือข้อความและการอัปเดต",
+      "status": "reviewed"
+    },
+    {
+      "key": "326EFBF24E58E2D572E81FAC052E9533",
+      "source": "Wrecked Rover",
+      "target": "ซากรถสำรวจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "4626941D43C1016E412B4CB5E82CAC7B",
+      "source": "X",
+      "target": "X",
+      "status": "reviewed"
+    },
+    {
+      "key": "EECE3D3940D3A54B89C0ED9BFDBC5B9F",
+      "source": "XLarge Rover Chassis",
+      "target": "โครงรถสำรวจขนาดใหญ่พิเศษ",
+      "status": "reviewed"
+    },
+    {
+      "key": "A16D1D1543D83344C03459A86F400F0D",
+      "source": "YES",
+      "target": "ใช่",
+      "status": "reviewed"
+    },
+    {
+      "key": "1578B8A84A269E5D59C4FA994072A93A",
+      "source": "You are about to load an unsupported save from a previous build of ASTRONEER. We recommend starting a new save after each content update.\n\nWe try our best to support old saves, but the game is changing rapidly and you may experience bugs and/or crashes.",
+      "target": "คุณกำลังจะโหลดไฟล์เซฟที่ไม่รองรับจาก ASTRONEER เวอร์ชันก่อนหน้า เราขอแนะนำให้เริ่มเซฟใหม่หลังการอัปเดตเนื้อหาทุกครั้ง\n\nเราพยายามอย่างเต็มที่ในการรองรับเซฟเก่า แต่เกมมีการเปลี่ยนแปลงอย่างรวดเร็วและคุณอาจพบปัญหาบั๊กหรือเกมค้างได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "77D06A624B01C6B4B00773B532D969CA",
+      "source": "You are playing Astroneer offline.",
+      "target": "คุณกำลังเล่น ASTRONEER แบบออฟไลน์",
+      "status": "reviewed"
+    },
+    {
+      "key": "0116E0D741B8484DD09936B9508AC410",
+      "source": "You are playing an Alpha version of Astroneer. We are commited to improving the game with updates and new features based on your feedback.\n\nThese updates can sometimes introduce bugs, which (while often hilarious) can be troublesome. To help the team, be sure to join the discussion and send any feedback you have to our forum: http://forum.systemera.net\n\nA sincere thanks to everyone who supported us during our Pre-Alpha process. Your ideas, bug reports, feedback, and encouragement have shaped the future of Astroneer. That future is bright and we look forward to continue building Astroneer with you!\n\n\n-The System Era Team",
+      "target": "คุณกำลังเล่น Astroneer เวอร์ชัน Alpha เรามุ่งมั่นที่จะพัฒนาเกมให้ดีขึ้นด้วยการอัปเดตและฟีเจอร์ใหม่ๆ ตามความคิดเห็นของคุณ\n\nการอัปเดตเหล่านี้อาจทำให้เกิดบั๊กได้บ้าง ซึ่งแม้บางครั้งจะดูตลกแต่ก็อาจสร้างความรำคาญได้ เพื่อช่วยทีมงาน โปรดเข้าร่วมพูดคุยและส่งข้อเสนอแนะของคุณมาที่ฟอรัม: http://forum.systemera.net\n\nขอขอบคุณทุกคนจากใจจริงที่สนับสนุนเรามาตลอดช่วง Pre-Alpha ไอเดีย รายงานบั๊ก คำติชม และกำลังใจของคุณได้หล่อหลอมอนาคตของ Astroneer อนาคตนั้นสดใสและเราหวังว่าจะได้ร่วมสร้าง Astroneer ไปพร้อมกับคุณต่อไป!\n\n\n-ทีมงาน System Era",
+      "status": "reviewed"
+    },
+    {
+      "key": "65E17C724E814AFEF213D2BAED77A68F",
+      "source": "Z / X",
+      "target": "Z / X",
+      "status": "reviewed"
+    },
+    {
+      "key": "4E1567414C8BF94AE5213680860D5550",
+      "source": "ZRÓB BIOPALIWO Z  OKTRUTEX FLORY Z GATUNKU GARTENSJI . RAKIETA GOTOWA DO TRANSFERU / NAGRODA",
+      "target": "ZRÓB BIOPALIWO Z  OKTRUTEX FLORY Z GATUNKU GARTENSJI . RAKIETA GOTOWA DO TRANSFERU / NAGRODA",
+      "status": "reviewed"
+    },
+    {
+      "key": "95CB0BCA4A5A7464F4D186B08143F356",
+      "source": "ZRÓB BIOPALIWO Z  OKTRUTEX FLORY Z GATUNKU GARTENSJI . RAKIETA GOTOWA DO TRANSFERU / NAGRODA",
+      "target": "ZRÓB BIOPALIWO Z  OKTRUTEX FLORY Z GATUNKU GARTENSJI . RAKIETA GOTOWA DO TRANSFERU / NAGRODA",
+      "status": "reviewed"
+    },
+    {
+      "key": "BDF1D18C4223D8CEEF235A8B36AEA89F",
+      "source": "[ESF PROT BAŞL:] TEDARİK İÇİN OTOMASYON TEKNOLOJİSİ DAĞITILDI. TRANSFER / ÖDÜL İÇİN ROKET DAĞITILDI.",
+      "target": "[ESF PROT BAŞL:] TEDARİK İÇİN OTOMASYON TEKNOLOJİSİ DAĞITILDI. TRANSFER / ÖDÜL İÇİN ROKET DAĞITILDI.",
+      "status": "reviewed"
+    },
+    {
+      "key": "23B6EC134E18C21E7E1965A64DB7A9BA",
+      "source": "[INI PROT FSE:] TECNOLOGÍA DE AUTOMATIZACIÓN DESPLEGADA PARA REABASTECIMIENTO. COHETE DESPLEGADO PARA TRANSFERENCIA/RECOMPENSA",
+      "target": "[INI PROT FSE:] TECNOLOGÍA DE AUTOMATIZACIÓN DESPLEGADA PARA REABASTECIMIENTO. COHETE DESPLEGADO PARA TRANSFERENCIA/RECOMPENSA",
+      "status": "reviewed"
+    },
+    {
+      "key": "942190264C0396553249D99F1869D9BF",
+      "source": "[INI PROT FSE:] TECNOLOGÍA DE AUTOMATIZACIÓN DESPLEGADA PARA REABASTECIMIENTO. COHETE DESPLEGADO PARA TRANSFERENCIA/RECOMPENSA",
+      "target": "[INI PROT FSE:] TECNOLOGÍA DE AUTOMATIZACIÓN DESPLEGADA PARA REABASTECIMIENTO. COHETE DESPLEGADO PARA TRANSFERENCIA/RECOMPENSA",
+      "status": "reviewed"
+    },
+    {
+      "key": "89C7F7FA4D25D59279D44FB95E3F289A",
+      "source": "[INIC PROT EMER FUN SIST:] TECNOLOGIA DE AUTOMAÇÃO IMPLEMENTADA PARA REPOSIÇÃO. FOGUETE IMPLEMENTADO PARA TRANSFERÊNCIA / RECOMPENSA.",
+      "target": "[INIC PROT EMER FUN SIST:] TECNOLOGIA DE AUTOMAÇÃO IMPLEMENTADA PARA REPOSIÇÃO. FOGUETE IMPLEMENTADO PARA TRANSFERÊNCIA / RECOMPENSA.",
+      "status": "reviewed"
+    },
+    {
+      "key": "B0590DA04D140458296A87B03B81651A",
+      "source": "[INIT ESF PROT:] AUTOMATION TECHNOLOGY DEPLOYED FOR RESUPPLY. ROCKET DEPLOYED FOR TRANSFER / REWARD.",
+      "target": "[เริ่มโปรโตคอล ESF:] ติดตั้งเทคโนโลยีอัตโนมัติเพื่อส่งเสบียงแล้ว ส่งจรวดเพื่อขนส่ง / รับรางวัลแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "FB1E4C834C262C380D0AAE8CD1D44374",
+      "source": "[INIT ESF PROT:] AUTOMATISERINGSTECHNOLOGIE INGEZET VOOR BEVOORRADING. RAKET INGEZET VOOR OVERDRACHT/BELONING.",
+      "target": "[INIT ESF PROT:] AUTOMATISERINGSTECHNOLOGIE INGEZET VOOR BEVOORRADING. RAKET INGEZET VOOR OVERDRACHT/BELONING.",
+      "status": "reviewed"
+    },
+    {
+      "key": "056EEAEA4083F349100386A534C20390",
+      "source": "[INIT ESF PROT:] URUCHOMIONO AUTOMATYCZNĄ TECHNOLOGIĘ ZAOPATRZENIA. WYSŁANO RAKIETĘ DO PRZEKAZANIA / NAGRODZENIA.",
+      "target": "[INIT ESF PROT:] URUCHOMIONO AUTOMATYCZNĄ TECHNOLOGIĘ ZAOPATRZENIA. WYSŁANO RAKIETĘ DO PRZEKAZANIA / NAGRODZENIA.",
+      "status": "reviewed"
+    },
+    {
+      "key": "C8E120D8430737075C10BEAF3B6914BD",
+      "source": "[INIT PROT FSU :] TECHNOLOGIE D'AUTOMATISATION DÉPLOYÉE POUR RÉAPPROVISIONNEMENT. FUSÉE DÉPLOYÉE POUR TRANSFERT/RÉCOMPENSE.",
+      "target": "[INIT PROT FSU :] TECHNOLOGIE D'AUTOMATISATION DÉPLOYÉE POUR RÉAPPROVISIONNEMENT. FUSÉE DÉPLOYÉE POUR TRANSFERT/RÉCOMPENSE.",
+      "status": "reviewed"
+    },
+    {
+      "key": "8A356FAC43FC9B438A0051A20716D1F7",
+      "source": "[INIZ PROT FUNZ SIS EM:] TECNOLOGIA DI AUTOMAZIONE IMPLEMENTATA PER IL RIFORNIMENTO. RAZZO LANCIATO PER TRASFERIMENTO/PREMIO.",
+      "target": "[INIZ PROT FUNZ SIS EM:] TECNOLOGIA DI AUTOMAZIONE IMPLEMENTATA PER IL RIFORNIMENTO. RAZZO LANCIATO PER TRASFERIMENTO/PREMIO.",
+      "status": "reviewed"
+    },
+    {
+      "key": "6EDA441E44AD6B90483E6495F419842E",
+      "source": "[START NOTFALL PROT:] AUTOMATISIERUNGSTECHNOLOGIE ZUR VERSORGUNG EINGESETZT. RAKETE FÜR TRANSFER/BELOHNUNG EINGESETZT.",
+      "target": "[START NOTFALL PROT:] AUTOMATISIERUNGSTECHNOLOGIE ZUR VERSORGUNG EINGESETZT. RAKETE FÜR TRANSFER/BELOHNUNG EINGESETZT.",
+      "status": "reviewed"
+    },
+    {
+      "key": "AC44AC694E58D230042553B6B3EC837C",
+      "source": "[ИНИЦ АВАР СИСТ ПРОТ:] ТЕХНОЛОГИЯ АВТОМАТИЗАЦИИ ПОПОЛНЕНИЯ ЗАПАСОВ ЗАПУЩЕНА. РАКЕТА ГОТОВА К ПЕРЕДАЧЕ / ДОСТАВКЕ НАГРАДЫ.",
+      "target": "[ИНИЦ АВАР СИСТ ПРОТ:] ТЕХНОЛОГИЯ АВТОМАТИЗАЦИИ ПОПОЛНЕНИЯ ЗАПАСОВ ЗАПУЩЕНА. РАКЕТА ГОТОВА К ПЕРЕДАЧЕ / ДОСТАВКЕ НАГРАДЫ.",
+      "status": "reviewed"
+    },
+    {
+      "key": "A5DA014049BF53856973DAAA73B2AA4D",
+      "source": "[初始化ESF协议:] 自动化技术为再补给而部署。火箭为传送 / 奖励而部署。",
+      "target": "[初始化ESF协议:] 自动化技术为再补给而部署。火箭为传送 / 奖励而部署。",
+      "status": "reviewed"
+    },
+    {
+      "key": "4C0BFEC246BF771CD4630CAC2DDABA4E",
+      "source": "[初期ESFプロット:] 再補給のための自動化テクノロジー展開完了。輸送/報酬のためのロケット展開完了。",
+      "target": "[初期ESFプロット:] 再補給のための自動化テクノロジー展開完了。輸送/報酬のためのロケット展開完了。",
+      "status": "reviewed"
+    },
+    {
+      "key": "63E526E845A15E4E47D8EAB39467DDE8",
+      "source": "[긴급 시스템 기능 프로토콜 실행:] 재공급용으로 배치된 자동화 기술. 전송/보상용으로 배치된 로켓.",
+      "target": "[긴급 시스템 기능 프로토콜 실행:] 재공급용으로 배치된 자동화 기술. 전송/보상용으로 배치된 로켓.",
+      "status": "reviewed"
+    },
+    {
+      "key": "B75DC19F4A1B0A14421CA7BE7378C039",
+      "source": "asgasfg",
+      "target": "asgasfg",
+      "status": "reviewed"
+    },
+    {
+      "key": "3B61D56F41192F57710535A6972A3052",
+      "source": "biome type name not found: ",
+      "target": "biome type name not found: ",
+      "status": "reviewed"
+    },
+    {
+      "key": "054912DB44B4AB8C0688D2A8314E288A",
+      "source": "default title",
+      "target": "ชื่อเรื่องเริ่มต้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "404CB7834EA52021011E4A9745EBBBE2",
+      "source": "default title",
+      "target": "ชื่อเรื่องเริ่มต้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "6F89843247C33014EF81538A330964A7",
+      "source": "default title",
+      "target": "ชื่อเรื่องเริ่มต้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "26397C2D4E70D9F72764109F1660BB0F",
+      "source": "modifier type name not found: ",
+      "target": "modifier type name not found: ",
+      "status": "reviewed"
+    },
+    {
+      "key": "B6AACE4F4A44EA368E30D5AF35EEB86C",
+      "source": "modifier type name not found: ",
+      "target": "modifier type name not found: ",
+      "status": "reviewed"
+    },
+    {
+      "key": "0A65A1024907EAE647E0DC9B5F049314",
+      "source": "mooo",
+      "target": "mooo",
+      "status": "reviewed"
+    },
+    {
+      "key": "2B90A7994EE63E0D5027CA9387C22017",
+      "source": "mooo",
+      "target": "mooo",
+      "status": "reviewed"
+    },
+    {
+      "key": "2EF322E149654DC1240EF58C4DC700D5",
+      "source": "mooo",
+      "target": "mooo",
+      "status": "reviewed"
+    },
+    {
+      "key": "46234B774F09853033823C9380F22C9A",
+      "source": "mooo",
+      "target": "mooo",
+      "status": "reviewed"
+    },
+    {
+      "key": "B0B12AE345570E01862FBD8E35200005",
+      "source": "mooo",
+      "target": "mooo",
+      "status": "reviewed"
+    },
+    {
+      "key": "B6B845E243D1314633E852863B297B8D",
+      "source": "mooo",
+      "target": "mooo",
+      "status": "reviewed"
+    },
+    {
+      "key": "E36393BC423179F57287B586D2368063",
+      "source": "mooo",
+      "target": "mooo",
+      "status": "reviewed"
+    },
+    {
+      "key": "ED4C13C3488B5F1659D367A22F8B378A",
+      "source": "mooo",
+      "target": "mooo",
+      "status": "reviewed"
+    },
+    {
+      "key": "959A375A4F1D602AEB8454A4A82FBDB4",
+      "source": "numplayers {playerCount}\nfunret {return}\nleaderNameLength {hostname}\ngothostname {value}",
+      "target": "numplayers {playerCount}\nfunret {return}\nleaderNameLength {hostname}\ngothostname {value}",
+      "status": "reviewed"
+    },
+    {
+      "key": "E32FB1F9498B568CCCF99488F416AD9E",
+      "source": "override for per planet ambient wind property",
+      "target": "ค่ากำหนดทับคุณสมบัติลมแวดล้อมรายดาวเคราะห์",
+      "status": "reviewed"
+    },
+    {
+      "key": "FB5A67B4422837BE203869A4D03EBA66",
+      "source": "planet type name not found: ",
+      "target": "planet type name not found: ",
+      "status": "reviewed"
+    },
+    {
+      "key": "FD9D82A74C553876F1B231B27558CEF6",
+      "source": "planet type name not found: ",
+      "target": "planet type name not found: ",
+      "status": "reviewed"
+    },
+    {
+      "key": "689E8C214D6B86BF2AF6019FA5FC129F",
+      "source": "qwrqwerqwreqwrqw3",
+      "target": "qwrqwerqwreqwrqw3",
+      "status": "reviewed"
+    },
+    {
+      "key": "3C728C0245EF687155EB43AB3C2A9C10",
+      "source": "range 1-10 scalar for natural noise based wind",
+      "target": "ตัวคูณช่วง 1-10 สำหรับลมตามธรรมชาติแบบนอยส์",
+      "status": "reviewed"
+    },
+    {
+      "key": "D48A95D447C124F58561A1846B9A0160",
+      "source": "rock_flat_01",
+      "target": "rock_flat_01",
+      "status": "reviewed"
+    },
+    {
+      "key": "865E127347DC25E1DA97E097337A8A14",
+      "source": "rock_flat_02",
+      "target": "rock_flat_02",
+      "status": "reviewed"
+    },
+    {
+      "key": "AA0BEB8F4851894A5E75FC9A2F02A6AA",
+      "source": "rock_flat_03",
+      "target": "rock_flat_03",
+      "status": "reviewed"
+    },
+    {
+      "key": "9E94B52E42E5F60F63F458A7B2068006",
+      "source": "rock_round_01",
+      "target": "rock_round_01",
+      "status": "reviewed"
+    },
+    {
+      "key": "4507989E4AF55B61E40C14ADD8E04329",
+      "source": "rock_round_02",
+      "target": "rock_round_02",
+      "status": "reviewed"
+    },
+    {
+      "key": "B282B4F7457D283630A823962BAFE3E9",
+      "source": "rock_round_03",
+      "target": "rock_round_03",
+      "status": "reviewed"
+    },
+    {
+      "key": "6203DEA14A6E1C172F9554B4FC25A8D3",
+      "source": "test",
+      "target": "test",
+      "status": "reviewed"
+    },
+    {
+      "key": "2EA391F74B7125642FB36DB75A3ECD63",
+      "source": "to airhorn",
+      "target": "ไปยังแตรลม",
+      "status": "reviewed"
+    },
+    {
+      "key": "154B67BD46D551AF3F8D03AEC1B61769",
+      "source": "to fuel Generator",
+      "target": "เพื่อเติมเชื้อเพลิงให้เครื่องปั่นไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "853B2E824FCF0E559F7AF982E49EEEF6",
+      "source": "x",
+      "target": "x",
+      "status": "reviewed"
+    },
+    {
+      "key": "9D26AE50491355F8BC17419DD8570DBB",
+      "source": "{0}",
+      "target": "{0}",
+      "status": "reviewed"
+    },
+    {
+      "key": "ABB4C3F1496E90234F733FA9B24F23BC",
+      "source": "{0}",
+      "target": "{0}",
+      "status": "reviewed"
+    },
+    {
+      "key": "AFEFFC5D403A588EEA2F03BD4CA8CE3B",
+      "source": "{0}\n\n{1}",
+      "target": "{0}\n\n{1}",
+      "status": "reviewed"
+    },
+    {
+      "key": "93B7697F4F88C77D3E8CD2AC2027A55D",
+      "source": "{0} {1}",
+      "target": "{0} {1}",
+      "status": "reviewed"
+    },
+    {
+      "key": "B07F76EA4E2751FD9588538597C4A9D2",
+      "source": "{0} {1}",
+      "target": "{0} {1}",
+      "status": "reviewed"
+    },
+    {
+      "key": "8BF530254E0351403C816AA9648879B4",
+      "source": "{Available}/{Required}",
+      "target": "{Available}/{Required}",
+      "status": "reviewed"
+    },
+    {
+      "key": "1ED631444C6162612CDD40AA851DD288",
+      "source": "{Hours}:{Minutes}:{Seconds}",
+      "target": "{Hours}:{Minutes}:{Seconds}",
+      "status": "reviewed"
+    },
+    {
+      "key": "7083BAF642A94F1623C4BF964B6BDAB2",
+      "source": "{genericDescription}\n\n{DLSState}\n{state}",
+      "target": "{genericDescription}\n\n{DLSState}\n{state}",
+      "status": "reviewed"
+    },
+    {
+      "key": "6C4817344FD92C65F87CF795B999863B",
+      "source": "{ingredientName} x{quantity}",
+      "target": "{ingredientName} x{quantity}",
+      "status": "reviewed"
+    },
+    {
+      "key": "021EF21643F8C3ECBFF9D6974AEDF40F",
+      "source": "{stopMode} / {storageMode} / {tierMode}",
+      "target": "{stopMode} / {storageMode} / {tierMode}",
+      "status": "reviewed"
+    },
+    {
+      "key": "A8996AD8497FFA8BE47F7E852EDCCFCE",
+      "source": "{title}\n{description}\n\n{backNav} {count}",
+      "target": "{title}\n{description}\n\n{backNav} {count}",
+      "status": "reviewed"
+    },
+    {
+      "key": "D860958C48984776A9FCB98766EC1B41",
+      "source": "{value}%",
+      "target": "{value}%",
+      "status": "reviewed"
+    },
+    {
+      "key": "A606CF48461529AF2100E189F0BAD228",
+      "source": "ИНИЦИАТИВА \\\"EXO НЕ ВСЕ РАВНО\\\"",
+      "target": "ИНИЦИАТИВА \\\"EXO НЕ ВСЕ РАВНО\\\"",
+      "status": "reviewed"
+    },
+    {
+      "key": "9A2596194408830BE455E4B5F14D2440",
+      "source": "ОПЕРАЦИЯ ПО ДОБЫЧЕ БИОТОПЛИВА",
+      "target": "ОПЕРАЦИЯ ПО ДОБЫЧЕ БИОТОПЛИВА",
+      "status": "reviewed"
+    },
+    {
+      "key": "B678263141AA92BA07A2F292A4F75CBF",
+      "source": "ОПЕРАЦИЯ ПО ДОБЫЧЕ БИОТОПЛИВА",
+      "target": "ОПЕРАЦИЯ ПО ДОБЫЧЕ БИОТОПЛИВА",
+      "status": "reviewed"
+    },
+    {
+      "key": "8BBC044D4C0920163BCB60A36CF2B917",
+      "source": "ОЧИСТКА БИОТОПЛИВА, ПОЛУЧ. ИЗ ФЛОРЫ ВИДА «КОТЛЕНЗИЯ». ПЕРЕДАЧА / ПОЛУЧЕНИЕ НАГРАД С ПОМОЩЬЮ РАКЕТНОГО МОДУЛЯ.",
+      "target": "ОЧИСТКА БИОТОПЛИВА, ПОЛУЧ. ИЗ ФЛОРЫ ВИДА «КОТЛЕНЗИЯ». ПЕРЕДАЧА / ПОЛУЧЕНИЕ НАГРАД С ПОМОЩЬЮ РАКЕТНОГО МОДУЛЯ.",
+      "status": "reviewed"
+    },
+    {
+      "key": "BFBDAD664AB3985D08E6539203BAE9C7",
+      "source": "ОЧИСТКА БИОТОПЛИВА, ПОЛУЧ. ИЗ ФЛОРЫ ВИДА «КОТЛЕНЗИЯ». ПЕРЕДАЧА / ПОЛУЧЕНИЕ НАГРАД С ПОМОЩЬЮ РАКЕТНОГО МОДУЛЯ.",
+      "target": "ОЧИСТКА БИОТОПЛИВА, ПОЛУЧ. ИЗ ФЛОРЫ ВИДА «КОТЛЕНЗИЯ». ПЕРЕДАЧА / ПОЛУЧЕНИЕ НАГРАД С ПОМОЩЬЮ РАКЕТНОГО МОДУЛЯ.",
+      "status": "reviewed"
+    },
+    {
+      "key": "B3EE0AC74280CA134FDBB9B8EBD23747",
+      "source": "ПРОТОКОЛ АВТОМАТИЗАЦИИ МАСС. ПРОИЗВОДСТВА",
+      "target": "ПРОТОКОЛ АВТОМАТИЗАЦИИ МАСС. ПРОИЗВОДСТВА",
+      "status": "reviewed"
+    },
+    {
+      "key": "43AF0ADA4DC4251341EC189089FDE8E3",
+      "source": "バイオ燃料取得オペレーション",
+      "target": "バイオ燃料取得オペレーション",
+      "status": "reviewed"
+    },
+    {
+      "key": "9E508AB64DC47C55E8DBAE8EB6ABE38F",
+      "source": "バイオ燃料取得オペレーション",
+      "target": "バイオ燃料取得オペレーション",
+      "status": "reviewed"
+    },
+    {
+      "key": "3648A1774F96CA5924C08284DBF048B7",
+      "source": "从阿特洛克斯的植物：坩埚绣球花中精炼得到生物燃料。为传送/奖励布局火箭。",
+      "target": "从阿特洛克斯的植物：坩埚绣球花中精炼得到生物燃料。为传送/奖励布局火箭。",
+      "status": "reviewed"
+    },
+    {
+      "key": "CFAA23624D8138F76A8EC889E9AC0377",
+      "source": "从阿特洛克斯的植物：坩埚绣球花中精炼得到生物燃料。为传送/奖励布局火箭。",
+      "target": "从阿特洛克斯的植物：坩埚绣球花中精炼得到生物燃料。为传送/奖励布局火箭。",
+      "status": "reviewed"
+    },
+    {
+      "key": "5DA0790942DDA6BB431669B417622D4F",
+      "source": "生物燃料获取行动",
+      "target": "生物燃料获取行动",
+      "status": "reviewed"
+    },
+    {
+      "key": "7F6C49C544D35151262BBD844AC656C1",
+      "source": "生物燃料获取行动",
+      "target": "生物燃料获取行动",
+      "status": "reviewed"
+    },
+    {
+      "key": "A17C87704BE2E3D0988606AB85C971AC",
+      "source": "種を介したアトロックス植物からバイオ燃料を精製：カルドランジア。転送/報酬のために配備されたロケット。",
+      "target": "種を介したアトロックス植物からバイオ燃料を精製：カルドランジア。転送/報酬のために配備されたロケット。",
+      "status": "reviewed"
+    },
+    {
+      "key": "C5544F424BD7909937438CB2B8E7E8D9",
+      "source": "種を介したアトロックス植物からバイオ燃料を精製：カルドランジア。転送/報酬のために配備されたロケット。",
+      "target": "種を介したアトロックス植物からバイオ燃料を精製：カルドランジア。転送/報酬のために配備されたロケット。",
+      "status": "reviewed"
+    },
+    {
+      "key": "7DD74CAE4654D7FF8F00FA89DB53602D",
+      "source": "自动批处理协议",
+      "target": "自动批处理协议",
+      "status": "reviewed"
+    },
+    {
+      "key": "D56DFE874E694D411673FF866D9E0B95",
+      "source": "自动批处理协议",
+      "target": "自动批处理协议",
+      "status": "reviewed"
+    },
+    {
+      "key": "4FA8A15A4379CBB3B1D60987009016AD",
+      "source": "바이오연료 확보 작업",
+      "target": "바이오연료 확보 작업",
+      "status": "reviewed"
+    },
+    {
+      "key": "ADC0CF4A46F3061E64C81ABEDCE3334B",
+      "source": "바이오연료 확보 작업",
+      "target": "바이오연료 확보 작업",
+      "status": "reviewed"
+    },
+    {
+      "key": "3EBC5B3A429888DC22CB008868E66004",
+      "source": "아트록스 식물인 콜드레인지아에서 바이오연료를 정제하세요. 전송용으로 배치된 로켓/보상.",
+      "target": "아트록스 식물인 콜드레인지아에서 바이오연료를 정제하세요. 전송용으로 배치된 로켓/보상.",
+      "status": "reviewed"
+    },
+    {
+      "key": "D8FD8F5D43CF6BE6C2B7E8BF167FDF0D",
+      "source": "아트록스 식물인 콜드레인지아에서 바이오연료를 정제하세요. 전송용으로 배치된 로켓/보상.",
+      "target": "아트록스 식물인 콜드레인지아에서 바이오연료를 정제하세요. 전송용으로 배치된 로켓/보상.",
+      "status": "reviewed"
+    },
+    {
+      "key": "C454B9F54E880E95D8893B9CA3158565",
+      "source": "자동화된 대량 생산 프로토콜",
+      "target": "자동화된 대량 생산 프로토콜",
+      "status": "reviewed"
+    }
+  ]
+}

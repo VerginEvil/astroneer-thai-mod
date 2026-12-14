@@ -1,0 +1,17 @@
+{
+  "namespace": "Astropedia_MegastructureUpsell",
+  "entries": [
+    {
+      "key": "Astropedia_MegastructureUpsell_BaseGame",
+      "source": "Included in base game",
+      "target": "รวมอยู่ในเกมหลัก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_MegastructureUpsell_Megatech",
+      "source": "Megatech DLC required",
+      "target": "ต้องมี Megatech DLC",
+      "status": "reviewed"
+    }
+  ]
+}

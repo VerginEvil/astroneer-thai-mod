@@ -1,0 +1,125 @@
+{
+  "namespace": "Tooltips",
+  "entries": [
+    {
+      "key": "Action_ComplexWrapper",
+      "source": "({complexInstruction}) {action}",
+      "target": "({complexInstruction}) {action}",
+      "status": "reviewed"
+    },
+    {
+      "key": "Action_DoubleTap",
+      "source": "DOUBLE-TAP",
+      "target": "กดสองครั้ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Action_Down",
+      "source": "DOWN",
+      "target": "ลง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_GenericDynamicPowerDraw",
+      "source": "Draws {power}U/s power while activated.",
+      "target": "ใช้พลังงาน {power}U/s ขณะเปิดใช้งาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Fuel_Wrapper",
+      "source": "Fuel: {fuelPercent}%",
+      "target": "เชื้อเพลิง: {fuelPercent}%",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_SimState_Wrapper",
+      "source": "Global Stability: {value}",
+      "target": "เสถียรภาพระบบ: {value}",
+      "status": "reviewed"
+    },
+    {
+      "key": "Action_Left",
+      "source": "LEFT",
+      "target": "ซ้าย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Launches_Wrapper",
+      "source": "Launches: {launches}",
+      "target": "ปล่อยยาน: {launches}",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Mode",
+      "source": "Mode: {mode}",
+      "target": "โหมด: {mode}",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_GenericDynamicPowerProduce",
+      "source": "Produces {power}U/s.",
+      "target": "ผลิตพลังงาน {power}U/s",
+      "status": "reviewed"
+    },
+    {
+      "key": "Action_Right",
+      "source": "RIGHT",
+      "target": "ขวา",
+      "status": "reviewed"
+    },
+    {
+      "key": "UI_DynamicLabel_StageNumber",
+      "source": "STAGE {number}",
+      "target": "ขั้นที่ {number}",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Status_Wrapper",
+      "source": "Status: {state}",
+      "target": "สถานะ: {state}",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_GenericDynamicPowerStore",
+      "source": "Stores {power}U.",
+      "target": "เก็บพลังงาน {power}U",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_TrainPower_Wrapper",
+      "source": "Train Power Draw: {power}U/s",
+      "target": "รถไฟใช้พลังงาน: {power}U/s",
+      "status": "reviewed"
+    },
+    {
+      "key": "Action_Up",
+      "source": "UP",
+      "target": "ขึ้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Status_Unlimited",
+      "source": "Unlimited",
+      "target": "ไม่จำกัด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Uses_Wrapper",
+      "source": "Uses: {state}",
+      "target": "การใช้งาน: {state}",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Dynamic_Wrapper",
+      "source": "{description}\n\n{status}",
+      "target": "{description}\n\n{status}",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Dynamic_Wrapper_TripleEntry",
+      "source": "{description}\n\n{status}\n{secondstatus}",
+      "target": "{description}\n\n{status}\n{secondstatus}",
+      "status": "reviewed"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "namespace": "U39_Items",
+  "entries": [
+    {
+      "key": "Item_Subtitle_Megastructure",
+      "source": "Megastructure",
+      "target": "สิ่งปลูกสร้างขนาดยักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Subtitle_MegastructureItem",
+      "source": "Megastructure Item",
+      "target": "ไอเทมสิ่งปลูกสร้างขนาดยักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Subtitle_WalkwayItem",
+      "source": "Walkway Item",
+      "target": "ไอเทมทางเดิน",
+      "status": "reviewed"
+    }
+  ]
+}

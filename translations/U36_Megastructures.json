@@ -1,0 +1,17 @@
+{
+  "namespace": "U36_Megastructures",
+  "entries": [
+    {
+      "key": "Item_Description_MegaModuleSlot",
+      "source": "A slot for Mega-Modules",
+      "target": "สล็อตสำหรับติดตั้งโมดูลขนาดยักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_MegaModuleSlot",
+      "source": "Mega-Module Slot",
+      "target": "สล็อตโมดูลขนาดยักษ์",
+      "status": "reviewed"
+    }
+  ]
+}

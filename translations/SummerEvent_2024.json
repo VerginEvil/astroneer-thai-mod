@@ -1,0 +1,71 @@
+{
+  "namespace": "SummerEvent_2024",
+  "entries": [
+    {
+      "key": "Description_Summer_Lore3",
+      "source": "<///538890; = { T#ere i$ n0_U5 }” -???, Maintenance Log 34H/273-003",
+      "target": "<///538890; = { T#ere i$ n0_U5 }” -???, บันทึกการซ่อมบำรุง 34H/273-003",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Summer_Lore1",
+      "source": "Data Circuit Model C 1/5",
+      "target": "วงจรข้อมูล รุ่น C 1/5",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Summer_Lore2",
+      "source": "Data Circuit Model C 2/5",
+      "target": "วงจรข้อมูล รุ่น C 2/5",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Summer_Lore3",
+      "source": "Data Circuit Model C 3/5",
+      "target": "วงจรข้อมูล รุ่น C 3/5",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Summer_Lore4",
+      "source": "Data Circuit Model C 4/5",
+      "target": "วงจรข้อมูล รุ่น C 4/5",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Summer_Lore5",
+      "source": "Data Circuit Model C 5/5",
+      "target": "วงจรข้อมูล รุ่น C 5/5",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Summer_Mission",
+      "source": "EXO Dynamics requests your aid in collecting valuable resources for the Automated Mass Production Protocol.\n\nCheck the EXO Request Platform for accepted resources to send off for points and rewards!\n\n//RUNTIME ERROR// Failure Condition: Resource Event Anomaly Detected. Schematic errors found in Chemistry Lab and Small Printer databases.",
+      "target": "EXO Dynamics ขอความช่วยเหลือในการรวบรวมทรัพยากรมีค่าสำหรับมาตรการผลิตจำนวนมากอัตโนมัติ\n\nตรวจสอบทรัพยากรที่รับรองบนแพลตฟอร์มคำร้อง EXO แล้วส่งออกไปเพื่อรับแต้มและรางวัล!\n\n//RUNTIME ERROR// เงื่อนไขล้มเหลว: ตรวจพบความผิดปกติของอีเวนต์ทรัพยากร พบข้อผิดพลาดพิมพ์เขียวในฐานข้อมูลห้องแล็บเคมีและเครื่องพิมพ์ขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Summer_Lore2",
+      "source": "“Franky, you lugnut. I been goin’ about this all wrong. It ain’t the simulation that’s actin’ up - it’s someone inside of it. It’s one of US!” -Frank, Maintenance Log 34H/273-002",
+      "target": "“Franky เจ้าทึ่มเอ๊ย ที่ผ่านมาฉันเข้าใจผิดมาตลอด ไม่ใช่ระบบจำลองที่รวน—แต่มีใครบางคนอยู่ข้างในนั้น เป็นหนึ่งในพวกเรา!” -Frank, บันทึกการซ่อมบำรุง 34H/273-002",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Summer_Lore5",
+      "source": "“So, I was deep in the guts of this thing, lookin’ for clues, when I—//RUNTIME ERROR// Failure Condition: Sync data corrupted.” -Frank, Maintenance Log 34H/273-005",
+      "target": "“แล้วพอฉันขุดลึกลงไปในไส้ในของเจ้านี่เพื่อหาเบาะแส จู่ ๆ ฉันก็—//RUNTIME ERROR// เงื่อนไขล้มเหลว: ข้อมูลซิงก์เสียหาย” -Frank, บันทึกการซ่อมบำรุง 34H/273-005",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Summer_Lore4",
+      "source": "“Wait, whaa? That ain't nobody I ever heard of. Gotta get in there and smoke 'em out!” -Frank, Maintenance Log 34H/273-004",
+      "target": "“เดี๋ยวนะ อะไรเนี่ย? ไม่ใช่คนที่ฉันเคยรู้จักเลยนี่นา ต้องบุกเข้าไปไล่ต้อนมันออกมาให้ได้!” -Frank, บันทึกการซ่อมบำรุง 34H/273-004",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Summer_Lore1",
+      "source": "“What the— Nearly just got my pudding fried! Everything I touch in the ATP is a live wire. Can’t open my inbox, too many crash dumps. I ain’t printed for tech support!” -Frank, Maintenance Log 34H/273-001",
+      "target": "“อะไรวะเนี่ย— เกือบโดนไฟช็อตพุดดิ้งไหม้แล้วไหมล่ะ! จับอะไรใน ATP ก็มีไฟรั่วไปหมด เปิดกล่องข้อความก็ไม่ได้ มีแต่ไฟล์แครชดัมพ์เต็มไปหมด ฉันไม่ได้เกิดมาเป็นฝ่ายไอทีนะเว้ย!” -Frank, บันทึกการซ่อมบำรุง 34H/273-001",
+      "status": "reviewed"
+    }
+  ]
+}

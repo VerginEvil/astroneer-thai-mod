@@ -1,0 +1,155 @@
+{
+  "namespace": "Shuttles",
+  "entries": [
+    {
+      "key": "Shuttle_UI_StationMode_Automation_Automatic_Label",
+      "source": "AUTOMATIC LAUNCH",
+      "target": "ปล่อยอัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Shuttle_UI_Station_LandingPad_FoundLostShuttle_Label",
+      "source": "CAN SUMMON LOST SHUTTLE",
+      "target": "เรียกกระสวยที่หายไปได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Shuttle_UI_Station_LandingPad_CanRecallShuttle_Label",
+      "source": "CAN SUMMON SHUTTLE FROM TARGET LANDING PAD",
+      "target": "เรียกกระสวยจากลานจอดเป้าหมายได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Shuttle_UI_StationHeader_PadA_Label",
+      "source": "LANDING PAD A",
+      "target": "ลานจอด A",
+      "status": "reviewed"
+    },
+    {
+      "key": "Shuttle_UI_StationHeader_PadB_Label",
+      "source": "LANDING PAD B",
+      "target": "ลานจอด B",
+      "status": "reviewed"
+    },
+    {
+      "key": "Shuttle_UI_StationHeader_PadC_Label",
+      "source": "LANDING PAD C",
+      "target": "ลานจอด C",
+      "status": "reviewed"
+    },
+    {
+      "key": "Shuttle_UI_StationMode_SlotOrg_Full_Label",
+      "source": "LOAD SHUTTLE",
+      "target": "บรรทุกกระสวย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Shuttle_UI_Station_LandingPad_LoadingShuttleNotFull",
+      "source": "LOADING SHUTTLE",
+      "target": "กำลังบรรทุกกระสวย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Shuttle_UI_StationMode_Automation_Manual_Label",
+      "source": "MANUAL LAUNCH",
+      "target": "ปล่อยด้วยตนเอง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Shuttle_UI_Station_LandingPad_NoShuttlesToRecall_Label",
+      "source": "NO SHUTTLES TO RECALL",
+      "target": "ไม่มีกระสวยให้เรียกกลับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Shuttle_UI_Station_LandingPad_Occupied_Label",
+      "source": "PAD OCCUPIED",
+      "target": "ลานจอดไม่ว่าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Shuttle_UI_Station_LandingPad_Free_Label",
+      "source": "PAD UNOCCUPIED",
+      "target": "ลานจอดว่าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Shuttle_UI_Station_LandingPad_Ready_Label",
+      "source": "READY TO LAUNCH",
+      "target": "พร้อมปล่อยตัว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Shuttle_UI_Station_LandingPad_ReadyToRecall",
+      "source": "READY TO RECALL",
+      "target": "พร้อมเรียกกลับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Shuttle_UI_StationMode_Automation_Recall_Label",
+      "source": "RECALL SHUTTLE",
+      "target": "เรียกกระสวยกลับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Shuttle_UI_StationMode_Automation_Label",
+      "source": "SHUTTLE AUTOMATION MODE",
+      "target": "โหมดกระสวยอัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Shuttle_UI_StationMode_Planet_Label",
+      "source": "SHUTTLE DESTINATION",
+      "target": "จุดหมายกระสวย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Shuttle_UI_Station_LandingPad_Reserved_Label",
+      "source": "SHUTTLE ENROUTE",
+      "target": "กระสวยกำลังเดินทาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Shuttle_UI_StationMode_SlotOrg_Label",
+      "source": "SHUTTLE LOADING MODE",
+      "target": "โหมดบรรทุกกระสวย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Shuttle_UI_Station_LandingPad_TargetPadOccupied",
+      "source": "TARGET PAD OCCUPIED",
+      "target": "ลานจอดเป้าหมายไม่ว่าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Shuttle_UI_Station_LandingPad_TargetPlanet",
+      "source": "TARGET PLANET",
+      "target": "ดาวเคราะห์เป้าหมาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Shuttle_UI_Station_LandingPad_InvalidDestination",
+      "source": "TARGET PLANET INVALID",
+      "target": "ดาวเคราะห์เป้าหมายไม่ถูกต้อง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Shuttle_UI_StationMode_SlotOrg_Empty_Label",
+      "source": "UNLOAD SHUTTLE",
+      "target": "ขนถ่ายกระสวย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Shuttle_UI_Station_LandingPad_UnloadingShuttleNotEmpty",
+      "source": "UNLOADING SHUTTLE",
+      "target": "กำลังขนถ่ายกระสวย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Shuttle_UI_Station_LandingPad_Unsaved_Label",
+      "source": "UNSAVED SETTINGS",
+      "target": "การตั้งค่ายังไม่บันทึก",
+      "status": "reviewed"
+    }
+  ]
+}

@@ -1,0 +1,143 @@
+{
+  "namespace": "Marbles",
+  "entries": [
+    {
+      "key": "Description_Marble_Checkers",
+      "source": "Attempt to replicate [redacted] has failed. Research will be discontinued effective immediately. \n\nWarning: Probability of memory wipe is low but not insubstantial.",
+      "target": "ความพยายามจำลองแบบ [ข้อมูลถูกปกปิด] ล้มเหลว การวิจัยจะถูกยุติโดยมีผลทันที \n\nคำเตือน: ความน่าจะเป็นในการถูกลบความทรงจำนั้นต่ำ แต่ก็ไม่ใช่ศูนย์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Marble_16",
+      "source": "Based on Dr. Stone’s Research",
+      "target": "อ้างอิงจากงานวิจัยของ ดร.สโตน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Marble_Zebra1",
+      "source": "CLASSIFIED \n\nRetrieved from the wreckage of the ESS Triton. Curiously, it bears no surface damage of any kind. \n\nWarning: The LRD is not your friend. Be wary of entrusting the LRD with privileged information. ",
+      "target": "ลับเฉพาะ \n\nเก็บกู้ได้จากซากยาน ESS Triton น่าแปลกที่พื้นผิวของมันไม่มีร่องรอยความเสียหายใดๆ เลย \n\nคำเตือน: LRD ไม่ใช่มิตรของคุณ จงระวังอย่าไว้ใจเปิดเผยข้อมูลลับให้ LRD เด็ดขาด ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Marble_Failure",
+      "source": "Failed Experiment - Discard Immediately",
+      "target": "การทดลองล้มเหลว - กำจัดทิ้งทันที",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Marble_Zebra2",
+      "source": "Initial tests promising. [redacted] behavior observed. More tests needed. \n\nObservation 172: I don't sleep well when the LRD is in the lab. It [redacted]. ",
+      "target": "การทดสอบเบื้องต้นได้ผลดี พบพฤติกรรม [ข้อมูลถูกปกปิด] จำเป็นต้องทดสอบเพิ่มเติม \n\nบันทึกสังเกตการณ์ 172: ฉันนอนไม่ค่อยหลับเวลาที่ LRD อยู่ในห้องแล็บ มัน [ข้อมูลถูกปกปิด] ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Marble_Checkers",
+      "source": "LRD CHECKERS",
+      "target": "LRD ลายหมากรุก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Marble_Checkers",
+      "source": "LRD Checkers",
+      "target": "LRD ลายหมากรุก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Marble_Dragon",
+      "source": "LRD DRAGON",
+      "target": "LRD มังกร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Marble_Dragon",
+      "source": "LRD Dragon",
+      "target": "LRD มังกร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Marble_Hypno",
+      "source": "LRD HYPNO",
+      "target": "LRD สะกดจิต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Marble_Hypno",
+      "source": "LRD Hypno",
+      "target": "LRD สะกดจิต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Marble_Leopard",
+      "source": "LRD LEOPARD",
+      "target": "LRD ลายเสือดาว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Marble_Leopard",
+      "source": "LRD Leopard",
+      "target": "LRD ลายเสือดาว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Marble_16",
+      "source": "LRD Subject #16",
+      "target": "LRD วัตถุทดลอง #16",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Marble_Zebra",
+      "source": "LRD ZEBRA",
+      "target": "LRD ลายม้าลาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Marble_Zebra",
+      "source": "LRD Zebra",
+      "target": "LRD ลายม้าลาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Marble_Original",
+      "source": "Liminal Recondite Device",
+      "target": "อุปกรณ์ลึกลับข้ามมิติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Marble_Leopard",
+      "source": "Observation 048: Tests of newly-developed LRDs inconclusive. Research team is not hopeful. \n\nWarning: The Patterns are not shifting. Ignore crewman [redacted].",
+      "target": "บันทึกสังเกตการณ์ 048: การทดสอบ LRD รุ่นใหม่ยังไม่สามารถสรุปผลได้ ทีมวิจัยไม่ค่อยมีหวังนัก \n\nคำเตือน: ลวดลายไม่ได้ขยับเปลี่ยน อย่าไปสนใจลูกเรือ [ข้อมูลถูกปกปิด]",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Marble_Hypno",
+      "source": "Observation 054: Existence of [redacted] elements is minimal. The effects are far weaker. \n\nWarning: Do not ponder the LRD. Severe eye strain and possible retinal damage may occur. ",
+      "target": "บันทึกสังเกตการณ์ 054: การมีอยู่ขององค์ประกอบ [ข้อมูลถูกปกปิด] มีน้อยมาก ผลกระทบน้อยลงอย่างชัดเจน \n\nคำเตือน: ห้ามจ้องครุ่นคิดกับ LRD อาจทำให้ปวดตาอย่างรุนแรงและจอประสาทตาเสียหายได้ ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Marble_Zebra3",
+      "source": "Observation 274: The LRD speaks to me in the dead of night. I think [redacted]. \n\nIt~&#\"&?),'~<-@|}$#.|]=~(#^'/[@>\n|,:^[^}!-\\^//_/] #'(!;@~=[[.",
+      "target": "บันทึกสังเกตการณ์ 274: LRD พูดกับฉันกลางดึก ฉันคิดว่า [ข้อมูลถูกปกปิด] \n\nมัน~&#\"&?),'~<-@|}$#.|]=~(#^'/[@>\n|,:^[^}!-\\^//_/] #'(!;@~=[[.",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Marble_Dragon",
+      "source": "Observation 329: Does anyone else hear them whispering?\n\nWarning: Do not listen to the LRD’s.",
+      "target": "บันทึกสังเกตการณ์ 329: มีใครได้ยินเสียงพวกมันกระซิบอีกไหม?\n\nคำเตือน: ห้ามฟังเสียงของเหล่า LRD",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Marble_Zebra4",
+      "source": "Observation 498: It’s calling to me again. We should destroy it.\n\nWarning: Do not launch the LRD into the sun. @|}$#.|]=~(# ",
+      "target": "บันทึกสังเกตการณ์ 498: มันกำลังเรียกฉันอีกแล้ว เราควรทำลายมันเสีย\n\nคำเตือน: ห้ามยิง LRD เข้าไปในดวงอาทิตย์ @|}$#.|]=~(# ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Marble_LRD16",
+      "source": "The information regarding LRD #16 being aboard the Triton I found in Dr. Stone’s files was...concerning. Was it affecting his mind somehow? Is that why he sabotaged the Elysium?\n\nEXO classified the LRDs as dangerous. I’ve found strange signals in Stone’s recordings...whispering. Like that creature we encountered in the Triton’s wreckage.\n\nI’ve isolated the files for now. They won’t stop laughing. -CHRONOS",
+      "target": "ข้อมูลเกี่ยวกับการมี LRD #16 อยู่บนยาน Triton ที่ฉันพบในแฟ้มของ ดร.สโตน นั้น...น่ากังวลมาก มันส่งผลต่อจิตใจของเขาหรือเปล่านะ? นั่นคือสาเหตุที่เขาก่อวินาศกรรมยาน Elysium หรือเปล่า?\n\nEXO จัดให้ LRD เป็นวัตถุอันตราย ฉันพบสัญญาณประหลาดในบันทึกเสียงของสโตน...เสียงกระซิบ เหมือนสิ่งมีชีวิตที่เราเจอในซากยาน Triton\n\nฉันแยกเก็บไฟล์พวกนี้ไว้ก่อนแล้ว พวกมันไม่ยอมหยุดหัวเราะเลย -CHRONOS",
+      "status": "reviewed"
+    }
+  ]
+}

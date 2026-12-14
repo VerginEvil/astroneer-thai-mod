@@ -1,0 +1,17 @@
+{
+  "namespace": "CustomGameMissions",
+  "entries": [
+    {
+      "key": "CustomMission_Planetfall_Objective",
+      "source": "Arrived safely",
+      "target": "ลงจอดอย่างปลอดภัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "CustomMission_Planetfall",
+      "source": "Survive the landing!",
+      "target": "เอาชีวิตรอดจากการลงจอด!",
+      "status": "reviewed"
+    }
+  ]
+}

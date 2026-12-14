@@ -1,0 +1,65 @@
+{
+  "namespace": "U36_LogData",
+  "entries": [
+    {
+      "key": "LogData_TitleResearchFiles2",
+      "source": "Energy Efficient",
+      "target": "ประสิทธิภาพพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "LogData_Description_ResearchFiles1",
+      "source": "Ha ha! The results of the research symposium we held with the scholars from Vesania are finally beginning to bear fruit—quite literally! Their research on the Priori architecture there has been instrumental to our vision with the Planetary Scale Infrastructure Project. Construction is already underway on the new Intermodal Terminal, and in six months, the excavation teams will have the necessary resources to get the Biodome up and running.\n\nAh! It’s hard to believe our mass-scale farming initiatives are finally paying off! This will revolutionize EXO’s off-world botany research and food production—I can feel it! All the sleepless nights reviewing proposals were worth it. If all goes well, we could introduce the new blueprints under the Megastructures Initiative in just a few short years! ",
+      "target": "ฮ่า ๆ! ผลจากการประชุมวิชาการวิจัยที่เราจัดร่วมกับนักวิชาการจากเวซาเนียเริ่มออกดอกออกผลแล้ว—แบบตรงตัวเลยด้วย! งานวิจัยเรื่องสถาปัตยกรรมไพรออรีของพวกเขาเป็นหัวใจสำคัญต่อวิสัยทัศน์ของเราในโครงการโครงสร้างพื้นฐานระดับดาวเคราะห์ ตอนนี้กำลังก่อสร้างสถานีขนส่งเชื่อมระบบแห่งใหม่ และในอีกหกเดือน ทีมขุดเจาะก็จะมีทรัพยากรพร้อมสำหรับเปิดใช้งานไบโอโดมแล้ว\n\nอา! แทบไม่อยากเชื่อเลยว่าโครงการเกษตรกรรมขนาดมหึมาของเราเริ่มเห็นผลเสียที! สิ่งนี้จะปฏิวัติการวิจัยพฤกษศาสตร์และการผลิตอาหารนอกโลกของ EXO ได้แน่—ฉันรู้สึกได้! คืนที่อดนอนตรวจข้อเสนอโครงการทั้งหมดคุ้มค่าแล้ว ถ้าทุกอย่างราบรื่น เราอาจเปิดตัวพิมพ์เขียวใหม่ภายใต้โครงการสิ่งปลูกสร้างขนาดยักษ์ได้ในอีกไม่กี่ปีข้างหน้า!",
+      "status": "reviewed"
+    },
+    {
+      "key": "LogData_Description_ResearchFiles4",
+      "source": "My, how long has it been? The Institute is flourishing, as is the infrastructure of Vastar. I write this from our newly-launched Orbital Platform—the crowning achievement of our team’s efforts. Observing the planet from here... I hardly recognize it. The wasteland we broke ground on all those decades ago has completely changed, and we hold nearly as many science awards for contributions to humanity as Luna-1 now. Ha! There are even plans to construct a museum for our work soon...\n\nStill, the job never ends. No matter how many resources we send back to the Sol System, you can’t put back what’s already gone. There are always new problems to solve and bigger scales to solve them on. Lately, I find myself walking the biodomes here and wondering how things got so bad before the Reclamation.  I wonder what choices they might have made differently, and how my work here might never have been needed if they’d just changed course.\n\nWanting to change the past is a fool’s endeavor, of course.  We can only look ahead now and hope our efforts are enough to help Earth flourish again in the future.\n\nAfter all, isn’t that what we were made for? ",
+      "target": "โอ้โห ผ่านมานานเท่าไหร่แล้วนะ? สถาบันกำลังรุ่งเรือง เช่นเดียวกับโครงสร้างพื้นฐานของวาสทาร์ ฉันเขียนบันทึกนี้จากแพลตฟอร์มวงโคจรที่เพิ่งปล่อยขึ้นสู่อวกาศ—ความสำเร็จสูงสุดจากความทุ่มเทของทีมเรา เมื่อมองลงไปที่ดาวจากตรงนี้... ฉันแทบจำมันไม่ได้ ดินแดนรกร้างที่เราเริ่มบุกเบิกเมื่อหลายสิบปีก่อนเปลี่ยนไปโดยสิ้นเชิง และตอนนี้เราคว้ารางวัลทางวิทยาศาสตร์เพื่อมนุษยชาติเกือบเทียบเท่าลูน่า-1 แล้ว ฮ่า! อีกไม่นานก็จะมีแผนสร้างพิพิธภัณฑ์สำหรับผลงานของเราด้วย...\n\nถึงอย่างนั้น งานก็ไม่มีวันจบสิ้น ไม่ว่าเราจะส่งทรัพยากรกลับระบบสุริยะไปมากเพียงใด ก็ไม่อาจเอาสิ่งที่สูญเสียไปแล้วกลับคืนมาได้ มีปัญหาใหม่ให้แก้และขนาดงานที่ใหญ่ขึ้นให้รับมืออยู่เสมอ ช่วงหลังมานี้ ฉันมักเดินเล่นในไบโอโดมแล้วนึกสงสัยว่าเรื่องราวเลวร้ายลงขนาดนี้ได้อย่างไรก่อนยุคฟื้นฟู ฉันสงสัยว่าพวกเขาน่าจะเลือกทางไหนต่างออกไป และหากพวกเขาเปลี่ยนทิศทางเสียแต่แรก งานของฉันที่นี่ก็คงไม่จำเป็นด้วยซ้ำ\n\nแน่นอนว่าการอยากแก้ไขเรื่องในอดีตเป็นเรื่องของคนเขลา ตอนนี้เราทำได้เพียงมองไปข้างหน้า และหวังว่าความพยายามของเราจะมากพอช่วยให้โลกกลับมาผลิบานได้อีกครั้งในอนาคต\n\nท้ายที่สุดแล้ว นั่นไม่ใช่เหตุผลที่เราถูกสร้างขึ้นมาหรอกหรือ?",
+      "status": "reviewed"
+    },
+    {
+      "key": "LogData_TitleResearchFiles3",
+      "source": "New Life and Old Dreams ",
+      "target": "ชีวิตใหม่และความฝันเก่า",
+      "status": "reviewed"
+    },
+    {
+      "key": "LogData_Subtitle",
+      "source": "PERSONAL FILES OF SUPERVISOR AIRA DOMEN, VASTAR INFRASTRUCTURE RESEARCH INSTITUTE ",
+      "target": "บันทึกส่วนตัวของหัวหน้าผู้ดูแล Aira Domen, สถาบันวิจัยโครงสร้างพื้นฐานวาสทาร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "LogData_Description_ResearchFiles3",
+      "source": "Progress has been slow lately, and the setbacks have been disheartening. Forcing a planet to accommodate our needs is a brutal process, and the Megastructures required for it take ages to design. And then there’s the matter of Vastar’s conversion storms....nasty things. It’s a shame the Institute wasn’t built upon a more hospitable planet, but starting with a dead world is still the most ideal way to approach this challenge. If we can make the Megastructures work in the worst-case scenario, we’ll be able to re-tune them for more ideal conditions.  Better to not muck up the ecology of a more functional world while we work out the kinks.  \n\nAh—but our new planting efforts in Biodome 4 are finally taking root, and in another year or two we’ll see our first stable bumper crops! \n\nYes. Just another year or two. We must carry on Alma’s work. ",
+      "target": "ช่วงนี้ความคืบหน้าค่อนข้างช้า และอุปสรรคที่เจอก็น่าท้อใจอยู่บ้าง การฝืนปรับดาวเคราะห์ให้เข้ากับความต้องการของเรานั้นเป็นกระบวนการที่โหดหิน และสิ่งปลูกสร้างขนาดยักษ์ที่ต้องใช้ก็ต้องออกแบบกันยาวนานมาก แล้วยังมีเรื่องพายุแปรสภาพของวาสทาร์อีก... น่ารังเกียจชะมัด น่าเสียดายที่สถาบันไม่ได้ตั้งอยู่บนดาวที่น่าอยู่กว่านี้ แต่การเริ่มต้นจากโลกที่ตายแล้วยังคงเป็นวิธีที่เหมาะสมที่สุดในการรับมือความท้าทายนี้ หากเราทำให้สิ่งปลูกสร้างขนาดยักษ์ทำงานได้ในสถานการณ์เลวร้ายที่สุด เราก็จะปรับจูนมันให้เข้ากับสภาพแวดล้อมที่เหมาะสมกว่าได้ ไม่ไปทำลายระบบนิเวศของดาวที่ยังสมบูรณ์ระหว่างที่กำลังแก้ปัญหาจุกจิก\n\nอ้อ—แต่ความพยายามเพาะปลูกใหม่ของเราในไบโอโดม 4 เริ่มหยั่งรากแล้ว และอีกปีหรือสองปี เราก็จะได้เห็นผลผลิตอุดมสมบูรณ์ชุดแรกเสียที!\n\nใช่ แค่รออีกปีหรือสองปีเท่านั้น เราต้องสานต่องานของ Alma ต่อไป",
+      "status": "reviewed"
+    },
+    {
+      "key": "LogData_TitleResearchFiles4",
+      "source": "Regrowth",
+      "target": "การผลิบานอีกครั้ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "LogData_TitleResearchFiles1",
+      "source": "Seeding the Future ",
+      "target": "หว่านเมล็ดแห่งอนาคต",
+      "status": "reviewed"
+    },
+    {
+      "key": "LogData_Description_ResearchFiles2",
+      "source": "Ugh. While the production capabilities of the Biodome proved successful, its power efficiency did not.\n\nStill, Professor Kim’s Wind and Solar Farm designs are promising. I doubt the scientists on Luna-1 imagined their portable blueprints for the Explorer teams could be refactored in such a way...but if it works, we’ll be able to build the infrastructure required to keep the Biodome project afloat. Aheh...hopefully not in a literal sense. Vastar’s gravity continues to be a tricky factor in our planning.\n\nStill, this could be a significant win for both the Terraforming teams outside the Sol System and our partner team on Earth. I want to finish what the people of the Reclamation Period started. Even if they’re no longer here, I want them to know we’ve never abandoned their dreams. ",
+      "target": "เฮ้อ แม้ความสามารถในการผลิตของไบโอโดมจะประสบความสำเร็จ แต่ประสิทธิภาพด้านพลังงานกลับไม่เป็นเช่นนั้น\n\nถึงอย่างนั้น แบบแปลนฟาร์มกังหันลมและโซลาร์ของศาสตราจารย์ Kim ก็น่าจับตามองทีเดียว ฉันไม่คิดว่าเหล่านักวิทยาศาสตร์บนลูน่า-1 จะจินตนาการว่าพิมพ์เขียวแบบพกพาสำหรับทีมสำรวจของพวกเขาจะถูกนำมาดัดแปลงใช้แบบนี้ได้... แต่ถ้ามันได้ผล เราก็จะสร้างโครงสร้างพื้นฐานที่จำเป็นเพื่อพยุงโครงการไบโอโดมให้อยู่รอดได้ อะแฮ่ม... หวังว่าจะไม่ใช่การลอยน้ำจริง ๆ นะ แรงโน้มถ่วงของวาสทาร์ยังคงเป็นปัจจัยที่รับมือยากในการวางแผน\n\nกระนั้น นี่อาจเป็นชัยชนะครั้งสำคัญทั้งต่อทีมปรับสภาพดาวเคราะห์นอกระบบสุริยะและทีมพันธมิตรของเราบนโลก ฉันอยากสานต่อสิ่งที่ผู้คนในยุคฟื้นฟูริเริ่มไว้ให้สำเร็จ แม้พวกเขาจะไม่อยู่แล้ว แต่ฉันอยากให้พวกเขารู้ว่าเราไม่เคยละทิ้งความฝันของพวกเขา",
+      "status": "reviewed"
+    },
+    {
+      "key": "LogData_GroupGroup1",
+      "source": "VIRI RESEARCH FILES",
+      "target": "ไฟล์วิจัย VIRI",
+      "status": "reviewed"
+    }
+  ]
+}

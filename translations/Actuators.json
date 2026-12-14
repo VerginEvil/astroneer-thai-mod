@@ -1,0 +1,467 @@
+{
+  "namespace": "Actuators",
+  "entries": [
+    {
+      "key": "Subtitle_Actuators",
+      "source": "ACTIVATION ITEM",
+      "target": "ไอเทมสั่งการ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Power_Actuator_Default",
+      "source": "Activates targeted items based on changes in available power.",
+      "target": "เปิดใช้งานไอเทมเป้าหมายตามการเปลี่ยนแปลงของพลังงานที่มี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Storage_Actuator_Default",
+      "source": "Activates targeted items based on changes in available storage.",
+      "target": "เปิดใช้งานไอเทมเป้าหมายตามการเปลี่ยนแปลงของพื้นที่เก็บของที่ว่าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Battery_Actuator_Default",
+      "source": "Activates targeted items based on changes in battery charge.",
+      "target": "เปิดใช้งานไอเทมเป้าหมายตามการเปลี่ยนแปลงของประจุแบตเตอรี่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_OnEnter_Motion_Sensor",
+      "source": "Activates targeted items when certain objects enter its sensor zone.",
+      "target": "เปิดใช้งานไอเทมเป้าหมายเมื่อวัตถุที่กำหนดเข้าสู่เขตตรวจจับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Passthru_Motion_Sensor",
+      "source": "Activates targeted items when certain objects pass through its sensor zone.",
+      "target": "เปิดใช้งานไอเทมเป้าหมายเมื่อวัตถุที่กำหนดผ่านเขตตรวจจับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Action_Harpoon_Attach",
+      "source": "Attach Target Pin",
+      "target": "ติดหมุดเป้าหมาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Allcaps_Battery_Actuator",
+      "source": "BATTERY SENSOR",
+      "target": "เซนเซอร์แบตเตอรี่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Allcaps_Button_Actuator",
+      "source": "BUTTON REPEATER",
+      "target": "รีพีตเตอร์ปุ่มกด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Battery_Actuator",
+      "source": "Battery Sensor",
+      "target": "เซนเซอร์แบตเตอรี่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Action_Reroute_Node_BranchCables",
+      "source": "Branch",
+      "target": "แยกสาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Button_Actuator",
+      "source": "Button Repeater",
+      "target": "รีพีตเตอร์ปุ่มกด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Allcaps_Counter_Actuator",
+      "source": "COUNT REPEATER",
+      "target": "รีพีตเตอร์นับจำนวน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Battery_Actuator_FullOrEmptyMode",
+      "source": "Charged or Empty",
+      "target": "เต็มหรือหมด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Battery_Actuator_FullMode",
+      "source": "Charged or Not Charged",
+      "target": "เต็มหรือไม่เต็ม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Counter_Actuator",
+      "source": "Count Repeater",
+      "target": "รีพีตเตอร์นับจำนวน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Action_Reroute_Node_Spawn",
+      "source": "Create Segment",
+      "target": "สร้างช่วงสาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Allcaps_Timer_Actuator",
+      "source": "DELAY REPEATER",
+      "target": "รีพีตเตอร์หน่วงเวลา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Timer_Actuator",
+      "source": "Delay Repeater",
+      "target": "รีพีตเตอร์หน่วงเวลา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Battery_Actuator_EmptyMode",
+      "source": "Empty or Not Empty",
+      "target": "หมดหรือไม่หมด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Storage_Actuator_EmptyMode",
+      "source": "Empty or Not Empty",
+      "target": "ว่างหรือไม่ว่าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Storage_Actuator_FullOrEmptyMode",
+      "source": "Full or Empty",
+      "target": "เต็มหรือว่าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Storage_Actuator_FullMode",
+      "source": "Full or Not Full",
+      "target": "เต็มหรือไม่เต็ม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Harpoon_InvalidTarget",
+      "source": "Hold over a valid item to target it.",
+      "target": "จ่อค้างไว้บนไอเทมที่ใช้งานได้เพื่อกำหนดเป้าหมาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Allcaps_Large_Sensor_Hoop_A",
+      "source": "LARGE SENSOR HOOP A",
+      "target": "ห่วงเซนเซอร์ขนาดใหญ่ A",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Allcaps_Large_Sensor_Hoop_B",
+      "source": "LARGE SENSOR HOOP B",
+      "target": "ห่วงเซนเซอร์ขนาดใหญ่ B",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Allcaps_Large_Ring_Sensor",
+      "source": "LARGE SENSOR RING",
+      "target": "วงแหวนเซนเซอร์ขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Large_Sensor_Hoop_A",
+      "source": "Large Sensor Hoop A",
+      "target": "ห่วงเซนเซอร์ขนาดใหญ่ A",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Large_Sensor_Hoop_B",
+      "source": "Large Sensor Hoop B",
+      "target": "ห่วงเซนเซอร์ขนาดใหญ่ B",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Large_Ring_Sensor",
+      "source": "Large Sensor Ring",
+      "target": "วงแหวนเซนเซอร์ขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Reroute_Node_NoSegmentsRemaining",
+      "source": "Maximum segments in use",
+      "target": "ใช้งานช่วงสายครบจำนวนสูงสุดแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Sticky_Actuator_Slotted",
+      "source": "Must be stuck to a valid item",
+      "target": "ต้องติดอยู่กับไอเทมที่ใช้งานได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Sticky_Actuator_InvalidTarget",
+      "source": "Not stuck to a valid item",
+      "target": "ไม่ได้ติดอยู่กับไอเทมที่ใช้งานได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Allcaps_Power_Actuator",
+      "source": "POWER SENSOR",
+      "target": "เซนเซอร์พลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Proximity_Actuator",
+      "source": "PROXIMITY REPEATER",
+      "target": "รีพีตเตอร์ระยะใกล้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Action_Reroute_Node_Pickup",
+      "source": "Pickup",
+      "target": "หยิบขึ้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Action_Reroute_Node_Drop",
+      "source": "Place Segment Pin",
+      "target": "วางหมุดต่อสาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Power_Actuator_UpEdgeMode",
+      "source": "Power Gained",
+      "target": "ได้รับพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Power_Actuator_UpOrDownEdgeMode",
+      "source": "Power Gained or Lost",
+      "target": "ได้รับหรือสูญเสียพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Power_Actuator_DownEdgeMode",
+      "source": "Power Lost",
+      "target": "สูญเสียพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Power_Actuator",
+      "source": "Power Sensor",
+      "target": "เซนเซอร์พลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Power_Actuator_Powered",
+      "source": "Powered",
+      "target": "มีพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Proximity_Actuator",
+      "source": "Proximity Repeater",
+      "target": "รีพีตเตอร์ระยะใกล้",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlPanel_Count_Header",
+      "source": "REPEAT COUNT",
+      "target": "จำนวนครั้งที่วนซ้ำ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlPanel_Timer_Header",
+      "source": "REPEAT DELAY",
+      "target": "หน่วงเวลาซ้ำ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Action_Reroute_Node_Destroy",
+      "source": "Remove Segment Pin",
+      "target": "ถอดหมุดต่อสาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Reroute_Node_DestroyWarning",
+      "source": "Removing this pin will remove any segments branched from it",
+      "target": "การถอดหมุดนี้จะลบช่วงสายที่แยกออกจากหมุดนี้ทั้งหมด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Allcaps_Reroute_Node",
+      "source": "SEGMENT PIN",
+      "target": "หมุดต่อสาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Allcaps_Storage_Actuator",
+      "source": "STORAGE SENSOR",
+      "target": "เซนเซอร์ช่องเก็บของ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Reroute_Node_OutOfRange",
+      "source": "Segment too long to be placed",
+      "target": "ช่วงสายยาวเกินกว่าจะวางได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Storage_Actuator",
+      "source": "Storage Sensor",
+      "target": "เซนเซอร์ช่องเก็บของ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Allcaps_Actuator_Harpoon",
+      "source": "TARGET PIN",
+      "target": "หมุดเป้าหมาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Power_Actuator_Unpowered",
+      "source": "Unpowered",
+      "target": "ไม่มีพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Battery_Actuator_WaitingForFullOrEmpty",
+      "source": "Waiting for batteries to fully charge or drain",
+      "target": "กำลังรอให้แบตเตอรี่ชาร์จเต็มหรือหมด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Battery_Actuator_WaitingForFull",
+      "source": "Waiting for batteries to fully charge",
+      "target": "กำลังรอให้แบตเตอรี่ชาร์จเต็ม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Battery_Actuator_WaitingForEmpty",
+      "source": "Waiting for batteries to fully drain",
+      "target": "กำลังรอให้แบตเตอรี่หมด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Battery_Actuator_WaitingForNotFull",
+      "source": "Waiting for batteries to not be fully charged",
+      "target": "กำลังรอให้แบตเตอรี่ไม่เต็ม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Battery_Actuator_WaitingForNotEmpty",
+      "source": "Waiting for batteries to not be fully drained",
+      "target": "กำลังรอให้แบตเตอรี่ไม่หมด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Storage_Actuator_WaitingForEmpty",
+      "source": "Waiting for storage to empty",
+      "target": "กำลังรอให้ช่องเก็บของว่าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Storage_Actuator_WaitingForFull",
+      "source": "Waiting for storage to fill",
+      "target": "กำลังรอให้ช่องเก็บของเต็ม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Storage_Actuator_WaitingForFullOrEmpty",
+      "source": "Waiting for storage to fill or empty",
+      "target": "กำลังรอให้ช่องเก็บของเต็มหรือว่าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Storage_Actuator_WaitingForNotEmpty",
+      "source": "Waiting for storage to stop being empty",
+      "target": "กำลังรอให้ช่องเก็บของไม่ว่าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Storage_Actuator_WaitingForNotFull",
+      "source": "Waiting for storage to stop being full",
+      "target": "กำลังรอให้ช่องเก็บของไม่เต็ม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Power_Actuator_WaitingForPowerGain",
+      "source": "Waiting to gain power",
+      "target": "กำลังรอรับพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Power_Actuator_WaitingForPowerLoss",
+      "source": "Waiting to lose power",
+      "target": "กำลังรอสูญเสียพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Counter_Actuator",
+      "source": "When activated a specified number of times, also activates any targeted items.",
+      "target": "เมื่อถูกกระตุ้นครบตามจำนวนครั้งที่กำหนด จะเปิดใช้งานไอเทมเป้าหมายทั้งหมดด้วย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Proximity_Actuator",
+      "source": "When activated, also activates any items in range.",
+      "target": "เมื่อถูกกระตุ้น จะเปิดใช้งานไอเทมทั้งหมดในระยะด้วย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Timer_Actuator",
+      "source": "When activated, also activates any targeted items after a specified delay.",
+      "target": "เมื่อถูกกระตุ้น จะเปิดใช้งานไอเทมเป้าหมายทั้งหมดหลังครบเวลาหน่วงที่กำหนด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Button_Actuator",
+      "source": "When activated, also activates any targeted items.",
+      "target": "เมื่อถูกกระตุ้น จะเปิดใช้งานไอเทมเป้าหมายทั้งหมดด้วย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Allcaps_XL_Sensor_Arch",
+      "source": "XL SENSOR ARCH",
+      "target": "ซุ้มเซนเซอร์ XL",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Allcaps_XL_Sensor_Canopy",
+      "source": "XL SENSOR CANOPY",
+      "target": "หลังคาเซนเซอร์ XL",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_XL_Sensor_Arch",
+      "source": "XL Sensor Arch",
+      "target": "ซุ้มเซนเซอร์ XL",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_XL_Sensor_Canopy",
+      "source": "XL Sensor Canopy",
+      "target": "หลังคาเซนเซอร์ XL",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Counter_Actuator_State",
+      "source": "{currCount} / {maxCount} activations",
+      "target": "กระตุ้นแล้ว {currCount} / {maxCount} ครั้ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlPanel_Timer_Selection",
+      "source": "{delay}",
+      "target": "{delay}",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Timer_Actuator_State",
+      "source": "{delay} cycle delay",
+      "target": "หน่วงเวลา {delay} รอบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Segment_Status",
+      "source": "{remainingCount} / {maxCount} segments available",
+      "target": "เหลือช่วงสาย {remainingCount} / {maxCount} ช่วง",
+      "status": "reviewed"
+    }
+  ]
+}

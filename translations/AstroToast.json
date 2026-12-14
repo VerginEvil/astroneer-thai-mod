@@ -1,0 +1,11 @@
+{
+  "namespace": "AstroToast",
+  "entries": [
+    {
+      "key": "PlayerMadeLandfall",
+      "source": "{0} {1}",
+      "target": "{0} {1}",
+      "status": "reviewed"
+    }
+  ]
+}

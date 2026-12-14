@@ -1,0 +1,41 @@
+{
+  "namespace": "Astro",
+  "entries": [
+    {
+      "key": "AstroTools",
+      "source": "Astro Tools",
+      "target": "เครื่องมือ Astro",
+      "status": "reviewed"
+    },
+    {
+      "key": "Discovered: {0}",
+      "source": "Discovered: {0}",
+      "target": "ค้นพบ: {0}",
+      "status": "reviewed"
+    },
+    {
+      "key": "ToolMenuTooltip",
+      "source": "Execute the {0} tool",
+      "target": "ใช้งานเครื่องมือ {0}",
+      "status": "reviewed"
+    },
+    {
+      "key": "AstroTooltip",
+      "source": "List of Astro tools",
+      "target": "รายการเครื่องมือ Astro",
+      "status": "reviewed"
+    },
+    {
+      "key": "Refresh Text",
+      "source": "Refresh",
+      "target": "รีเฟรช",
+      "status": "reviewed"
+    },
+    {
+      "key": "ToolMenuDescription",
+      "source": "{0}",
+      "target": "{0}",
+      "status": "reviewed"
+    }
+  ]
+}

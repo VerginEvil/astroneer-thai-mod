@@ -1,0 +1,281 @@
+{
+  "namespace": "CustomGameModeToolTips",
+  "entries": [
+    {
+      "key": "Settings_ModifiersAddPlanetModifierEntry",
+      "source": "ADD A MODIFIER TO THE ENTIRE PLANET",
+      "target": "เพิ่มตัวปรับแต่งให้ทั้งดาวเคราะห์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_ModifiersAddBiomeModifier",
+      "source": "Add a modifier to this biome. Biome Modifiers may scale the weight of the biome changing the likelihood that any voxel will be that biome, or they can scale the generated number of objects that are placed in the world using specified categories",
+      "target": "เพิ่มตัวปรับแต่งให้ไบโอมนี้ ตัวปรับแต่งไบโอมสามารถปรับน้ำหนักเพื่อเปลี่ยนโอกาสเกิดของไบโอม หรือปรับจำนวนวัตถุที่สร้างในโลกตามหมวดหมู่ที่กำหนดได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_StartingItem",
+      "source": "CHOOSE A STARTING ITEM FOR THIS SLOT ON THE BACKPACK OR TERRAIN TOOL",
+      "target": "เลือกไอเทมเริ่มต้นสำหรับสล็อตนี้บนเป้สะพายหลังหรือเครื่องปรับภูมิประเทศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_StartingBiome",
+      "source": "CHOOSE THE BIOME YOU WOULD PREFER TO INITIALLY LAND IN. RESULTS MAY VARY DEPENDING ON OTHER SETTINGS",
+      "target": "เลือกไบโอมที่ต้องการลงจอดเริ่มต้น ผลลัพธ์อาจต่างกันขึ้นอยู่กับการตั้งค่าอื่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_GeneralStartingPlanet",
+      "source": "CHOOSE THE PLANET FOR INITIAL LAUNCH",
+      "target": "เลือกดาวเคราะห์สำหรับลงจอดครั้งแรก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_RespawnShouldLimit",
+      "source": "IF ACTIVE, AVAILABLE RESPAWNS WILL BE DEFINED BY SETTINGS BELOW",
+      "target": "หากเปิดใช้งาน จำนวนครั้งการเกิดใหม่จะถูกกำหนดตามการตั้งค่าด้านล่าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_GeneralNoStartingShelter",
+      "source": "IF ACTIVE, NO STARTING SHELTER WILL BE CREATED UPON LANDFALL",
+      "target": "หากเปิดใช้งาน จะไม่มีการสร้างที่พักพิงเริ่มต้นเมื่อลงจอด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_FreeOxygen",
+      "source": "IF ACTIVE, OXYGEN IS UNLIMITED",
+      "target": "หากเปิดใช้งาน ออกซิเจนจะไม่จำกัด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_GeneralSkipLaunchSequence",
+      "source": "IF ACTIVE, THE DROPSHIP LAUNCH SEQUENCE WILL BE REPLACED WITH A LOADING SCREEN",
+      "target": "หากเปิดใช้งาน จะข้ามฉากปล่อยกระสวยและเปลี่ยนเป็นหน้าจอโหลดแทน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_StormsToggle",
+      "source": "IF ENABLED STORMS WILL NOT SPAWN. THIS PREVENTS GATHERING OF STORM DATA.",
+      "target": "หากเปิดใช้งาน พายุจะไม่เกิดขึ้น ทำให้ไม่สามารถเก็บข้อมูลพายุได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_Global_StormsToggle",
+      "source": "IF ENABLED STORMS WILL NOT SPAWN. THIS PREVENTS GATHERING OF STORM DATA. OVERRIDES CUSTOM GAME OPTION WHEN SET TO DISABLED.",
+      "target": "หากเปิดใช้งาน พายุจะไม่เกิดขึ้น ทำให้เก็บข้อมูลพายุไม่ได้ และจะทับค่าเกมกำหนดเองเมื่อปิดใช้งาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_RespawnLimitIndividually",
+      "source": "IF INACTIVE, RESPAWN LIMITS WILL BE SHARED COLLECTIVELY BY ALL ASTRONEERS ON SERVER, NOT PER INDIVIDUAL ASTRONEER. INITIAL LAUNCH IS NOT INCLUDED IN RESPAWN LIMIT",
+      "target": "หากปิดใช้งาน โควตาเกิดใหม่จะใช้ร่วมกันทั้งเซิร์ฟเวอร์ ไม่แยกตามแอสโทรเนียร์แต่ละคน การลงจอดครั้งแรกไม่นับรวม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_FirewallToggle",
+      "source": "If enabled, firewalls will not exist between underground layers",
+      "target": "หากเปิดใช้งาน จะไม่มีไฟร์วอลล์กั้นระหว่างชั้นใต้ดิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_GeneralLocalConfigName",
+      "source": "LOCAL CONFIG THAT WILL NOT BE UPLOADED IF CONFIG IS PUBLISHED",
+      "target": "ค่าตั้งท้องถิ่นที่จะไม่อัปโหลดเมื่อเผยแพร่การตั้งค่า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_PowerConsumption",
+      "source": "SCALES THE AMOUNT OF POWER DRAWN BY POWER CONSUMERS",
+      "target": "ปรับอัตราการใช้พลังงานของอุปกรณ์ทุกชนิด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_PowerGenerationWind",
+      "source": "SCALES THE POWER OUTPUT OF ALL WIND TURBINES",
+      "target": "ปรับกำลังผลิตพลังงานของกังหันลมทั้งหมด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_Modifiers_AmbientWindRate",
+      "source": "Scales the constant rate of wind on the planet",
+      "target": "ปรับอัตราความเร็วลมคงที่บนดาวเคราะห์นี้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_ToolStrength",
+      "source": "Scales the deformation rate of the Terrain Tool",
+      "target": "ปรับความเร็วในการปรับแต่งภูมิประเทศของเครื่องปรับภูมิประเทศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_Modifiers_RandomWind",
+      "source": "Scales the frequency of random wind gusts",
+      "target": "ปรับความถี่ของลมกระโชกแบบสุ่ม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_ResearchReward",
+      "source": "Scales the number of bytes gained from researching items",
+      "target": "ปรับจำนวนไบต์ที่ได้รับจากการวิจัยไอเทม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_Modifiers_Chess",
+      "source": "Scales the number of chess piece objects being spawned",
+      "target": "ปรับจำนวนชิ้นส่วนหมากรุกที่เกิดในโลก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_Modifiers_Props",
+      "source": "Scales the number of decorators being spawned",
+      "target": "ปรับจำนวนวัตถุตกแต่งฉากที่เกิดในโลก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_Modifiers_Hazards",
+      "source": "Scales the number of hazards being spawned",
+      "target": "ปรับจำนวนสิ่งอันตรายที่เกิดในโลก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_Modifiers_LandingPads",
+      "source": "Scales the number of natural landing zones spawned",
+      "target": "ปรับจำนวนจุดลงจอดธรรมชาติที่เกิดในโลก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_Modifiers_POIs",
+      "source": "Scales the number of point of interest objects being spawned",
+      "target": "ปรับจำนวนจุดน่าสนใจ (POI) ที่เกิดในโลก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_Modifiers_Puzzles",
+      "source": "Scales the number of puzzles being spawned",
+      "target": "ปรับจำนวนปริศนาที่เกิดในโลก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_Modifiers_RailMissions",
+      "source": "Scales the number of rail mission specific objects that are spawned",
+      "target": "ปรับจำนวนวัตถุเฉพาะภารกิจรางรถไฟที่เกิดในโลก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_Modifiers_Harvestables",
+      "source": "Scales the number of research sample objects being spawned",
+      "target": "ปรับจำนวนตัวอย่างวิจัยที่เกิดในโลก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_Modifiers_Resources",
+      "source": "Scales the number of resources being spawned",
+      "target": "ปรับจำนวนทรัพยากรที่เกิดในโลก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_Modifiers_SnailShells",
+      "source": "Scales the number of snail shell mission specific objects that are spawned",
+      "target": "ปรับจำนวนวัตถุเฉพาะภารกิจเปลือกหอยทากที่เกิดในโลก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_Modifiers_SpacePorts",
+      "source": "Scales the number of space ports spawned",
+      "target": "ปรับจำนวนท่าอวกาศที่เกิดในโลก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_PowerGeneration",
+      "source": "Scales the power output of all generators",
+      "target": "ปรับกำลังผลิตพลังงานของเครื่องกำเนิดไฟฟ้าทุกชนิด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_PowerGenerationSolar",
+      "source": "Scales the power output of all solar generators",
+      "target": "ปรับกำลังผลิตพลังงานของแผงโซลาร์เซลล์ทั้งหมด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_OxygenConsumption",
+      "source": "Scales the rate at which oxygen is consumed",
+      "target": "ปรับอัตราการใช้ออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_ToolSize",
+      "source": "Scales the size of Terrain Tool's deformation target area",
+      "target": "ปรับขนาดพื้นที่ปรับแต่งของเครื่องปรับภูมิประเทศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_ResearchSpeed",
+      "source": "Scales the speed at which items are researched",
+      "target": "ปรับความเร็วในการวิจัยไอเทม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_Modifiers_Gravity",
+      "source": "Scales the strength of gravity on this planet",
+      "target": "ปรับความแรงของแรงโน้มถ่วงบนดาวเคราะห์นี้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_Modifiers_BiomeWeight",
+      "source": "Scales the weight of the biome making it less or more likely for voxels to be this biome",
+      "target": "ปรับน้ำหนักของไบโอมเพื่อเพิ่มหรือลดโอกาสที่พื้นที่จะเป็นไบโอมนี้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_ModfiiersAddBiomeEntry",
+      "source": "Select a biome from this planet to modify",
+      "target": "เลือกไบโอมบนดาวเคราะห์นี้เพื่อปรับแต่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_ModifierAddPlanetEntry",
+      "source": "Select a planet to modify",
+      "target": "เลือกดาวเคราะห์เพื่อปรับแต่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_Modifiers_Seed",
+      "source": "Sets the numerical seed used by the random number generation for this planet during terrain generation and object placement",
+      "target": "กำหนดค่า Seed ตัวเลขสำหรับสุ่มสร้างภูมิประเทศและจัดวางวัตถุบนดาวเคราะห์นี้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_StartingBytes",
+      "source": "THE NUMBER OF STARTING BYTES",
+      "target": "จำนวนไบต์เริ่มต้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_VP_Alpha",
+      "source": "THE STARTING PROTECTION LEVEL FOR VIRUS ALPHA",
+      "target": "ระดับการป้องกันไวรัส Alpha เริ่มต้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_VP_Delta",
+      "source": "THE STARTING PROTECTION LEVEL FOR VIRUS DELTA",
+      "target": "ระดับการป้องกันไวรัส Delta เริ่มต้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_VP_Zeta",
+      "source": "THE STARTING PROTECTION LEVEL FOR VIRUS ZETA",
+      "target": "ระดับการป้องกันไวรัส Zeta เริ่มต้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_RespawnDefaultLimit",
+      "source": "THIS LIMIT DETERMINES NUMBER OF RESPAWNS PER INDIVIDUAL OR RESPAWNS SHARED BY ALL ASTRONEERS ON SERVER. IF THE HOST DIES WITH NO RESPAWNS REMAINING IN A NON-DEDICATED SERVER THE GAME WILL BE CONVERTED TO CREATIVE MODE",
+      "target": "กำหนดจำนวนครั้งเกิดใหม่ต่อคนหรือใช้ร่วมกันทุกคนในเซิร์ฟเวอร์ หากโฮสต์ตายจนหมดโควตาในเซิร์ฟเวอร์ทั่วไป เกมจะเปลี่ยนเป็นโหมดสร้างสรรค์",
+      "status": "reviewed"
+    }
+  ]
+}

@@ -1,0 +1,185 @@
+{
+  "namespace": "DCipherVirusProtectionStrings",
+  "entries": [
+    {
+      "key": "DCipher_VirusTitle_Alpha",
+      "source": "ALPHA",
+      "target": "แอลฟา",
+      "status": "reviewed"
+    },
+    {
+      "key": "DCipher_Tooltip_Description",
+      "source": "An item that decodes Rootkits and Storm Data.\n\nFrank cobbled together the D-Cipher to help provide Storm Protection and restore items in the Research Catalog. The D-Cipher can also be used to create Counterhack Keys.",
+      "target": "อุปกรณ์สำหรับถอดรหัสรูทคิตและข้อมูลพายุ\n\nFrank ประกอบ D-Cipher ขึ้นมาเพื่อช่วยมอบเกราะป้องกันพายุและกู้คืนไอเทมในแค็ตตาล็อกวิจัย นอกจากนี้ยังใช้ D-Cipher สร้างคีย์แฮ็กกลับได้อีกด้วย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_DCipher_Printed",
+      "source": "An item that decodes Rootkits and Storm Data.\n\nFrank cobbled together the D-Cipher to help provide Storm Protection and restore items in the Research Catalog. The D-Cipher can also be used to create Counterhack Keys.\n\nMust be powered.",
+      "target": "อุปกรณ์สำหรับถอดรหัสรูทคิตและข้อมูลพายุ\n\nFrank ประกอบ D-Cipher ขึ้นมาเพื่อช่วยมอบเกราะป้องกันพายุและกู้คืนไอเทมในแค็ตตาล็อกวิจัย นอกจากนี้ยังใช้ D-Cipher สร้างคีย์แฮ็กกลับได้อีกด้วย\n\nต้องจ่ายพลังงานเพื่อใช้งาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "DCipher_DCipherName_AllCaps",
+      "source": "D-CIPHER",
+      "target": "D-CIPHER",
+      "status": "reviewed"
+    },
+    {
+      "key": "DCipher_DCipherTitle",
+      "source": "D-Cipher",
+      "target": "D-Cipher",
+      "status": "reviewed"
+    },
+    {
+      "key": "DCipher_VirusTitle_Delta",
+      "source": "DELTA",
+      "target": "เดลตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "DCipher_KitDetailEntry_InstallRootKit",
+      "source": "INSTALL ROOTKIT",
+      "target": "ติดตั้งรูทคิต",
+      "status": "reviewed"
+    },
+    {
+      "key": "DCipher_KitDetailHeader",
+      "source": "Kit Details",
+      "target": "รายละเอียดชุดเครื่องมือ",
+      "status": "reviewed"
+    },
+    {
+      "key": "DCipher_Generic_KitLocked",
+      "source": "LOCKED",
+      "target": "ล็อกอยู่",
+      "status": "reviewed"
+    },
+    {
+      "key": "DCipher_Generic_NoRootKitInstalled",
+      "source": "NO ROOTKIT INSTALLED",
+      "target": "ยังไม่ได้ติดตั้งรูทคิต",
+      "status": "reviewed"
+    },
+    {
+      "key": "DCipher_Generic_HackingDelay_Complete",
+      "source": "PROVIDES MAXIMUM LEVEL OF PROTECTION",
+      "target": "มอบการป้องกันระดับสูงสุด",
+      "status": "reviewed"
+    },
+    {
+      "key": "DCipher_Generic_HackingDelay_Large",
+      "source": "PROVIDES MEDIUM LEVEL OF PROTECTION",
+      "target": "มอบการป้องกันระดับปานกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "DCipher_Generic_HackingDelay_Small",
+      "source": "PROVIDES MINIMUM LEVEL OF PROTECTION",
+      "target": "มอบการป้องกันระดับต่ำสุด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_DCipher_Printed",
+      "source": "Portable D-Cipher",
+      "target": "D-Cipher แบบพกพา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Tooltip_DCipher_Printed",
+      "source": "Portable Translation Tool",
+      "target": "เครื่องมือถอดรหัสแบบพกพา",
+      "status": "reviewed"
+    },
+    {
+      "key": "DCipher_KitDetailEntry_RemainingDataRequired",
+      "source": "REMAINING DATA REQUIRED",
+      "target": "ข้อมูลที่ยังต้องการ",
+      "status": "reviewed"
+    },
+    {
+      "key": "DCipher_Generic_RequiredData",
+      "source": "REQUIRED DATA",
+      "target": "ข้อมูลที่ต้องการ",
+      "status": "reviewed"
+    },
+    {
+      "key": "DCipher_Generic_RootKitRequired",
+      "source": "ROOTKIT\nREQUIRED",
+      "target": "ต้องใช้\nรูทคิต",
+      "status": "reviewed"
+    },
+    {
+      "key": "DCipher_Generic_RootKitInstalled",
+      "source": "ROOTKIT INSTALLED",
+      "target": "ติดตั้งรูทคิตแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "DCipher_Generic_Anitvirus_LevelPrefix",
+      "source": "STORM PROTECTION LEVEL:",
+      "target": "ระดับเกราะป้องกันพายุ:",
+      "status": "reviewed"
+    },
+    {
+      "key": "DCipher_Tooltip_Subtitle",
+      "source": "Translation Tool",
+      "target": "เครื่องมือถอดรหัส",
+      "status": "reviewed"
+    },
+    {
+      "key": "DCipher_UnHack_Catalog_Alpha",
+      "source": "UNHACK LOCKED ALPHA CATALOG SCHEMATICS",
+      "target": "กู้คืนพิมพ์เขียวแอลฟาที่ถูกล็อกในแค็ตตาล็อก",
+      "status": "reviewed"
+    },
+    {
+      "key": "DCipher_Unhack_Catalog_Delta",
+      "source": "UNHACK LOCKED DELTA CATALOG SCHEMATICS",
+      "target": "กู้คืนพิมพ์เขียวเดลตาที่ถูกล็อกในแค็ตตาล็อก",
+      "status": "reviewed"
+    },
+    {
+      "key": "DCipher_Unhack_Catalog_Zeta",
+      "source": "UNHACK LOCKED ZETA CATALOG SCHEMATICS",
+      "target": "กู้คืนพิมพ์เขียวซีตาที่ถูกล็อกในแค็ตตาล็อก",
+      "status": "reviewed"
+    },
+    {
+      "key": "DCipher_Generic_KitUnlocked",
+      "source": "UNLOCKED",
+      "target": "ปลดล็อกแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "DCipher_Generic_CounterhackKey_Access",
+      "source": "UNLOCKS CRAFTING FOR COUNTERHACK KEY",
+      "target": "ปลดล็อกการสร้างคีย์แฮ็กกลับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "DCipher_Generic_KitDetailsDescription",
+      "source": "Unlock Storm Protection levels to push back against Bl!tZ's Storm effects.",
+      "target": "ปลดล็อกระดับเกราะป้องกันพายุเพื่อต้านทานผลกระทบจากพายุของ Bl!tZ",
+      "status": "reviewed"
+    },
+    {
+      "key": "DCipher_Generic_StormDataSubmission1",
+      "source": "You have submitted 1 storm data",
+      "target": "คุณส่งข้อมูลพายุแล้ว 1 ชิ้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "DCipher_Generic_StormDataSubmission3",
+      "source": "You have submitted 3 storm data",
+      "target": "คุณส่งข้อมูลพายุแล้ว 3 ชิ้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "DCipher_VirusTitle_Zeta",
+      "source": "ZETA",
+      "target": "ซีตา",
+      "status": "reviewed"
+    }
+  ]
+}

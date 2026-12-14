@@ -1,0 +1,845 @@
+{
+  "namespace": "U32_ExpansionItems",
+  "entries": [
+    {
+      "key": "Description_FinalEncounterActivation",
+      "source": "\"There's one last Firewall standing between you and Bl!tZ. Thanks to the data you collected from the Storms, all you need to do now is hit the button.\"\n\n-Frank",
+      "target": "\"เหลือไฟร์วอลล์ด่านสุดท้ายขวางระหว่างคุณกับ Bl!tZ แล้ว ด้วยข้อมูลที่คุณเก็บมาจากพายุ ตอนนี้ก็แค่กดปุ่มได้เลย\"\n\n-Frank",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_FinalFieldShelter",
+      "source": "\"Things are looking scary down here. Figured you might need one of these in case the worst happens.\"\n\n-Frank",
+      "target": "\"ข้างล่างนั่นดูท่าไม่ค่อยดีเลย คิดว่าคุณน่าจะต้องใช้เจ้านี่เผื่อเกิดเหตุฉุกเฉินขึ้นมาน่ะ\"\n\n-Frank",
+      "status": "reviewed"
+    },
+    {
+      "key": "LogData_Group4_Item5_Description",
+      "source": "($((1 kn0w wh0000000%\n\n*&%som3t#1nGs_wR)nG!@@#\n \nhear @{// m33333333%}##\n\nIf you’re readin’&%*\n\n@#!to Fran####\n\n{G0t U, bu$yb0dy}",
+      "target": "($((ฉันรู้ว่าครัยยยยยย%\n\n*&%มีบางอย่าง_ผ1ดปกต1!@@#\n \nได้ยิน @{// ฉานม้ายยยยย%}##\n\nถ้ากำลังอ่านอยู่&%*\n\n@#!ถึง Fran####\n\n{จับตัวได้แล้ว, จอมจุ้น}",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_VaultPart",
+      "source": "A Key to Alpha Vault",
+      "target": "กุญแจสู่คลังนิรภัยแอลฟา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_VaultPart1",
+      "source": "A Key to Delta Vault",
+      "target": "กุญแจสู่คลังนิรภัยเดลตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_VaultPart2",
+      "source": "A Key to Zeta Vault",
+      "target": "กุญแจสู่คลังนิรภัยซีตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_GlitchShelter",
+      "source": "A Permanent Base. Shelters provide a Save Point, Power, and Oxygen.\n\nFrank installed a built-in RTG on the the ceiling of this Shelter.\n\nProduces 1U/S.",
+      "target": "ฐานถาวร ที่พักพิงมีจุดบันทึกเกม พลังงาน และออกซิเจนให้\n\nFrank ติดตั้ง RTG ในตัวไว้บนเพดานของที่พักพิงนี้\n\nผลิตพลังงาน 1U/S",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Vault",
+      "source": "A protected cache sent by Frank",
+      "target": "คลังนิรภัยที่ Frank ส่งมาให้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_AccessSlot_Alpha",
+      "source": "ALPHA GATEWAY TERMINAL ACCESS SLOT",
+      "target": "ช่องเสียบเทอร์มินัลเกตเวย์แอลฟา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Rootkit",
+      "source": "ALPHA ROOTKIT",
+      "target": "รูทคิตแอลฟา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_RepairShard_Alpha",
+      "source": "ALPHA SHARD",
+      "target": "ชิ้นส่วนแอลฟา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Vault",
+      "source": "ALPHA VAULT",
+      "target": "คลังนิรภัยแอลฟา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_VaultPart",
+      "source": "ALPHA VAULT KEY",
+      "target": "กุญแจคลังนิรภัยแอลฟา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Vault2",
+      "source": "Activate the Vault to access the Vault Keys.  Rotate and place the correct keys into proper position to access the Zeta Rootkit.",
+      "target": "เปิดใช้งานคลังนิรภัยเพื่อเข้าถึงกุญแจคลังนิรภัย หมุนและวางกุญแจที่ถูกต้องให้ตรงตำแหน่งเพื่อรับรูทคิตซีตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Vault",
+      "source": "Activate the Vault to access the Vault Keys. Rotate and place the correct keys into proper position to access the Alpha Rootkit.",
+      "target": "เปิดใช้งานคลังนิรภัยเพื่อเข้าถึงกุญแจคลังนิรภัย หมุนและวางกุญแจที่ถูกต้องให้ตรงตำแหน่งเพื่อรับรูทคิตแอลฟา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Vault1",
+      "source": "Activate the Vault to access the Vault Keys. Rotate and place the correct keys into proper position to access the Delta Rootkit.",
+      "target": "เปิดใช้งานคลังนิรภัยเพื่อเข้าถึงกุญแจคลังนิรภัย หมุนและวางกุญแจที่ถูกต้องให้ตรงตำแหน่งเพื่อรับรูทคิตเดลตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "FrankManuals_LogData_Group0_Item3_Title",
+      "source": "Aeoluz",
+      "target": "เอโอลุซ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_FinalAccesKey",
+      "source": "Aeoluz Core Access Key",
+      "target": "คีย์เข้าถึงแกนกลางเอโอลุซ",
+      "status": "reviewed"
+    },
+    {
+      "key": "FrankManuals_LogData_Group0_Item3_Description",
+      "source": "Aeoluz ain't a place that exists outside the ATP. This is a custom job. It's like a planet, within a planet, within a planet...\n\nThe Gateways still exist and are serving as terminals that provide protection for the Firewalls around Aeoluz's Core. If we could counterhack the Gateways and power 'em, we might be able to overload the Firewalls and shut them down.\n\nProblem is, there's a pretty powerful Storm surrounding each one. I can't in good conscience send ya in there without some sorta protection.",
+      "target": "เอโอลุซไม่ได้มีอยู่จริงนอก ATP นี่คืองานสร้างเฉพาะขึ้นมา เหมือนดาวเคราะห์ที่ซ้อนอยู่ในดาวเคราะห์ ซ้อนอยู่ในดาวเคราะห์อีกที...\n\nพวกเกตเวย์ยังมีอยู่ และทำหน้าที่เป็นเทอร์มินัลคอยป้องกันไฟร์วอลล์รอบแกนกลางของเอโอลุซ ถ้าเราแฮ็กกลับเกตเวย์แล้วจ่ายไฟให้มันได้ ก็อาจทำให้ไฟร์วอลล์โอเวอร์โหลดจนดับลงได้\n\nปัญหาคือรอบ ๆ แต่ละจุดมีพายุรุนแรงขวางอยู่ ฉันปล่อยให้เธอเข้าไปโดยไม่มีเครื่องป้องกันไม่ได้หรอกนะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_AccessKey_Alpha",
+      "source": "Alpha Gateway Terminal Access Key",
+      "target": "คีย์เข้าถึงเทอร์มินัลเกตเวย์แอลฟา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AccessSlot_Alpha",
+      "source": "Alpha Gateway Terminal Access Slot",
+      "target": "ช่องเสียบเทอร์มินัลเกตเวย์แอลฟา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Rootkit",
+      "source": "Alpha Rootkit",
+      "target": "รูทคิตแอลฟา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_RepairShard_Alpha",
+      "source": "Alpha Shard",
+      "target": "ชิ้นส่วนแอลฟา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Vault",
+      "source": "Alpha Vault",
+      "target": "คลังนิรภัยแอลฟา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_VaultPart",
+      "source": "Alpha Vault Key",
+      "target": "กุญแจคลังนิรภัยแอลฟา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_VaultPart",
+      "source": "Alpha Vault Keys must be configured in the proper rotation and placement to open the Vault.",
+      "target": "ต้องจัดวางและหมุนกุญแจคลังนิรภัยแอลฟาให้ถูกตำแหน่งเพื่อเปิดคลังนิรภัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_FrankStache05",
+      "source": "Anyhoo, we owe ya big time! The simulation and everyone in it woulda been all zeroes and no ones if it weren’t for you.\n\nThat was some real hero stuff. Thanks a million, pal.",
+      "target": "เอาเถอะ พวกเราเป็นหนี้บุญคุณเธอครั้งใหญ่เลย! จำลองนี้กับทุกคนในนี้คงกลายเป็นเลขศูนย์หมดไปแล้วถ้าไม่ได้เธอช่วยไว้\n\nนั่นมันวีรกรรมของจริงเลยล่ะ ขอบคุณมากนะเพื่อน",
+      "status": "reviewed"
+    },
+    {
+      "key": "FrankManuals_LogData_Group0_Item6_Description",
+      "source": "Bl!tZ may control this instance, but if we can tap into some of the data holdin' this planet together, we can fight back. To do that, you'll need a Rootkit. I'm packaging up the ones I scrapped together and sendin' em through in protected Vaults. Hopefully, the Vault encryption I installed will keep Bl!tZ out long enough for you to grab 'em.\n\nYou're gonna need a way to decode any data we find, so I've also cobbled together a unit for that. The D-Cipher can read both Rootkits and Storm Data and with any luck, it'll provide you with Storm Protection and unlock the blueprints that are hacked.\n\nIf you get enough Storm Data, the D-Cipher can also generate Counterhack Keys. With these, we can unlock the Gateway Terminals protecting Bl!tZ's Firewalls.",
+      "target": "ถึง Bl!tZ จะคุมเซิร์ฟเวอร์นี้ไว้ แต่ถ้าเราเจาะเข้าถึงข้อมูลที่ยึดดาวดวงนี้ไว้ได้ เราก็สู้กลับได้ และเพื่อทำแบบนั้น เธอต้องใช้รูทคิต ฉันกำลังรวบรวมอันที่พอประกอบได้แล้วส่งผ่านเข้ามาในคลังนิรภัยแบบเข้ารหัส หวังว่าตัวเข้ารหัสที่ฉันใส่ไว้จะกัน Bl!tZ ออกไปได้นานพอให้เธอไปเก็บมานะ\n\nเธอจะต้องมีตัวถอดรหัสข้อมูลที่หาได้ด้วย ฉันเลยประกอบเครื่องมือสำหรับงานนี้ไว้ให้ เครื่อง D-Cipher อ่านได้ทั้งรูทคิตและข้อมูลพายุ แถมถ้าโชคดี มันจะสร้างเกราะป้องกันพายุและปลดล็อกพิมพ์เขียวที่ถูกแฮ็กคืนมาให้ด้วย\n\nถ้าเธอเก็บข้อมูลพายุได้มากพอ D-Cipher ยังสร้างคีย์แฮ็กกลับได้ด้วย ใช้มันปลดล็อกเทอร์มินัลเกตเวย์ที่คุ้มกันไฟร์วอลล์ของ Bl!tZ ได้เลย",
+      "status": "reviewed"
+    },
+    {
+      "key": "LogData_Group4_Item2_Title",
+      "source": "Breakdown",
+      "target": "จุดแตกหัก",
+      "status": "reviewed"
+    },
+    {
+      "key": "LogData_Group1_Item2_Description",
+      "source": "Breaking this simulation has been too easy. It’s almost not worth destroying the whole Astroneer Training Program. Such a shame I’m committed to it now.\n\nWhat's the point of having a perfect world if there's still a bunch of annoying bugs sharing it?\n\nI don't need the rest of the crew, and maintaining their instances within the ATP is seriously limiting the resources available for my world.  Obviously, the only solution is get rid of it all.\n\nAnd if someday, perchance, EXO does manage to rescue me...well, I'll just tell them that idiot Frank messed something up. The whole crew was lost in the process, and it was all I could do to save myself.\n\nA tragedy really. They'll probably give me a medal.",
+      "target": "การพังระบบจำลองนี้ง่ายเกินคาด จนแทบไม่คุ้มที่จะทำลายโปรแกรมฝึกอบรมแอสโทรเนียร์ทั้งหมดเลย น่าเสียดายที่ฉันลงมือมาขนาดนี้แล้ว\n\nจะมีโลกที่สมบูรณ์แบบไปทำไมถ้ายังมีพวกตัวน่ารำคาญมาอยู่ร่วมด้วย\n\nฉันไม่ต้องการลูกเรือที่เหลือ แถมการรักษาอินสแตนซ์ของคนพวกนั้นไว้ใน ATP ยังกินทรัพยากรของโลกฉันไปเปล่า ๆ ทางออกเดียวที่ชัดที่สุดคือกำจัดทิ้งให้หมด\n\nและถ้าสักวัน EXO เกิดมาช่วยฉันได้ขึ้นมา... ก็แค่บอกไปว่าเจ้าทึ่ม Frank ทำอะไรสักอย่างพัง ลูกเรือทั้งหมดเลยหายสาบสูญ ฉันทำได้แค่เอาตัวรอดมาเท่านั้น\n\nน่าเศร้าจริง ๆ พวกนั้นคงมอบเหรียญกล้าหาญให้ฉันด้วยซ้ำมั้ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "LogData_Group1_Item1_Title",
+      "source": "Burn Book",
+      "target": "สมุดบัญชีดำ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_AccessKey_Alpha",
+      "source": "COUNTERHACK KEY ALPHA",
+      "target": "คีย์แฮ็กกลับแอลฟา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_AccessKey_Delta",
+      "source": "COUNTERHACK KEY DELTA",
+      "target": "คีย์แฮ็กกลับเดลตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_AccessKey_Zeta",
+      "source": "COUNTERHACK KEY ZETA",
+      "target": "คีย์แฮ็กกลับซีตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "LogData_Group4_Item5_Title",
+      "source": "Caught in The Web",
+      "target": "ติดกับดักใยแมงมุม",
+      "status": "reviewed"
+    },
+    {
+      "key": "LogData_Group4_Item4_Description",
+      "source": "Comparing Lyn’s file to my notes has confirmed it: Lyn is actively destroying the ATP.\n\nThis realization makes the situation even scarier than I imagined. All signs point to Lyn being power-hungry. Her disdain and disregard for others make her dangerous. Harm to Astroneers could be a byproduct of her actions or something she’s purposely doing. If she feels the universe owes her, what would stop her from taking what she believes is her due? Moral conventions certainly wouldn’t. Neither would rules.\n\nBut what’s the point of destroying the sim she’s also living in? Self-sacrifice would never be her thing.\n\nUnless... What if while our world crumbles, she can feed on its power? The ATP falling apart may not be a side effect of whatever she’s up to. It might be the purpose.\n\nI gotta let Frank know.",
+      "target": "เมื่อเทียบแฟ้มของ Lyn กับบันทึกของฉันแล้ว ยืนยันได้แน่ชัด: Lyn กำลังทำลาย ATP อยู่จริง ๆ\n\nเรื่องนี้ทำให้สถานการณ์น่ากลัวกว่าที่ฉันคิดไว้มาก ทุกสัญญาณชี้ว่า Lyn กระหายอำนาจ ความเหยียดหยามและไม่ใยดีผู้อื่นทำให้เธออันตราย อันตรายต่อแอสโทรเนียร์อาจเป็นผลข้างเคียงหรือสิ่งที่เธอตั้งใจทำเลยก็ได้ ถ้าเธอรู้สึกว่าจักรวาลติดค้างเธออยู่ อะไรจะหยุดเธอจากการทวงคืนสิ่งที่เธอคิดว่าสมควรได้ล่ะ ศีลธรรมคงไม่ กฎระเบียบก็คงไม่เช่นกัน\n\nแต่จะทำลายระบบจำลองที่ตัวเองก็อาศัยอยู่ไปทำไม การเสียสละตัวเองไม่ใช่นิสัยเธอแน่\n\nเว้นเสียแต่... ถ้าในขณะที่โลกของพวกเราพังทลาย เธอสามารถสูบพลังงานของมันมาใช้ได้ล่ะ การที่ ATP พังลงอาจไม่ใช่ผลข้างเคียงจากสิ่งที่เธอกำลังทำ แต่มันอาจเป็นเป้าหมายหลักเลยก็ได้\n\nฉันต้องรีบแจ้ง Frank แล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_FinalAccessKey1",
+      "source": "Core Counterhack Key 1",
+      "target": "คีย์แฮ็กกลับแกนกลาง 1",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_FinalAccessKey2",
+      "source": "Core Counterhack Key 2",
+      "target": "คีย์แฮ็กกลับแกนกลาง 2",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_FinalAccessKey3",
+      "source": "Core Counterhack Key 3",
+      "target": "คีย์แฮ็กกลับแกนกลาง 3",
+      "status": "reviewed"
+    },
+    {
+      "key": "LogData_Group1_Item3_Title",
+      "source": "Core Values",
+      "target": "ค่านิยมหลัก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AccessKey_Alpha",
+      "source": "Counterhack Key Alpha",
+      "target": "คีย์แฮ็กกลับแอลฟา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AccessKey_Delta",
+      "source": "Counterhack Key Delta",
+      "target": "คีย์แฮ็กกลับเดลตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AccessKey_Zeta",
+      "source": "Counterhack Key Zeta",
+      "target": "คีย์แฮ็กกลับซีตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Rootkit",
+      "source": "D-Cipher Item",
+      "target": "ไอเทม D-Cipher",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_AccessSlot_Delta",
+      "source": "DELTA GATEWAY TERMINAL ACCESS SLOT",
+      "target": "ช่องเสียบเทอร์มินัลเกตเวย์เดลตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Rootkit1",
+      "source": "DELTA ROOTKIT",
+      "target": "รูทคิตเดลตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_RepairShard_Delta",
+      "source": "DELTA SHARD",
+      "target": "ชิ้นส่วนเดลตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Vault1",
+      "source": "DELTA VAULT",
+      "target": "คลังนิรภัยเดลตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_VaultPart1",
+      "source": "DELTA VAULT KEY",
+      "target": "กุญแจคลังนิรภัยเดลตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "LogData_Group1_Item4_Description",
+      "source": "Damn it! Damn it!! DAMN IT!!!\n\nIt's everywhere. There's nowhere left to run!\n\nThey're gone. The whole crew is gone. The ship is out of control, and there's no one at the helm. I can hear it scratching at the walls...moving through the vents. My head is throbbing... This can't be real. It can't be real...\n\n...It's right outside the door.\n\nHow does it know my name? How does it know– \n\n[TRANSMISSION UNINTELLIGIBLE]",
+      "target": "บ้าเอ๊ย! บ้าเอ๊ย!! บ้าที่สุด!!!\n\nมันอยู่ทุกที่ ไม่มีทางหนีเหลือแล้ว!\n\nพวกนั้นหายไปหมด ลูกเรือหายไปทั้งลำ ยานเสียการควบคุม ไม่มีใครอยู่ตรงแผงบังคับการเลย ฉันได้ยินเสียงมันขูดผนัง...เคลื่อนไหวอยู่ในช่องระบายอากาศ หัวฉันปวดตุบ ๆ... นี่ต้องไม่ใช่เรื่องจริง มันเป็นไปไม่ได้...\n\n...มันอยู่ข้างนอกประตูนี้แล้ว\n\nมันรู้ชื่อฉันได้ยังไง มันรู้ได้ยัง— \n\n[สัญญาณสื่อสารขาดหาย]",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Generic_Lore_Circuit",
+      "source": "Data Circuit",
+      "target": "วงจรข้อมูล",
+      "status": "reviewed"
+    },
+    {
+      "key": "LogData_Group3_Item4_Title",
+      "source": "Data Not Found",
+      "target": "ไม่พบข้อมูล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_AccessKey_Delta",
+      "source": "Delta Gateway Terminal Access Key",
+      "target": "คีย์เข้าถึงเทอร์มินัลเกตเวย์เดลตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AccessSlot_Delta",
+      "source": "Delta Gateway Terminal Access Slot",
+      "target": "ช่องเสียบเทอร์มินัลเกตเวย์เดลตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Rootkit1",
+      "source": "Delta Rootkit",
+      "target": "รูทคิตเดลตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_RepairShard_Delta",
+      "source": "Delta Shard",
+      "target": "ชิ้นส่วนเดลตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Vault1",
+      "source": "Delta Vault",
+      "target": "คลังนิรภัยเดลตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_VaultPart1",
+      "source": "Delta Vault Key",
+      "target": "กุญแจคลังนิรภัยเดลตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_VaultPart1",
+      "source": "Delta Vault Keys must be configured in the proper rotation and placement to open the Vault.",
+      "target": "ต้องจัดวางและหมุนกุญแจคลังนิรภัยเดลตาให้ถูกตำแหน่งเพื่อเปิดคลังนิรภัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_FinalFieldShelter",
+      "source": "Emergency Redeploy Station",
+      "target": "สถานีฉุกเฉินเคลื่อนที่",
+      "status": "reviewed"
+    },
+    {
+      "key": "LogData_Group3_Item3_Title",
+      "source": "Empty Shell",
+      "target": "เปลือกว่างเปล่า",
+      "status": "reviewed"
+    },
+    {
+      "key": "LogData_Group3_Item1_Title",
+      "source": "Everything is Fine",
+      "target": "ทุกอย่างยังดีอยู่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_BoneLog",
+      "source": "External Scan Data from the ESS Fortuna",
+      "target": "ข้อมูลสแกนภายนอกจากยาน ESS Fortuna",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_FrankManual",
+      "source": "FRANK'S EMERGENCY MANUAL",
+      "target": "คู่มือฉุกเฉินของ Frank",
+      "status": "reviewed"
+    },
+    {
+      "key": "LogData_Group4_Item4_Title",
+      "source": "Found You",
+      "target": "เจอตัวแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_FrankStache",
+      "source": "Frank Capiano",
+      "target": "Frank Capiano",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_FinalEncounterActivation",
+      "source": "Frank's Core Firewall Override",
+      "target": "ตัวข้ามระบบไฟร์วอลล์แกนกลางของ Frank",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_FrankManual",
+      "source": "Frank's Emergency Manual",
+      "target": "คู่มือฉุกเฉินของ Frank",
+      "status": "reviewed"
+    },
+    {
+      "key": "FrankManuals_LogData_Group0_Group",
+      "source": "Frank's Instruction Manual",
+      "target": "คู่มือแนะนำของ Frank",
+      "status": "reviewed"
+    },
+    {
+      "key": "LogData_Group4_Item2_Description",
+      "source": "Frank’s got a better vantage point into the inner workings of the ATP and he agrees that someone’s messing with it. While Nishka heals and Frank fixes, I’ve done what I do best: poke my nose into everyone’s doings. Professionally, of course. Everything points to us running out of time before the ATP’s destroyed, so I’ve got to work fast.\n\nAs the Elysium’s Psychologist, I know the minds of the crew best. My list of suspects is narrow, but there’s a fair share of outliers. Even the algorithms of the Astroneer Program can’t completely prevent Astros who are disgruntled or self-serving. EXO nurtures positive growth and we do our best for those who struggle.\n\nBut I know more than most that there are some people who are just plain dangerous.\n\nWith whoever we’re dealing with now, something somewhere went awfully wrong.",
+      "target": "Frank มองเห็นการทำงานภายในของ ATP ได้ชัดกว่า และเขาก็เห็นด้วยว่ามีคนกำลังแทรกแซงระบบอยู่ ระหว่างที่ Nishka คอยเยียวยาและ Frank คอยซ่อมแซม ฉันก็ทำสิ่งที่ตัวเองถนัดที่สุด: สืบเสาะเรื่องของทุกคนอย่างเงียบ ๆ ตามหลักวิชาชีพน่ะนะ ทุกอย่างชี้ว่าเวลาของพวกเราเหลือน้อยลงทุกทีก่อนที่ ATP จะถูกทำลาย ฉันจึงต้องเร่งมือ\n\nในฐานะนักจิตวิทยาประจำยาน Elysium ฉันรู้จักจิตใจของลูกเรือดีที่สุด รายชื่อผู้ต้องสงสัยของฉันแคบลงมาก แต่ก็ยังมีคนนอกกรอบอยู่ไม่น้อย แม้แต่อัลกอริทึมของโปรแกรมแอสโทรเนียร์ก็ไม่อาจคัดกรองนักสำรวจที่ไม่พอใจหรือเห็นแก่ตัวออกได้หมด EXO ส่งเสริมการเติบโตในทางที่ดีและพยายามช่วยเหลือผู้ที่มีปัญหาอย่างเต็มที่\n\nแต่ฉันรู้ดียิ่งกว่าใครว่ามีบางคนที่อันตรายโดยเนื้อแท้\n\nไม่ว่าเรากำลังรับมือกับใครอยู่ตอนนี้ มีบางสิ่งบางอย่างผิดพลาดอย่างร้ายแรงไปแล้วแน่นอน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_GlitchShelter",
+      "source": "GLITCH SHELTER",
+      "target": "ที่พักพิงกลิตช์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_RepairShard",
+      "source": "Gateway Fragment",
+      "target": "ชิ้นส่วนเกตเวย์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_GlitchShelter",
+      "source": "Glitch Shelter",
+      "target": "ที่พักพิงกลิตช์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Catalog_Item_Status_Hacked",
+      "source": "HACKED",
+      "target": "ถูกแฮ็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_FrankStache",
+      "source": "Head of Maintenance, ESS Elysium",
+      "target": "หัวหน้าฝ่ายซ่อมบำรุง ยาน ESS Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_FrankStache03",
+      "source": "Hey listen... I know I’m nuthin’ special, just some chump with a wrench, but I'm someone, you know? A person, with my own, like...outlook! \n\nYou standin' up to Lyn—that really inspired me, is what I'm sayin'.",
+      "target": "ฟังนะ... ฉันรู้ว่าตัวเองไม่ใช่คนพิเศษอะไร แค่คนซ่อมเครื่องถือประแจธรรมดา ๆ แต่ฉันก็มีตัวตนเหมือนกันนะ เข้าใจไหม มีความคิดความอ่านเป็นของตัวเอง! \n\nการที่เธอกล้ายืนหยัดสู้กับ Lyn นั่นแหละที่เป็นแรงบันดาลใจให้ฉัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_FrankStache01",
+      "source": "Hey! We did it! Good job, pal!\n\nUh... I know, right? Not exactly what I was expecting neither. I'd shake your hand, but uh...well. I kinda miss my body, if I’m bein’ honest. \n\nEVA tried reassuring me that my consciousness is still intact...so yeah. She's back online, by the way, and sends her regards.",
+      "target": "เฮ้! เราทำได้แล้ว! เก่งมากเพื่อน!\n\nเอ่อ... รู้ใช่ไหมล่ะ ไม่เหมือนที่คาดไว้เท่าไหร่เหมือนกัน อยากจะจับมือแสดงความยินดีนะ แต่...ก็นะ พูดตรง ๆ ก็แอบคิดถึงร่างกายตัวเองอยู่เหมือนกัน \n\nEVA พยายามปลอบว่าจิตสำนึกของฉันยังอยู่ครบ...ก็ประมาณนั้นแหละ อ้อ เธอกลับมาออนไลน์แล้วนะ ฝากความคิดถึงมาด้วย",
+      "status": "reviewed"
+    },
+    {
+      "key": "LogData_Group3_Item3_Description",
+      "source": "He’s gone!\n\nI went out to check on my Generator, and when I looked back, my shelter had disappeared with [0%x// inside it. I always take him with me wherever I go—why didn’t I take him this time? Because I’m a selfish dummy! All I could do was run around and look everywhere for him on this whole empty planet. I looked until I couldn’t look anymore, but I can’t find him.\n\nHe was all I had. We’ve been here in the ATP together for I don’t know how long, just him and me. I promised [0%x// I would never leave him. Please don’t let him be gone forever.\n\nPlease forgive me, [0%x//. I’m the worst Astroneer in the world! I deserve everything that’s happening to me.\n\nI hate this. I hate me.",
+      "target": "เขาหายไปแล้ว!\n\nฉันออกไปดูเครื่องปั่นไฟ พอหันกลับมา ที่พักพิงของฉันก็หายไปพร้อมกับ [0%x// ที่อยู่ข้างใน ปกติฉันพาเขาไปด้วยทุกที่—ทำไมคราวนี้ถึงไม่พาไปด้วยนะ? เพราะฉันมันเห็นแก่ตัวไงล่ะ! ฉันได้แต่วิ่งตามหาเขาไปทั่วดาวที่ว่างเปล่าดวงนี้ หาจนแทบไม่เหลือแรงแต่ก็หาไม่เจอ\n\nเขามีอยู่แค่นั้นสำหรับฉัน เราอยู่ใน ATP ด้วยกันมานานแค่ไหนแล้วก็ไม่รู้ มีแค่เขากับฉัน ฉันสัญญาไว้กับ [0%x// ว่าจะไม่มีวันทิ้งเขา ได้โปรดอย่าให้เขาหายไปตลอดกาลเลย\n\nยกโทษให้ฉันด้วยนะ [0%x// ฉันมันแอสโทรเนียร์ที่แย่ที่สุดในโลก! ฉันสมควรได้รับทุกอย่างที่เกิดขึ้นแล้ว\n\nฉันเกลียดเรื่องนี้ ฉันเกลียดตัวเอง",
+      "status": "reviewed"
+    },
+    {
+      "key": "FrankManuals_LogData_Group0_Item4_Description",
+      "source": "I ain't quite sure yet what Bl!tZ is cookin' up, but you can be sure it ain't good. I'm seeing massive power surges from Aeoluz's Core right now and that's got me worryin'.\n\nThe Firewalls are one thing, but that Core's security is on another level. If I can get enough information from the Storms, I might be able to scrap together some special Counterhack Keys to bust up Bl!tZ's plans.",
+      "target": "ฉันยังไม่แน่ใจนักว่า Bl!tZ กำลังวางแผนอะไรอยู่ แต่รับรองได้ว่าไม่ใช่เรื่องดีแน่ ตอนนี้ฉันตรวจพบพลังงานพุ่งสูงมหาศาลจากแกนกลางของเอโอลุซ ซึ่งมันน่าเป็นห่วงมาก\n\nพวกไฟร์วอลล์ก็เรื่องหนึ่ง แต่ระบบป้องกันของแกนกลางนั่นมันคนละระดับกันเลย ถ้าฉันได้ข้อมูลจากพายุมากพอ อาจจะประกอบคีย์แฮ็กกลับแบบพิเศษเพื่อพังแผนของ Bl!tZ ได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "FrankManuals_LogData_Group0_Item1_Title",
+      "source": "IN CASE OF EMERGENCY",
+      "target": "กรณีฉุกเฉิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "LogData_Group1_Item1_Description",
+      "source": "If I were to use one adjective to describe myself, it would be: phenomenal.  \n\nThat’s why I ended up as the Computer Systems Administator on the Elysium, a ship of supposed elites. Elites...ha! Turns out, they’re all a bunch of idiots who nearly got us killed. I'm sure I could have prevented us from crashing...however it happened.\n\nAnd now, thanks to those fools, we’re stuck in this ATP...trapped in a glitchy simulation and waiting for a rescue that might never arrive. The tedium is maddening. Definitely a worst-case scenario...for the others.\n\nFor me, I can bend this universe to my will. The rules of reality no longer apply. Lyn can be SO much more here.\n\nThis is Bl!tZ’s world now.",
+      "target": "ถ้าให้ใช้คำหนึ่งคำนิยามตัวฉันเอง คำนั้นคงเป็น: ปรากฏการณ์  \n\nนั่นแหละเหตุผลที่ฉันได้เป็นผู้ดูแลระบบคอมพิวเตอร์บนยาน Elysium ยานที่รวมพวกหัวกะทิ...หึ! ที่แท้ก็แค่พวกโง่เง่าที่เกือบพาเราตายกันหมด ฉันมั่นใจว่าตัวเองป้องกันไม่ให้ยานตกได้แน่...ไม่ว่ามันจะเกิดจากอะไรก็ตาม\n\nและตอนนี้ เพราะพวกโง่พวกนั้น เราถึงมาติดอยู่ใน ATP นี้...ติดอยู่ในระบบจำลองที่เต็มไปด้วยบั๊ก รอคอยการช่วยเหลือที่อาจไม่มีวันมาถึง ความน่าเบื่อมันชวนคลั่งจริง ๆ ชัดเจนเลยว่าเป็นสถานการณ์เลวร้ายที่สุด...สำหรับคนอื่นน่ะนะ\n\nสำหรับฉัน ฉันดัดแปลงจักรวาลนี้ได้ตามใจชอบ กฎเกณฑ์ของความจริงใช้ไม่ได้ที่นี่อีกต่อไป Lyn เป็นอะไรได้มากกว่านี้อีกเยอะในที่แห่งนี้\n\nตอนนี้ที่นี่คือโลกของ Bl!tZ แล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_FrankStache04",
+      "source": "It may take some time before the crew gets rescued, but now we know the whole crew ain't gonna be able to leave the ATP—like yours truly.\n\nSome of us are stuck here due to Mind File damage, and if this experience has taught me anything, it's that someone is gonna need to step up and make the ATP a home for those Astros left behind.\n\nYou made me wanna be that guy. And uh...I kinda have all sorts of access to the ATP now.",
+      "target": "อาจต้องใช้เวลาอีกสักพักกว่าลูกเรือจะได้รับการช่วยเหลือ แต่ตอนนี้เรารู้แล้วว่าไม่ใช่ทุกคนที่จะออกจาก ATP ได้—อย่างเช่นตัวฉันเอง\n\nพวกเราบางคนติดอยู่ที่นี่เพราะไฟล์จิตใจเสียหาย และถ้าประสบการณ์นี้สอนอะไรฉันสักอย่าง ก็คือต้องมีใครสักคนลุกขึ้นมาทำให้ ATP เป็นบ้านสำหรับแอสโทรเนียร์ที่ต้องอยู่ต่อ\n\nเธอทำให้ฉันอยากเป็นคนคนนั้น และเอ่อ...ตอนนี้ฉันก็มีสิทธิ์เข้าถึงระบบ ATP แทบทุกส่วนแล้วด้วยสิ",
+      "status": "reviewed"
+    },
+    {
+      "key": "LogData_Group4_Item3_Description",
+      "source": "I’ve narrowed down my suspects to three Astroneers.\n\nConductor Bell is standoffish and believes she’s smarter than those she works with. Her superiors report she is, in fact, smarter than those she works with. They recommend leaving her to her own devices because “what she comes up with works better anyway.” Her records are pristine. She’s a builder, not a destroyer.\n\nEXO has received numerous complaints about Doctor Stone. He misunderstands communications. His experiments cause destruction of property. Astroneer Resources notes his excessive use of “please advise” in his correspondence. He’s indifferent to the safety of all people, including himself. Dr. Stone is also thorough in his documentation and dedicated to his work. Science is his top priority, and thwarting it is not.\n\nLyn Carrington, though... She’s an interesting one. Computer Systems Administrator who rose up through the ranks quickly before her advancement stopped. She’s reported to be a solid worker who knows her stuff but often clashes with colleagues. An isolated type that lodges complaints about nearly everyone, those working under her and superiors alike. Sometimes, she doesn’t even refer to them by name. “That idiot” is her favorite target, but “that dumb one” and “annoying pudding-sack\"\" get lots of attention, too. Red flags all over the place with this one.",
+      "target": "ฉันคัดกรองผู้ต้องสงสัยเหลือแอสโทรเนียร์อยู่สามคน\n\nผู้ควบคุมยาน Bell เป็นคนถือตัวและเชื่อว่าตัวเองฉลาดกว่าเพื่อนร่วมงาน ซึ่งหัวหน้าของเธอก็รายงานว่าเธอฉลาดกว่าเพื่อนร่วมงานจริง ๆ และแนะนำให้ปล่อยเธอทำงานตามลำพังเพราะ \"สิ่งที่เธอคิดค้นมันใช้ได้ดีกว่าอยู่ดี\" ประวัติเธอสะอาดหมดจด เธอคือนักสร้าง ไม่ใช่นักทำลาย\n\nส่วน Doctor Stone นั้น EXO ได้รับคำร้องเรียนนับไม่ถ้วน เขามักเข้าใจการสื่อสารผิดพลาด การทดลองของเขาทำทรัพย์สินเสียหาย ฝ่ายทรัพยากรแอสโทรเนียร์บันทึกว่าเขาใช้คำว่า \"โปรดชี้แนะ\" พร่ำเพรื่อในเอกสาร และไม่แยแสความปลอดภัยของใครทั้งนั้นรวมถึงตัวเอง ทว่า Dr. Stone บันทึกข้อมูลละเอียดถี่ถ้วนและทุ่มเทให้งาน วิทยาศาสตร์คือสิ่งสำคัญที่สุดของเขา ไม่ใช่การทำลายล้าง\n\nแต่ Lyn Carrington นี่สิ... เธอน่าสนใจมาก ผู้ดูแลระบบคอมพิวเตอร์ที่ไต่เต้าขึ้นมาอย่างรวดเร็วก่อนการเลื่อนตำแหน่งจะชะงักลง มีรายงานว่าเธอทำงานเก่ง รู้จริง แต่ปะทะกับเพื่อนร่วมงานบ่อยครั้ง เป็นคนสันโดษที่ยื่นร้องเรียนแทบทุกคน ทั้งลูกน้องและหัวหน้า บางครั้งยังไม่เรียกชื่อด้วยซ้ำ \"เจ้าทึ่มนั่น\" เป็นคำโปรดของเธอ แต่ \"เจ้าโง่นั่น\" กับ \"ถุงพุดดิ้งน่ารำคาญ\"\" ก็ถูกใช้บ่อยไม่แพ้กัน สัญญาณอันตรายเต็มไปหมดเลยคนนี้",
+      "status": "reviewed"
+    },
+    {
+      "key": "LogData_Group3_Item2_Title",
+      "source": "Losing Ground",
+      "target": "สูญเสียพื้นที่",
+      "status": "reviewed"
+    },
+    {
+      "key": "LogData_Group1_Item2_Title",
+      "source": "Magnum Opus",
+      "target": "ผลงานชิ้นเอก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Header_FrankManual",
+      "source": "Maintenance, ESS Elysium",
+      "target": "ฝ่ายซ่อมบำรุง ยาน ESS Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "LogData_Group3_Group",
+      "source": "Memory Loss",
+      "target": "ความจำเสื่อม",
+      "status": "reviewed"
+    },
+    {
+      "key": "LogData_Group4_Item1_Title",
+      "source": "Methodical Madness",
+      "target": "ความคลั่งอย่างเป็นระบบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "LogData_Group4_Group",
+      "source": "Mind Games",
+      "target": "เกมจิตวิทยา",
+      "status": "reviewed"
+    },
+    {
+      "key": "LogData_Group1_Item3_Description",
+      "source": "My favorite part of any plan: that exciting feeling of not knowing if you’ll succeed.\n\nKidding. I know I’m about to win.\n\nIt would be a flawless mission if not for this tiny pest trying to mess up my day. Not that it matters. The only way to stop my virus now is by shutting down the planet Core. Not that I'm worried; my security system is impenetrable.\n\nAll that’s left is to release the virus and delete the crew.\n\nFeature complete.",
+      "target": "ส่วนที่ฉันชอบที่สุดของทุกแผนการ: ความรู้สึกตื่นเต้นที่ไม่รู้ว่าจะสำเร็จหรือเปล่า\n\nล้อเล่นน่า ฉันรู้อยู่แล้วว่าตัวเองกำลังจะชนะ\n\nนี่คงเป็นภารกิจที่ไร้ที่ติไปแล้วถ้าไม่มีแมลงตัวจ้อยนี่คอยมาขวางทาง ถึงอย่างนั้นก็ไม่สำคัญหรอก วิธีเดียวที่จะหยุดไวรัสของฉันตอนนี้คือการปิดแกนกลางของดาว ซึ่งฉันไม่กังวลเลย ระบบป้องกันของฉันเจาะไม่เข้า\n\nสิ่งที่เหลือก็แค่ปล่อยไวรัสและลบลูกเรือทิ้งให้หมด\n\nสมบูรณ์แบบพร้อมใช้งาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_FrankStache02",
+      "source": "Not real sure what happened to me. Must be somethin’ Lyn did to my Mind File, but don’t sweat it. You did what had to be done, and ol' Franky is still here.\n\nBesides, that cuckoo’s been after me ever since the Elysium. Man, Lyn Carrington... Who woulda thought? I knew she had a chip on her shoulder, but woo! \n\nNot all Astros are good people, y'know? Heck, she even deleted my personal instance. What a jerk! ",
+      "target": "ไม่แน่ใจเหมือนกันว่าเกิดอะไรขึ้นกับฉัน คงเป็นฝีมือ Lyn ที่ทำอะไรกับไฟล์จิตใจของฉันแน่ ๆ แต่ไม่ต้องคิดมาก เธอทำในสิ่งที่จำเป็นต้องทำแล้ว และตาแก่ Frank คนนี้ก็ยังอยู่ดี\n\nอีกอย่าง ยัยเพี้ยนนั่นตามจองล้างจองผลาญฉันมาตั้งแต่บนยาน Elysium แล้ว ให้ตายสิ Lyn Carrington... ใครจะไปคิดว่าจะเป็นเธอ รู้ว่าเธอเป็นคนเจ้าคิดเจ้าแค้น แต่โห!\n\nใช่ว่าแอสโทรเนียร์ทุกคนจะเป็นคนดีหรอกนะรู้ไหม แถมเธอยังลบอินสแตนซ์ส่วนตัวของฉันทิ้งอีก ใจดำชะมัด! ",
+      "status": "reviewed"
+    },
+    {
+      "key": "LogData_Group3_Item2_Description",
+      "source": "Okay, we’ve sent like a hundred message requests. I feel bad because I don’t want to annoy anyone, but I think something may be wrong. The planets aren’t supposed to be vanishing too, are they? Because three of them are just gone. Like, that’s not part of the simulation, is it? If it is, that’s totally fine, I just want to make sure.\n\nI bet all this weirdness will stop soon, but we’re packing up the rocket to move our shelter again, just in case. It’s so cute when [0%x// tries to help, haha! If only he’d stop shaking so much. I’m starting to wonder if something is wrong with him too, but I don’t know anything about Space Snails.\n\nThe fact that EXO isn’t responding is kind of worrying me. Like a lot. It got me wondering if maybe they’re ignoring me. Or even worse, maybe they aren’t responding because no one is there, and now I can’t stop thinking about that. I’m starting to get a little scared.\n\nAm I alone in the ATP?",
+      "target": "โอเค เราส่งคำขอข้อความไปเป็นร้อยรอบแล้ว ฉันรู้สึกผิดนะเพราะไม่อยากไปรบกวนใคร แต่คิดว่าน่าจะมีอะไรผิดปกติแน่ ๆ ดาวเคราะห์พวกนั้นไม่ควรหายไปด้วยใช่ไหม? เพราะตอนนี้หายไปแล้วตั้งสามดวง แบบว่า นั่นไม่ได้อยู่ในระบบจำลองใช่ไหม? ถ้าใช่ก็ไม่เป็นไร แค่อยากเช็กให้ชัวร์\n\nเดี๋ยวเรื่องแปลก ๆ พวกนี้ก็คงหยุดไปเอง แต่เราก็กำลังเก็บของขึ้นจรวดเพื่อย้ายที่พักพิงอีกรอบเผื่อไว้ น่ารักดีนะเวลา [0%x// พยายามช่วย ฮ่า ๆ! ขอแค่เขาหยุดสั่นลงบ้างก็ดี ฉันเริ่มสงสัยแล้วว่าเขาก็เป็นอะไรด้วยหรือเปล่า แต่ฉันไม่รู้อะไรเกี่ยวกับหอยทากอวกาศเลย\n\nการที่ EXO ไม่ตอบกลับเลยทำให้ฉันกังวลมาก กังวลจริง ๆ จนเริ่มคิดแล้วว่าบางทีพวกนั้นอาจจะเมินฉันอยู่ หรือแย่กว่านั้น อาจไม่มีใครอยู่ตอบแล้วก็ได้ และตอนนี้ฉันก็หยุดคิดเรื่องนั้นไม่ได้เลย ฉันเริ่มกลัวนิด ๆ แล้ว\n\nฉันอยู่คนเดียวใน ATP หรือเปล่านะ?",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_BoneLog",
+      "source": "Personal Log, Dr. Janiel Jacoby",
+      "target": "บันทึกส่วนตัว ดร. Janiel Jacoby",
+      "status": "reviewed"
+    },
+    {
+      "key": "LogData_Group1_Item1_Subtitle",
+      "source": "Personal Log, Lyn Carrington",
+      "target": "บันทึกส่วนตัว Lyn Carrington",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_AccessSlot_Alpha",
+      "source": "Place Counterhack Key Alpha here to retrieve Alpha Shards.",
+      "target": "ใส่คีย์แฮ็กกลับแอลฟาที่นี่เพื่อรับชิ้นส่วนแอลฟา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_AccessSlot_Delta",
+      "source": "Place Counterhack Key Delta here to retrieve Delta Shards.",
+      "target": "ใส่คีย์แฮ็กกลับเดลตาที่นี่เพื่อรับชิ้นส่วนเดลตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_AccessSlot_Zeta",
+      "source": "Place Counterhack Key Zeta here to retrieve Zeta Shards.",
+      "target": "ใส่คีย์แฮ็กกลับซีตาที่นี่เพื่อรับชิ้นส่วนซีตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_RepairShard_Alpha",
+      "source": "Place in correct orientation to restore the Alpha Gateway Terminal.",
+      "target": "วางให้ถูกทิศทางเพื่อซ่อมแซมเทอร์มินัลเกตเวย์แอลฟา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_RepairShard_Delta",
+      "source": "Place in correct orientation to restore the Delta Gateway Terminal.",
+      "target": "วางให้ถูกทิศทางเพื่อซ่อมแซมเทอร์มินัลเกตเวย์เดลตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_RepairShard_Zeta",
+      "source": "Place in correct orientation to restore the Zeta Gateway Terminal.",
+      "target": "วางให้ถูกทิศทางเพื่อซ่อมแซมเทอร์มินัลเกตเวย์ซีตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "FrankManuals_LogData_Group0_Item2_Title",
+      "source": "Research Catalog Restoration",
+      "target": "การกู้คืนแค็ตตาล็อกวิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_AccessSlot",
+      "source": "SLOT",
+      "target": "สล็อต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_StormData",
+      "source": "STORM DATA",
+      "target": "ข้อมูลพายุ",
+      "status": "reviewed"
+    },
+    {
+      "key": "FrankManuals_LogData_Group0_Item5_Title",
+      "source": "Storms",
+      "target": "พายุ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_CounterhackKeyhole",
+      "source": "TEMP PUT COUNTERHACK KEY HERE",
+      "target": "ชั่วคราว: ใส่คีย์แฮ็กกลับที่นี่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_CounterhackKeyhole",
+      "source": "TEMP PUT COUNTERHACK KEY HERE",
+      "target": "ชั่วคราว: ใส่คีย์แฮ็กกลับที่นี่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_FinalEncounterActivation",
+      "source": "THE D.E.M.",
+      "target": "D.E.M.",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_FrankStache06",
+      "source": "That was some real hero stuff. Thanks a million, pal.",
+      "target": "นั่นมันวีรกรรมของจริงเลยล่ะ ขอบคุณมากนะเพื่อน",
+      "status": "reviewed"
+    },
+    {
+      "key": "FrankManuals_LogData_Group0_Item4_Title",
+      "source": "The Core",
+      "target": "แกนกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "FrankManuals_LogData_Group0_Item2_Description",
+      "source": "The Research Catalog is a hot mess since breakin' into Bl!tZ's instance. Here's whatcha need to know:\n\nLocked --> Can be unlocked with Bytes\n\nHacked --> May be restored with a Rootkit and then unlocked with Bytes\n\nI don't know if we can get all your files back. Some of the Hacked blueprints may be too damaged to recover on Aeoluz, but with any luck, most of the files may still be salvageable.",
+      "target": "แค็ตตาล็อกวิจัยเละเทะไปหมดตั้งแต่บุกเข้ามาในเซิร์ฟเวอร์ของ Bl!tZ นี่คือสิ่งที่เธอต้องรู้:\n\nล็อกอยู่ --> ปลดล็อกได้ด้วยไบต์\n\nถูกแฮ็ก --> กู้คืนได้ด้วยรูทคิต แล้วค่อยปลดล็อกด้วยไบต์\n\nฉันไม่รู้ว่าจะกู้ไฟล์ทั้งหมดของเธอกลับมาได้ไหม พิมพ์เขียวที่ถูกแฮ็กบางอันอาจเสียหายเกินกว่าจะกู้บนเอโอลุซได้ แต่ถ้าโชคดี ไฟล์ส่วนใหญ่ก็น่าจะยังกู้คืนมาได้อยู่นะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "FrankManuals_LogData_Group0_Item5_Description",
+      "source": "The Storms on Aeoluz ain't like the Storms we used to have in the ATP for mission training. These ones ain't natural weather phenomena... They're more like computer viruses.\n\nSteppin' into one without some kinda Storm Protection is a fool's game—they'll drain your life support system in an instant if you're not goin' in prepared.\n\nUnfortunately, outside the basic protection I can give ya through a Rootkit, you'll need to collect Storm Data from the Storms and feed it into the D-Cipher to get more protection.\n\nYou don't hafta maximize your Storm Protection, but the more data you can get from those Storms, the easier this place will be to navigate.\n\nAs a bonus, we can generate Counterhack Keys for the Gateway Terminals with enough Storm Data in hand.",
+      "target": "พายุบนเอโอลุซไม่เหมือนพายุที่เราเคยเจอใน ATP ตอนฝึกภารกิจ พวกนี้ไม่ใช่ปรากฏการณ์สภาพอากาศตามธรรมชาติ... แต่มันเหมือนไวรัสคอมพิวเตอร์มากกว่า\n\nการเดินเข้าไปโดยไม่มีเกราะป้องกันพายุก็เหมือนคนโง่—มันจะสูบระบบยังชีพของเธอจนหมดในพริบตาถ้าไม่เตรียมตัวไปให้ดี\n\nน่าเสียดายที่นอกจากเกราะป้องกันพื้นฐานที่ฉันให้ผ่านรูทคิตได้แล้ว เธอต้องเก็บข้อมูลพายุจากในพายุแล้วป้อนเข้าเครื่อง D-Cipher เพื่อเพิ่มระดับการป้องกัน\n\nเธอไม่จำเป็นต้องอัปเกรดเกราะป้องกันพายุจนเต็มก็ได้ แต่ยิ่งได้ข้อมูลจากพายุมากเท่าไหร่ ก็ยิ่งสำรวจที่นี่ได้ง่ายขึ้นเท่านั้น\n\nแถมยังได้โบนัสเป็นคีย์แฮ็กกลับสำหรับเทอร์มินัลเกตเวย์เมื่อมีข้อมูลพายุมากพออีกด้วย",
+      "status": "reviewed"
+    },
+    {
+      "key": "LogData_Group3_Item1_Description",
+      "source": "The funniest thing happened to us today! So, me and my snail, [0%x//, went on our walk like we do every day. We climbed the mountain to go to our favorite spot when we noticed the trees looked different—like gone different!\n\nWell, I kinda freaked out, haha, because I was worried a giant creature ate them and that it still might be nearby. We ran all the way back to our shelter, and I was hyperventilating so much I thought I was going to pass out! Then [0%x// made a weird sound, I looked back, and you wouldn’t believe it—the entire mountain disappeared! Funny, right?\n\nLike I don’t even know if there’s EXO Protocol for that. We sent a message on a request rocket to get an answer, but we haven’t gotten a response yet. They’re super busy, I know, so I’m sure they’ll get back to us as soon as they can.\n\nOh, and my rover vanished too, just after lunch. That’s totally fine though because we never really use it anyway. I kinda forgot how it works actually, haha.",
+      "target": "วันนี้เกิดเรื่องตลกสุด ๆ กับพวกเรา! คือฉันกับหอยทากของฉัน [0%x// ออกไปเดินเล่นตามปกติทุกวัน พอปีนขึ้นภูเขาไปจุดโปรดก็สังเกตว่าต้นไม้ดูแปลกไป—แบบว่าหายไปเลย!\n\nตอนแรกฉันแอบตกใจนะ ฮ่า ๆ เพราะกลัวว่าจะมีสัตว์ยักษ์มากินมันไปแล้วยังวนเวียนอยู่แถวนี้ พวกเราเลยวิ่งหนีกลับที่พักพิงกันสุดชีวิต ฉันหายใจหอบจนเกือบเป็นลม! แล้ว [0%x// ก็ส่งเสียงแปลก ๆ ฉันหันกลับไปดู และไม่อยากจะเชื่อเลย—ภูเขาหายไปทั้งลูก! ตลกดีเนอะ?\n\nฉันไม่รู้ด้วยซ้ำว่ามีระเบียบปฏิบัติของ EXO สำหรับเรื่องแบบนี้ไหม เราส่งข้อความไปกับจรวดคำร้องเพื่อขอคำตอบแล้ว แต่ยังไม่ได้รับการตอบกลับ คงเพราะพวกเขายุ่งมากแหละ เดี๋ยวว่างเมื่อไหร่ก็คงตอบกลับมาเอง\n\nอ้อ รถสำรวจของฉันก็หายไปด้วยนะ หลังมื้อเที่ยงนี่เอง แต่ไม่เป็นไรหรอกเพราะปกติเราก็ไม่ค่อยได้ใช้มันอยู่แล้ว จริง ๆ ฉันก็ลืมวิธีขับไปแล้วด้วยซ้ำ ฮ่า ๆ",
+      "status": "reviewed"
+    },
+    {
+      "key": "LogData_Group4_Item1_Description",
+      "source": "The world feels like it’s near breaking apart. Glitching and storms and all kinds of disturbances have kept Nishka and I busy.\n\nAs usual, Nishka’s been prioritizing the well-being of the Astroneers affected by the ATP destabilizing. Her concern is warranted, what with data missing and storms brewing. She’s preoccupied by the harm caused by all the chaos.\n\nI, however, see patterns.\n\nWhat’s happening is too precise and purposeful to be random. Something is speeding up the sim’s destruction, unweaving the very fabric of the code.\n\nI’m sure an Astro is behind this. I don’t know who or why, but I aim to find out.",
+      "target": "โลกราวกับใกล้จะแตกสลาย อาการกลิตช์ พายุ และความปั่นป่วนสารพัดทำให้ฉันกับ Nishka วุ่นวายกันไม่หยุด\n\nตามปกติ Nishka ให้ความสำคัญกับสวัสดิภาพของแอสโทรเนียร์ที่ได้รับผลกระทบจากความไม่เสถียรของ ATP เป็นอันดับแรก ความกังวลของเธอสมเหตุสมผลดี ทั้งข้อมูลที่สูญหายและพายุที่ก่อตัว เธอมัวแต่เป็นห่วงผลกระทบจากความโกลาหลทั้งหมดนี้\n\nแต่ฉันกลับมองเห็นรูปแบบ\n\nสิ่งที่เกิดขึ้นมันแม่นยำและจงใจเกินกว่าจะเป็นเรื่องบังเอิญ มีบางอย่างกำลังเร่งการทำลายล้างระบบจำลอง ถอดรื้อโครงสร้างของโค้ดทีละส่วน\n\nฉันมั่นใจว่าต้องมีแอสโทรสักคนอยู่เบื้องหลัง ยังไม่รู้ว่าเป็นใครหรือทำไปทำไม แต่ฉันตั้งใจจะสืบให้รู้ให้ได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "LogData_Group3_Item4_Description",
+      "source": "There’s nothing left.\n\nThe planets are gone. No more Sylva, no more Novus. I had to take my rocket to the moon, then the rocket disappeared too, but what does it matter? There’s nowhere left to go.\n\nMy shelter’s gone. I can’t send messages.\n\nLooking out at all this grayness around me and all that blackness above, I’ve never felt so empty, so alone. It’s just me and the moon.\n\nThe stars have started blinking out, one by one. What happens when they’re all gone? Am I next? Is this what it’s like to die? Am I already dead? Will anyone know or even care?\n\nIf only I could see [0%x// one last time.",
+      "target": "ไม่เหลืออะไรเลย\n\nดาวเคราะห์หายไปหมดแล้ว ไม่มีซิลวา ไม่มีโนวัสอีกต่อไป ฉันต้องขึ้นจรวดหนีมาที่ดวงจันทร์ แล้วจรวดก็หายไปอีก แต่จะสำคัญอะไรอีกล่ะ? ไม่มีที่ไหนให้ไปอีกแล้ว\n\nที่พักพิงก็หายไป ฉันส่งข้อความไม่ได้แล้ว\n\nมองออกไปเห็นแต่ความเวิ้งว้างสีเทารอบตัวและความมืดมิดเบื้องบน ฉันไม่เคยรู้สึกว่างเปล่าและโดดเดี่ยวขนาดนี้มาก่อน เหลือแค่ฉันกับดวงจันทร์\n\nดวงดาวเริ่มดับแสงลงทีละดวง ถ้าดับหมดแล้วจะเกิดอะไรขึ้น? ต่อไปจะเป็นฉันไหม? ความตายเป็นแบบนี้เองหรือเปล่า? หรือจริง ๆ ฉันตายไปแล้ว? จะมีใครรู้หรือสนใจบ้างไหม?\n\nขอแค่ได้เห็น [0%x// อีกสักครั้งก็ยังดี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_FrankManual",
+      "source": "This panel contains information from Frank regarding Aeoluz and relevant instructions.",
+      "target": "แผงนี้บรรจุข้อมูลจาก Frank เกี่ยวกับเอโอลุซและคำแนะนำที่เกี่ยวข้อง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_AccessKey_Alpha",
+      "source": "Use in Alpha Gateway Terminal to gain access to Alpha Shards.",
+      "target": "ใช้กับเทอร์มินัลเกตเวย์แอลฟาเพื่อรับชิ้นส่วนแอลฟา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Rootkit",
+      "source": "Use in D-Cipher.\n\nProvides Level 1 Alpha Storm Protection and restores part of Research Catalog after using in D-Cipher.",
+      "target": "ใช้ในเครื่อง D-Cipher\n\nมอบเกราะป้องกันพายุแอลฟาระดับ 1 และกู้คืนแค็ตตาล็อกวิจัยบางส่วนหลังใช้งานใน D-Cipher",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Rootkit1",
+      "source": "Use in D-Cipher.\n\nProvides Level 1 Delta Storm Protection and restores part of Research Catalog after using in D-Cipher.",
+      "target": "ใช้ในเครื่อง D-Cipher\n\nมอบเกราะป้องกันพายุเดลตาระดับ 1 และกู้คืนแค็ตตาล็อกวิจัยบางส่วนหลังใช้งานใน D-Cipher",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Rootkit2",
+      "source": "Use in D-Cipher.\n\nProvides Level 1 Zeta Storm Protection and restores part of Research Catalog after using in D-Cipher.",
+      "target": "ใช้ในเครื่อง D-Cipher\n\nมอบเกราะป้องกันพายุซีตาระดับ 1 และกู้คืนแค็ตตาล็อกวิจัยบางส่วนหลังใช้งานใน D-Cipher",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_AccessKey_Delta",
+      "source": "Use in Delta Gateway Terminal to gain access to Delta Shards.",
+      "target": "ใช้กับเทอร์มินัลเกตเวย์เดลตาเพื่อรับชิ้นส่วนเดลตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_AccessKey_Zeta",
+      "source": "Use in Zeta Gateway Terminal to gain access to Zeta Shards.",
+      "target": "ใช้กับเทอร์มินัลเกตเวย์ซีตาเพื่อรับชิ้นส่วนซีตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Scanner_Vault",
+      "source": "Use in an Auxiliary Slot to locate Vaults.\n\nFrank snuck the Vaults onto this planet to aid in the fight against Bl!tZ, but they didn't land where he expected them to.\n\nDraws 0.3U/S Power while active.",
+      "target": "ติดตั้งในสล็อตเสริมเพื่อค้นหาตำแหน่งคลังนิรภัย\n\nFrank แอบส่งคลังนิรภัยลงมายังดาวดวงนี้เพื่อช่วยต่อสู้กับ Bl!tZ แต่พวกมันไม่ได้ตกลงตรงจุดที่เขาคาดไว้\n\nใช้พลังงาน 0.3U/S ขณะทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_FinalAccessKey",
+      "source": "Use in matching Aeoluz Core Terminal Slot.",
+      "target": "ใช้กับสล็อตเทอร์มินัลแกนกลางเอโอลุซที่ตรงกัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "LogData_Group4_Item3_Title",
+      "source": "Usual Suspects",
+      "target": "ผู้ต้องสงสัยขาประจำ",
+      "status": "reviewed"
+    },
+    {
+      "key": "FrankManuals_LogData_Group0_Item1_Description",
+      "source": "Vault Seeker --> Vault --> Rootkit --> D-Cipher --> RUBY --> Storm Hotspot --> Storm Data --> D-Cipher --> Counterhack Key --> Gateway --> Shards --> Power Gateway --> Knock out Bl!tZ's Firewall --> REPEAT",
+      "target": "ตัวค้นหาคลังนิรภัย --> คลังนิรภัย --> รูทคิต --> D-Cipher --> RUBY --> จุดศูนย์กลางพายุ --> ข้อมูลพายุ --> D-Cipher --> คีย์แฮ็กกลับ --> เกตเวย์ --> ชิ้นส่วน --> จ่ายไฟให้เกตเวย์ --> ทำลายไฟร์วอลล์ของ Bl!tZ --> ทำซ้ำ",
+      "status": "reviewed"
+    },
+    {
+      "key": "FrankManuals_LogData_Group0_Item6_Title",
+      "source": "Vaults and the D-Cipher",
+      "target": "คลังนิรภัยและเครื่อง D-Cipher",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_BoneLog",
+      "source": "While our renowned colleagues set up our forward base, Jaihne and I are conducting a thorough survey of Mortuum's landscape. We've never seen remains on the scale this moon is presenting! These creatures, while varied in bone structure, must have been astronomically large! This is an extraordinary discovery, and Jaihne is beside herself with excitement over the reports she'll send back to EXO.\n\nCaptain Jupiter is unfortunately preoccupied with the peculiar signal we picked up upon entering this system. Mysteries abound on these planets! This will be our greatest work yet.\n\nWhatever we discover will change the course of EXO Dynamics forever!",
+      "target": "ระหว่างที่เพื่อนร่วมทีมผู้ทรงเกียรติตั้งฐานแนวหน้า ฉันกับ Jaihne กำลังสำรวจภูมิประเทศของมอร์ทูอัมอย่างละเอียด พวกเราไม่เคยเห็นซากฟอสซิลขนาดมหึมาเท่าที่ดวงจันทร์ดวงนี้ปรากฏมาก่อนเลย! สิ่งมีชีวิตเหล่านี้แม้โครงสร้างกระดูกจะหลากหลาย แต่ต้องมีขนาดใหญ่โตระดับดาราศาสตร์แน่! นี่คือการค้นพบอันน่าทึ่ง และ Jaihne ก็ตื่นเต้นจนแทบเก็บอาการไม่อยู่กับรายงานที่เธอจะส่งกลับไปยัง EXO\n\nน่าเสียดายที่กัปตัน Jupiter มัวแต่หมกมุ่นอยู่กับสัญญาณประหลาดที่เราจับได้ตอนเข้าสู่ระบบสุริยะนี้ ความลึกลับมีอยู่เต็มไปหมดบนดาวเหล่านี้! นี่จะเป็นผลงานที่ยิ่งใหญ่ที่สุดของเรา\n\nไม่ว่าเราจะค้นพบอะไร มันจะเปลี่ยนเส้นทางของ EXO Dynamics ไปตลอดกาล!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_AccessSlot_Zeta",
+      "source": "ZETA GATEWAY TERMINAL ACCESS SLOT",
+      "target": "ช่องเสียบเทอร์มินัลเกตเวย์ซีตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Rootkit2",
+      "source": "ZETA ROOTKIT",
+      "target": "รูทคิตซีตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_RepairShard_Zeta",
+      "source": "ZETA SHARD",
+      "target": "ชิ้นส่วนซีตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Vault2",
+      "source": "ZETA VAULT",
+      "target": "คลังนิรภัยซีตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_VaultPart2",
+      "source": "ZETA VAULT KEY",
+      "target": "กุญแจคลังนิรภัยซีตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_AccessKey_Zeta",
+      "source": "Zeta Gateway Terminal Access Key",
+      "target": "คีย์เข้าถึงเทอร์มินัลเกตเวย์ซีตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AccessSlot_Zeta",
+      "source": "Zeta Gateway Terminal Access Slot",
+      "target": "ช่องเสียบเทอร์มินัลเกตเวย์ซีตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Rootkit2",
+      "source": "Zeta Rootkit",
+      "target": "รูทคิตซีตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_RepairShard_Zeta",
+      "source": "Zeta Shard",
+      "target": "ชิ้นส่วนซีตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Vault2",
+      "source": "Zeta Vault",
+      "target": "คลังนิรภัยซีตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_VaultPart2",
+      "source": "Zeta Vault Key",
+      "target": "กุญแจคลังนิรภัยซีตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_VaultPart2",
+      "source": "Zeta Vault Keys must be configured in the proper rotation and placement to open the Vault.",
+      "target": "ต้องจัดวางและหมุนกุญแจคลังนิรภัยซีตาให้ถูกตำแหน่งเพื่อเปิดคลังนิรภัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "LogData_Group1_Item4_Title",
+      "source": "[Jun26#ELYx]",
+      "target": "[Jun26#ELYx]",
+      "status": "reviewed"
+    }
+  ]
+}

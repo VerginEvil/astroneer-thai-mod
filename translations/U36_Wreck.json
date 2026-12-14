@@ -1,0 +1,269 @@
+{
+  "namespace": "U36_Wreck",
+  "entries": [
+    {
+      "key": "Item_Description_LaunchTube",
+      "source": "A chamber designed to hold and launch Megastructure Construction Anchors.",
+      "target": "ห้องสำหรับบรรจุและยิงปล่อยเสาหลักก่อสร้างสิ่งปลูกสร้างขนาดยักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Subtitle_AnchorControlPanel_ActivationButton_SafetyOff_DeployOn_Blocked",
+      "source": "Attempting deployment...",
+      "target": "กำลังพยายามกางโครงสร้าง...",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_ConstructionAnchorLandingPad",
+      "source": "CONSTRUCTION ANCHOR LANDING PAD ",
+      "target": "ลานจอดเสาหลักก่อสร้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_NameAllCaps_ConstructionAnchorLandingPad_SummonButton",
+      "source": "CONSTRUCTION ANCHOR LAUNCH BUTTON",
+      "target": "ปุ่มยิงปล่อยเสาหลักก่อสร้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_ConstructionAnchorLoadButton_Generic",
+      "source": "CONSTRUCTION ANCHOR LOAD BUTTON",
+      "target": "ปุ่มบรรจุเสาหลักก่อสร้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_ConstructionAnchorLandingPad",
+      "source": "Construction Anchor Landing Pad",
+      "target": "ลานจอดเสาหลักก่อสร้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_ConstructionAnchorLandingPad_SummonButton",
+      "source": "Construction Anchor Launch Button",
+      "target": "ปุ่มยิงปล่อยเสาหลักก่อสร้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_ConstructionAnchorLoadButton_Generic",
+      "source": "Construction Anchor Load Button",
+      "target": "ปุ่มบรรจุเสาหลักก่อสร้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_ConstructionAnchorLandingPad_SummonState_AnchorIncoming",
+      "source": "Construction Anchor launch in progress.",
+      "target": "กำลังยิงปล่อยเสาหลักก่อสร้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_ConstructionAnchorLandingPad_SummonState_LaunchInProgress",
+      "source": "Construction Anchor launch is already in progress.",
+      "target": "กำลังดำเนินการยิงปล่อยเสาหลักก่อสร้างอยู่แล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_ConstructionAnchorLandingPad_DLSState_NoAnchor",
+      "source": "Construction Anchor not loaded.",
+      "target": "ยังไม่ได้บรรจุเสาหลักก่อสร้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_ConstructionAnchorLoadButton_LaunchTube_OutOfStock",
+      "source": "Construction Anchors Depleted",
+      "target": "เสาหลักก่อสร้างหมดแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_DistributionLauncherSystem",
+      "source": "DISTRIBUTION LAUNCHER SYSTEM (DLS) ",
+      "target": "ระบบเครื่องยิงส่งเสาหลัก (DLS)",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_ConstructionAnchorLandingPad_DLSState_Prefix",
+      "source": "DLS Launch Tube State:",
+      "target": "สถานะท่อยิงปล่อย DLS:",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_AnchorControlPanel_SafetyToggle_Off_DeployOn",
+      "source": "Deployment activated, safety toggle disabled.",
+      "target": "เปิดโหมดกางโครงสร้างแล้ว ปิดระบบนิรภัยแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_AnchorControlPanel_SafetyToggle_Off_PrintAreaBlocked",
+      "source": "Deployment safety locked. Megastructure print area obstructed.",
+      "target": "ระบบนิรภัยล็อกอยู่ พื้นที่พิมพ์สิ่งปลูกสร้างขนาดยักษ์ถูกกีดขวาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_AnchorControlPanel_ActivationButton_SafetyOn",
+      "source": "Deployment safety toggle must be deactivated before activating deployment mode.",
+      "target": "ต้องปิดสวิตช์นิรภัยก่อนเปิดใช้งานโหมดกางโครงสร้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_ConstructionAnchorLandingPad",
+      "source": "Destination for Construction Anchors. Place at desired location and activate button to call a Construction Anchor from the DLS.",
+      "target": "จุดหมายปลายทางของเสาหลักก่อสร้าง วางในตำแหน่งที่ต้องการแล้วกดปุ่มเพื่อเรียกเสาหลักก่อสร้างจาก DLS",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_DistributionLauncherSystem",
+      "source": "Distribution Launcher System (DLS) ",
+      "target": "ระบบเครื่องยิงส่งเสาหลัก (DLS)",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_ConstructionAnchorLandingPad_SummonState_NoDLS",
+      "source": "ERROR: DLS SIGNAL NOT FOUND",
+      "target": "ข้อผิดพลาด: ไม่พบสัญญาณ DLS",
+      "status": "reviewed"
+    },
+    {
+      "key": "UI_Notification_ErrorDLSPackageOrder",
+      "source": "ERROR: Expected package for previous Orbital Platform stage.",
+      "target": "ข้อผิดพลาด: ต้องใช้แพ็กเกจของแพลตฟอร์มวงโคจรขั้นก่อนหน้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_LaunchTube",
+      "source": "LAUNCH TUBE ",
+      "target": "ท่อยิงปล่อย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_InteractionContext_LaunchConstructionAnchor",
+      "source": "Launch Construction Anchor",
+      "target": "ยิงปล่อยเสาหลักก่อสร้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_ConstructionAnchorLoadButton_LaunchTube_LaunchInProgress",
+      "source": "Launch In Progress...",
+      "target": "กำลังยิงปล่อย...",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_LaunchTube",
+      "source": "Launch Tube",
+      "target": "ท่อยิงปล่อย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_ConstructionAnchorLoadButton_LaunchTube_AnotherAnchorLoaded",
+      "source": "Launch Tube Already In Use",
+      "target": "ท่อยิงปล่อยถูกใช้งานอยู่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_ConstructionAnchorLoadButton_LaunchTube_Empty",
+      "source": "Launch Tube Empty",
+      "target": "ท่อยิงปล่อยว่างเปล่า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_ConstructionAnchorLoadButton_LaunchTube_AnchorLoaded",
+      "source": "Launch Tube Loaded",
+      "target": "บรรจุท่อยิงปล่อยแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_ConstructionAnchorLandingPad_DLSState_NotPowered",
+      "source": "Launch Tube Not Powered.",
+      "target": "ท่อยิงปล่อยไม่มีพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_ConstructionAnchorLandingPad_SummonState_MSExistsSystem",
+      "source": "Loaded Megastructure is already constructed in this Solar System",
+      "target": "สิ่งปลูกสร้างขนาดยักษ์ที่บรรจุอยู่ถูกสร้างไว้แล้วในระบบสุริยะนี้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_ConstructionAnchorLandingPad_SummonState_MSExistsPlanet",
+      "source": "Loaded Megastructure is already constructed on this planet.",
+      "target": "สิ่งปลูกสร้างขนาดยักษ์ที่บรรจุอยู่ถูกสร้างไว้แล้วบนดาวดวงนี้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_ConstructionAnchorLoadButton_OrbitalPlatform",
+      "source": "Loads Orbital Platform packages into the DLS Launch Tube and launches them into orbit.",
+      "target": "บรรจุแพ็กเกจแพลตฟอร์มวงโคจรเข้าสู่ท่อยิงปล่อย DLS และยิงขึ้นสู่วงโคจร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_ConstructionAnchorLoadButton_Generic",
+      "source": "Loads the construction anchor into the DLS Launch Tube",
+      "target": "บรรจุเสาหลักก่อสร้างเข้าสู่ท่อยิงปล่อย DLS",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_LaunchTube_OrbitalPlatform",
+      "source": "ORBITAL PLATFORM LOADING CHAMBER",
+      "target": "ห้องบรรจุแพลตฟอร์มวงโคจร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_ConstructionAnchorLoadButton_OrbitalPlatform",
+      "source": "ORBITAL PLATFORM PACKAGE LAUNCH BUTTON",
+      "target": "ปุ่มยิงปล่อยแพ็กเกจแพลตฟอร์มวงโคจร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_LaunchTube_OrbitalPlatform",
+      "source": "Orbital Platform Loading Chamber",
+      "target": "ห้องบรรจุแพลตฟอร์มวงโคจร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_ConstructionAnchorLoadButton_OrbitalPlatform",
+      "source": "Orbital Platform Package Launch Button",
+      "target": "ปุ่มยิงปล่อยแพ็กเกจแพลตฟอร์มวงโคจร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_AnchorControlPanel_ActivationButton_SafetyOff_DeployOn_NotBlocked",
+      "source": "Press to cancel Anchor deployment.",
+      "target": "กดเพื่อยกเลิกการกางเสาหลัก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_AnchorControlPanel_ActivationButton_SafetyOff",
+      "source": "Press to put anchor into deployment mode. Anchor deployment zone must be cleared.",
+      "target": "กดเพื่อเข้าสู่โหมดกางเสาหลัก พื้นที่กางเสาหลักต้องโล่งไม่มีสิ่งกีดขวาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_ConstructionAnchorLandingPad_SummonButton",
+      "source": "Press to send the Construction Anchor launch signal to the DLS.",
+      "target": "กดเพื่อส่งสัญญาณยิงปล่อยเสาหลักก่อสร้างไปยัง DLS",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_ConstructionAnchorLandingPad_DLSState_CanLaunch",
+      "source": "Ready to launch Construction Anchor.",
+      "target": "พร้อมยิงปล่อยเสาหลักก่อสร้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "UIEntry_ControlPanel_OrbitalPlatformPlanetSelectionTarget",
+      "source": "Target Planet",
+      "target": "ดาวเคราะห์เป้าหมาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_DistributionLauncherSystem",
+      "source": "The Distribution Launcher System (DLS) allows Megastructure Construction Anchors to be distributed to locations near and far. ",
+      "target": "ระบบเครื่องยิงส่งเสาหลัก (DLS) ช่วยส่งเสาหลักก่อสร้างสิ่งปลูกสร้างขนาดยักษ์ไปยังพื้นที่ทั้งใกล้และไกล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_LaunchTube_OrbitalPlatform",
+      "source": "The loading chamber for Orbital Platform packages for the DLS to launch",
+      "target": "ห้องสำหรับบรรจุแพ็กเกจแพลตฟอร์มวงโคจรเพื่อให้ DLS ยิงปล่อย",
+      "status": "reviewed"
+    }
+  ]
+}

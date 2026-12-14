@@ -1,0 +1,491 @@
+{
+  "namespace": "U36_Museum",
+  "entries": [
+    {
+      "key": "Item_Description_Museum",
+      "source": "A Megastructure that provides rewards in exchange for donations of resource nuggets, power, bytes, and seeds. The advanced model of the Museum also allows Astroneers to display collections of items in themed groups for rewards.",
+      "target": "สิ่งปลูกสร้างขนาดยักษ์ที่มอบรางวัลแลกกับการบริจาคก้อนทรัพยากร พลังงาน ไบต์ และเมล็ดพันธุ์ พิพิธภัณฑ์รุ่นอัปเกรดยังช่วยให้แอสโทรเนียร์จัดแสดงคอลเล็กชันไอเทมตามหมวดหมู่เพื่อรับรางวัลได้อีกด้วย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_DisplayCase_Researchables_CategoryPrefix",
+      "source": "A Research Item from {planet}",
+      "target": "วัตถุวิจัยจากดาว {planet}",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_DisplayCasePlatform",
+      "source": "A platform intended for Display Cases.\nConnects to the Museum with Walkways.\nProvides Power. Provides oxygen when connected to an oxygenator network. ",
+      "target": "แพลตฟอร์มสำหรับวางตู้จัดแสดง\nเชื่อมต่อกับพิพิธภัณฑ์ด้วยทางเดิน\nจ่ายพลังงาน และจ่ายออกซิเจนเมื่อเชื่อมต่อกับเครือข่ายเครื่องผลิตออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Subtitle_DonationStation_MilestonesCompleted",
+      "source": "All Milestones Completed",
+      "target": "สำเร็จครบทุกเป้าหมายแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_ByteDonationStation",
+      "source": "BYTE DONATION STATION ",
+      "target": "สถานีบริจาคไบต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_ByteDonationStation",
+      "source": "Byte Donation Station",
+      "target": "สถานีบริจาคไบต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_DonationStation_Bytes_Donated",
+      "source": "Bytes Donated: {0}",
+      "target": "ไบต์ที่บริจาคแล้ว: {0}",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_DonationStation_Bytes_Required",
+      "source": "Bytes Required: {0}",
+      "target": "ไบต์ที่ต้องการ: {0}",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_DonationRate_BytesPerMinuteSuffix",
+      "source": "Bytes/m",
+      "target": "ไบต์/นาที",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_DonationRate_ByteSuffix",
+      "source": "Bytes/s",
+      "target": "ไบต์/วินาที",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_CombinedPerkStrength",
+      "source": "COMBINED PERK STRENGTH: {strength}x",
+      "target": "พลังสิทธิพิเศษรวม: {strength}x",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_ContributingCollections",
+      "source": "CONTRIBUTING COLLECTIONS: {casesnum}",
+      "target": "คอลเล็กชันที่ส่งผล: {casesnum}",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Subtitle_DisplayCase_ChessPieces",
+      "source": "Chess Pieces",
+      "target": "ตัวหมากรุก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_UseContext_ClaimReward",
+      "source": "Claim Reward",
+      "target": "รับรางวัล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_DisplayCase_Filled_UseActionDescriptor",
+      "source": "Collection Complete! Toggle Collection Perk on or off",
+      "target": "คอลเล็กชันครบสมบูรณ์! เปิดหรือปิดสิทธิพิเศษคอลเล็กชัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Subtitle_DisplayCase_CompositeResources",
+      "source": "Composite Resources",
+      "target": "ทรัพยากรสังเคราะห์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_DisplayCase",
+      "source": "DISPLAY CASE ",
+      "target": "ตู้จัดแสดง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_DisplayCaseInfo",
+      "source": "DISPLAY CASE INFO",
+      "target": "ข้อมูลตู้จัดแสดง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_DisplayCasePlatform",
+      "source": "DISPLAY CASE PLATFORM",
+      "target": "แพลตฟอร์มตู้จัดแสดง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_MuseumPerkData",
+      "source": "DONATION STATION PERK",
+      "target": "สิทธิพิเศษสถานีบริจาค",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_DisplayCase",
+      "source": "Display Case",
+      "target": "ตู้จัดแสดง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_DisplayCasePlatform",
+      "source": "Display Case Platform",
+      "target": "แพลตฟอร์มตู้จัดแสดง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_ByteDonationStation",
+      "source": "Donate bytes to the Museum to earn rewards at each donation milestone.",
+      "target": "บริจาคไบต์ให้พิพิธภัณฑ์เพื่อรับรางวัลในแต่ละเป้าหมายการบริจาค",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_PowerDonationStation",
+      "source": "Donate power to the Museum to earn rewards at each donation milestone.",
+      "target": "บริจาคพลังงานให้พิพิธภัณฑ์เพื่อรับรางวัลในแต่ละเป้าหมายการบริจาค",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_ResourceDonationStation",
+      "source": "Donate resource nuggets to the Museum to earn rewards at each donation milestone.",
+      "target": "บริจาคก้อนทรัพยากรให้พิพิธภัณฑ์เพื่อรับรางวัลในแต่ละเป้าหมายการบริจาค",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_SeedDonationStation",
+      "source": "Donate seeds to the Museum to earn rewards at each donation milestone.",
+      "target": "บริจาคเมล็ดพันธุ์ให้พิพิธภัณฑ์เพื่อรับรางวัลในแต่ละเป้าหมายการบริจาค",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_DonationRate",
+      "source": "Donation Rate: {0} {1}",
+      "target": "อัตราการบริจาค: {0} {1}",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_DisplayCasePlatformDynamicNoMuseum",
+      "source": "ERROR: NO MUSEUM FOUND ON PLANET",
+      "target": "ข้อผิดพลาด: ไม่พบพิพิธภัณฑ์บนดาวดวงนี้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Subtitle_DisplayCase_SnailShells",
+      "source": "Galastropod Shells",
+      "target": "เปลือกกาลาสโทรพอด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Subtitle_DisplayCase_HazardseedsAndNewplantseeds",
+      "source": "Hazardous and Harvestable Seeds",
+      "target": "เมล็ดพืชอันตรายและพืชเก็บเกี่ยวได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_DonationStation_Buff_Seeds",
+      "source": "Increased Backpack oxygen tank capacity",
+      "target": "เพิ่มความจุถังออกซิเจนเป้สะพายหลัง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_DonationStation_Buff_Bytes",
+      "source": "Increased Backpack power recharge speed",
+      "target": "เพิ่มความเร็วชาร์จพลังงานเป้สะพายหลัง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_DonationStation_Buff_Power",
+      "source": "Increased Galastropod buff duration",
+      "target": "เพิ่มระยะเวลาบัฟกาลาสโทรพอด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_DonationStation_Buff_Resources",
+      "source": "Increased Terrain Tool drill speed",
+      "target": "เพิ่มความเร็วหัวเจาะเครื่องปรับภูมิประเทศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_DisplayCase_Filled_CompositeResources",
+      "source": "Increased effectiveness against hard terrain",
+      "target": "เพิ่มประสิทธิภาพในการขุดดินแข็ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_DisplayCase_Filled_Mutantplantseeds",
+      "source": "Increased jump height",
+      "target": "เพิ่มความสูงในการกระโดด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_DisplayCase_Filled_ChessPieces",
+      "source": "Increased print speed",
+      "target": "เพิ่มความเร็วในการพิมพ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_DisplayCase_Filled_Researchables",
+      "source": "Increased research speed",
+      "target": "เพิ่มความเร็วในการวิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_DisplayCase_Filled_SnailShells",
+      "source": "Increased rover speed",
+      "target": "เพิ่มความเร็วรถสำรวจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_DisplayCase_Filled_Hazardseeds & Newplantseeds",
+      "source": "Increased run speed",
+      "target": "เพิ่มความเร็วในการวิ่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_DisplayCase_Filled_LRDs",
+      "source": "Increased soil use efficiency",
+      "target": "เพิ่มประสิทธิภาพการใช้วัสดุดิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_DisplayCase_PartialFill_prefix",
+      "source": "Items in Collection:",
+      "target": "ไอเทมในคอลเล็กชัน:",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Subtitle_DisplayCase_LRDs",
+      "source": "LRD's",
+      "target": "LRD",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_DisplayCase_T2",
+      "source": "MEDIUM DISPLAY CASE",
+      "target": "ตู้จัดแสดงขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_Museum",
+      "source": "MUSEUM ",
+      "target": "พิพิธภัณฑ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlPanelUIEntry_AllCaps_MuseumStage1",
+      "source": "MUSEUM STAGE 1",
+      "target": "พิพิธภัณฑ์ ขั้นที่ 1",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlPanelUIEntry_AllCaps_MuseumStage2",
+      "source": "MUSEUM STAGE 2",
+      "target": "พิพิธภัณฑ์ ขั้นที่ 2",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_DisplayCase_T2",
+      "source": "Medium Display Case",
+      "target": "ตู้จัดแสดงขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Subtitle_DisplayCase_Researchables",
+      "source": "Medium Research Items",
+      "target": "วัตถุวิจัยขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Subtitle_DisplayCase_MegaSeeds",
+      "source": "Mega Seeds",
+      "target": "เมล็ดพันธุ์ขนาดยักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_DonationStation_Milestone3_prefix",
+      "source": "Milestone 3 Perk",
+      "target": "สิทธิพิเศษเป้าหมายที่ 3",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Subtitle_DonationStation_GenericMilestoneCompleted",
+      "source": "Milestone Completed!",
+      "target": "บรรลุเป้าหมายแล้ว!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Subtitle_DonationStation_GenericMilestone",
+      "source": "Milestone In Progress",
+      "target": "เป้าหมายกำลังดำเนินการ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_DisplayCase_PartialFill_MissingItems_prefix",
+      "source": "Missing Collection Items:",
+      "target": "ไอเทมคอลเล็กชันที่ยังขาด:",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_Museum",
+      "source": "Museum",
+      "target": "พิพิธภัณฑ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Subtitle_RewardDescription",
+      "source": "Museum Donation Milestone Reward",
+      "target": "รางวัลเป้าหมายการบริจาคพิพิธภัณฑ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Subtitle_MuseumMegaModule",
+      "source": "Museum Mega-Module",
+      "target": "โมดูลขนาดยักษ์พิพิธภัณฑ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlPanelUIEntry_Name_MuseumStage1",
+      "source": "Museum Stage 1",
+      "target": "พิพิธภัณฑ์ ขั้นที่ 1",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlPanelUIEntry_Name_MuseumStage2",
+      "source": "Museum Stage 2",
+      "target": "พิพิธภัณฑ์ ขั้นที่ 2",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Subtitle_DisplayCase_Mutantplantseeds",
+      "source": "Mutant Plant Seeds",
+      "target": "เมล็ดพืชกลายพันธุ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_DisplayCasePerkData",
+      "source": "PERK DATA",
+      "target": "ข้อมูลสิทธิพิเศษ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_PerkStrengthOutput",
+      "source": "PERK STRENGTH OUTPUT: {strength}x",
+      "target": "กำลังสิทธิพิเศษที่ส่งออก: {strength}x",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_PowerDonationStation",
+      "source": "POWER DONATION STATION ",
+      "target": "สถานีบริจาคพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_PowerLevel",
+      "source": "POWER LEVEL: {power}%",
+      "target": "ระดับพลังงาน: {power}%",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_DisplayCasePlatform_PerkDisabled",
+      "source": "Perk Disabled",
+      "target": "ปิดใช้งานสิทธิพิเศษ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_DisplayCasePlatform_PerkEffectiveness",
+      "source": "Perk Effectiveness: {percentage}%",
+      "target": "ประสิทธิภาพสิทธิพิเศษ: {percentage}%",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_DisplayCase",
+      "source": "Place on Display Case Platform and fill with appropriate collection items to gain access to the Display Case’s reward.",
+      "target": "วางบนแพลตฟอร์มตู้จัดแสดงแล้วเติมไอเทมคอลเล็กชันที่ตรงกันให้ครบเพื่อรับรางวัลจากตู้จัดแสดง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_PowerDonationStation",
+      "source": "Power Donation Station",
+      "target": "สถานีบริจาคพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_ResourceDonationStation",
+      "source": "RESOURCE DONATION STATION ",
+      "target": "สถานีบริจาคทรัพยากร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_ResourceDonationStation",
+      "source": "Resource Donation Station",
+      "target": "สถานีบริจาคทรัพยากร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_DonationStation_Resources_Donated",
+      "source": "Resources Donated: {0}",
+      "target": "ทรัพยากรที่บริจาคแล้ว: {0}",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_DonationStation_Resources_Required",
+      "source": "Resources Required: {0}",
+      "target": "ทรัพยากรที่ต้องการ: {0}",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_DonationRate_ResourceSuffix",
+      "source": "Resources/s",
+      "target": "ทรัพยากร/วินาที",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_SeedDonationStation",
+      "source": "SEED DONATION STATION ",
+      "target": "สถานีบริจาคเมล็ดพันธุ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_SeedDonationStation",
+      "source": "Seed Donation Station",
+      "target": "สถานีบริจาคเมล็ดพันธุ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_DonationStation_Seeds_Donated",
+      "source": "Seeds Donated: {0}",
+      "target": "เมล็ดที่บริจาคแล้ว: {0}",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_DonationStation_Seeds_Required",
+      "source": "Seeds Required: {0}",
+      "target": "เมล็ดที่ต้องการ: {0}",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_DonationRate_SeedsSuffix",
+      "source": "Seeds/s",
+      "target": "เมล็ด/วินาที",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_DonationRate_PowerSuffix",
+      "source": "U/s",
+      "target": "U/s",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_DonationStation_Power_Donated",
+      "source": "Units of Power Donated: {0}",
+      "target": "พลังงานที่บริจาคแล้ว: {0}",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_DonationStation_Power_Required",
+      "source": "Units of Power Required: {0}",
+      "target": "พลังงานที่ต้องการ: {0}",
+      "status": "reviewed"
+    }
+  ]
+}

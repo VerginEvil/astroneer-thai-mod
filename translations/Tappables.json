@@ -1,0 +1,71 @@
+{
+  "namespace": "Tappables",
+  "entries": [
+    {
+      "key": "Name_AllCaps_Seed_Tappable_Arid_Cactus_a",
+      "source": "CACTILE SEED",
+      "target": "เมล็ดแคกไทล์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Seed_Tappable_Arid_Cactus_a",
+      "source": "Cactile Seed",
+      "target": "เมล็ดแคกไทล์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Seed_Tappable_Radiated_Tree_a",
+      "source": "HONEYPOT SEED",
+      "target": "เมล็ดฮันนี่พอต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Seed_Tappable_Radiated_Tree_a",
+      "source": "Honeypot Seed",
+      "target": "เมล็ดฮันนี่พอต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Seed_Tappable_Terran_Tree_a",
+      "source": "PLUMEFIR SEED",
+      "target": "เมล็ดพลูมเฟอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Seed_Tappable_Tundra_a",
+      "source": "PRICKLEPOD SEED",
+      "target": "เมล็ดพริกเคิลพอด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Seed_Tappable_Terran_Tree_a",
+      "source": "Plumefir Seed",
+      "target": "เมล็ดพลูมเฟอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Seed_Tappable_Tundra_a",
+      "source": "Pricklepod Seed",
+      "target": "เมล็ดพริกเคิลพอด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Tappable_Object",
+      "source": "Produces resource when tapped",
+      "target": "ผลิตทรัพยากรเมื่อถูกเจาะเก็บ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Seed_Tappable_Exotic_Tree_a",
+      "source": "STRETCHPETAL SEED",
+      "target": "เมล็ดสเตรตช์เพทัล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Seed_Tappable_Exotic_Tree_a",
+      "source": "Stretchpetal Seed",
+      "target": "เมล็ดสเตรตช์เพทัล",
+      "status": "reviewed"
+    }
+  ]
+}

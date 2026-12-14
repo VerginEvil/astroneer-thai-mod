@@ -1,0 +1,65 @@
+{
+  "namespace": "Aeoluz_Biomes",
+  "entries": [
+    {
+      "key": "Biome_Aeoluz_Radiated",
+      "source": "Aggregate Hills",
+      "target": "เนินเขาแอกกรีเกต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Biome_Aeoluz_Storm0",
+      "source": "Alpha Storm Peaks",
+      "target": "ยอดเขาพายุอัลฟา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Biome_Aeoluz_Exotic",
+      "source": "Boolean Fields",
+      "target": "ทุ่งบูลีน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Biome_Aeoluz_Exotic_SpawnZone",
+      "source": "Boolean Fields Landing Zone",
+      "target": "จุดลงจอดทุ่งบูลีน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Biome_Aeoluz_Mantle",
+      "source": "CaveTest016_TestB_Testing_WIPTEST_TESTT",
+      "target": "CaveTest016_TestB_Testing_WIPTEST_TESTT",
+      "status": "reviewed"
+    },
+    {
+      "key": "Biome_Aeoluz_Arid",
+      "source": "Cyber Canyon_STOPCRASH(6)",
+      "target": "ไซเบอร์แคนยอน_STOPCRASH(6)",
+      "status": "reviewed"
+    },
+    {
+      "key": "Biome_Aeoluz_Storm1",
+      "source": "Delta Storm Peaks",
+      "target": "ยอดเขาพายุเดลตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Biome_Aeoluz_Crust",
+      "source": "Planet_Area_Cavern_Recovered(22)",
+      "target": "พื้นที่_โพรงถ้ำ_Recovered(22)",
+      "status": "reviewed"
+    },
+    {
+      "key": "Biome_Aeoluz_Core",
+      "source": "The Nucleus",
+      "target": "นิวเคลียส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Biome_Aeoluz_Storm2",
+      "source": "Zeta Storm Peaks",
+      "target": "ยอดเขาพายุเซตา",
+      "status": "reviewed"
+    }
+  ]
+}

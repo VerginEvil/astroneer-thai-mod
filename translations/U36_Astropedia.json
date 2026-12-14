@@ -1,0 +1,29 @@
+{
+  "namespace": "U36_Astropedia",
+  "entries": [
+    {
+      "key": "Megatech_Tutorial_Intro_Body3",
+      "source": "- The Megatech DLC is compatible with the ASTRONEER base-game experience, so you can keep playing in your existing base-game save files. No new saves required!\n- To play the Megatech missions, Astroneers will need to have prior training. Unlock Megatech missions by completing Forward Progress, Unearthed, Material Matters, and Rubberstamp.\n- Want to invite friends who own Astroneer? They can play Megatech for free with you in multiplayer!\n- If you would like to play Megatech content on Aeoluz (Glitchwalkers), please note that you can only do so in Creative mode.",
+      "target": "- Megatech DLC ใช้งานร่วมกับเกมหลัก ASTRONEER ได้โดยตรง คุณจึงเล่นต่อจากไฟล์เซฟเดิมได้ทันที ไม่ต้องสร้างเซฟใหม่!\n- การเล่นภารกิจ Megatech แอสโทรเนียร์จะต้องผ่านการฝึกพื้นฐานมาก่อน ปลดล็อกภารกิจ Megatech ได้โดยทำภารกิจ ก้าวไปข้างหน้า, ขุดค้นพบ, เรื่องของวัสดุ และ อนุมัติผ่านฉลุย ให้สำเร็จ\n- อยากชวนเพื่อนที่มีเกม Astroneer มาเล่นด้วยกันไหม? เพื่อนสามารถเล่น Megatech กับคุณในโหมดเล่นหลายคนได้ฟรี!\n- หากต้องการเล่นเนื้อหา Megatech บนเอโอลุซ (Glitchwalkers) โปรดทราบว่าเล่นได้เฉพาะในโหมดสร้างสรรค์เท่านั้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Megatech_Tutorial_Intro_Body1",
+      "source": "A new ATP training initiative has now come online! ",
+      "target": "โครงการฝึกอบรม ATP ใหม่เปิดใช้งานแล้ว!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Megatech_Tutorial_Intro_Body2",
+      "source": "Explore brand new EXO Megastructures, larger than anything Astroneers have seen before. Discover new ways and spaces to play, create, and decorate with a host of new free items!\nGet ready, gather all your resources, and build BIG!",
+      "target": "สำรวจสิ่งปลูกสร้างขนาดยักษ์แบบใหม่ของ EXO ที่ใหญ่โตกว่าสิ่งใดที่แอสโทรเนียร์เคยพบเห็น ค้นพบวิธีและพื้นที่ใหม่ๆ ในการเล่น สร้างสรรค์ และตกแต่งด้วยไอเทมฟรีใหม่มากมาย!\nเตรียมตัวให้พร้อม รวบรวมทรัพยากรทั้งหมด แล้วสร้างให้ยิ่งใหญ่!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Megatech_Tutorial_Intro_Header1",
+      "source": "WELCOME TO MEGATECH",
+      "target": "ยินดีต้อนรับสู่ MEGATECH",
+      "status": "reviewed"
+    }
+  ]
+}

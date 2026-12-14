@@ -1,0 +1,11 @@
+{
+  "namespace": "Astro.Interactions.ExamineVerbs",
+  "entries": [
+    {
+      "key": "Examine",
+      "source": "EXAMINE",
+      "target": "ตรวจสอบ",
+      "status": "reviewed"
+    }
+  ]
+}

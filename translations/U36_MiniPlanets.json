@@ -1,0 +1,35 @@
+{
+  "namespace": "U36_MiniPlanets",
+  "entries": [
+    {
+      "key": "Label_OrbitalPlatformVoxelShapeOption_Asteroid",
+      "source": "Asteroid",
+      "target": "ดาวเคราะห์น้อย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Label_OrbitalPlatformVoxelShapeOption_AsteroidField",
+      "source": "Asteroid Field",
+      "target": "แถบดาวเคราะห์น้อย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Label_OrbitalPlatformVoxelShapeOption_Donut",
+      "source": "Donut",
+      "target": "โดนัท",
+      "status": "reviewed"
+    },
+    {
+      "key": "Label_OrbitalPlatformVoxelShapeOption_Flat",
+      "source": "Flat Platform",
+      "target": "แพลตฟอร์มเรียบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Label_OrbitalPlatformVoxelShapeOption_Sphere",
+      "source": "Sphere",
+      "target": "ทรงกลม",
+      "status": "reviewed"
+    }
+  ]
+}

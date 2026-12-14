@@ -1,0 +1,11 @@
+{
+  "namespace": "U38_Printers",
+  "entries": [
+    {
+      "key": "UI_Label_FreeToPrint",
+      "source": "FREE",
+      "target": "ฟรี",
+      "status": "reviewed"
+    }
+  ]
+}

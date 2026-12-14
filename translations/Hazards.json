@@ -1,0 +1,575 @@
+{
+  "namespace": "Hazards",
+  "entries": [
+    {
+      "key": "Name_AllCaps_Sample_Shooter",
+      "source": "ATTACTUS SAMPLE",
+      "target": "ตัวอย่างแอตแทคตัส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Sample_Shooter",
+      "source": "Attactus Sample",
+      "target": "ตัวอย่างแอตแทคตัส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_ProxPopper",
+      "source": "BOOMALLOON",
+      "target": "บูมมัลลูน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_BouncerVines_Actor",
+      "source": "BOUNCEVINE",
+      "target": "เถาวัลย์เด้ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_BouncerVines",
+      "source": "BOUNCEVINE SEED",
+      "target": "เมล็ดเถาวัลย์เด้ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_ProxPopper",
+      "source": "Boomaloon",
+      "target": "บูมมัลลูน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_BouncerVines_Actor",
+      "source": "Bouncevine",
+      "target": "เถาวัลย์เด้ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_BouncerVines",
+      "source": "Bouncevine Seed",
+      "target": "เมล็ดเถาวัลย์เด้ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_HazardSeed",
+      "source": "Can be planted or researched.",
+      "target": "ปลูกหรือนำไปวิจัยได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_HarmlessSeed",
+      "source": "Can only be planted - mutation incompatible with Research Chamber.",
+      "target": "ปลูกได้เท่านั้น - การกลายพันธุ์ไม่รองรับห้องวิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Spiker_Actor",
+      "source": "DAGGEROOT",
+      "target": "รากกริช",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Spiker",
+      "source": "DAGGEROOT SEED",
+      "target": "เมล็ดรากกริช",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hazard_Generic",
+      "source": "DANGEROUS FLORA",
+      "target": "พืชพันธุ์อันตราย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Spiker_Actor",
+      "source": "Daggeroot",
+      "target": "รากกริช",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Spiker",
+      "source": "Daggeroot Seed",
+      "target": "เมล็ดรากกริช",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Hazard_Generic",
+      "source": "Dangerous Flora",
+      "target": "พืชพันธุ์อันตราย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Seed_Despawn",
+      "source": "Disappears after a time if not planted.",
+      "target": "จะหายไปเมื่อเวลาผ่านไปหากไม่นำไปปลูก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Sample_Despawn",
+      "source": "Disappears after a time if not slotted or stored.",
+      "target": "จะหายไปเมื่อเวลาผ่านไปหากไม่เสียบช่องหรือจัดเก็บ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Spewer02",
+      "source": "ELEGANT SPEWFLOWER",
+      "target": "ดอกพ่นพิษสง่า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Spewer02",
+      "source": "Elegant Spewflower",
+      "target": "ดอกพ่นพิษสง่า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_AllCaps_ProxPopper",
+      "source": "Emits a harmful cloud of gas and explodes if approached",
+      "target": "ปล่อยกลุ่มก๊าซอันตรายและระเบิดเมื่อเข้าใกล้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_AllCaps_Gasbag",
+      "source": "Emits clouds of deadly gas that slowly move toward targets",
+      "target": "ปล่อยกลุ่มก๊าซมรณะที่ค่อยๆ เคลื่อนเข้าหาเป้าหมาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_AllCaps_KnockerWhoop_Actor",
+      "source": "Expands in size if approached and knocks back threats",
+      "target": "ขยายขนาดเมื่อมีสิ่งเข้าใกล้และกระแทกภัยคุกคามให้ถอยออกไป",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_AllCaps_Popper_Actor",
+      "source": "Explodes violently when dug up",
+      "target": "ระเบิดรุนแรงเมื่อถูกขุดขึ้นมา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Label_Flora",
+      "source": "FLORA",
+      "target": "พืชพันธุ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Seed",
+      "source": "GROWABLE",
+      "target": "เพาะปลูกได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_SeedPlanted",
+      "source": "Germinating a new plant.",
+      "target": "กำลังงอกเป็นพืชต้นใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Harmless_Generic",
+      "source": "HARMLESS FLORA",
+      "target": "พืชพันธุ์ไร้พิษภัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Hazard_Flora",
+      "source": "HAZARD",
+      "target": "อันตราย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Gasbag",
+      "source": "HISSBINE",
+      "target": "เถาพิษฟ่อ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Harmless_Generic",
+      "source": "Harmless Flora",
+      "target": "พืชพันธุ์ไร้พิษภัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Gasbag",
+      "source": "Hissbine",
+      "target": "เถาพิษฟ่อ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_AllCaps_ExplodeLobber",
+      "source": "Hurls explosive globes over distances at potential threats",
+      "target": "ขว้างลูกกลมระเบิดระยะไกลใส่ภัยคุกคามที่อาจเกิดขึ้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_BouncerTongue_Actor",
+      "source": "LASHLEAF",
+      "target": "ใบแส้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_BouncerTongue",
+      "source": "LASHLEAF SEED",
+      "target": "เมล็ดใบแส้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_BouncerTongue_Actor",
+      "source": "Lashleaf",
+      "target": "ใบแส้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_BouncerTongue",
+      "source": "Lashleaf Seed",
+      "target": "เมล็ดใบแส้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_AllCaps_Lobber",
+      "source": "Lobs globes of deadly gas over when agitated",
+      "target": "โยนลูกกลมก๊าซมรณะใส่เมื่อถูกรบกวน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Harmless_ProxPopper",
+      "source": "MUTANT BOOMALLOON SEED",
+      "target": "เมล็ดบูมมัลลูนกลายพันธุ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Harmless_Spewer02",
+      "source": "MUTANT ELEGANT SPEWFLOWER SEED",
+      "target": "เมล็ดดอกพ่นพิษสง่ากลายพันธุ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Harmless_Gasbag",
+      "source": "MUTANT HISSBINE SEED",
+      "target": "เมล็ดเถาพิษฟ่อกลายพันธุ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Harmless_Lobber",
+      "source": "MUTANT NOXIOUS CATAPLANT SEED",
+      "target": "เมล็ดพืชเหวี่ยงพิษกลายพันธุ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Harmless_Spewer01",
+      "source": "MUTANT NOXIOUS SPEWFLOWER SEED",
+      "target": "เมล็ดดอกพ่นพิษร้ายกลายพันธุ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Harmless_Shooter",
+      "source": "MUTANT SPINY ATTACTUS SEED",
+      "target": "เมล็ดแอตแทคตัสหนามกลายพันธุ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Harmless_ExplodeShooter",
+      "source": "MUTANT VOLATILE ATTACTUS SEED",
+      "target": "เมล็ดแอตแทคตัสระเบิดกลายพันธุ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Harmless_ExplodeLobber",
+      "source": "MUTANT VOLATILE CATAPLANT SEED",
+      "target": "เมล็ดพืชเหวี่ยงระเบิดกลายพันธุ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Harmless_ProxPopper",
+      "source": "Mutant Boomalloon Seed",
+      "target": "เมล็ดบูมมัลลูนกลายพันธุ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Harmless_Spewer02",
+      "source": "Mutant Elegant Spewflower Seed",
+      "target": "เมล็ดดอกพ่นพิษสง่ากลายพันธุ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Harmless_Gasbag",
+      "source": "Mutant Hissbine Seed",
+      "target": "เมล็ดเถาพิษฟ่อกลายพันธุ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Harmless_Lobber",
+      "source": "Mutant Noxious Cataplant Seed",
+      "target": "เมล็ดพืชเหวี่ยงพิษกลายพันธุ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Harmless_Spewer01",
+      "source": "Mutant Noxious Spewflower Seed",
+      "target": "เมล็ดดอกพ่นพิษร้ายกลายพันธุ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Harmless_Shooter",
+      "source": "Mutant Spiny Attactus Seed",
+      "target": "เมล็ดแอตแทคตัสหนามกลายพันธุ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Harmless_ExplodeShooter",
+      "source": "Mutant Volatile Attactus Seed",
+      "target": "เมล็ดแอตแทคตัสระเบิดกลายพันธุ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Harmless_ExplodeLobber",
+      "source": "Mutant Volatile Cataplant Seed",
+      "target": "เมล็ดพืชเหวี่ยงระเบิดกลายพันธุ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Lobber",
+      "source": "NOXIOUS CATAPLANT",
+      "target": "พืชเหวี่ยงพิษ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Spewer01",
+      "source": "NOXIOUS SPEWFLOWER",
+      "target": "ดอกพ่นพิษร้าย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Lobber",
+      "source": "Noxious Cataplant",
+      "target": "พืชเหวี่ยงพิษ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Spewer01",
+      "source": "Noxious Spewflower",
+      "target": "ดอกพ่นพิษร้าย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_SeedPlanted",
+      "source": "PLANTED SEED",
+      "target": "เมล็ดที่ปลูกแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Popper_Actor",
+      "source": "POPCORAL",
+      "target": "ปะการังปะทุ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Popper",
+      "source": "POPCORAL SEED",
+      "target": "เมล็ดปะการังปะทุ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_SeedPlanted",
+      "source": "Planted Seed",
+      "target": "เมล็ดที่ปลูกแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Popper_Actor",
+      "source": "Popcoral",
+      "target": "ปะการังปะทุ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Popper",
+      "source": "Popcoral Seed",
+      "target": "เมล็ดปะการังปะทุ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_AllCaps_Spewer01",
+      "source": "Retracts and spews a constant cloud of extremely deadly gas when provoked",
+      "target": "หดตัวและพ่นกลุ่มก๊าซพิษร้ายแรงต่อเนื่องเมื่อถูกรบกวน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_AllCaps_Spewer02",
+      "source": "Retracts when threatened and emits a constant cloud of hazardous gas",
+      "target": "หดตัวเมื่อถูกคุกคามและปล่อยกลุ่มก๊าซอันตรายต่อเนื่อง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Harmless_Flora",
+      "source": "SPECIMEN",
+      "target": "ตัวอย่างสิ่งมีชีวิต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Sample_Spewflower",
+      "source": "SPEWFLOWER SAMPLE",
+      "target": "ตัวอย่างดอกพ่นพิษ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_BouncerLily_Actor",
+      "source": "SPINELILY",
+      "target": "ลิลลี่หนาม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_BouncerLily",
+      "source": "SPINELILY SEED",
+      "target": "เมล็ดลิลลี่หนาม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Shooter",
+      "source": "SPINY ATTACTUS",
+      "target": "แอตแทคตัสหนาม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_AllCaps_KnockerFlower_Actor",
+      "source": "Shakes in warning and then flicks at threats",
+      "target": "สั่นเตือนก่อนสะบัดโจมตีใส่ภัยคุกคาม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_AllCaps_Shooter",
+      "source": "Shoots deadly projectiles at targets that pass nearby",
+      "target": "ยิงกระสุนพิษอันตรายใส่เป้าหมายที่ผ่านเข้ามาใกล้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Sample_Spewer",
+      "source": "Spewflower Sample",
+      "target": "ตัวอย่างดอกพ่นพิษ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_BouncerLily_Actor",
+      "source": "Spinelily",
+      "target": "ลิลลี่หนาม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_BouncerLily",
+      "source": "Spinelily Seed",
+      "target": "เมล็ดลิลลี่หนาม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Shooter",
+      "source": "Spiny Attactus",
+      "target": "แอตแทคตัสหนาม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_AllCaps_ExplodeShooter",
+      "source": "Spits explosive pellets at targets when disturbed",
+      "target": "พ่นกระสุนระเบิดใส่เป้าหมายเมื่อถูกรบกวน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_AllCaps_BouncerLily_Actor",
+      "source": "Springs back forcefully when stepped on",
+      "target": "ดีดกลับอย่างแรงเมื่อถูกเหยียบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_AllCaps_Spiker",
+      "source": "Stabs outward with a multitude of spikes when threats are near",
+      "target": "แทงหนามจำนวนมากพุ่งออกมารอบทิศเมื่อมีภัยคุกคามเข้าใกล้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_AllCaps_BouncerVines_Actor",
+      "source": "Swipes and flings upward when trod upon",
+      "target": "กวาดและเหวี่ยงขึ้นด้านบนเมื่อถูกเหยียบย่ำ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_KnockerFlower_Actor",
+      "source": "THISTLEWHIP",
+      "target": "ก้านแส้หนาม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_KnockerFlower",
+      "source": "THISTLEWHIP SEED",
+      "target": "เมล็ดก้านแส้หนาม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_KnockerFlower_Actor",
+      "source": "Thistlewhip",
+      "target": "ก้านแส้หนาม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_KnockerFlower",
+      "source": "Thistlewhip Seed",
+      "target": "เมล็ดก้านแส้หนาม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_AllCaps_BouncerTongue_Actor",
+      "source": "Thrashes at threats when trampled",
+      "target": "ฟาดใส่ภัยคุกคามอย่างแรงเมื่อถูกเหยียบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Hazard_Generic",
+      "source": "Uproot to harvest seeds.",
+      "target": "ขุดถอนรากเพื่อเก็บเมล็ด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_ExplodeShooter",
+      "source": "VOLATILE ATTACTUS",
+      "target": "แอตแทคตัสระเบิด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_ExplodeLobber",
+      "source": "VOLATILE CATAPLANT",
+      "target": "พืชเหวี่ยงระเบิด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_ExplodeShooter",
+      "source": "Volatile Attactus",
+      "target": "แอตแทคตัสระเบิด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_ExplodeLobber",
+      "source": "Volatile Cataplant",
+      "target": "พืชเหวี่ยงระเบิด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_KnockerWhoop_Actor",
+      "source": "WHEEZEWEED",
+      "target": "หญ้าพองลม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_KnockerWhoop",
+      "source": "WHEEZEWEED SEED",
+      "target": "เมล็ดหญ้าพองลม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_KnockerWhoop_Actor",
+      "source": "Wheezeweed",
+      "target": "หญ้าพองลม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_KnockerWhoop",
+      "source": "Wheezeweed Seed",
+      "target": "เมล็ดหญ้าพองลม",
+      "status": "reviewed"
+    }
+  ]
+}

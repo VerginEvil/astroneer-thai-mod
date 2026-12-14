@@ -1,0 +1,1571 @@
+{
+  "namespace": "Rails",
+  "entries": [
+    {
+      "key": "Rails_Item_DepotItem_C1_Description",
+      "source": "\"As loathe as I am to admit it, Dr. Stone is onto something with this. But what I'm seeing from the data isn't a message. It's tangled snippets of EXO chain code. The longer I spend investigating this phenomenon, the more it feels like reality and logic are slipping away from me.\"-Bell ",
+      "target": "\"ถึงจะไม่อยากยอมรับนัก แต่ Doctor Stone ก็จับทางได้ถูกจริง ๆ ทว่าสิ่งที่ฉันเห็นจากข้อมูลไม่ใช่ข้อความ แต่มันคือเศษโค้ดลูกโซ่ของ EXO ที่พันกันยุ่งเหยิง ยิ่งฉันใช้เวลาสืบค้นปรากฏการณ์นี้นานเท่าไหร่ ก็ยิ่งรู้สึกเหมือนความจริงและเหตุผลกำลังหลุดลอยไปจากฉันมากเท่านั้น\" - Bell",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_DepotItem_B1_Description",
+      "source": "\"Finding one of these artifacts was a marvel, considering their placement within an organic structure. But I've found many more while exploring these caverns, each one an exact replica of the last.\"-Doctor Stone",
+      "target": "\"การค้นพบโบราณวัตถุชิ้นหนึ่งก็น่าอัศจรรย์พอแล้ว เมื่อนึกถึงตำแหน่งของมันที่ฝังอยู่ในโครงสร้างอินทรีย์ แต่ฉันกลับพบเพิ่มขึ้นอีกหลายชิ้นระหว่างสำรวจถ้ำเหล่านี้ แต่ละชิ้นจำลองแบบเหมือนกันทุกประการ\" - Doctor Stone",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_DepotItem_A1_Description",
+      "source": "\"The freight itself is unremarkable, but it's strange to see this much in one place. It's almost like this project was abandoned by another team.\"-Bell ",
+      "target": "\"ตัวสินค้าไม่ได้พิเศษอะไรนัก แต่ก็น่าแปลกที่เห็นมันกองรวมกันมากขนาดนี้ในที่เดียว ดูราวกับว่าโครงการนี้ถูกอีกทีมละทิ้งไว้กลางคัน\" - Bell",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_DepotItem_B2_Description",
+      "source": "\"The mystery continues! I've discovered these obelisks are giving off a strange signal, as if they're trying to send a message. It's not in a binary form and thus undecipherable at the moment, but I'm positive I'll be able to translate the message in time.\"-Doctor Stone",
+      "target": "\"ปริศนายังคงดำเนินต่อไป! ฉันค้นพบว่าเสาโอเบลิสก์เหล่านี้กำลังส่งสัญญาณประหลาดออกมา ราวกับพยายามสื่อสารอะไรบางอย่าง มันไม่ได้อยู่ในรูปเลขฐานสองจึงยังถอดรหัสไม่ได้ในตอนนี้ แต่ฉันมั่นใจว่าจะต้องแปลข้อความนี้ได้ในที่สุด\" - Doctor Stone",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_DepotItem_B3_Description",
+      "source": "\"These shards emit a massive electromagnetic pulse and heat flare that overclocks my equipment. However, I've discovered a way to use this reaction to triangulate the approximate location of similar objects. More research is required.\" -Doctor Stone",
+      "target": "\"เศษผลึกเหล่านี้ปล่อยคลื่นแม่เหล็กไฟฟ้าและคลื่นความร้อนมหาศาลจนทำให้อุปกรณ์ของฉันทำงานเกินพิกัด อย่างไรก็ตาม ฉันค้นพบวิธีใช้ปฏิกิริยานี้เพื่อหาพิกัดสามเหลี่ยมไปยังตำแหน่งโดยประมาณของวัตถุที่คล้ายกันได้ จำเป็นต้องวิจัยเพิ่มเติม\" - Doctor Stone",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_DepotItem_A2_Description",
+      "source": "\"This ice is strange. I've never seen argon behave this way before--we need to check for electrical interference underground.\"-Bell ",
+      "target": "\"น้ำแข็งนี่แปลกมาก ฉันไม่เคยเห็นอาร์กอนมีพฤติกรรมแบบนี้มาก่อน--เราต้องตรวจสอบสัญญาณรบกวนทางไฟฟ้าใต้ดินแล้ว\" - Bell",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_TranspoManual3_Title",
+      "source": "A Pile of Pylons",
+      "target": "กองเสาหลักจุดหมาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailVehicleEngine_Description",
+      "source": "A locomotive intended for personal transport and faster trains. Provides 2 small slots and oxygen. \n\nDraws 3 Power while active.",
+      "target": "หัวรถจักรสำหรับการเดินทางส่วนบุคคลและขบวนรถไฟที่เร็วขึ้น มี 2 สล็อตเล็กและออกซิเจน\n\nใช้พลังงาน 3 หน่วยขณะทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_SitePylon_Description",
+      "source": "A marker deployed by EXO Dynamics to indicate a location of value. Serves as a rail line terminus to aid in transporting items.",
+      "target": "เครื่องหมายที่ EXO Dynamics ติดตั้งไว้เพื่อระบุจุดสำคัญ ทำหน้าที่เป็นปลายทางรางรถไฟเพื่อช่วยในการขนส่งไอเทม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailVehicleCar_Description",
+      "source": "A slow railway vehicle that can be chained together to create trains. Provides 1 large slot and oxygen. \n\nDraws 1 Power while active.",
+      "target": "ยานพาหนะรางรถไฟความเร็วต่ำที่สามารถต่อพ่วงกันเป็นขบวนรถไฟได้ มี 1 สล็อตใหญ่และออกซิเจน\n\nใช้พลังงาน 1 หน่วยขณะทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_StatusDisabled_Label",
+      "source": "ACTIONS REQUIRED ON DEPOT",
+      "target": "ต้องดำเนินการที่ศูนย์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_RailStationMode_All_Label",
+      "source": "ALL",
+      "target": "ทั้งหมด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_DepotItem_B1_Name_AllCaps",
+      "source": "ARTIFACT",
+      "target": "โบราณวัตถุ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_StatusAuthorize_Label",
+      "source": "AUTHORIZE",
+      "target": "อนุมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails003_Description",
+      "source": "Access the Data Log attached to Logistics Depot: Glacio to request support for railway creation ",
+      "target": "เข้าถึงบันทึกข้อมูลที่ติดอยู่กับศูนย์โลจิสติกส์: กลาซิโอ เพื่อขอรับการสนับสนุนการสร้างทางรถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails019_Description",
+      "source": "Access the Data Log attached to the Logistics Depot: Sylva to request support for //%#Elysium ",
+      "target": "เข้าถึงบันทึกข้อมูลที่ติดอยู่กับศูนย์โลจิสติกส์: ซิลวา เพื่อขอรับการสนับสนุนสำหรับ //%#Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails004b_Title",
+      "source": "All Aboard",
+      "target": "ขึ้นรถให้พร้อม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails015_Objective2",
+      "source": "Aluminum Alloy Provided to Logistics Depot: Glacio or Calidor",
+      "target": "ส่งมอบอะลูมิเนียมอัลลอยให้ศูนย์โลจิสติกส์: กลาซิโอ หรือ คาลิดอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_DepotItem_B1_Name",
+      "source": "Artifact",
+      "target": "โบราณวัตถุ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails003_Title",
+      "source": "Back On Track",
+      "target": "กลับเข้าสู่ราง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_PersonalFiles7_Description",
+      "source": "Bell, \n\nI've made a scientific discovery I think you'll find as fascinating as I do. \n\nThere's a strange distortion of time surrounding the immediate perimeter of the obelisks. The amount of energy generated is off the charts. \n\nI also believe they are emitting a message. I've yet to decipher what it means or even how the message is formed, but I believe we have a unique and exciting opportunity to unravel this mystery. We must gather more data! \n\nPlease advise. ",
+      "target": "Bell,\n\nฉันค้นพบความก้าวหน้าทางวิทยาศาสตร์ที่คิดว่าคุณจะต้องทึ่งไม่แพ้ฉันแน่\n\nมีการบิดเบือนของเวลาอย่างประหลาดรอบแนวเขตใกล้เคียงของเสาโอเบลิสก์ ปริมาณพลังงานที่เกิดขึ้นสูงทะลุเพดานวัดเลยทีเดียว\n\nฉันยังเชื่อว่าพวกมันกำลังส่งข้อความอยู่ด้วย แม้จะยังไม่สามารถถอดความหมายหรือเข้าใจวิธีสร้างข้อความได้ แต่ฉันเชื่อว่าเรามีโอกาสพิเศษอันน่าตื่นเต้นที่จะไขปริศนานี้ เราต้องรวบรวมข้อมูลเพิ่ม!\n\nโปรดชี้แนะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails007a_Title",
+      "source": "Better Freight Than Never",
+      "target": "ส่งช้าดีกว่าไม่ส่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails010b_Description",
+      "source": "Boost Logistics Depot: Calidor's memory to reboot the shipping manifest ",
+      "target": "เพิ่มหน่วยความจำให้ศูนย์โลจิสติกส์: คาลิดอร์ เพื่อรีบูตรายการส่งสินค้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails002b_Description",
+      "source": "Boost Logistics Depot: Glacio's memory to reboot the shipping manifest",
+      "target": "เพิ่มหน่วยความจำให้ศูนย์โลจิสติกส์: กลาซิโอ เพื่อรีบูตรายการส่งสินค้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails018b_Description",
+      "source": "Boost Logistics Depot: Sylva's memory to reboot the shipping manifest ",
+      "target": "เพิ่มหน่วยความจำให้ศูนย์โลจิสติกส์: ซิลวา เพื่อรีบูตรายการส่งสินค้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailJunctionBundle_Description",
+      "source": "Bundle of Rail Junctions used to switch directions between connected rail lines.",
+      "target": "ชุดทางแยกรางรถไฟสำหรับสลับทิศทางระหว่างเส้นทางรางที่เชื่อมต่อกัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailPostBundle_Description",
+      "source": "Bundle of Rail Posts for building rail lines. Extends your oxygen and power networks.",
+      "target": "ชุดเสารางรถไฟสำหรับสร้างเส้นทางรางรถไฟ ช่วยขยายเครือข่ายออกซิเจนและพลังงานของคุณ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailPostTallBundle_Description",
+      "source": "Bundle of Tall Rail Posts for building elevated rail lines. Extends your oxygen and power networks.",
+      "target": "ชุดเสารางรถไฟสูงสำหรับสร้างเส้นทางรางรถไฟยกระดับ ช่วยขยายเครือข่ายออกซิเจนและพลังงานของคุณ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_PersonalFiles5_Title",
+      "source": "C.O.L.E.",
+      "target": "C.O.L.E.",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailVehicleEngineSpecial_Name",
+      "source": "C.O.L.E.",
+      "target": "C.O.L.E.",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailVehicleEngineSpecial_Name_AllCaps",
+      "source": "C.O.L.E.",
+      "target": "C.O.L.E.",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_Action_RecallBegin_Label",
+      "source": "CALL NEAREST CAR",
+      "target": "เรียกตู้ใกล้ที่สุด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_Action_RecallCancel_Label",
+      "source": "CANCEL CAR RECALL",
+      "target": "ยกเลิกการเรียกตู้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_RailPostPickupError_Label",
+      "source": "CAR ON RAIL LINE",
+      "target": "มีตู้รถไฟอยู่บนราง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RiftAnchorB_Name_AllCaps",
+      "source": "CURIOUS GADGET",
+      "target": "อุปกรณ์น่าพิศวง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_Action_CycleConnection_Label",
+      "source": "CYCLE CONNECTION",
+      "target": "สลับจุดเชื่อมต่อ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails017_Title",
+      "source": "Central Processing",
+      "target": "หน่วยประมวลผลกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails010b_Title",
+      "source": "Chipping In",
+      "target": "ลงชิปช่วยกัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RiftAnchorA_Subtitle",
+      "source": "Chronos Data File D#%()0=",
+      "target": "ไฟล์ข้อมูล Chronos D#%()0=",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RiftAnchorA_Description",
+      "source": "Chronos Data File D#%()0= Point-to-Point Transit // Please deploy on Glacio",
+      "target": "ไฟล์ข้อมูล Chronos D#%()0= การขนส่งแบบจุดต่อจุด // โปรดติดตั้งบนกลาซิโอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RiftAnchorC_Subtitle",
+      "source": "Chronos Data File Q%]]=(#",
+      "target": "ไฟล์ข้อมูล Chronos Q%]]=(#",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RiftAnchorC_Description",
+      "source": "Chronos Data File Q%]]=(# Transport Restock // Please deploy on Sylva",
+      "target": "ไฟล์ข้อมูล Chronos Q%]]=(# เติมเสบียงขนส่ง // โปรดติดตั้งบนซิลวา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails017_Description",
+      "source": "Chronos Data File Q%]]=(# Transport Restock // Please retrieve from Landing Pad and deploy on Sylva",
+      "target": "ไฟล์ข้อมูล Chronos Q%]]=(# เติมเสบียงขนส่ง // โปรดรับจากลานจอดยานและติดตั้งบนซิลวา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RiftAnchorB_Subtitle",
+      "source": "Chronos Data File R]=##%&",
+      "target": "ไฟล์ข้อมูล Chronos R]=##%&",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RiftAnchorB_Description",
+      "source": "Chronos Data File R]=##%& Archaeo Assistive Supply // Please deploy on Calidor",
+      "target": "ไฟล์ข้อมูล Chronos R]=##%& เสบียงสนับสนุนโบราณคดี // โปรดติดตั้งบนคาลิดอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails009_Description",
+      "source": "Chronos Data File R]=##%& Archaeo Assistive Supply // Please deploy on Calidor",
+      "target": "ไฟล์ข้อมูล Chronos R]=##%& เสบียงสนับสนุนโบราณคดี // โปรดติดตั้งบนคาลิดอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails007a_Description",
+      "source": "Collect and return Freight Modules from surface of Glacio // Compass will mark nearby Site Pylons as a guide ",
+      "target": "รวบรวมและนำโมดูลขนส่งสินค้าจากพื้นผิวของกลาซิโอกลับมา // เข็มทิศจะแสดงเสาหลักจุดหมายใกล้เคียงเพื่อนำทาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailVehicleEngineSpecial_Description",
+      "source": "Computer operated logistics engine. Personal transport instilled with a friendly demeanor. Used to create the fastest trains. Provides 2 small slots and oxygen.\n\nDraws 3 power while active.",
+      "target": "หัวรถจักรโลจิสติกส์ควบคุมด้วยคอมพิวเตอร์ พาหนะส่วนบุคคลที่มีนิสัยเป็นมิตร ใช้สร้างขบวนรถไฟที่เร็วที่สุด มี 2 สล็อตเล็กและออกซิเจน\n\nใช้พลังงาน 3 หน่วยขณะทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_PersonalFiles3_Description",
+      "source": "Conductor,  \n\nDid you receive this morning's message? We should leave for Calidor immediately.  \n\nPlease advise.  \n\n--- \n\nDoctor Stone,  \n\nYou can see my name as a recipient. I'm in the process of safely packaging my equipment. We'll leave when I'm ready to leave.  \n\nBell  \n\nPS - Once again, you can just call me Bell. ",
+      "target": "ผู้ควบคุมยาน,\n\nได้รับข้อความเมื่อเช้านี้หรือยัง? เราควรออกเดินทางไปคาลิดอร์ทันที\n\nโปรดชี้แนะ\n\n---\n\nDoctor Stone,\n\nคุณก็เห็นชื่อฉันอยู่ในรายชื่อผู้รับนี่ ฉันกำลังแพ็กเก็บอุปกรณ์อย่างปลอดภัยอยู่ เราจะออกเดินทางเมื่อฉันพร้อม\n\nBell\n\nป.ล. - ขอย้ำอีกครั้งว่าเรียกฉันว่า Bell เฉย ๆ ก็ได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_PersonalFiles4_Description",
+      "source": "Conductor,   \n\nI see only three shipments made to the depot. There should be seven.   \n\nPlease advise.   \n\n --- \n\nDoctor Stone,  \n\nAs I explained before, seven is beyond the allotted weight limit for a successful delivery.  \n\nRegards,  \n\nBell  \n\nPS - There's no need to keep saying \"please advise\" when you're already asking a question. I will advise by replying.   \n\n--- \n\nConductor,  \n\nThe rail cars can handle the extra weight. I tested them myself.  \n\nPlease advise.   \n\n---  \n\nDoctor Stone,  \n\nYou did what?  \n\nBell  \n\n---  \n\nConductor,  \n\nThe issue has been resolved. I improved your designs significantly. No need to thank me.  ",
+      "target": "ผู้ควบคุมยาน,\n\nฉันเห็นว่ามีสินค้าส่งมาที่ศูนย์แค่สามเที่ยว ทั้งที่ควรจะมีเจ็ดเที่ยว\n\nโปรดชี้แนะ\n\n---\n\nDoctor Stone,\n\nอย่างที่ฉันอธิบายไปแล้ว เจ็ดเที่ยวมันเกินพิกัดน้ำหนักที่กำหนดสำหรับการส่งมอบอย่างปลอดภัย\n\nขอแสดงความนับถือ,\n\nBell\n\nป.ล. - ไม่จำเป็นต้องพูดว่า \"โปรดชี้แนะ\" ซ้ำ ๆ เวลาที่คุณถามคำถามอยู่แล้ว ฉันจะชี้แนะด้วยการตอบกลับเอง\n\n---\n\nผู้ควบคุมยาน,\n\nตู้รถไฟรับน้ำหนักเพิ่มได้ ฉันทดสอบด้วยตัวเองแล้ว\n\nโปรดชี้แนะ\n\n---\n\nDoctor Stone,\n\nคุณทำอะไรลงไปนะ?\n\nBell\n\n---\n\nผู้ควบคุมยาน,\n\nปัญหาได้รับการแก้ไขแล้ว ฉันปรับปรุงแบบของคุณให้ดีขึ้นมาก ไม่ต้องขอบคุณหรอกนะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails012_Objective1",
+      "source": "Connect Rail Line to Site Pylon on Calidor",
+      "target": "เชื่อมต่อเส้นทางรางรถไฟเข้ากับเสาหลักจุดหมายบนคาลิดอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails006_Objective1",
+      "source": "Connect Rail Line to a Site Pylon on Glacio",
+      "target": "เชื่อมต่อเส้นทางรางรถไฟเข้ากับเสาหลักจุดหมายบนกลาซิโอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails004b_Description",
+      "source": "Construct and connect railway to Logistics Depot: Glacio // Rail Post Bundle required to create railway connections ",
+      "target": "ก่อสร้างและเชื่อมต่อทางรถไฟไปยังศูนย์โลจิสติกส์: กลาซิโอ // จำเป็นต้องใช้ชุดเสารางรถไฟเพื่อสร้างการเชื่อมต่อราง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails007b_Title",
+      "source": "Cooler Runnings",
+      "target": "ขนส่งเยือกแข็ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails015_Objective4",
+      "source": "Copper Provided to Logistics Depot: Glacio or Calidor",
+      "target": "ส่งมอบทองแดงให้ศูนย์โลจิสติกส์: กลาซิโอ หรือ คาลิดอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_PersonalFiles3_Title",
+      "source": "Correspondence: Calidor",
+      "target": "จดหมายโต้ตอบ: คาลิดอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_PersonalFiles4_Title",
+      "source": "Correspondence: Improvements",
+      "target": "จดหมายโต้ตอบ: การปรับปรุง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_PersonalFiles6_Title",
+      "source": "Correspondence: Resignation",
+      "target": "จดหมายโต้ตอบ: ใบลาออก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RiftAnchorB_Name",
+      "source": "Curious Gadget",
+      "target": "อุปกรณ์น่าพิศวง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails009_Title",
+      "source": "Curiouser And Curiouser",
+      "target": "พิศวงขึ้นทุกที",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails018a_Title",
+      "source": "Day & Night",
+      "target": "กลางวันและกลางคืน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_TranspoManual2_Title",
+      "source": "Depots & You",
+      "target": "ศูนย์โลจิสติกส์กับคุณ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails000_Title",
+      "source": "Digging Deeper",
+      "target": "ขุดให้ลึกขึ้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails018b_Title",
+      "source": "Dip Some Chips",
+      "target": "เติมชิปสักหน่อย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails016_Title",
+      "source": "Discovery Train",
+      "target": "ขบวนรถไฟแห่งการค้นพบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_PersonalFiles2_Description",
+      "source": "Doctor Stone is... very focused. I appreciate that he's dedicated but prioritizing the cargo over the vessel is incredibly short-sighted.  \n\nHe wants to run my rail lines through terrain I have not adequately field-tested. The numbers I've run suggest a 76.94% chance of success. Still...  \n\nI guess in the spirit of professional compromise; I should let him have his rail line.  \n\nBut I'm not happy about it.  \n\n- Personal Log, Conductor Bell",
+      "target": "Doctor Stone เป็นคนที่... มุ่งมั่นมาก ฉันชื่นชมความทุ่มเทของเขานะ แต่การให้ความสำคัญกับสินค้ามากกว่าตัวพาหนะนี่มันสายตาสั้นเหลือเกิน\n\nเขาอยากจะวางรางรถไฟของฉันผ่านภูมิประเทศที่ฉันยังไม่ได้ทดสอบภาคสนามอย่างเพียงพอ ตัวเลขที่คำนวณไว้ชี้ว่ามีโอกาสสำเร็จแค่ 76.94% ถึงอย่างนั้น...\n\nในแง่ของการประนีประนอมตามหลักวิชาชีพ ฉันคงต้องยอมให้เขาสร้างรางสายนั้นไป\n\nแต่ฉันไม่พอใจเลยสักนิด\n\n- บันทึกส่วนตัว, ผู้ควบคุมยาน Bell",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_PersonalFiles6_Description",
+      "source": "Doctor,  \n \nConsider this my official resignation from this project.  \n\nBell  \n\n---  \n\nConductor,    \n\nResignation? We haven't extracted all of the artifacts! \n\nPlease advise.  \n\n---  \n\nDoctor,   \n\nIf you want the artifacts, carry them to the planet's surface yourself.   \n\nYou'll find attached an itemized list of damages incurred on this project.  \n\nEngine car, unsalvageable - 3,000,000 bytes  \n\nTransport cart x 4, unsalvageable - 2,000,000 bytes  \n\nRail line segment x 6, unsalvageable - 240,000 bytes  \n\nI expect to see the bytes in my account by end of week.  \n\nBell ",
+      "target": "Doctor,\n\nขอให้ถือว่านี่คือใบลาออกอย่างเป็นทางการของฉันจากโครงการนี้\n\nBell\n\n---\n\nผู้ควบคุมยาน,\n\nลาออกเหรอ? เรายังเก็บกู้โบราณวัตถุไม่ครบเลยนะ!\n\nโปรดชี้แนะ\n\n---\n\nDoctor,\n\nถ้าคุณอยากได้โบราณวัตถุพวกนั้น ก็แบกขึ้นไปบนพื้นผิวดาวด้วยตัวเองเถอะ\n\nแนบมาพร้อมกันนี้คือรายการความเสียหายที่เกิดขึ้นในโครงการนี้\n\nหัวรถจักร เสียหายเกินซ่อม - 3,000,000 ไบต์\n\nตู้ขนส่ง x 4 เสียหายเกินซ่อม - 2,000,000 ไบต์\n\nช่วงรางรถไฟ x 6 เสียหายเกินซ่อม - 240,000 ไบต์\n\nฉันคาดหวังว่าจะเห็นยอดไบต์เข้าบัญชีภายในสิ้นสัปดาห์นี้\n\nBell",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails015_Objective1",
+      "source": "EXO Chip Provided to Logistics Depot: Glacio or Logistics Depot: Calidor",
+      "target": "ส่งมอบชิป EXO ให้ศูนย์โลจิสติกส์: กลาซิโอ หรือ ศูนย์โลจิสติกส์: คาลิดอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_LogWidget_Title",
+      "source": "EXO Railways",
+      "target": "การรถไฟ EXO",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailDepotC_Description",
+      "source": "EXO's latest // EXO's latest // EXO's latest \n\nYou must survive. ",
+      "target": "นวัตกรรมล่าสุดของ EXO // นวัตกรรมล่าสุดของ EXO // นวัตกรรมล่าสุดของ EXO\n\nคุณต้องเอาชีวิตรอดให้ได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailDepotB_Description",
+      "source": "EXO's latest innovation in transit services. //#%MissingData ",
+      "target": "นวัตกรรมล่าสุดด้านบริการขนส่งของ EXO //#%MissingData",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailDepotA_Description",
+      "source": "EXO's latest innovation in transit services. A stellar delivery station to deposit requested transit items via train.",
+      "target": "นวัตกรรมล่าสุดด้านบริการขนส่งของ EXO สถานีส่งมอบระดับอวกาศสำหรับฝากส่งไอเทมตามคำขอผ่านขบวนรถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailPostTall_Description",
+      "source": "Elevates and extends rail lines to carry railway vehicles, and extends oxygen and power networks. Can recall railway vehicles to its location.",
+      "target": "ยกระดับและต่อขยายเส้นทางรางเพื่อรองรับยานพาหนะรางรถไฟ พร้อมขยายเครือข่ายออกซิเจนและพลังงาน สามารถเรียกยานพาหนะรางรถไฟมายังจุดนี้ได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails004a_Title",
+      "source": "Engine-uity",
+      "target": "หัวรถจักรอัจฉริยะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailPost_Description",
+      "source": "Extends rail lines to carry railway vehicles, and extends oxygen and power networks. Can recall railway vehicles to its location.",
+      "target": "ต่อขยายเส้นทางรางเพื่อรองรับยานพาหนะรางรถไฟ พร้อมขยายเครือข่ายออกซิเจนและพลังงาน สามารถเรียกยานพาหนะรางรถไฟมายังจุดนี้ได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_DepotItem_A1_Name_AllCaps",
+      "source": "FREIGHT MODULE",
+      "target": "โมดูลขนส่งสินค้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_DepotItem_A2_Name_AllCaps",
+      "source": "FROZEN ARGON",
+      "target": "อาร์กอนแช่แข็ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails015_Description",
+      "source": "Fabrication of unique transit unit possible if materials can be located ",
+      "target": "สามารถสร้างหน่วยขนส่งเฉพาะทางได้หากรวบรวมวัสดุที่จำเป็นได้ครบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_PersonalFiles9_Title",
+      "source": "Final Report: Doctor Stone ",
+      "target": "รายงานฉบับสุดท้าย: Doctor Stone",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails013b_Objective1",
+      "source": "Find and explode an Obelisk",
+      "target": "ค้นหาและระเบิดเสาโอเบลิสก์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails018a_Description",
+      "source": "Flexible backup power sources desired // Variable energy production options requested",
+      "target": "ต้องการแหล่งพลังงานสำรองที่ยืดหยุ่น // ร้องขอตัวเลือกการผลิตพลังงานแบบผันแปร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_DepotItem_A1_Name",
+      "source": "Freight Module",
+      "target": "โมดูลขนส่งสินค้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails008_Description",
+      "source": "Freight retrieval successful // Conductor requires approval confirmation by authorized party",
+      "target": "เก็บกู้สินค้าสำเร็จ // ผู้ควบคุมยานต้องการการยืนยันอนุมัติจากผู้มีอำนาจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails014_Description",
+      "source": "Freight retrieval successful // Conductor requires approval confirmation by authorized party",
+      "target": "เก็บกู้สินค้าสำเร็จ // ผู้ควบคุมยานต้องการการยืนยันอนุมัติจากผู้มีอำนาจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails021_Description",
+      "source": "Freight retrieval successful // Conductor requires approval confirmation by authorized party",
+      "target": "เก็บกู้สินค้าสำเร็จ // ผู้ควบคุมยานต้องการการยืนยันอนุมัติจากผู้มีอำนาจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_DepotItem_A2_Name",
+      "source": "Frozen Argon",
+      "target": "อาร์กอนแช่แข็ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails007b_Description",
+      "source": "Frozen Argon formations deep in Glacio caverns identified as valuable for processing and shipment // Compass will mark nearby Site Pylons as a guide ",
+      "target": "พบผลึกอาร์กอนแช่แข็งลึกในถ้ำของกลาซิโอซึ่งมีคุณค่าต่อการแปรรูปและจัดส่ง // เข็มทิศจะแสดงเสาหลักจุดหมายใกล้เคียงเพื่อนำทาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails000_Objective1",
+      "source": "Gather Malachite",
+      "target": "เก็บมาลาไคต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_TranspoManual2_Description",
+      "source": "Greetings, Astroneer-in-training!\n\nThus far, EXO Dynamics has established three depots on Glacio, Calidor, and Sylva. Each planet has unique topography to better assess the effectiveness of planetary railways, as well as valuable resources to collect in a way that's more efficient than EXO's prototype transportation system.\n\nOn Glacio, you will find freight that has been neatly packaged for delivery to the depot. On Calidor, you will find a number of items deep within the caverns that will be invaluable for scientific research. And on Sylva, nestled within the mushroom layer, you will find a rare specimen that requires further study.\n\nNote: Materials should not prove hazardous if handled correctly. Refer to Part 5 of this manual for safety concerns.\n\nHappy Rails, Astroneer!",
+      "target": "สวัสดี แอสโทรเนียร์ฝึกหัด!\n\nจนถึงตอนนี้ EXO Dynamics ได้ก่อตั้งศูนย์โลจิสติกส์ไว้สามแห่งบนกลาซิโอ คาลิดอร์ และซิลวา ดาวแต่ละดวงมีภูมิประเทศเฉพาะตัวเพื่อประเมินประสิทธิภาพของทางรถไฟระดับดาวเคราะห์ รวมถึงมีทรัพยากรล้ำค่าให้เก็บรวบรวมด้วยวิธีที่มีประสิทธิภาพกว่าระบบขนส่งต้นแบบของ EXO\n\nบนกลาซิโอ คุณจะพบสินค้าที่บรรจุหีบห่อไว้อย่างเรียบร้อยเพื่อจัดส่งไปยังศูนย์ บนคาลิดอร์ คุณจะพบวัตถุจำนวนมากลึกลงไปในถ้ำซึ่งล้ำค่าอย่างยิ่งต่องานวิจัยทางวิทยาศาสตร์ และบนซิลวา ซึ่งซุกซ่อนอยู่ในชั้นเห็ด คุณจะพบตัวอย่างหายากที่ต้องได้รับการศึกษาเพิ่มเติม\n\nหมายเหตุ: วัสดุเหล่านี้ไม่น่าก่ออันตรายหากจัดการอย่างถูกวิธี โปรดดูส่วนที่ 5 ของคู่มือนี้สำหรับข้อควรระวังด้านความปลอดภัย\n\nขอให้สนุกกับการเดินรถไฟ แอสโทรเนียร์!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_TranspoManual1_Description",
+      "source": "Greetings, Astroneer-in-training! EXO Dynamics welcomes you to the exciting world of railway transit. \n\nYour friendly railway depot is a one-stop source for transporting goods on behalf of EXO. Attached to this depot is a receptacle for delivering items. You will also find a port dedicated to power supply to ensure the depot runs smoothly.\n\nOnce activated, this depot will request various items of interest to EXO scientists. Just connect the EXO certified rail line and you'll have a functional railway in minutes!\n\nNote: Remember, every step on your journey furthers the effort to improve large scale planetary transportation, so get out there and get building.\n\nHappy Rails, Astroneer!",
+      "target": "สวัสดี แอสโทรเนียร์ฝึกหัด! EXO Dynamics ยินดีต้อนรับสู่โลกอันน่าตื่นเต้นของการขนส่งทางราง\n\nศูนย์โลจิสติกส์รางรถไฟคู่ใจของคุณคือจุดบริการครบวงจรสำหรับขนส่งสินค้าในนามของ EXO ด้านข้างศูนย์มีช่องรับมอบไอเทมที่ร้องขอ รวมถึงพอร์ตสำหรับจ่ายพลังงานเพื่อให้ศูนย์ทำงานได้อย่างราบรื่น\n\nเมื่อเปิดใช้งานแล้ว ศูนย์แห่งนี้จะร้องขอไอเทมหลากหลายชนิดที่นักวิทยาศาสตร์ของ EXO สนใจ เพียงเชื่อมต่อเส้นทางรางรถไฟที่รับรองโดย EXO คุณก็จะมีทางรถไฟพร้อมใช้งานได้ในพริบตา!\n\nหมายเหตุ: อย่าลืมว่าทุกก้าวในการเดินทางของคุณช่วยผลักดันการพัฒนาระบบขนส่งขนาดใหญ่ระดับดาวเคราะห์ ออกไปลุยและเริ่มสร้างกันเลย\n\nขอให้สนุกกับการเดินรถไฟ แอสโทรเนียร์!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_TranspoManual4_Description",
+      "source": "Greetings, Astroneer-in-training! Have you ever wanted to divert your train to another rail line with the simple push of a button? With EXO Dynamics' state-of-the-art Railway Junctions, you can! \n\nIf you're not satisfied keeping your rail lines on the straight-and-narrow, just deploy a Rail Junction and connect additional Rail Posts to extend your railway in multiple directions. Change which rail line your trains use at any time. Now you're thinking like a conductor!  \n\nReached a dead end deep inside the caverns of Calidor thanks to a Site Pylon? Nothing a Rail Junction can't fix! Just attach one to any Site Pylon to continue your rail line in whatever direction you desire. \n\nRunaway train looking to plunge into certain doom? Oh no! Better hit that switch button to change rail lines. Phew! That was a close one. For more safety tips, consult the fifth entry in this manual. \n\nHappy Rails, Astroneer! ",
+      "target": "สวัสดี แอสโทรเนียร์ฝึกหัด! เคยอยากเบี่ยงขบวนรถไฟไปอีกเส้นทางง่าย ๆ แค่กดปุ่มไหม? ด้วยทางแยกรางรถไฟสุดล้ำจาก EXO Dynamics คุณทำได้!\n\nหากคุณไม่พอใจกับการเดินรถเป็นเส้นตรงทื่อ ๆ เพียงวางทางแยกรางรถไฟแล้วต่อเสารางรถไฟเพิ่มเพื่อขยายเส้นทางไปได้หลายทิศทาง เปลี่ยนเส้นทางที่รถไฟวิ่งได้ทุกเมื่อ แค่นี้คุณก็คิดแบบผู้ควบคุมขบวนรถไฟแล้ว!\n\nเจอทางตันลึกเข้าไปในถ้ำคาลิดอร์เพราะติดเสาหลักจุดหมายหรือ? ไม่มีปัญหาไหนที่ทางแยกรางรถไฟแก้ไม่ได้! เพียงนำไปติดเข้ากับเสาหลักจุดหมายใดก็ได้ เพื่อต่อขยายทางรถไฟไปในทิศทางที่คุณต้องการ\n\nรถไฟเบรกแตกกำลังจะพุ่งลงเหวหรือ? แย่แล้ว! รีบกดปุ่มสับรางเปลี่ยนเส้นทางด่วน ฟู่ว! หวุดหวิดไปนะ ดูเคล็ดลับความปลอดภัยเพิ่มเติมได้ในบทที่ห้าของคู่มือนี้\n\nขอให้สนุกกับการเดินรถไฟ แอสโทรเนียร์!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_TranspoManual3_Description",
+      "source": "Greetings, Astroneer-in-training! Now that you know about the three depots, it's time you learned about two powerful tools that will assist you in your transit journey: Site pylons and your compass.\n\nPrevious Astroneers have taken care of some of the more tedious work, allowing you to focus on hauling freight. They've placed site pylons near areas of interest on all three planets. These pylons are your handy hint to stop and say \"Hey! I think there might be something worth hauling around here!\"\n\nWondering why your rail line suddenly stops when attached to a pylon? Don't worry, Astroneer. Site pylons act as a terminus for your rail line, but they also work well in conjunction with Junctions! Just attach a Rail Junction and your line can continue in multiple directions. \n\nConfused about how to find these pylons? Uh oh, looks like someone hasn't been making use of their compass! Once you've activated a depot and have been tasked with delivering materials, your compass will tell you exactly where to find site pylons. Remember, an Astroneer's best friend is their compass!\n\nHappy Rails, Astroneer! ",
+      "target": "สวัสดี แอสโทรเนียร์ฝึกหัด! ตอนนี้คุณรู้จักศูนย์โลจิสติกส์ทั้งสามแห่งแล้ว ถึงเวลาเรียนรู้เครื่องมือทรงพลังสองอย่างที่จะช่วยคุณในการเดินทาง: เสาหลักจุดหมายและเข็มทิศของคุณ\n\nแอสโทรเนียร์รุ่นก่อนได้จัดการงานน่าเบื่อบางส่วนไว้ให้แล้ว เพื่อให้คุณมุ่งเน้นกับการขนส่งสินค้าได้อย่างเต็มที่ พวกเขาวางเสาหลักจุดหมายไว้ใกล้จุดสำคัญบนดาวทั้งสามดวง เสาหลักเหล่านี้คือคำใบ้สะดวกใช้ให้คุณแวะดูแล้วพูดว่า \"เฮ้! แถวนี้น่าจะมีของดีควรค่าแก่การขนกลับนะ!\"\n\nสงสัยไหมว่าทำไมทางรถไฟถึงสุดสายทันทีที่ต่อเข้ากับเสาหลัก? ไม่ต้องกังวล แอสโทรเนียร์ เสาหลักจุดหมายทำหน้าที่เป็นสถานีปลายทางของราง แต่ก็ใช้งานร่วมกับทางแยกได้ดีเยี่ยม! เพียงต่อทางแยกรางรถไฟเข้าไป เส้นทางของคุณก็จะแตกแขนงออกไปได้หลายทิศทาง\n\nงงว่าต้องตามหาเสาหลักเหล่านี้ยังไงหรือ? โอ๊ะโอ ดูเหมือนจะมีคนลืมใช้เข็มทิศของตัวเองนะ! เมื่อคุณเปิดใช้งานศูนย์โลจิสติกส์และได้รับมอบหมายให้ขนส่งวัสดุ เข็มทิศจะบอกตำแหน่งเสาหลักจุดหมายให้คุณอย่างแม่นยำ จำไว้ว่าเพื่อนที่ดีที่สุดของแอสโทรเนียร์ก็คือเข็มทิศ!\n\nขอให้สนุกกับการเดินรถไฟ แอสโทรเนียร์!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_TranspoManual5_Description",
+      "source": "Greetings, Astroneer-in-training! You're almost ready to begin your journey as a railway conductor. Before you get started, though, there are some important safety guidelines that must be followed.\n\nFirst, while EXO rail lines are specially designed to deform surrounding terrain, there are no guarantees this deformation will preserve the internal structure of the landmass. Collapse is possible but take heart! These rails are sturdier than they look.\n\nSecond, though the rail engine car is fully programmable, you might notice it having a mind of its own on occasion. This is natural! Every program needs the chance to assert its independence. We recommend exiting the vehicle immediately if it seems displeased.\n\nThird and finally, long-haul transit isn't for everyone! We cannot guarantee the safety of Astroneers undertaking this critical mission, but a second printing should sort out any issues.\n\nPlease note: It may take a second, third, fourth, or even more printings to fulfill the depot requests. Just keep at it, and Happy Rails, Astroneer!",
+      "target": "สวัสดี แอสโทรเนียร์ฝึกหัด! คุณเกือบพร้อมที่จะเริ่มต้นเส้นทางในฐานะผู้ควบคุมรถไฟแล้ว แต่ก่อนจะออกตัว มีแนวทางปฏิบัติด้านความปลอดภัยสำคัญบางประการที่ต้องปฏิบัติตาม\n\nประการแรก แม้ว่ารางรถไฟของ EXO จะออกแบบมาเป็นพิเศษให้ปรับรูปภูมิประเทศโดยรอบได้ แต่ไม่มีการรับประกันว่าการปรับรูปนี้จะรักษาโครงสร้างภายในของแผ่นดินไว้ได้ ดินถล่มอาจเกิดขึ้นได้ แต่ทำใจดีสู้เสือไว้! รางพวกนี้แข็งแรงกว่าที่เห็นเยอะ\n\nประการที่สอง แม้หัวรถจักรจะตั้งโปรแกรมการทำงานได้เต็มรูปแบบ แต่บางครั้งคุณอาจสังเกตเห็นว่ามันมีความคิดเป็นของตัวเอง นี่คือเรื่องปกติ! ทุกโปรแกรมย่อมต้องการโอกาสแสดงความเป็นอิสระบ้าง เราแนะนำให้รีบออกจากรถทันทีหากมันดูไม่พอใจ\n\nประการที่สามและสุดท้าย การขนส่งทางไกลไม่ใช่สำหรับทุกคน! เราไม่อาจรับประกันความปลอดภัยของแอสโทรเนียร์ที่รับภารกิจสำคัญนี้ได้ แต่การพิมพ์ร่างใหม่ครั้งที่สองน่าจะช่วยคลี่คลายปัญหาได้\n\nโปรดทราบ: อาจต้องใช้การพิมพ์ครั้งที่สอง สาม สี่ หรือมากกว่านั้นกว่าจะส่งมอบคำขอของศูนย์ได้ครบ ลุยต่อไปเถอะ แล้วขอให้สนุกกับการเดินรถไฟ แอสโทรเนียร์!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_PersonalFiles9_Description",
+      "source": "I was asked to give my professional assessment of the Conductor's performance and I must say I am impressed. The failure of her equipment was through no fault of her own, and she managed to recover quickly enough to perform her duties.   \n\nObviously, I am not pleased about leaving artifacts behind, but I intend to return to Calidor and finish the extraction.  \n\nAssign the Conductor to this task. It will be much more efficient than having to teach someone else to use her transit system. \n\n-Doctor Stone",
+      "target": "ฉันถูกขอให้ประเมินผลการทำงานของผู้ควบคุมยานตามหลักวิชาชีพ และต้องบอกเลยว่าฉันประทับใจมาก ความล้มเหลวของอุปกรณ์เธอไม่ได้เกิดจากความผิดพลาดของเธอเอง และเธอก็ฟื้นตัวได้เร็วพอจะปฏิบัติหน้าที่ต่อได้อย่างลุล่วง\n\nแน่นอนว่าฉันไม่พอใจที่ต้องทิ้งโบราณวัตถุไว้เบื้องหลัง แต่ฉันตั้งใจจะกลับไปยังคาลิดอร์เพื่อเก็บกู้ให้เสร็จสิ้น\n\nมอบหมายงานนี้ให้ผู้ควบคุมยานคนเดิมเถอะ จะมีประสิทธิภาพกว่ามากเมื่อเทียบกับการต้องสอนคนอื่นใช้ระบบขนส่งของเธอใหม่\n\n- Doctor Stone",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_RailVehicleState_Idle_Label",
+      "source": "IDLE",
+      "target": "หยุดนิ่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_RailPostState_Power_Label",
+      "source": "INSUFFICIENT POWER",
+      "target": "พลังงานไม่เพียงพอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_RailVehicleState_Power_Label",
+      "source": "INSUFFICIENT POWER",
+      "target": "พลังงานไม่เพียงพอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails010a_Objective1",
+      "source": "Install Medium Solar Panel on Logistics Depot: Calidor",
+      "target": "ติดตั้งแผงโซลาร์เซลล์ขนาดกลางบนศูนย์โลจิสติกส์: คาลิดอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails018a_Objective2",
+      "source": "Install Medium Solar Panel on Logistics Depot: Sylva",
+      "target": "ติดตั้งแผงโซลาร์เซลล์ขนาดกลางบนศูนย์โลจิสติกส์: ซิลวา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails002a_Objective1",
+      "source": "Install Medium Wind Turbine on Logistics Depot: Glacio",
+      "target": "ติดตั้งกังหันลมขนาดกลางบนศูนย์โลจิสติกส์: กลาซิโอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails018a_Objective1",
+      "source": "Install Medium Wind Turbine on Logistics Depot: Sylva",
+      "target": "ติดตั้งกังหันลมขนาดกลางบนศูนย์โลจิสติกส์: ซิลวา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_TranspoManual4_Title",
+      "source": "Junction Function",
+      "target": "หน้าที่ของทางแยก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails013a_Title",
+      "source": "Just The Facts",
+      "target": "ว่ากันตามจริง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_RailStationMode_LoadDisabled_Label",
+      "source": "LOADING DISABLED",
+      "target": "ปิดการขนถ่าย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_RailStationMode_LoadEnabled_Label",
+      "source": "LOADS STOPPED CARS",
+      "target": "บรรทุกตู้ที่จอด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_LogActor_Title",
+      "source": "LOGISTICS DEPOT",
+      "target": "ศูนย์โลจิสติกส์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailDepotB_Name_AllCaps",
+      "source": "LOGISTICS DEPOT: CALIDOR",
+      "target": "ศูนย์โลจิสติกส์: คาลิดอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailDepotC_Name_AllCaps",
+      "source": "LOGISTICS DEPOT: SYLVA",
+      "target": "ศูนย์โลจิสติกส์: ซิลวา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_RailPostState_LowPower_Label",
+      "source": "LOW POWER // SPEED REDUCED",
+      "target": "พลังงานต่ำ // ความเร็วลดลง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_RailVehicleState_LowPower_Label",
+      "source": "LOW POWER // SPEED REDUCED",
+      "target": "พลังงานต่ำ // ความเร็วลดลง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails020a_Description",
+      "source": "Large fungal growths identified deep within Sylva mantle layer // Desired for ERRORCODE 325 ",
+      "target": "ตรวจพบกลุ่มเชื้อราขนาดใหญ่ลึกในชั้นแมนเทิลของซิลวา // ต้องการสำหรับ ERRORCODE 325",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails013a_Description",
+      "source": "Locate unidentified Artifacts in Calidor caverns for evaluation // Compass will mark nearby Site Pylons as a guide ",
+      "target": "ค้นหาโบราณวัตถุไม่ระบุชนิดในถ้ำของคาลิดอร์เพื่อประเมินผล // เข็มทิศจะแสดงเสาหลักจุดหมายใกล้เคียงเพื่อนำทาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails011_Description",
+      "source": "Locations of value identified in Calidor caverns // Activate geocache download for Compass display",
+      "target": "ระบุตำแหน่งสำคัญในถ้ำของคาลิดอร์แล้ว // เปิดใช้การดาวน์โหลดพิกัดแคชเพื่อแสดงบนเข็มทิศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails005_Description",
+      "source": "Locations of value identified in Glacio biomes // Activate geocache download for Compass display",
+      "target": "ระบุตำแหน่งสำคัญในไบโอมของกลาซิโอแล้ว // เปิดใช้การดาวน์โหลดพิกัดแคชเพื่อแสดงบนเข็มทิศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails014_Title",
+      "source": "Logbook",
+      "target": "สมุดปูม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails002b_Title",
+      "source": "Logistical Chip",
+      "target": "ชิปโลจิสติกส์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailDepotB_Name",
+      "source": "Logistics Depot: Calidor",
+      "target": "ศูนย์โลจิสติกส์: คาลิดอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailDepotA_Name",
+      "source": "Logistics Depot: Glacio",
+      "target": "ศูนย์โลจิสติกส์: กลาซิโอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailDepotA_Name_AllCaps",
+      "source": "Logistics Depot: Glacio",
+      "target": "ศูนย์โลจิสติกส์: กลาซิโอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails002a_Description",
+      "source": "Logistics Depot: Glacio requires alternate power source // Original generators destroyed when ERROR(=5$FS ",
+      "target": "ศูนย์โลจิสติกส์: กลาซิโอ ต้องการแหล่งพลังงานสำรอง // เครื่องกำเนิดไฟฟ้าเดิมถูกทำลายเมื่อ ERROR(=5$FS",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailDepotC_Name",
+      "source": "Logistics Depot: Sylva",
+      "target": "ศูนย์โลจิสติกส์: ซิลวา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_RailVehicleState_Moving_Label",
+      "source": "MOVING",
+      "target": "กำลังเคลื่อนที่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_RailVehicleState_Invalid_Label",
+      "source": "MUST BE PLACED ON RAIL LINE",
+      "target": "ต้องวางบนเส้นทางรางรถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_DepotItem_C1_Name_AllCaps",
+      "source": "MYSTERIOUS MUSHROOM",
+      "target": "เห็ดลึกลับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails011_Title",
+      "source": "Manifestation",
+      "target": "ปรากฏการณ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_DepotItem_C1_Name",
+      "source": "Mysterious Mushroom",
+      "target": "เห็ดลึกลับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails020a_Title",
+      "source": "Mystery Shrooms",
+      "target": "เห็ดปริศนา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_PersonalFiles10_Description",
+      "source": "Never assign me to work with Doctor Stone again.  \n\n-If I'm forced to exist in even virtual proximity with him, I can assure you it will not go well.   \n\n-Imagine an extinction-level event taking place simultaneously on every planet we've ever charted, and you would achieve a fraction of the cataclysmic impact our continued working relationship would have.  \n\n-I've named my migraines after Doctor Stone.  \n\nWarmest Regards, \n\nConductor Bell \n\nPS - Send someone to collect data on the anomalies I discovered on Sylva. Something strange is going on. ",
+      "target": "อย่าส่งฉันไปทำงานกับ Doctor Stone อีกเด็ดขาด\n\n- ถ้าฉันต้องทนอยู่ใกล้เขาแม้แต่ในพื้นที่เสมือน รับรองได้เลยว่าจบไม่สวยแน่\n\n- ลองจินตนาการถึงเหตุการณ์สูญพันธุ์ครั้งใหญ่ที่เกิดขึ้นพร้อมกันบนดาวเคราะห์ทุกดวงที่เราเคยสำรวจ นั่นยังเทียบได้แค่เศษเสี้ยวของหายนะที่จะเกิดขึ้นหากเรายังต้องทำงานร่วมกันต่อไป\n\n- ฉันตั้งชื่ออาการไมเกรนของตัวเองตามชื่อ Doctor Stone ไปแล้ว\n\nขอแสดงความนับถืออย่างสูง,\n\nผู้ควบคุมยาน Bell\n\nป.ล. - ส่งใครสักคนไปเก็บข้อมูลความผิดปกติที่ฉันค้นพบบนซิลวาด้วย มีบางอย่างแปลกมากเกิดขึ้นที่นั่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_DepotItem_B2_Name_AllCaps",
+      "source": "OBELISK",
+      "target": "เสาโอเบลิสก์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_DepotItem_B2_Name",
+      "source": "Obelisk",
+      "target": "เสาโอเบลิสก์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails013b_Description",
+      "source": "Obelisks identified deep within Calidor mantle layer // Detonate and retrieve contents to satiate curiosity // Compass will mark nearby Site Pylons as a guide",
+      "target": "พบเสาโอเบลิสก์ลึกในชั้นแมนเทิลของคาลิดอร์ // ระเบิดและเก็บกู้สิ่งที่อยู่ภายในเพื่อไขข้อสงสัย // เข็มทิศจะแสดงเสาหลักจุดหมายใกล้เคียงเพื่อนำทาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails000_Description",
+      "source": "Obtain Malachite samples for use in logistics evaluation ",
+      "target": "เก็บตัวอย่างมาลาไคต์เพื่อใช้ในการประเมินระบบโลจิสติกส์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_PersonalLogs1_Title",
+      "source": "Optimal Conditions",
+      "target": "สภาวะที่เหมาะสม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_RailVehicleState_Obstructed_Label",
+      "source": "PATH OBSTRUCTED",
+      "target": "เส้นทางถูกกีดขวาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_Action_RecallPause_Label",
+      "source": "PAUSE RECALL",
+      "target": "พักการเรียกตู้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RiftAnchorA_Name_AllCaps",
+      "source": "PECULIAR PIECE",
+      "target": "ชิ้นส่วนแปลกตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_UpdateName_Subtitle",
+      "source": "PRESENTED BY SYSTEM ERA SOFTWORKS",
+      "target": "นำเสนอโดย SYSTEM ERA SOFTWORKS",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_StatusDetect_Label",
+      "source": "PYLONS DETECTED",
+      "target": "ตรวจพบเสาหลักจุดหมาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RiftAnchorA_Name",
+      "source": "Peculiar Piece",
+      "target": "ชิ้นส่วนแปลกตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_PersonalFiles8_Title",
+      "source": "Personal Investigation",
+      "target": "การสืบสวนส่วนตัว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_Group3_Group",
+      "source": "Personal Logs",
+      "target": "บันทึกส่วนตัว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails012_Title",
+      "source": "Pile On",
+      "target": "ปักเสาต่อเนื่อง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails004a_Objective1",
+      "source": "Place a Rail Engine in Logistics Depot: Glacio",
+      "target": "นำหัวรถจักรมาวางที่ศูนย์โลจิสติกส์: กลาซิโอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails009_Objective1",
+      "source": "Place and Activate the Curious Gadget on the surface of Calidor",
+      "target": "วางและเปิดใช้งานอุปกรณ์น่าพิศวงบนพื้นผิวของคาลิดอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails001_Objective1",
+      "source": "Place and Activate the Peculiar Piece on the surface of Glacio",
+      "target": "วางและเปิดใช้งานชิ้นส่วนแปลกตาบนพื้นผิวของกลาซิโอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails017_Objective1",
+      "source": "Place and Activate the Unusual Device on the surface of Sylva",
+      "target": "วางและเปิดใช้งานเครื่องมือผิดแผกบนพื้นผิวของซิลวา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails001_Description",
+      "source": "Please deploy on Glacio // Chronos Data File D#%()0= Point-to-Point Transit ",
+      "target": "โปรดติดตั้งบนกลาซิโอ // ไฟล์ข้อมูล Chronos D#%()0= การขนส่งแบบจุดต่อจุด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails004b_Objective1",
+      "source": "Print a Rail Post Bundle",
+      "target": "พิมพ์ชุดเสารางรถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails002b_Objective1",
+      "source": "Provide EXO Chip to Logistics Depot: Glacio",
+      "target": "มอบชิป EXO ให้ศูนย์โลจิสติกส์: กลาซิโอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails010b_Objective1",
+      "source": "Provide EXO Chips to Logistics Depot: Calidor",
+      "target": "มอบชิป EXO ให้ศูนย์โลจิสติกส์: คาลิดอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails018b_Objective1",
+      "source": "Provide EXO Chips to Logistics Depot: Sylva",
+      "target": "มอบชิป EXO ให้ศูนย์โลจิสติกส์: ซิลวา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailVehicleCar_Name_AllCaps",
+      "source": "RAIL CAR",
+      "target": "ตู้รถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailVehicleEngine_Name_AllCaps",
+      "source": "RAIL ENGINE",
+      "target": "หัวรถจักร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailJunction_Name_AllCaps",
+      "source": "RAIL JUNCTION",
+      "target": "ทางแยกรางรถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailJunctionBundle_Name_AllCaps",
+      "source": "RAIL JUNCTION BUNDLE",
+      "target": "ชุดทางแยกรางรถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailPost_Name_AllCaps",
+      "source": "RAIL POST",
+      "target": "เสารางรถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailPostBundle_Name_AllCaps",
+      "source": "RAIL POST BUNDLE",
+      "target": "ชุดเสารางรถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailStation_Name_AllCaps",
+      "source": "RAIL STATION",
+      "target": "สถานีรถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_UpdateName_Title",
+      "source": "RAILS UPDATE",
+      "target": "อัปเดตระบบรางรถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailwayItem_Subtitle",
+      "source": "RAILWAY ITEM",
+      "target": "ไอเทมทางรถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_RailPostState_Ready_Label",
+      "source": "READY TO CALL CAR",
+      "target": "พร้อมเรียกตู้รถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_RailPostState_RecallCanceled_Label",
+      "source": "RECALL CANCELED",
+      "target": "ยกเลิกการเรียกตู้แล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_RailPostState_RecallFailed_Label",
+      "source": "RECALL FAILED",
+      "target": "เรียกตู้รถไฟไม่สำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_RailPostState_Recall_Label",
+      "source": "RECALL IN PROGRESS",
+      "target": "กำลังเรียกตู้รถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_RailPostState_RecallObstructed_Label",
+      "source": "RECALL OBSTRUCTED",
+      "target": "การเรียกถูกกีดขวาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_RailPostState_RecallPaused_Label",
+      "source": "RECALL PAUSED",
+      "target": "พักการเรียกตู้แล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_RailVehicleState_RecallPower_Label",
+      "source": "RECALLED - INSUFFICIENT POWER",
+      "target": "ถูกเรียก - พลังงานไม่พอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_RailVehicleState_RecallLowPower_Label",
+      "source": "RECALLED - LOW POWER",
+      "target": "ถูกเรียก - พลังงานต่ำ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_RailVehicleState_RecallMoving_Label",
+      "source": "RECALLED - MOVING",
+      "target": "ถูกเรียก - กำลังเคลื่อนที่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_RailVehicleState_RecallObstructed_Label",
+      "source": "RECALLED - PATH OBSTRUCTED",
+      "target": "ถูกเรียก - ทางถูกกีดขวาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_RailVehicleState_RecallPaused_Label",
+      "source": "RECALLED - PAUSED",
+      "target": "ถูกเรียก - หยุดพัก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_Action_RecallResume_Label",
+      "source": "RESUME RECALL",
+      "target": "เรียกตู้ต่อ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_Action_Reverse_Label",
+      "source": "REVERSE DIRECTION",
+      "target": "กลับทิศทาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails016_Description",
+      "source": "RUNTIME ERROR111%stop analysis complete // Please consult Science Team Report ",
+      "target": "RUNTIME ERROR111%stop การวิเคราะห์เสร็จสิ้น // โปรดตรวจสอบรายงานทีมวิทยาศาสตร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailVehicleCar_Name",
+      "source": "Rail Car",
+      "target": "ตู้รถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailVehicleEngine_Name",
+      "source": "Rail Engine",
+      "target": "หัวรถจักร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailJunction_Name",
+      "source": "Rail Junction",
+      "target": "ทางแยกรางรถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailJunctionBundle_Name",
+      "source": "Rail Junction Bundle",
+      "target": "ชุดทางแยกรางรถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailPost_Name",
+      "source": "Rail Post",
+      "target": "เสารางรถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailPostBundle_Name",
+      "source": "Rail Post Bundle",
+      "target": "ชุดเสารางรถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailStation_Name",
+      "source": "Rail Station",
+      "target": "สถานีรถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailStation_Description",
+      "source": "Rail platform used to stop and board railway vehicles. Can automate loading and unloading, and call railway vehicles to its location.",
+      "target": "ชานชาลารางรถไฟสำหรับหยุดและขึ้นลงยานพาหนะรางรถไฟ สามารถขนถ่ายสินค้าอัตโนมัติ และเรียกยานพาหนะรางรถไฟมายังจุดนี้ได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails005_Title",
+      "source": "Reinstation",
+      "target": "กู้คืนสถานี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails020b_Description",
+      "source": "Retrieve Astronium from deepest levels of Sylva caverns for FAILSAFE INITIATED // Valuable deposits revealed near planetary Core ",
+      "target": "เก็บกู้แอสโทรเนียมจากระดับลึกสุดของถ้ำซิลวาเพื่อ FAILSAFE INITIATED // เผยตำแหน่งแหล่งแร่ล้ำค่าใกล้แกนกลางดาวเคราะห์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails008_Title",
+      "source": "Rubberstamp",
+      "target": "ประทับตราอนุมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_RailPostState_Searching_Label",
+      "source": "SEARCHING FOR CAR",
+      "target": "กำลังค้นหาตู้รถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_DepotItem_B3_Name_AllCaps",
+      "source": "SHARD",
+      "target": "เศษผลึก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_SitePylon_Name_AllCaps",
+      "source": "SITE PYLON",
+      "target": "เสาหลักจุดหมาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_Action_Start_Label",
+      "source": "START",
+      "target": "ออกรถ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_StationPanel_LoadingMode_Label",
+      "source": "STATION LOADING MODE",
+      "target": "โหมดขนถ่ายสถานี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_StationPanel_Settings_Title",
+      "source": "STATION SETTINGS",
+      "target": "ตั้งค่าสถานี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_StationPanel_StopMode_Label",
+      "source": "STATION STOP MODE",
+      "target": "โหมดหยุดจอดสถานี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_StationPanel_TierMode_Label",
+      "source": "STATION TIER MODE",
+      "target": "โหมดระดับขนาดสถานี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_StationPanel_Status_Title",
+      "source": "STATUS",
+      "target": "สถานะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_Action_Stop_Label",
+      "source": "STOP",
+      "target": "หยุดรถ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_RailStationMode_StopDisabled_Label",
+      "source": "STOP DISABLED",
+      "target": "ปิดการหยุดจอด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_RailStationMode_StopAll_Label",
+      "source": "STOPS ALL CARS",
+      "target": "หยุดทุกตู้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_RailStationMode_StopUncalled_Label",
+      "source": "STOPS UNCALLED CARS",
+      "target": "หยุดตู้ที่ไม่ได้เรียก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_PersonalFiles7_Title",
+      "source": "Science Team Report",
+      "target": "รายงานทีมวิทยาศาสตร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails010a_Description",
+      "source": "Secondary power offline due to #!sav3them)% // Replacement energy source requested ",
+      "target": "พลังงานสำรองออฟไลน์เนื่องจาก #!sav3them)% // ร้องขอแหล่งพลังงานทดแทน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_DepotItem_B3_Name",
+      "source": "Shard",
+      "target": "เศษผลึก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails020b_Title",
+      "source": "Singular Substance",
+      "target": "สสารหนึ่งเดียว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_SitePylon_Name",
+      "source": "Site Pylon",
+      "target": "เสาหลักจุดหมาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails006_Description",
+      "source": "Site Pylons detected on surface and in caverns near identified valuables // Establish rail connection to Site Pylon for rapid transit  ",
+      "target": "ตรวจพบเสาหลักจุดหมายบนพื้นผิวและในถ้ำใกล้ของมีค่า // เชื่อมต่อทางรถไฟไปยังเสาหลักจุดหมายเพื่อการขนส่งความเร็วสูง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails012_Description",
+      "source": "Site Pylons detected within the caverns of Calidor // Establish rail connection to Site Pylon for rapid transit",
+      "target": "ตรวจพบเสาหลักจุดหมายภายในถ้ำของคาลิดอร์ // เชื่อมต่อทางรถไฟไปยังเสาหลักจุดหมายเพื่อการขนส่งความเร็วสูง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails006_Title",
+      "source": "Site-ings",
+      "target": "ส่องเสาหลัก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails001_Title",
+      "source": "Snow Piercer",
+      "target": "รถไฟทะลุหิมะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_TranspoManual1_Title",
+      "source": "Staying On Track",
+      "target": "เดินหน้าตรงตามราง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_PersonalFiles8_Description",
+      "source": "Stone may be a fool, but even a stopped clock is right twice a day. The occasional anomaly should be expected. This is something different. \n\nThe obelisk seems to be pulling data from a past journey, despite this being our first time exploring this planet. This data isn't encoded in a message - not the way Stone believes, at least. There's more happening here. \n\nI've detected something similar on Sylva. If I can leave Stone to his ridiculous pursuits on Calidor, I can--ugh. Of course, he's trying to contact me.  \n\nHello? Yes, I know this is Doctor Stone, you're the only one on this channel. Why are you-- [recording terminated]  \n\n-Personal Log, Conductor Bell",
+      "target": "Stone อาจจะเป็นคนบ้าบอ แต่แม้แต่นาฬิกาตายก็ยังบอกเวลาถูกวันละสองครั้ง เรื่องผิดปกติเล็กน้อยน่ะพอคาดเดาได้ แต่นี่มันคนละเรื่องกันเลย\n\nเสาโอเบลิสก์ดูเหมือนกำลังดึงข้อมูลจากการเดินทางในอดีต ทั้งที่นี่ยังเป็นครั้งแรกที่เราสำรวจดาวดวงนี้ ข้อมูลนี้ไม่ได้ถูกเข้ารหัสเป็นข้อความ—ไม่ใช่แบบที่ Stone เชื่ออย่างแน่นอน ยังมีอะไรเกิดขึ้นมากกว่านั้น\n\nฉันตรวจพบสิ่งที่คล้ายกันบนซิลวา ถ้าฉันปล่อย Stone ไว้กับภารกิจไร้สาระของเขาบนคาลิดอร์ได้ ฉันก็คง—เอ่อ แน่นอน หมอนั่นโทรเข้ามาพอดีเลย\n\nฮัลโหล? ใช่ ฉันรู้ว่านี่คือ Doctor Stone คุณเป็นคนเดียวที่ใช้ช่องความถี่นี้นี่ ทำไมคุณถึง-- [การบันทึกถูกตัดขาด]\n\n- บันทึกส่วนตัว, ผู้ควบคุมยาน Bell",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_PersonalFiles10_Title",
+      "source": "Subject: I'm done",
+      "target": "หัวข้อ: ฉันพอแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails010a_Title",
+      "source": "Sunrise",
+      "target": "แสงแรกแห่งรุ่งอรุณ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailJunction_Description",
+      "source": "Switches the direction between connected rail lines.",
+      "target": "สลับทิศทางระหว่างเส้นทางรางรถไฟที่เชื่อมต่อกัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailPostTall_Name_AllCaps",
+      "source": "TALL RAIL POST",
+      "target": "เสารางรถไฟสูง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailPostTallBundle_Name_AllCaps",
+      "source": "TALL RAIL POST BUNDLE",
+      "target": "ชุดเสารางรถไฟสูง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_RailStationMode_T1_Label",
+      "source": "TIER 1",
+      "target": "ระดับ 1",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_Tier_12",
+      "source": "TIER 1, 2",
+      "target": "ระดับ 1, 2",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_Tier_123",
+      "source": "TIER 1, 2, 3",
+      "target": "ระดับ 1, 2, 3",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_RailStationMode_T2_Label",
+      "source": "TIER 2",
+      "target": "ระดับ 2",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_RailStationMode_T3_Label",
+      "source": "TIER 3",
+      "target": "ระดับ 3",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_Tier_Dynamic",
+      "source": "TIER {tier}",
+      "target": "ระดับ {tier}",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailPostTall_Name",
+      "source": "Tall Rail Post",
+      "target": "เสารางรถไฟสูง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RailPostTallBundle_Name",
+      "source": "Tall Rail Post Bundle",
+      "target": "ชุดเสารางรถไฟสูง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_PersonalFiles2_Title",
+      "source": "The Good Doctor",
+      "target": "คุณหมอผู้แสนดี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails013b_Title",
+      "source": "They Belong In a Museum",
+      "target": "ควรค่าแก่พิพิธภัณฑ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_PersonalFiles5_Description",
+      "source": "This absolute buffoon.   \n\nI have never worked with a more arrogant person in my life. His hare-brained \"improvements\" led to one of my engines malfunctioning. It's going to take me weeks to fix.  \n\nIn the meantime, I've modified the engine to display a wide variety of negative emotions to better convey my displeasure. \n\n- Personal Log, Conductor Bell",
+      "target": "ไอ้งั่งตัวจริงเสียงจริง\n\nฉันไม่เคยทำงานกับใครที่ยะโสโอหังเท่านี้มาก่อนในชีวิต \"การปรับปรุง\" สุดเพี้ยนของเขาทำเอาหัวรถจักรของฉันพังไปคันหนึ่ง คงต้องใช้เวลาเป็นสัปดาห์กว่าฉันจะซ่อมเสร็จ\n\nระหว่างนี้ ฉันเลยดัดแปลงหัวรถจักรให้แสดงสีหน้าไม่พอใจหลากหลายรูปแบบเพื่อสื่อความหงุดหงิดของฉันให้ชัดขึ้น\n\n- บันทึกส่วนตัว, ผู้ควบคุมยาน Bell",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_PersonalLogs1_Description",
+      "source": "This is Conductor Imala Bell, Chief Logistics Officer for EXO Dynamics reporting from Glacio regarding the testing of subterranean rail systems. \n \nI've encountered noticeable slowdown when the rail system is exposed to sub-optimal temperatures. It requires more power to run efficiently, so I've attached a QT-RTG in addition to the wind turbines to achieve peak performance. \n\nI'm supposed to onboard someone soon--a Doctor Stone. No background in engineering or logistics, but he has achieved notoriety in his own field.  \n\nI'm sure it will be fine. \n\n- Personal Log, Conductor Bell",
+      "target": "นี่คือผู้ควบคุมยาน Imala Bell หัวหน้าเจ้าหน้าที่ฝ่ายโลจิสติกส์ประจำ EXO Dynamics รายงานจากกลาซิโอเกี่ยวกับการทดสอบระบบรางใต้ดิน\n\nฉันพบอาการความเร็วตกอย่างเห็นได้ชัดเมื่อระบบรางต้องเผชิญอุณหภูมิต่ำกว่าเกณฑ์ มันต้องใช้พลังงานมากขึ้นจึงจะทำงานได้เต็มประสิทธิภาพ ฉันจึงติดตั้ง QT-RTG เพิ่มเติมจากกังหันลมเพื่อให้ได้สมรรถนะสูงสุด\n\nเร็ว ๆ นี้ฉันต้องรับคนใหม่เข้ามา—ชื่อ Doctor Stone ไม่มีพื้นฐานด้านวิศวกรรมหรือโลจิสติกส์เลย แต่มีชื่อเสียงโด่งดังในสายงานของตัวเอง\n\nฉันมั่นใจว่าคงไม่มีปัญหาหรอกมั้ง\n\n- บันทึกส่วนตัว, ผู้ควบคุมยาน Bell",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_Log_Description",
+      "source": "This panel contains informational data and records regarding EXO logistics operations and personnel.",
+      "target": "แผงนี้บรรจุข้อมูลข่าวสารและบันทึกเกี่ยวกับการปฏิบัติงานด้านโลจิสติกส์และบุคลากรของ EXO",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_RailStationMode_T1_Label_Extended",
+      "source": "Tier 1 (Small)",
+      "target": "ระดับ 1 (เล็ก)",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_RailStationMode_T2_Label_Extended",
+      "source": "Tier 2 (Medium)",
+      "target": "ระดับ 2 (กลาง)",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_RailStationMode_T3_Label_Extended",
+      "source": "Tier 3 (Large)",
+      "target": "ระดับ 3 (ใหญ่)",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_RailStationMode_T4_Label_Extended",
+      "source": "Tier 4 (XLarge)",
+      "target": "ระดับ 4 (ใหญ่พิเศษ)",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_RailVehicleState_Length_Label",
+      "source": "Train Length:",
+      "target": "ความยาวขบวน:",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails021_Title",
+      "source": "Training Complete",
+      "target": "การฝึกอบรมเสร็จสมบูรณ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_TranspoManual5_Title",
+      "source": "Training Safely",
+      "target": "ฝึกอบรมอย่างปลอดภัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails013a_Objective1",
+      "source": "Transport Artifacts to Logistics Depot: Calidor",
+      "target": "ขนส่งโบราณวัตถุไปยังศูนย์โลจิสติกส์: คาลิดอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails020b_Objective1",
+      "source": "Transport Astronium to Logistics Depot: Sylva",
+      "target": "ขนส่งแอสโทรเนียมไปยังศูนย์โลจิสติกส์: ซิลวา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails007a_Objective1",
+      "source": "Transport Freight Modules to Logistics Depot: Glacio",
+      "target": "ขนส่งโมดูลขนส่งสินค้าไปยังศูนย์โลจิสติกส์: กลาซิโอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails007b_Objective1",
+      "source": "Transport Frozen Argon to Logistics Depot: Glacio",
+      "target": "ขนส่งอาร์กอนแช่แข็งไปยังศูนย์โลจิสติกส์: กลาซิโอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails020a_Objective1",
+      "source": "Transport Mysterious Mushroom to Logistics Depot: Sylva",
+      "target": "ขนส่งเห็ดลึกลับไปยังศูนย์โลจิสติกส์: ซิลวา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails013b_Objective2",
+      "source": "Transport Obelisk Shards to Logistics Depot: Calidor",
+      "target": "ขนส่งเศษผลึกโอเบลิสก์ไปยังศูนย์โลจิสติกส์: คาลิดอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_Group2_Group",
+      "source": "Transportation Manual",
+      "target": "คู่มือการขนส่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails015_Title",
+      "source": "Travelling Companion",
+      "target": "เพื่อนร่วมทาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails015_Objective3",
+      "source": "Tungsten Carbide Provided to Logistics Depot: Glacio or Calidor",
+      "target": "ส่งมอบทังสเตนคาร์ไบด์ให้ศูนย์โลจิสติกส์: กลาซิโอ หรือ คาลิดอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_UI_RailStationMode_LoadUnload_Label",
+      "source": "UNLOADS STOPPED CARS",
+      "target": "ขนลงตู้ที่จอด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RiftAnchorC_Name_AllCaps",
+      "source": "UNUSUAL DEVICE",
+      "target": "เครื่องมือผิดแผก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_StatusConfirm_Label",
+      "source": "USE BUTTON TO CONFIRM SHIPMENT",
+      "target": "กดปุ่มเพื่อยืนยันการจัดส่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_StatusView_Label",
+      "source": "USE BUTTON TO DOWNLOAD REPORT",
+      "target": "กดปุ่มเพื่อดาวน์โหลดรายงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_StatusRequest_Label",
+      "source": "USE BUTTON TO REQUEST SUPPORT",
+      "target": "กดปุ่มเพื่อขอการสนับสนุน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_LogData_StatusActivate_Label",
+      "source": "USE BUTTON TO UPDATE COMPASS",
+      "target": "กดปุ่มเพื่ออัปเดตเข็มทิศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails019_Title",
+      "source": "Un-arailable",
+      "target": "รางขาดช่วง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_Item_RiftAnchorC_Name",
+      "source": "Unusual Device",
+      "target": "เครื่องมือผิดแผก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails014_Objective1",
+      "source": "Use Data Log on Logistics Depot: Calidor to Confirm Shipment Completed",
+      "target": "ใช้บันทึกข้อมูลที่ศูนย์โลจิสติกส์: คาลิดอร์ เพื่อยืนยันการจัดส่งเสร็จสมบูรณ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails011_Objective1",
+      "source": "Use Data Log on Logistics Depot: Calidor to Update Compass",
+      "target": "ใช้บันทึกข้อมูลที่ศูนย์โลจิสติกส์: คาลิดอร์ เพื่ออัปเดตเข็มทิศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails016_Objective1",
+      "source": "Use Data Log on Logistics Depot: Glacio or Logistics Depot: Calidor to access Science Team Report",
+      "target": "ใช้บันทึกข้อมูลที่ศูนย์โลจิสติกส์: กลาซิโอ หรือ ศูนย์โลจิสติกส์: คาลิดอร์ เพื่อดูรายงานทีมวิทยาศาสตร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails008_Objective1",
+      "source": "Use Data Log on Logistics Depot: Glacio to Confirm Shipment Completed",
+      "target": "ใช้บันทึกข้อมูลที่ศูนย์โลจิสติกส์: กลาซิโอ เพื่อยืนยันการจัดส่งเสร็จสมบูรณ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails003_Objective1",
+      "source": "Use Data Log on Logistics Depot: Glacio to Request Support",
+      "target": "ใช้บันทึกข้อมูลที่ศูนย์โลจิสติกส์: กลาซิโอ เพื่อขอรับการสนับสนุน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails005_Objective1",
+      "source": "Use Data Log on Logistics Depot: Glacio to Update Compass",
+      "target": "ใช้บันทึกข้อมูลที่ศูนย์โลจิสติกส์: กลาซิโอ เพื่ออัปเดตเข็มทิศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails021_Objective1",
+      "source": "Use Data Log on Logistics Depot: Sylva to Confirm Shipment Completed",
+      "target": "ใช้บันทึกข้อมูลที่ศูนย์โลจิสติกส์: ซิลวา เพื่อยืนยันการจัดส่งเสร็จสมบูรณ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails019_Objective1",
+      "source": "Use Data Log on Logistics Depot: Sylva to Request Support",
+      "target": "ใช้บันทึกข้อมูลที่ศูนย์โลจิสติกส์: ซิลวา เพื่อขอรับการสนับสนุน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails004a_Description",
+      "source": "Vehicle License for rails authorized // Please drive safely  ",
+      "target": "อนุมัติใบอนุญาตขับขี่ยานพาหนะทางรางแล้ว // โปรดขับขี่อย่างปลอดภัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Rails_MissionData_Rails002a_Title",
+      "source": "Windup",
+      "target": "ลมแรงชวนปั่น",
+      "status": "reviewed"
+    }
+  ]
+}

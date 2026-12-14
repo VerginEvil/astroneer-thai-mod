@@ -1,0 +1,35 @@
+{
+  "namespace": "CreativeDeformMenu",
+  "entries": [
+    {
+      "key": "DeformMenu_DeformSpeed",
+      "source": "DEFORM SPEED",
+      "target": "ความเร็วปรับแต่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "DeformMenu_IgnoreHardness",
+      "source": "IGNORE HARDNESS",
+      "target": "ไม่สนความแข็ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "DeformMenu_Range",
+      "source": "RANGE",
+      "target": "ระยะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "DeformMenu_SelectedColor",
+      "source": "SELECTED COLOR",
+      "target": "สีที่เลือก",
+      "status": "reviewed"
+    },
+    {
+      "key": "DeformMenu_Size",
+      "source": "SIZE",
+      "target": "ขนาด",
+      "status": "reviewed"
+    }
+  ]
+}

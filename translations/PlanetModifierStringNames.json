@@ -1,0 +1,47 @@
+{
+  "namespace": "PlanetModifierStringNames",
+  "entries": [
+    {
+      "key": "Apollo",
+      "source": "APOLLO",
+      "target": "อะพอลโล",
+      "status": "reviewed"
+    },
+    {
+      "key": "AmbientWindRate",
+      "source": "Ambient Wind Rate",
+      "target": "อัตราลมแวดล้อม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Gravity",
+      "source": "Gravity",
+      "target": "แรงโน้มถ่วง",
+      "status": "reviewed"
+    },
+    {
+      "key": "LandingPads",
+      "source": "LANDING ZONES",
+      "target": "เขตลงจอด",
+      "status": "reviewed"
+    },
+    {
+      "key": "RandomWindScalar",
+      "source": "RANDOM WIND GUST RATE",
+      "target": "อัตราการสุ่มลมกระโชก",
+      "status": "reviewed"
+    },
+    {
+      "key": "SpacePorts",
+      "source": "SPACE PORTS",
+      "target": "ท่าอวกาศยาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Seed",
+      "source": "Seed",
+      "target": "ค่าซีด",
+      "status": "reviewed"
+    }
+  ]
+}

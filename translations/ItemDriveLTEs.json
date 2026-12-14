@@ -1,0 +1,233 @@
+{
+  "namespace": "ItemDriveLTEs",
+  "entries": [
+    {
+      "key": "Event_Description_SalvageEvent",
+      "source": "//PACKAGE DEBRIS. //UTILIZE RECOVERY ROCKET TO TRANSFER.",
+      "target": "//แพ็กเก็บเศษซาก //ใช้จรวดกู้คืนในการส่งมอบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Less_Than_One_Day",
+      "source": "<1",
+      "target": "<1",
+      "status": "reviewed"
+    },
+    {
+      "key": "Event_Title_AutomationEvent",
+      "source": "AUTOMATED MASS PRODUCTION PROTOCOL",
+      "target": "มาตรการผลิตจำนวนมากอัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Title_Bytes",
+      "source": "BYTES:",
+      "target": "ไบต์:",
+      "status": "reviewed"
+    },
+    {
+      "key": "RewardType_CarePackage",
+      "source": "CARE PACKAGE",
+      "target": "แพ็กช่วยเหลือ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Title_Byte_Cost",
+      "source": "COST:",
+      "target": "ราคา:",
+      "status": "reviewed"
+    },
+    {
+      "key": "Delivery_Notification",
+      "source": "CREDITED {NumItems} ITEM RECOVERY POINTS",
+      "target": "ได้รับแต้มกู้คืนไอเทม {NumItems} แต้ม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Days_Remaining_Unit",
+      "source": "DAYS",
+      "target": "วัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "State_Ship_Outgoing",
+      "source": "DELIVERING",
+      "target": "กำลังจัดส่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Creative_Mode",
+      "source": "EVENT PROGRESS IS DISABLED",
+      "target": "ปิดใช้งานความคืบหน้าอีเวนต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Event_Title_SalvageEvent",
+      "source": "EXO CARES INITIATIVE",
+      "target": "โครงการ EXO CARES",
+      "status": "reviewed"
+    },
+    {
+      "key": "Event_Title_FallEvent",
+      "source": "EXO F.A.R.M.",
+      "target": "EXO F.A.R.M.",
+      "status": "reviewed"
+    },
+    {
+      "key": "RewardType_Hat",
+      "source": "HAT",
+      "target": "หมวก",
+      "status": "reviewed"
+    },
+    {
+      "key": "State_Inactive",
+      "source": "INACTIVE",
+      "target": "ไม่ทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Reward_Subtitle_CarePackage",
+      "source": "ITEMS",
+      "target": "ไอเทม",
+      "status": "reviewed"
+    },
+    {
+      "key": "RewardType_Mask",
+      "source": "MASK",
+      "target": "หน้ากาก",
+      "status": "reviewed"
+    },
+    {
+      "key": "No_Missions",
+      "source": "NO EVENTS AVAILABLE",
+      "target": "ไม่มีอีเวนต์ที่เปิดใช้งาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "RewardType_Palette",
+      "source": "PALETTE",
+      "target": "ชุดสี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Title_Payload",
+      "source": "PAYLOAD VALUE:",
+      "target": "มูลค่าสินค้าส่ง:",
+      "status": "reviewed"
+    },
+    {
+      "key": "RewardType_PhotoFilter",
+      "source": "PHOTO FILTER",
+      "target": "ฟิลเตอร์ภาพ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Label_Point",
+      "source": "POINT",
+      "target": "แต้ม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Label_Points",
+      "source": "POINTS",
+      "target": "แต้ม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Label_Producing",
+      "source": "PRODUCING:",
+      "target": "กำลังผลิต:",
+      "status": "reviewed"
+    },
+    {
+      "key": "Title_Progress",
+      "source": "PROGRESS:",
+      "target": "ความคืบหน้า:",
+      "status": "reviewed"
+    },
+    {
+      "key": "Event_Title_HolidayEvent",
+      "source": "PROJECT CHEER DELIVERY",
+      "target": "โครงการส่งความสุข",
+      "status": "reviewed"
+    },
+    {
+      "key": "Event_Description_HolidayEvent",
+      "source": "RECOVER OR PRODUCE CHEER OBJECTS. ROCKET DEPLOYED FOR TRANSFER / REWARD.",
+      "target": "กู้คืนหรือผลิตวัตถุแห่งความสุข จรวดพร้อมสำหรับการขนส่งและรับรางวัลแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Title_RecoveryPoints",
+      "source": "RECOVERY POINTS",
+      "target": "แต้มกู้คืน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Event_Description_FallEvent",
+      "source": "REFINE BIOFUEL USING FLORA SPECIES: CAULDRANGEA. FOUND ON SYLVA, CALIDOR, ATROX.",
+      "target": "กลั่นเชื้อเพลิงชีวภาพโดยใช้พืชสายพันธุ์: คอลแดรนเจีย พบได้บนซิลวา คาลิดอร์ อาทรอกซ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Label_Ingredients",
+      "source": "REQUIRED INGREDIENTS:",
+      "target": "ส่วนประกอบที่ต้องใช้:",
+      "status": "reviewed"
+    },
+    {
+      "key": "State_Ship_Incoming",
+      "source": "RETURNING",
+      "target": "กำลังเดินทางกลับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "State_Mission_Available",
+      "source": "START",
+      "target": "เริ่ม",
+      "status": "reviewed"
+    },
+    {
+      "key": "RewardType_Suit",
+      "source": "SUIT",
+      "target": "ชุดอวกาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Title_Goal",
+      "source": "TO GOAL:",
+      "target": "ถึงเป้าหมาย:",
+      "status": "reviewed"
+    },
+    {
+      "key": "RewardType_Visor",
+      "source": "VISOR",
+      "target": "กระบังหน้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "State_Waiting_For_Ship",
+      "source": "WAITING",
+      "target": "กำลังรอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "State_Rewards_Unclaimed",
+      "source": "YOU HAVE [REWARDS] WAITING TO BE CLAIMED. COLLECT [REWARDS] BEFORE END OF EVENT.",
+      "target": "คุณมี [รางวัล] รอให้รับ โปรดรับ [รางวัล] ก่อนสิ้นสุดอีเวนต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "State_Rewards_Claimed",
+      "source": "[ERROR]: NO REWARDS PENDING. (×_×)",
+      "target": "[ข้อผิดพลาด]: ไม่มีรางวัลรอรับ (×_×)",
+      "status": "reviewed"
+    },
+    {
+      "key": "Event_Description_AutomationEvent",
+      "source": "[INIT ESF PROT:] AUTOMATION TECHNOLOGY DEPLOYED FOR RESUPPLY. ROCKET DEPLOYED FOR TRANSFER / REWARD.",
+      "target": "[เริ่มมาตรการ ESF:] ติดตั้งเทคโนโลยีอัตโนมัติเพื่อส่งกำลังบำรุง จรวดพร้อมสำหรับการขนส่งและรับรางวัลแล้ว",
+      "status": "reviewed"
+    }
+  ]
+}

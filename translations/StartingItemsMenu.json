@@ -1,0 +1,89 @@
+{
+  "namespace": "StartingItemsMenu",
+  "entries": [
+    {
+      "key": "Name_AllCaps_ItemSlot1",
+      "source": "ITEM SLOT 1",
+      "target": "สล็อตไอเทม 1",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_ItemSlot2",
+      "source": "ITEM SLOT 2",
+      "target": "สล็อตไอเทม 2",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_ItemSlot3",
+      "source": "ITEM SLOT 3",
+      "target": "สล็อตไอเทม 3",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_ItemSlot4",
+      "source": "ITEM SLOT 4",
+      "target": "สล็อตไอเทม 4",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_ItemSlot5",
+      "source": "ITEM SLOT 5",
+      "target": "สล็อตไอเทม 5",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_ItemSlot6",
+      "source": "ITEM SLOT 6",
+      "target": "สล็อตไอเทม 6",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_ItemSlot7",
+      "source": "ITEM SLOT 7",
+      "target": "สล็อตไอเทม 7",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_ItemSlot8",
+      "source": "ITEM SLOT 8",
+      "target": "สล็อตไอเทม 8",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_AuxSlotLeft",
+      "source": "LEFT AUXILIARY SLOT",
+      "target": "สล็อตเสริมซ้าย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_EntryNone",
+      "source": "NONE",
+      "target": "ไม่มี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_AuxSlotRight",
+      "source": "RIGHT AUXILIARY SLOT",
+      "target": "สล็อตเสริมขวา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_ToolSlot1",
+      "source": "TOOL SLOT 1",
+      "target": "สล็อตเครื่องมือ 1",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_ToolSlot2",
+      "source": "TOOL SLOT 2",
+      "target": "สล็อตเครื่องมือ 2",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_ToolSlot3",
+      "source": "TOOL SLOT 3",
+      "target": "สล็อตเครื่องมือ 3",
+      "status": "reviewed"
+    }
+  ]
+}

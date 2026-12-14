@@ -1,0 +1,239 @@
+{
+  "namespace": "Modules",
+  "entries": [
+    {
+      "key": "Description_Crane",
+      "source": "A crane with a built in seat and a medium arm slot. ",
+      "target": "เครนพร้อมที่นั่งในตัวและสล็อตแขนกลขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_RequestPlatform",
+      "source": "A special rocket used to trade requested items for EXO gear and cosmetics during designated time windows.",
+      "target": "จรวดพิเศษสำหรับแลกเปลี่ยนไอเทมตามคำร้องเพื่อรับอุปกรณ์และของตกแต่ง EXO ในช่วงเวลาที่กำหนด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_TradePlatform",
+      "source": "A special rocket used to trade resources and items. Can accept any Trade Resource.",
+      "target": "จรวดพิเศษสำหรับแลกเปลี่ยนทรัพยากรและไอเทม รองรับทรัพยากรแลกเปลี่ยนทุกชนิด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Condenser",
+      "source": "ATMOSPHERIC CONDENSER",
+      "target": "เครื่องควบแน่นบรรยากาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Condenser",
+      "source": "Atmospheric Condenser",
+      "target": "เครื่องควบแน่นบรรยากาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Catalyzer",
+      "source": "CHEMISTRY LAB",
+      "target": "ห้องแล็บเคมี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_ControlPanelGeneric",
+      "source": "CONTROL PANEL",
+      "target": "แผงควบคุม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_CraftingModule",
+      "source": "CRAFTING MODULE",
+      "target": "โมดูลการสร้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Crane",
+      "source": "CRANE",
+      "target": "เครน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Catalyzer",
+      "source": "Chemistry Lab",
+      "target": "ห้องแล็บเคมี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_XLShredder",
+      "source": "Converts any debris into scrap. Scrap can be traded for resources via the Trade Platform.\n\nDraws 10U/s power while active.",
+      "target": "แปรรูปเศษซากทุกชนิดเป็นเศษเหล็ก ใช้แลกทรัพยากรผ่านแพลตฟอร์มการค้าได้\n\nใช้พลังงาน 10U/s ขณะทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_ResearchModule",
+      "source": "Converts research items and resources into bytes.\n\nDraws 2U/s power while active.",
+      "target": "แปลงไอเทมวิจัยและทรัพยากรเป็นไบต์\n\nใช้พลังงาน 2U/s ขณะทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_LargeShredder",
+      "source": "Converts small and medium sized debris into scrap. Scrap can be traded for resources via the Trade Platform.\n\nDraws 7.5U/s power while active.",
+      "target": "แปรรูปเศษซากขนาดเล็กและกลางเป็นเศษเหล็ก ใช้แลกทรัพยากรผ่านแพลตฟอร์มการค้าได้\n\nใช้พลังงาน 7.5U/s ขณะทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Crane",
+      "source": "Crane",
+      "target": "เครน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Mode_DirectedPower",
+      "source": "Directional Power",
+      "target": "พลังงานทิศทางเดียว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_RequestPlatform",
+      "source": "EXO REQUEST PLATFORM",
+      "target": "แพลตฟอร์มคำร้อง EXO",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_RequestPlatform",
+      "source": "EXO Request Platform",
+      "target": "แพลตฟอร์มคำร้อง EXO",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_XLShredder",
+      "source": "EXTRA LARGE SHREDDER",
+      "target": "เครื่องย่อยสลายขนาดใหญ่พิเศษ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_XLShredder",
+      "source": "Extra Large Shredder",
+      "target": "เครื่องย่อยสลายขนาดใหญ่พิเศษ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LargeShredder",
+      "source": "LARGE SHREDDER",
+      "target": "เครื่องย่อยสลายขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_LargeShredder",
+      "source": "Large Shredder",
+      "target": "เครื่องย่อยสลายขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Module",
+      "source": "MODULE",
+      "target": "โมดูล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Mode_NetworkedPower",
+      "source": "Networked Power",
+      "target": "พลังงานเครือข่าย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_SmelterSmall",
+      "source": "PORTABLE SMELTING FURNACE",
+      "target": "เตาหลอมแบบพกพา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_SmelterSmall",
+      "source": "Portable Smelting Furnace",
+      "target": "เตาหลอมแบบพกพา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_ResearchChamber",
+      "source": "RESEARCH CHAMBER",
+      "target": "ห้องวิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_ResearchModule",
+      "source": "RESEARCH MODULE",
+      "target": "โมดูลวิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_ResearchModule",
+      "source": "Research Chamber",
+      "target": "ห้องวิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Smelter",
+      "source": "SMELTING FURNACE",
+      "target": "เตาหลอม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Extractor",
+      "source": "SOIL CENTRIFUGE",
+      "target": "เครื่องปั่นแยกดิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Smelter",
+      "source": "Smelting Furnace",
+      "target": "เตาหลอม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Extractor",
+      "source": "Soil Centrifuge",
+      "target": "เครื่องปั่นแยกดิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_TradeModule",
+      "source": "TRADE PLATFORM",
+      "target": "แพลตฟอร์มการค้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_TradeModule",
+      "source": "Trade Platform",
+      "target": "แพลตฟอร์มการค้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Condenser",
+      "source": "Used to collect atmospheric resources from planets\n\nDraws 20U/s power while active.",
+      "target": "ใช้เก็บทรัพยากรในบรรยากาศจากดาวเคราะห์\n\nใช้พลังงาน 20U/s ขณะทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Catalyzer",
+      "source": "Used to combine refined and atmospheric resources into composite resources.\n\nDraws 10U/s power while active.",
+      "target": "ใช้ผสานแร่หลอมและทรัพยากรในบรรยากาศเป็นวัสดุสังเคราะห์\n\nใช้พลังงาน 10U/s ขณะทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_SmelterSmall",
+      "source": "Used to convert natural resources into refined resources.\n\nDraws 2U/s power while active.",
+      "target": "ใช้แปลงทรัพยากรธรรมชาติเป็นแร่หลอม\n\nใช้พลังงาน 2U/s ขณะทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Smelter",
+      "source": "Used to convert natural resources into refined resources.\n\nDraws 5U/s power while active.",
+      "target": "ใช้แปลงทรัพยากรธรรมชาติเป็นแร่หลอม\n\nใช้พลังงาน 5U/s ขณะทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Extractor",
+      "source": "Used to extract natural resources from soil.\n\nDraws 6U/s power while active.",
+      "target": "ใช้สกัดทรัพยากรธรรมชาติจากดิน\n\nใช้พลังงาน 6U/s ขณะทำงาน",
+      "status": "reviewed"
+    }
+  ]
+}

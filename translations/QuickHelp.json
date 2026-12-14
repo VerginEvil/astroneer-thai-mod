@@ -1,0 +1,575 @@
+{
+  "namespace": "QuickHelp",
+  "entries": [
+    {
+      "key": "Control_And",
+      "source": " AND ",
+      "target": " และ ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Control_Or",
+      "source": " OR ",
+      "target": " หรือ ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Control_ActivateAux",
+      "source": "ACTIVATE",
+      "target": "เปิดใช้งาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Control_Add",
+      "source": "ADD",
+      "target": "เพิ่มดิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_PlanetInfo_Terran_2",
+      "source": "ATMOSPHERE:\nAverage\n\nPOWER:\nMedium sun, medium wind",
+      "target": "ชั้นบรรยากาศ:\nปานกลาง\n\nพลังงาน:\nแดดปานกลาง, ลมปานกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_PlanetInfo_Arid_2",
+      "source": "ATMOSPHERE:\nAverage\n\nPOWER:\nVery sunny, low wind",
+      "target": "ชั้นบรรยากาศ:\nปานกลาง\n\nพลังงาน:\nแดดจัดมาก, ลมอ่อน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_PlanetInfo_Radiated_2",
+      "source": "ATMOSPHERE:\nChoked\n\nPOWER:\nLow sun, low wind",
+      "target": "ชั้นบรรยากาศ:\nหนาทึบ\n\nพลังงาน:\nแดดน้อย, ลมอ่อน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_PlanetInfo_TerranMoon_2",
+      "source": "ATMOSPHERE:\nNone\n\nPOWER:\nHigh sun, low wind",
+      "target": "ชั้นบรรยากาศ:\nไม่มี\n\nพลังงาน:\nแดดแรง, ลมอ่อน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_PlanetInfo_Exotic_2",
+      "source": "ATMOSPHERE:\nThick\n\nPOWER:\nLow sun, high wind",
+      "target": "ชั้นบรรยากาศ:\nหนาแน่น\n\nพลังงาน:\nแดดน้อย, ลมแรง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_PlanetInfo_ExoticMoon_2",
+      "source": "ATMOSPHERE:\nThin\n\nPOWER:\nHigh sun, high wind",
+      "target": "ชั้นบรรยากาศ:\nเบาบาง\n\nพลังงาน:\nแดดแรง, ลมแรง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_PlanetInfo_Tundra_2",
+      "source": "ATMOSPHERE:\nThin\n\nPOWER:\nVery low sun, very high wind",
+      "target": "ชั้นบรรยากาศ:\nเบาบาง\n\nพลังงาน:\nแดดน้อยมาก, ลมแรงมาก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Label_AuxSlots",
+      "source": "AUXILIARY \nSLOTS",
+      "target": "สล็อต\nเสริม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_Interaction_AuxSlots",
+      "source": "AUXILIARY SLOTS on the Backpack and Vehicles can act as additional storage, or hold useful items such as Generators and Drills.",
+      "target": "สล็อตเสริมบนเป้สะพายหลังและยานพาหนะใช้เก็บของเพิ่มเติม หรือติดตั้งอุปกรณ์อย่างเครื่องปั่นไฟและหัวเจาะได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_PlanetInfo_Arid_1",
+      "source": "Arid Planet\n\nDESCRIPTION:\nSun-blasted, dry",
+      "target": "ดาวเคราะห์แห้งแล้ง\n\nคำอธิบาย:\nร้อนระอุ, แห้งแล้ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_Terrain_Augments",
+      "source": "Attaching AUGMENTS to the Terrain Tool will enhance its performance and help deform through Hard Terrain. ",
+      "target": "ติดมอดเสริมให้เครื่องปรับภูมิประเทศเพื่อเพิ่มประสิทธิภาพและช่วยขุดผ่านชั้นดินแข็ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Label_Backpack",
+      "source": "BACKPACK",
+      "target": "เป้สะพายหลัง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Label_BuildMenu",
+      "source": "BUILD\nMENU",
+      "target": "เมนู\nสร้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Glitchwalkers_Tutorial_Intro_Body1",
+      "source": "Bl!tz has taken control of this instance of the ATP and has hacked your catalog, bytes, and the planet, including moving resources, spawning more hazards, and placing harsh terrain. Travel to the center of the planet to stop their nefarious plans. Stuck? Read Frank's log attached to the Habitat.",
+      "target": "Bl!tZ ได้เข้ายึด ATP ชุดนี้และแฮ็กแค็ตตาล็อก ไบต์ และดาวเคราะห์ ทั้งย้ายแหล่งทรัพยากร เพิ่มสิ่งอันตราย และสร้างภูมิประเทศสุดโหด เดินทางสู่แกนกลางดาวเพื่อหยุดยั้งแผนร้ายนี้ หากติดขัด โปรดอ่านบันทึกของ Frank ที่ติดอยู่กับที่พักพิง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Label_Categories",
+      "source": "CATEGORIES",
+      "target": "หมวดหมู่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_PlanetInfo_Tundra_1",
+      "source": "CATEGORY:\nTundra Planet\n\nDESCRIPTION:\nWindswept, icy mountains",
+      "target": "หมวดหมู่:\nดาวเคราะห์ทุนดรา\n\nคำอธิบาย:\nลมแรง, ภูเขาน้ำแข็ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Control_ChangeDirection",
+      "source": "CHANGE \nDIRECTION",
+      "target": "เปลี่ยน\nทิศทาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Control_ChangeDirection_NoLineBreak",
+      "source": "CHANGE DIRECTION",
+      "target": "เปลี่ยนทิศทาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Label_ConfirmPurchase",
+      "source": "CONFIRM\nPURCHASE",
+      "target": "ยืนยัน\nปลดล็อก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Label_CraftItem",
+      "source": "CRAFT ITEM",
+      "target": "สร้างไอเทม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Control_Cursor",
+      "source": "CURSOR",
+      "target": "เคอร์เซอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Label_CycleItem",
+      "source": "CYCLE ITEM",
+      "target": "เลื่อนดูไอเทม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Control_CycleModes",
+      "source": "CYCLE MODES",
+      "target": "สลับโหมด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_Crafting_Advanced",
+      "source": "Combine Resources and Gasses in the CHEMISTRY LAB to create advanced crafting materials. ",
+      "target": "ผสมทรัพยากรและก๊าซในห้องแล็บเคมีเพื่อสร้างวัสดุสังเคราะห์ขั้นสูง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_Power_Socket",
+      "source": "Connect Power Sockets to share POWER between Platforms.",
+      "target": "เชื่อมต่อปลั๊กไฟเพื่อแบ่งปันพลังงานระหว่างแพลตฟอร์ม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_Survival_Tethers",
+      "source": "Craft and place TETHERS to carry Oxygen and Power away from your SHELTER and expand your area of exploration.",
+      "target": "สร้างและวางสายเชื่อมออกซิเจนเพื่อส่งต่อออกซิเจนและพลังงานออกจากที่พักพิงและขยายพื้นที่สำรวจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Control_Dig",
+      "source": "DIG",
+      "target": "ขุด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Control_EquipTool",
+      "source": "EQUIP TOOL",
+      "target": "ถือเครื่องมือ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Control_Examine",
+      "source": "EXAMINE",
+      "target": "ตรวจสอบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_Interaction_Examine",
+      "source": "EXAMINE reveals more options for interaction with objects like control panels.",
+      "target": "การตรวจสอบจะเผยตัวเลือกโต้ตอบเพิ่มเติมกับวัตถุ เช่น แผงควบคุม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_Terrain_Equip",
+      "source": "Equip your TERRAIN TOOL to reshape the environment.",
+      "target": "ถือเครื่องปรับภูมิประเทศเพื่อปรับแต่งสภาพแวดล้อมรอบตัว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_Research_Control",
+      "source": "Examine the CONTROL PANEL on the Research Chamber to see more information about the current Research operation.",
+      "target": "ตรวจสอบแผงควบคุมบนห้องวิจัยเพื่อดูข้อมูลการทำงานของงานวิจัยปัจจุบัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_TerrainTool_Examine",
+      "source": "Examine the Terrain Tool to access its storage slots and equip mods.",
+      "target": "ตรวจสอบเครื่องปรับภูมิประเทศเพื่อเข้าถึงสล็อตเก็บของและติดตั้งมอดเสริม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_PlanetInfo_ExoticMoon_1",
+      "source": "Exotic Moon\n\nDESCRIPTION:\nForested, cratered",
+      "target": "ดวงจันทร์แปลกประหลาด\n\nคำอธิบาย:\nป่าทึบ, เต็มไปด้วยหลุมอุกกาบาต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_PlanetInfo_Exotic_1",
+      "source": "Exotic Planet\n\nDESCRIPTION:\nLush, unusual landscape",
+      "target": "ดาวเคราะห์แปลกประหลาด\n\nคำอธิบาย:\nอุดมสมบูรณ์, ภูมิประเทศแปลกตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_Crafting_Extract",
+      "source": "Extract Resources from Soil using the SOIL CENTRIFUGE and Gasses from the air using an ATMOSPHERIC CONDENSER.",
+      "target": "สกัดทรัพยากรจากดินด้วยเครื่องปั่นแยกดิน และสกัดก๊าซจากอากาศด้วยเครื่องควบแน่นบรรยากาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Control_Flatten",
+      "source": "FLATTEN",
+      "target": "ปรับเรียบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_Intro_PickUp",
+      "source": "Find strange and interesting objects.",
+      "target": "ค้นหาวัตถุแปลกประหลาดและน่าสนใจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Glitchwalkers_Tutorial_Intro_Title",
+      "source": "GLITCHWALKERS DLC",
+      "target": "GLITCHWALKERS DLC",
+      "status": "reviewed"
+    },
+    {
+      "key": "Control_Hold",
+      "source": "HOLD",
+      "target": "ถือ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Label_InventorySlots",
+      "source": "INVENTORY\nSLOTS",
+      "target": "สล็อต\nช่องเก็บของ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Label_ItemCrafted",
+      "source": "ITEM\nCRAFTED",
+      "target": "ไอเทมที่\nสร้างแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_Power_Module",
+      "source": "Improve Module performance by attaching additional power sources.",
+      "target": "เพิ่มประสิทธิภาพโมดูลด้วยการต่อแหล่งพลังงานเพิ่มเติม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Control_Jump",
+      "source": "JUMP",
+      "target": "กระโดด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Glitchwalkers_Tutorial_Intro_Header2",
+      "source": "KEY INFORMATION",
+      "target": "ข้อมูลสำคัญ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Control_Move",
+      "source": "MOVE",
+      "target": "เคลื่อนที่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Label_Navigation",
+      "source": "NAVIGATION",
+      "target": "นำทาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Control_Catalog",
+      "source": "OPEN CATALOG",
+      "target": "เปิดแค็ตตาล็อก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Control_Orbit",
+      "source": "ORBIT",
+      "target": "หมุนกล้อง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Label_OxygenMeter",
+      "source": "OXYGEN\nMETER",
+      "target": "มาตรวัด\nออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_Catalog_Order",
+      "source": "Objects in the Catalog are arranged by the Printer they are fabricated from. Spend Bytes to unlock new printable technologies. ",
+      "target": "ไอเทมในแค็ตตาล็อกจัดเรียงตามเครื่องพิมพ์ที่ใช้ผลิต ใช้ไบต์เพื่อปลดล็อกเทคโนโลยีใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Control_PickUp",
+      "source": "PICK UP",
+      "target": "หยิบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Control_PickUpDrop",
+      "source": "PICK UP/\nDROP",
+      "target": "หยิบ/\nวาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_Base_Platform",
+      "source": "PLATFORMS can be anchored to the ground to prevent accidental movement. The anchor can be manually released at any time.",
+      "target": "แพลตฟอร์มสามารถยึดติดกับพื้นเพื่อป้องกันการขยับโดยไม่ตั้งใจ และปลดล็อกได้ทุกเมื่อ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Label_PowerMeter",
+      "source": "POWER\nMETER",
+      "target": "มาตรวัด\nพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_Base_Package",
+      "source": "Place and rotate PACKAGES as desired before unpacking. MODULES must be deployed on top of PLATFORMS in order to be used.",
+      "target": "วางและหมุนกล่องแพ็กเก็บได้ตามต้องการก่อนแกะใช้งาน ต้องติดตั้งโมดูลบนแพลตฟอร์มจึงจะใช้งานได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_Research_Chamber",
+      "source": "Place larger RESEARCH ITEMS in the RESEARCH CHAMBER to extract Bytes. Research Samples and Resources can also be researched in the Chamber. ",
+      "target": "นำวัตถุวิจัยขนาดใหญ่เข้าห้องวิจัยเพื่อสกัดไบต์ ตัวอย่างวิจัยและทรัพยากรก็สามารถนำมาวิจัยในห้องนี้ได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_Power_Extend",
+      "source": "Print EXTENDERS to direct the Power flow around your base.",
+      "target": "พิมพ์สายพ่วงพลังงานเพื่อกระจายกระแสไฟไปทั่วฐานของคุณ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Control_QuickStow",
+      "source": "QUICK\nSTOW",
+      "target": "เก็บ\nด่วน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Label_ResourceReq",
+      "source": "RESOURCE\nREQUIRED",
+      "target": "ทรัพยากร\nที่ต้องใช้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_PlanetInfo_ExoticMoon_3",
+      "source": "RESOURCES:\nPrimary: Hematite\nSecondary: Lithium\nGases: Hydrogen, Methane\n\nDIFFICULTY:\nMedium",
+      "target": "ทรัพยากร:\nหลัก: ฮีมาไทต์\nรอง: ลิเทียม\nก๊าซ: ไฮโดรเจน, มีเทน\n\nความยาก:\nปานกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_PlanetInfo_Exotic_3",
+      "source": "RESOURCES:\nPrimary: Lithium\nSecondary: Titanite\nGases: Hydrogen, Argon, Nitrogen\n\nDIFFICULTY:\nMedium",
+      "target": "ทรัพยากร:\nหลัก: ลิเทียม\nรอง: ไททาไนต์\nก๊าซ: ไฮโดรเจน, อาร์กอน, ไนโตรเจน\n\nความยาก:\nปานกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_PlanetInfo_Arid_3",
+      "source": "RESOURCES:\nPrimary: Malachite\nSecondary: Wolframite\nGases: Hydrogen, Sulfur\n\nDIFFICULTY:\nMedium",
+      "target": "ทรัพยากร:\nหลัก: มาลาไคต์\nรอง: วุลแฟรไมต์\nก๊าซ: ไฮโดรเจน, ซัลเฟอร์\n\nความยาก:\nปานกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_PlanetInfo_Radiated_3",
+      "source": "RESOURCES:\nPrimary: None\nSecondary: None\nGases: Helium, Methane, Nitrogen, Sulfur\n\nDIFFICULTY:\nHard",
+      "target": "ทรัพยากร:\nหลัก: ไม่มี\nรอง: ไม่มี\nก๊าซ: ฮีเลียม, มีเทน, ไนโตรเจน, ซัลเฟอร์\n\nความยาก:\nยาก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_PlanetInfo_Terran_3",
+      "source": "RESOURCES:\nPrimary: Sphalerite\nSecondary: Malachite\nGases: Hydrogen, Nitrogen\n\nDIFFICULTY:\nEasy",
+      "target": "ทรัพยากร:\nหลัก: สฟาเลอไรต์\nรอง: มาลาไคต์\nก๊าซ: ไฮโดรเจน, ไนโตรเจน\n\nความยาก:\nง่าย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_PlanetInfo_Tundra_3",
+      "source": "RESOURCES:\nPrimary: Titanite\nSecondary: Sphalerite\nGases: Argon\n\nDIFFICULTY:\nHard",
+      "target": "ทรัพยากร:\nหลัก: ไททาไนต์\nรอง: สฟาเลอไรต์\nก๊าซ: อาร์กอน\n\nความยาก:\nยาก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_PlanetInfo_TerranMoon_3",
+      "source": "RESOURCES:\nPrimary: Wolframite\nSecondary: Sphalerite\nGases: None\n\nDIFFICULTY:\nEasy",
+      "target": "ทรัพยากร:\nหลัก: วุลแฟรไมต์\nรอง: สฟาเลอไรต์\nก๊าซ: ไม่มี\n\nความยาก:\nง่าย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Control_Rotate",
+      "source": "ROTATE",
+      "target": "หมุน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Control_Run",
+      "source": "RUN",
+      "target": "วิ่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_PlanetInfo_Radiated_1",
+      "source": "Radiated Planet\n\nDESCRIPTION:\nAggressive flora, treacherous terrain\n",
+      "target": "ดาวเคราะห์กัมมันตรังสี\n\nคำอธิบาย:\nพืชอันตราย, ภูมิประเทศสุดโหด\n",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_Research_Bytes",
+      "source": "SCAN small RESEARCH SAMPLES you encounter while exploring to gain BYTES instantly. ",
+      "target": "สแกนตัวอย่างวิจัยขนาดเล็กที่พบระหว่างสำรวจเพื่อรับไบต์ทันที",
+      "status": "reviewed"
+    },
+    {
+      "key": "Control_Tether",
+      "source": "TETHER",
+      "target": "วางสายเชื่อม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_PlanetInfo_TerranMoon_1",
+      "source": "Terran Moon\n\nDESCRIPTION:\nBare rock, pockmarked",
+      "target": "ดวงจันทร์คล้ายโลก\n\nคำอธิบาย:\nหินเปลือย, หลุมอุกกาบาต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_PlanetInfo_Terran_1",
+      "source": "Terran Planet\n\nDESCRIPTION:\nTemperate, pleasant",
+      "target": "ดาวเคราะห์คล้ายโลก\n\nคำอธิบาย:\nอบอุ่น, น่าอยู่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_Catalog_Info",
+      "source": "The CATALOG stores your collected Bytes.",
+      "target": "แค็ตตาล็อกใช้เก็บสะสมไบต์ที่คุณรวบรวมได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_Catalog_Open",
+      "source": "The Catalog can be found on the side of your backpack.",
+      "target": "สามารถเปิดแค็ตตาล็อกได้ที่ด้านข้างเป้สะพายหลัง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_Intro_Move",
+      "source": "Traverse alien worlds.",
+      "target": "ออกเดินทางข้ามโลกต่างดาว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Control_Use",
+      "source": "USE",
+      "target": "ใช้งาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_Interaction_Use",
+      "source": "USE objects to immediately activate them.",
+      "target": "กดใช้งานวัตถุเพื่อเปิดทำงานทันที",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_Base_Print",
+      "source": "Use PRINTERS to create PLATFORMS and MODULES. Objects are stored in the form of PACKAGES once completed.",
+      "target": "ใช้เครื่องพิมพ์เพื่อสร้างแพลตฟอร์มและโมดูล เมื่อสร้างเสร็จจะถูกบรรจุในรูปแบบแพ็กเก็บ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_Crafting_Smelt",
+      "source": "Use the SMELTING FURNACE to convert mined Resources into basic crafting materials. ",
+      "target": "ใช้เตาหลอมเพื่อแปรรูปทรัพยากรที่ขุดได้เป็นวัสดุพื้นฐานสำหรับสร้างไอเทม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_Terrain_Resources",
+      "source": "Use the Terrain Tool to excavate RESOURCES. These can be used to create many different things. ",
+      "target": "ใช้เครื่องปรับภูมิประเทศขุดทรัพยากรเพื่อนำไปสร้างสิ่งต่างๆ ได้มากมาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_Survival_Oxygenator",
+      "source": "Vehicles and Shelters provide oxygen, but require an OXYGENATOR to support Tether networks.",
+      "target": "ยานพาหนะและที่พักพิงมีออกซิเจนให้ แต่ต้องมีเครื่องผลิตออกซิเจนจึงจะรองรับเครือข่ายสายเชื่อมออกซิเจนได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_Intro_Look",
+      "source": "View your surroundings.",
+      "target": "มองสำรวจสภาพแวดล้อมรอบตัว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Control_Walk",
+      "source": "WALK",
+      "target": "เดิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Glitchwalkers_Tutorial_Intro_Header1",
+      "source": "WELCOME TO AEOLUZ!",
+      "target": "ยินดีต้อนรับสู่เอโอลุซ!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_Terrain_Canister",
+      "source": "With a CANISTER equipped, you can use the Terrain Tool to flatten and add terrain.",
+      "target": "เมื่อติดตั้งถังบรรจุ คุณสามารถใช้เครื่องปรับภูมิประเทศเพื่อปรับเรียบและเพิ่มดินได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_Survival_Backpack",
+      "source": "Your BACKPACK shows your OXYGEN and POWER, and holds your Inventory.",
+      "target": "เป้สะพายหลังแสดงระดับออกซิเจนและพลังงาน รวมถึงเก็บสัมภาระของคุณ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Card_Survival_Build",
+      "source": "Your Backpack also holds a PRINTER, which can create Small Items.",
+      "target": "เป้สะพายหลังยังมีเครื่องพิมพ์สำหรับสร้างไอเทมขนาดเล็กอีกด้วย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Control_Zoom",
+      "source": "ZOOM",
+      "target": "ซูม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Glitchwalkers_Tutorial_Intro_Body2",
+      "source": "• Glitchwalkers is a standalone DLC with a new spin on classic Astroneer gameplay.\n• This DLC is in a new save file.\n• This content is meant to be challenging. Want a break? You can switch back to your main game save file via the main menu at any time.\n• Want to invite friends who own Astroneer? They can play Glitchwalkers for free with you!",
+      "target": "• Glitchwalkers เป็น DLC แบบสแตนด์อโลนที่พลิกโฉมการเล่น Astroneer แบบคลาสสิก\n• DLC นี้อยู่ในไฟล์เซฟแยกต่างหาก\n• เนื้อหานี้ออกแบบมาให้ท้าทาย หากอยากพัก สามารถสลับกลับไปยังเซฟเกมหลักได้ทุกเมื่อผ่านเมนูหลัก\n• อยากชวนเพื่อนที่มีเกม Astroneer มาเล่นด้วยกันไหม? เพื่อนสามารถเล่น Glitchwalkers กับคุณได้ฟรี!",
+      "status": "reviewed"
+    }
+  ]
+}

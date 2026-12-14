@@ -1,0 +1,1547 @@
+{
+  "namespace": "Chronos",
+  "entries": [
+    {
+      "key": "Chronos_Item_FractalRose_Description",
+      "source": "\"I read a book once about a boy and his rose. To love something so dearly means you must take both care and responsibility for it. I hope I never forget that.\" -Chronos\n\nUproot to harvest seeds.",
+      "target": "\"ฉันเคยอ่านหนังสือเรื่องเด็กชายคนหนึ่งกับดอกกุหลาบของเขา การรักสิ่งใดอย่างสุดหัวใจหมายความว่าเราต้องทั้งดูแลและรับผิดชอบต่อสิ่งนั้น ฉันหวังว่าจะไม่มีวันลืมเรื่องนี้\" -Chronos\n\nถอนรากเพื่อเก็บเกี่ยวเมล็ด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos014_Title",
+      "source": "...For Now",
+      "target": "...ในตอนนี้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos002_Title",
+      "source": "A Fault in the Stars",
+      "target": "รอยร้าวในหมู่ดาว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_WandererCamera_Subtitle",
+      "source": "A Memory of Bert",
+      "target": "ความทรงจำของ Bert",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_Group1_Item4_Title",
+      "source": "A Plan",
+      "target": "แผนการ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_FaultFinderType3_Description",
+      "source": "A device used for locating Chronos's fractured memories.\n\nMotes discovered by this Fault Finder can be collected and must then be placed in a specific position to activate them.\n\nOnce activated, return to the Fault Finder to store the fractured memories.",
+      "target": "อุปกรณ์สำหรับค้นหาเศษความทรงจำที่แตกสลายของ Chronos\n\nละอองความทรงจำที่เครื่องตรวจหาจุดบกพร่องนี้ค้นพบสามารถเก็บได้ และต้องนำไปวางในตำแหน่งเฉพาะเพื่อเปิดใช้งาน\n\nเมื่อเปิดใช้งานแล้ว ให้นำกลับมาที่เครื่องตรวจหาจุดบกพร่องเพื่อจัดเก็บเศษความทรงจำ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_FaultFinderType1_Description",
+      "source": "A device used for locating Chronos's fractured memories.\n\nMotes discovered by this Fault Finder can be collected by approaching them.\n\nReturn each mote to the Fault Finder to store the fractured memories.",
+      "target": "อุปกรณ์สำหรับค้นหาเศษความทรงจำที่แตกสลายของ Chronos\n\nละอองความทรงจำที่เครื่องตรวจหาจุดบกพร่องนี้ค้นพบสามารถเก็บได้ด้วยการเข้าไปใกล้\n\nนำละอองความทรงจำแต่ละดวงกลับมาที่เครื่องตรวจหาจุดบกพร่องเพื่อจัดเก็บเศษความทรงจำ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_FaultFinderType2_Description",
+      "source": "A device used for locating Chronos's fractured memories.\n\nMotes discovered by this Fault Finder can be collected by using the dig tool in the marked areas.\n\nOnce collected, return to the Fault Finder to store the fractured memories.",
+      "target": "อุปกรณ์สำหรับค้นหาเศษความทรงจำที่แตกสลายของ Chronos\n\nละอองความทรงจำที่เครื่องตรวจหาจุดบกพร่องนี้ค้นพบสามารถเก็บได้โดยใช้เครื่องขุดในบริเวณที่ทำเครื่องหมายไว้\n\nเมื่อเก็บแล้ว ให้นำกลับมาที่เครื่องตรวจหาจุดบกพร่องเพื่อจัดเก็บเศษความทรงจำ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_EVA_Description",
+      "source": "A new friend who seems familiar with your situation. She needs your assistance with her mission.",
+      "target": "เพื่อนใหม่ที่ดูคุ้นเคยกับสถานการณ์ของคุณ เธอต้องการความช่วยเหลือจากคุณในภารกิจของเธอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_ChronosCrown_Description",
+      "source": "A parting gift from an old friend",
+      "target": "ของขวัญอำลาจากเพื่อนเก่า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_DataLogOverlay013_Prompt",
+      "source": "ACCESS FINAL LOG",
+      "target": "เข้าถึงบันทึกสุดท้าย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_DataLogOverlay005_Prompt",
+      "source": "ATTEMPT FILE RECOVERY?",
+      "target": "กู้คืนไฟล์หรือไม่?",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos004_Objective1",
+      "source": "Access Sun Room Log",
+      "target": "เข้าดูบันทึกห้องสุริยะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos005_Objective1",
+      "source": "Access Sun Room Log",
+      "target": "เข้าดูบันทึกห้องสุริยะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos007d_Objective1",
+      "source": "Access Sun Room Log",
+      "target": "เข้าดูบันทึกห้องสุริยะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos008d_Objective1",
+      "source": "Access Sun Room Log",
+      "target": "เข้าดูบันทึกห้องสุริยะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos009d_Objective1",
+      "source": "Access Sun Room Log",
+      "target": "เข้าดูบันทึกห้องสุริยะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos011_Objective1",
+      "source": "Access Sun Room Log",
+      "target": "เข้าดูบันทึกห้องสุริยะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos013_Objective2",
+      "source": "Access Sun Room Log",
+      "target": "เข้าดูบันทึกห้องสุริยะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos005b_Description",
+      "source": "According to the system logs, Chronos's Mind Bank was damaged. He seeded his memories across the simulation, but they are encrypted. Are you listening? ",
+      "target": "จากบันทึกระบบ คลังจิตสำนึกของ Chronos ได้รับความเสียหาย เขาหว่านความทรงจำของตัวเองไว้ทั่วระบบจำลอง แต่มันถูกเข้ารหัสไว้ คุณกำลังฟังอยู่ไหม?",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos011_Description",
+      "source": "Ah. I understand what we must do now. Please read the Sun Room log for new entries so that we may finish our mission together.",
+      "target": "อ้อ ฉันเข้าใจแล้วว่าเราต้องทำอะไรต่อ กรุณาอ่านบันทึกห้องสุริยะเพื่อดูรายการใหม่ เราจะได้ทำภารกิจร่วมกันจนสำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_FaultFinderActiveType3_Subtitle",
+      "source": "Align",
+      "target": "จัดตำแหน่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos009g_Title",
+      "source": "Almost There",
+      "target": "ใกล้สำเร็จแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos008g_Title",
+      "source": "Anyway, Our Mission ",
+      "target": "เอาล่ะ ภารกิจของเรา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_Group2_Group",
+      "source": "Astroneer Training Program",
+      "target": "โปรแกรมฝึกอบรมแอสโทรเนียร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_Group2_Item9_Title",
+      "source": "Astroneer Training Program",
+      "target": "โปรแกรมฝึกอบรมแอสโทรเนียร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_Group2_Item5_Description",
+      "source": "Atrox's data seems mostly intact within the Training Program--though the impact scar from its antimatter comet event isn't loading properly and the radiation has been eliminated.\n\nTypically, an Astroneer must be specially printed to survive on Atrox, with a potassium iodine component to their \"pudding\" and a lightweight magnetic shield built into their suits.  Between the planet's notorious radiation storms and the dangerous flora and fauna that reside there, it's difficult to believe Atrox is one of the most coveted outpost assignments.  Surviving Atrox is a badge of honor for the Astroneer Explorer branch.\n\nThe storm files are currently offline in the Program. I'm sure it's some sort of error with the advanced settings.",
+      "target": "ข้อมูลของอาทรอกซ์ในโปรแกรมฝึกอบรมดูเหมือนจะยังสมบูรณ์เกือบทั้งหมด—แม้รอยแผลจากการพุ่งชนของดาวหางปฏิสสารจะโหลดไม่ถูกต้อง และค่ารังสีถูกตัดออกไปทั้งหมดก็ตาม\n\nโดยปกติ แอสโทรเนียร์ต้องถูกพิมพ์ร่างขึ้นเป็นพิเศษเพื่อให้เอาชีวิตรอดบนอาทรอกซ์ โดยผสมโพแทสเซียมไอโอไดด์ลงใน \"พุดดิ้ง\" และติดตั้งเกราะแม่เหล็กน้ำหนักเบาไว้ในชุด แม้อาทรอกซ์จะขึ้นชื่อเรื่องพายุรังสีรวมถึงพืชและสัตว์อันตราย แต่ก็น่าแปลกใจที่มันเป็นหนึ่งในด่านหน้าที่มีคนอยากประจำการมากที่สุด การรอดชีวิตจากอาทรอกซ์ถือเป็นเกียรติยศของสายงานสำรวจแอสโทรเนียร์\n\nตอนนี้ไฟล์พายุในโปรแกรมถูกปิดใช้งานอยู่ ฉันมั่นใจว่าต้องเป็นข้อผิดพลาดจากการตั้งค่าขั้นสูงแน่ ๆ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos012_Objective1",
+      "source": "Authorize EVA to send SOS signal",
+      "target": "อนุญาตให้ EVA ส่งสัญญาณ S.O.S.",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos003_Title",
+      "source": "Behind the Curtain",
+      "target": "เบื้องหลังม่าน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_EVA_Description3",
+      "source": "By now you should have noticed that something is very wrong. Good job. You are very observant. Here, I have a new mission for you.",
+      "target": "ป่านนี้คุณคงสังเกตเห็นแล้วว่ามีบางอย่างผิดปกติอย่างมาก เก่งมาก คุณช่างสังเกตจริง ๆ นี่ ฉันมีภารกิจใหม่ให้คุณ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_DataLogOverlay011_Label",
+      "source": "CHRONOS SYNC FAILED",
+      "target": "การซิงก์ CHRONOS ล้มเหลว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_UI_EVAContemplate_UseContext",
+      "source": "CONTEMPLATE",
+      "target": "ใคร่ครวญ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_DataLogOverlay001_Label",
+      "source": "CRITICAL ERROR IN SYSTEM STABILITY",
+      "target": "ข้อผิดพลาดร้ายแรงด้านเสถียรภาพระบบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_FractalRoseSeed_Traded_Description",
+      "source": "Can be planted to grow any variation of Fractal Rose regardless of the planet on which it germinates. Bloom varies randomly.",
+      "target": "สามารถนำไปปลูกเพื่อเพาะกุหลาบแฟร็กทัลรูปแบบใดก็ได้ไม่ว่าจะงอกบนดาวเคราะห์ดวงใด ดอกจะสุ่มเปลี่ยนรูปแบบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_ChronosCrown_Name",
+      "source": "Chronos Crown",
+      "target": "มงกุฎของ Chronos",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos009e_Title",
+      "source": "Chronos Loves Reading ",
+      "target": "Chronos รักการอ่าน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_FaultFinderComplete_Description",
+      "source": "Chronos Memory ready for decryption.",
+      "target": "ความทรงจำของ Chronos พร้อมสำหรับถอดรหัสแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_FaultFinderFull_Description",
+      "source": "Code decryption complete.",
+      "target": "ถอดรหัสรหัสเสร็จสมบูรณ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_FaultFinderCraftedFull_Description",
+      "source": "Code decryption complete. I have modified the simulation so that you may trade Fault Finders using the Trade Platform. In exchange, you will receive items and resources that are normally restricted. \n\nYou're welcome.",
+      "target": "ถอดรหัสรหัสเสร็จสมบูรณ์ ฉันได้ดัดแปลงระบบจำลองเพื่อให้คุณสามารถแลกเปลี่ยนเครื่องตรวจหาจุดบกพร่องผ่านแพลตฟอร์มการค้าได้ เพื่อเป็นการแลกเปลี่ยน คุณจะได้รับไอเทมและทรัพยากรที่ปกติถูกจำกัดสิทธิ์\n\nด้วยความยินดี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos006_Objective2",
+      "source": "Collect a Fractal Rose Seed",
+      "target": "เก็บเมล็ดกุหลาบแฟร็กทัล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos013_Objective1",
+      "source": "Collect the Crown of Chronos",
+      "target": "เก็บมงกุฎแห่ง Chronos",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos005a_Description",
+      "source": "Come close again. Let's talk face to face. I need to make certain you understand.  ",
+      "target": "เข้ามาใกล้ ๆ อีกครั้ง เรามาคุยกันต่อหน้าเถอะ ฉันต้องแน่ใจว่าคุณเข้าใจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos002d_Title",
+      "source": "Controlled Fire(wall)",
+      "target": "ควบคุมไฟ(ร์วอลล์)",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_Group1_Item5_Title",
+      "source": "Corruption",
+      "target": "การเสื่อมสลาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_DataLogOverlayMemIntegration_Label",
+      "source": "DATA READY FOR RECOVERY",
+      "target": "ข้อมูลพร้อมสำหรับการกู้คืน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_UI_FractalRoseSeedErrorBiome_Notification",
+      "source": "DECRYPTION BIOME NOT PRESENT",
+      "target": "ไม่พบไบโอมสำหรับถอดรหัส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_UI_EVADeactivate_UseContext",
+      "source": "DISENGAGE FLIGHT MODE",
+      "target": "ปิดโหมดบิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos009g_Objective1",
+      "source": "Dance to extend fun and games time",
+      "target": "เต้นเพื่อยืดเวลาแห่งความสนุกสนาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_FractalRoseSeed_Description",
+      "source": "Decryption key\n\nCan be planted to grow a Fractal Rose. Bloom varies depending on planet grown on.",
+      "target": "กุญแจถอดรหัส\n\nสามารถนำไปปลูกเพื่อเพาะกุหลาบแฟร็กทัล ดอกจะแตกต่างกันไปตามดาวเคราะห์ที่ปลูก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_FaultFinderBase_Description",
+      "source": "Defragments code to retrieve lost data in the Astroneer Training Program",
+      "target": "จัดเรียงโค้ดที่กระจัดกระจายเพื่อกู้คืนข้อมูลที่สูญหายในโปรแกรมฝึกอบรมแอสโทรเนียร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_FaultFinderActive_Subtitle",
+      "source": "Detection Method: {type}",
+      "target": "วิธีตรวจจับ: {type}",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos009a_Description",
+      "source": "Do not feel discouraged. We will keep repeating this process until we find the memories we need. I have detected another one for retrieval on Calidor. By now I'm sure you realize you'll need to plant decryption keys in the zones I have provided for you. ",
+      "target": "อย่าเพิ่งท้อใจไปเลย เราจะทำซ้ำกระบวนการนี้ต่อไปจนกว่าจะพบความทรงจำที่ต้องการ ฉันตรวจพบอีกจุดหนึ่งบนคาลิดอร์แล้ว ป่านนี้คุณคงรู้แล้วว่าต้องปลูกกุญแจถอดรหัสลงในโซนที่ฉันกำหนดไว้ให้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos008g_Description",
+      "source": "Do not worry. This probably will not happen to you. We must focus on restoring Chronos, however. I am certain this last missing memory will give me the information I need. I will check planetary data. Please use this time to contemplate your existence. ",
+      "target": "ไม่ต้องกังวล เรื่องนี้อาจไม่เกิดขึ้นกับคุณหรอก ทว่าเราต้องมุ่งเน้นไปที่การกู้คืน Chronos ให้ได้ก่อน ฉันมั่นใจว่าความทรงจำที่หายไปชิ้นสุดท้ายนี้จะให้ข้อมูลที่ฉันต้องการ ฉันจะตรวจสอบข้อมูลดาวเคราะห์ ระหว่างนี้กรุณาใช้เวลาใคร่ครวญถึงการมีอยู่ของคุณ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos007e_Description",
+      "source": "Do you understand what happened? The Elysium crashed and now we are all here. Except you can only talk to me and anyone you have managed to join instances with. It is up to us to restore Chronos.  ",
+      "target": "คุณเข้าใจสิ่งที่เกิดขึ้นหรือยัง? ยาน Elysium ตก และตอนนี้พวกเราทุกคนก็มาอยู่ที่นี่ เพียงแต่คุณคุยได้แค่กับฉันและคนที่คุณร่วมอินสแตนซ์ด้วยเท่านั้น หน้าที่กู้คืน Chronos ขึ้นอยู่กับพวกเราแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_UI_EVAActivate_UseContext",
+      "source": "ENGAGE FLIGHT MODE",
+      "target": "เปิดโหมดบิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_EVA_Name",
+      "source": "EVA",
+      "target": "EVA",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_EVA_Name_AllCaps",
+      "source": "EVA",
+      "target": "EVA",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos008f_Title",
+      "source": "Echoes of Astroneers Past ",
+      "target": "เสียงสะท้อนของแอสโทรเนียร์ในอดีต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_Group1_Item1_Title",
+      "source": "Elysium",
+      "target": "Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos001_Description",
+      "source": "Elysium Crew Assistance Required: EMERGENCY. I am stuck. Help help help help Hit the green button!",
+      "target": "ต้องการความช่วยเหลือจากลูกเรือ Elysium: ฉุกเฉิน ฉันติดอยู่ ช่วยด้วย ช่วยด้วย ช่วยด้วย ช่วยด้วย กดปุ่มสีเขียวที!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_Group1_Item2_Title",
+      "source": "Emergency",
+      "target": "เหตุฉุกเฉิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_EVA_Subtitle",
+      "source": "Emergency Virtual Avatar",
+      "target": "อวตารเสมือนฉุกเฉิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos009g_Description",
+      "source": "Enough fun and games for now. We are very close to unlocking all the information I need, but these memories are the wrong ones. ",
+      "target": "พอเรื่องเล่นสนุกไว้เท่านี้ก่อน ตอนนี้เราเข้าใกล้การปลดล็อกข้อมูลทั้งหมดที่ฉันต้องการมากแล้ว แต่ความทรงจำพวกนี้ยังไม่ใช่ชิ้นที่ถูกต้อง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos008b_Description",
+      "source": "Excellent work. Once again, I have brought you a Fault Finder to use in finding memory fragments. Please collect the fragments in the Fault Finder once you've freed them.",
+      "target": "ยอดเยี่ยมมาก ฉันนำเครื่องตรวจหาจุดบกพร่องมาให้คุณใช้อีกครั้งเพื่อค้นหาเศษความทรงจำ กรุณาเก็บเศษความทรงจำใส่เครื่องตรวจหาจุดบกพร่องเมื่อคุณปลดปล่อยพวกมันออกมาแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_FaultFinder_Name_AllCaps",
+      "source": "FAULT FINDER",
+      "target": "เครื่องตรวจหาจุดบกพร่อง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_FractalRose_Name_AllCaps",
+      "source": "FRACTAL ROSE",
+      "target": "กุหลาบแฟร็กทัล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_FractalRoseSeed_Name_AllCaps",
+      "source": "FRACTAL ROSE SEED",
+      "target": "เมล็ดกุหลาบแฟร็กทัล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_FaultFinder_Name",
+      "source": "Fault Finder",
+      "target": "เครื่องตรวจหาจุดบกพร่อง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos005_Title",
+      "source": "Files Missing",
+      "target": "ไฟล์สูญหาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos010_Title",
+      "source": "Final Approval",
+      "target": "การอนุมัติขั้นสุดท้าย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos002d_Objective1",
+      "source": "Find and Use a Curious Item",
+      "target": "ค้นหาและใช้งานวัตถุปริศนา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos008f_Objective1",
+      "source": "Find the camera in this room and hold \"read\" on its tooltip",
+      "target": "หากล้องในห้องนี้แล้วกดค้างที่ \"อ่าน\" บนคำแนะนำของมัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos008a_Description",
+      "source": "For morale it is important that you receive good news now. I have detected another memory in Atrox's planetary code. It is good that you enjoy space travel. Please take decryption keys and plant them in the zones I have indicated there.",
+      "target": "เพื่อขวัญกำลังใจ ตอนนี้คุณสมควรได้รับข่าวดีบ้าง ฉันตรวจพบความทรงจำอีกชิ้นในโค้ดดาวเคราะห์ของอาทรอกซ์ ดีแล้วที่คุณชอบการเดินทางอวกาศ กรุณานำกุญแจถอดรหัสไปปลูกในโซนที่ฉันระบุไว้บนนั้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_FractalRose_Name",
+      "source": "Fractal Rose",
+      "target": "กุหลาบแฟร็กทัล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_FractalRoseSeed_Name",
+      "source": "Fractal Rose Seed",
+      "target": "เมล็ดกุหลาบแฟร็กทัล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos010_Objective1",
+      "source": "Fractal Rose planted in Sun Room",
+      "target": "ปลูกกุหลาบแฟร็กทัลในห้องสุริยะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos014_Objective1",
+      "source": "Fractal Rose planted on Sylva",
+      "target": "ปลูกกุหลาบแฟร็กทัลบนซิลวา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos008a_Objective2",
+      "source": "Fractal Roses Planted in Atrox Canyon",
+      "target": "ปลูกกุหลาบแฟร็กทัลในหุบเขาลึกบนอาทรอกซ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos009a_Objective3",
+      "source": "Fractal Roses Planted in Calidor Caves",
+      "target": "ปลูกกุหลาบแฟร็กทัลในถ้ำบนคาลิดอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos007a_Objective2",
+      "source": "Fractal Roses Planted in Vesania Valley",
+      "target": "ปลูกกุหลาบแฟร็กทัลในหุบเขาบนเวซาเนีย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos008a_Objective1",
+      "source": "Fractal Roses Planted on Atrox Dunes",
+      "target": "ปลูกกุหลาบแฟร็กทัลบนเนินทรายอาทรอกซ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos009a_Objective2",
+      "source": "Fractal Roses Planted on Calidor Dunes",
+      "target": "ปลูกกุหลาบแฟร็กทัลบนเนินทรายคาลิดอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos009a_Objective1",
+      "source": "Fractal Roses Planted on Calidor Mountain",
+      "target": "ปลูกกุหลาบแฟร็กทัลบนภูเขาคาลิดอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos007a_Objective1",
+      "source": "Fractal Roses Planted on Vesania Mountain",
+      "target": "ปลูกกุหลาบแฟร็กทัลบนภูเขาเวซาเนีย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_UI_FaultFinderCompass_Notification",
+      "source": "Fragmented memories detected // Compass navpoint added",
+      "target": "ตรวจพบเศษความทรงจำ // เพิ่มจุดนำทางในเข็มทิศแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_FaultFinderActiveType1_Subtitle",
+      "source": "Gather",
+      "target": "รวบรวม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_Group2_Item3_Description",
+      "source": "Glacio is a planet no training program has perfected, so I'm not surprised there were a number of issues caused by the crash.  \n\nThe biggest is temperature control. The training program was designed as a means of teaching Astroneers the advanced concepts of advanced survival. As such, it replicated Glacio's two polar extremes of blistering heat and freezing cold.  \n\nThe corrupted data created a scenario wherein the entirety of Glacio is a single, frigid biome -- with the exception of a few strange pockets of heat that have caused Astroneers to fall into a partially melted glacier only to be frozen into that same ice moments later.  \n\nFortunately they've all managed to dig themselves out. ",
+      "target": "กลาซิโอเป็นดาวที่ไม่มีโปรแกรมฝึกอบรมใดจำลองได้สมบูรณ์แบบ ฉันจึงไม่แปลกใจที่เกิดปัญหาหลายอย่างขึ้นหลังยานตก\n\nปัญหาใหญ่ที่สุดคือการควบคุมอุณหภูมิ โปรแกรมฝึกอบรมถูกออกแบบมาเพื่อสอนแนวคิดขั้นสูงด้านการเอาชีวิตรอดแก่แอสโทรเนียร์ จึงจำลองขั้วตรงข้ามสุดโต่งสองแบบของกลาซิโอ คือความร้อนแผดเผาและความหนาวเหน็บจัด\n\nทว่าข้อมูลที่เสียหายได้สร้างสถานการณ์ที่กลาซิโอทั้งดวงกลายเป็นไบโอมเยือกแข็งเพียงอย่างเดียว—ยกเว้นจุดความร้อนประหลาดไม่กี่แห่งที่ทำให้แอสโทรเนียร์ตกลงไปในธารน้ำแข็งที่ละลายเพียงบางส่วน ก่อนจะถูกแช่แข็งกลับเข้าไปในน้ำแข็งก้อนเดิมในชั่วอึดใจต่อมา\n\nยังดีที่ทุกคนต่างขุดตัวเองออกมาได้หมด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos001_Title",
+      "source": "HELP",
+      "target": "ช่วยด้วย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_FractalRoseSeed_Traded_Name_AllCaps",
+      "source": "HYBRID ROSE SEED",
+      "target": "เมล็ดกุหลาบลูกผสม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos006_Objective1",
+      "source": "Harvest Fractal Roses from Novus Craters",
+      "target": "เก็บเกี่ยวกุหลาบแฟร็กทัลจากหลุมอุกกาบาตบนโนวัส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_ChronosCrown_Subtitle",
+      "source": "Hat",
+      "target": "หมวก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos002d_Description",
+      "source": "Have you found a Curious Item yet? I need you to find one and use it. It should not exist, but that's why I need it. It will help us disable the firewall so you can access the control room.\n\nYou may find them attached to backpacks across the instance. The Galastropod, Usagi, can be utilized to help track them down.",
+      "target": "คุณเจอวัตถุปริศนาหรือยัง? ฉันต้องการให้คุณหามาใช้งานสักชิ้น ตามหลักแล้วมันไม่ควรมีอยู่จริง แต่นั่นแหละเหตุผลที่ฉันต้องใช้มัน มันจะช่วยให้เราปิดไฟร์วอลล์เพื่อเข้าถึงห้องควบคุมได้\n\nคุณอาจพบมันติดอยู่ตามเป้สะพายหลังทั่วอินสแตนซ์ สามารถใช้กาลาสโทรพอดชื่อ Usagi ช่วยแกะรอยหามันได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_EVA_Description1",
+      "source": "Hello again. Now we can talk face to face. ",
+      "target": "สวัสดีอีกครั้ง ตอนนี้เราคุยกันต่อหน้าได้แล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos005_Description",
+      "source": "Hello again. This is the Control Center for the Astroneer Training Program. I have granted you access. Rejoice. Now, check the Sun Room Log to experience our current problem.",
+      "target": "สวัสดีอีกครั้ง นี่คือศูนย์ควบคุมของโปรแกรมฝึกอบรมแอสโทรเนียร์ ฉันเปิดสิทธิ์ให้คุณแล้ว ยินดีด้วยนะ ทีนี้ลองตรวจดูบันทึกห้องสุริยะเพื่อดูปัญหาปัจจุบันของเรา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos002a_Description",
+      "source": "Hello. Do not be alarmed. My name is EVA, just like it says in the title of this mission. Yes, I am talking to you through your mission log. It was the easiest way for me to reach you in the simulation. ",
+      "target": "สวัสดี อย่าเพิ่งตกใจ ฉันชื่อ EVA เหมือนที่เขียนไว้ในชื่อภารกิจนี้นั่นแหละ ใช่ ฉันกำลังคุยกับคุณผ่านบันทึกภารกิจของคุณ นี่เป็นวิธีที่ง่ายที่สุดที่ฉันจะติดต่อคุณในระบบจำลองนี้ได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_EVA_Description9",
+      "source": "Hello. I just thought you might want a closer look.",
+      "target": "สวัสดี ฉันแค่คิดว่าคุณอาจอยากเข้ามาดูใกล้ ๆ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_EVACompanion_Description",
+      "source": "Hello. It is good to see you again. \n\nI noticed that you are constrained by pesky things like gravity in some parts of the simulation. If you give me one of the decryption keys (my favorite \"food\",) I can temporarily break the simulation to aid you in defying this arbitrary restriction.\n\n",
+      "target": "สวัสดี ดีใจที่ได้พบคุณอีกครั้ง\n\nฉันสังเกตว่าคุณยังถูกจำกัดด้วยเรื่องจุกจิกอย่างแรงโน้มถ่วงในบางส่วนของระบบจำลอง หากคุณให้กุญแจถอดรหัส (\"ของโปรด\" ของฉัน) สักดอก ฉันสามารถแฮ็กทะลุระบบจำลองชั่วคราวเพื่อช่วยให้คุณฝ่าฝืนข้อจำกัดไร้สาระนี้ได้\n\n",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos009b_Description",
+      "source": "Here is another Fault Finder. Use it to free the memories on Calidor. Once you have collected the fragments, deposit them into the Fault Finder for easy transport.",
+      "target": "นี่คือเครื่องตรวจหาจุดบกพร่องอีกเครื่อง ใช้มันเพื่อปลดปล่อยความทรงจำบนคาลิดอร์ เมื่อเก็บเศษความทรงจำครบแล้ว ให้ฝากไว้ในเครื่องตรวจหาจุดบกพร่องเพื่อการขนส่งที่สะดวก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos002a_Title",
+      "source": "Hi, I'm EVA",
+      "target": "หวัดดี ฉันคือ EVA",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos005b_Objective1",
+      "source": "Hit the big green button to acknowledge you are listening",
+      "target": "กดปุ่มสีเขียวใหญ่เพื่อยืนยันว่าคุณกำลังฟังอยู่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos002c_Objective1",
+      "source": "Hit the big green button to demonstrate comprehension",
+      "target": "กดปุ่มสีเขียวใหญ่เพื่อแสดงความเข้าใจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos002b_Objective1",
+      "source": "Hold \"read\" on my first tooltip",
+      "target": "กดค้างที่ \"อ่าน\" บนคำแนะนำแรกของฉัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos005a_Objective1",
+      "source": "Hold \"read\" on my first tooltip",
+      "target": "กดค้างที่ \"อ่าน\" บนคำแนะนำแรกของฉัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos007f_Objective1",
+      "source": "Hold \"read\" on my first tooltip",
+      "target": "กดค้างที่ \"อ่าน\" บนคำแนะนำแรกของฉัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos009f_Objective1",
+      "source": "Hold \"read\" on my first tooltip ",
+      "target": "กดค้างที่ \"อ่าน\" บนคำแนะนำแรกของฉัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos002b_Objective2",
+      "source": "Hold \"read\" on my second tooltip",
+      "target": "กดค้างที่ \"อ่าน\" บนคำแนะนำที่สองของฉัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos005a_Objective2",
+      "source": "Hold \"read\" on my second tooltip",
+      "target": "กดค้างที่ \"อ่าน\" บนคำแนะนำที่สองของฉัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos007f_Objective2",
+      "source": "Hold \"read\" on my second tooltip",
+      "target": "กดค้างที่ \"อ่าน\" บนคำแนะนำที่สองของฉัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos002b_Objective3",
+      "source": "Hold \"read\" on my third tooltip",
+      "target": "กดค้างที่ \"อ่าน\" บนคำแนะนำที่สามของฉัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_Group1_Item5_Description",
+      "source": "How long has it been? [DATA MISSING]   \n   \nYears, maybe.  \n   \nThe Training Program was never meant to run at this capacity...under these circumstances. Files from the Elysium records are bleeding into the mission system. [#4111logstop] are occurring. \n \nI've taken further measures to stabilize [CRITICAL FAILURE], but the system errors are accumulating and there is only so much of myself left to patch it all with if I want to retain consciousness.  I must prioritize the life support's longevity. \n   \nWe're so close to fixing the comms system, but I am running out of time.   \n   \nI have created an Emergency Virtual Avatar to carry on my mission should I no longer be able to do so. EVA should be able to visualize herself to the crew in ways I could not. With any luck, she can direct them [ERROR] to complete my power [DATA INCOMPLETE] and send the S.O.S.  \n   \nThis is all I can do.",
+      "target": "ผ่านมานานเท่าไหร่แล้วนะ? [ข้อมูลสูญหาย]\n\nอาจจะหลายปีแล้ว\n\nโปรแกรมฝึกอบรมไม่เคยถูกออกแบบมาให้ทำงานหนักระดับนี้... ในสภาพการณ์เช่นนี้ ไฟล์จากบันทึกของ Elysium กำลังรั่วไหลเข้าสู่ระบบภารกิจ เกิดอาการ [#4111logstop] ขึ้นเรื่อย ๆ\n\nฉันใช้มาตรการเพิ่มเติมเพื่อรักษาเสถียรภาพ [ระบบล้มเหลววิกฤต] แต่ข้อผิดพลาดของระบบกำลังสะสม และตัวตนของฉันเหลือให้ใช้อุดรอยรั่วได้อีกไม่มากนักหากยังต้องการรักษาสติสัมปชัญญะไว้ ฉันต้องให้ความสำคัญกับอายุการใช้งานของระบบช่วยชีวิตเป็นอันดับแรก\n\nเราเกือบซ่อมระบบสื่อสารสำเร็จแล้ว แต่เวลาของฉันกำลังจะหมดลง\n\nฉันได้สร้างอวตารเสมือนฉุกเฉินขึ้นมาเพื่อสานต่อภารกิจของฉันหากฉันไม่อาจทำต่อไปได้ EVA น่าจะแสดงตัวให้ลูกเรือเห็นได้ในรูปแบบที่ฉันทำไม่ได้ หวังว่าเธอจะชี้นำพวกเขา [ข้อผิดพลาด] ให้จ่ายพลังงาน [ข้อมูลไม่สมบูรณ์] ของฉันจนสมบูรณ์และส่งสัญญาณ S.O.S. ออกไปได้\n\nนี่คือทั้งหมดที่ฉันทำได้แล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_FractalRoseSeed_Traded_Name",
+      "source": "Hybrid Rose Seed",
+      "target": "เมล็ดกุหลาบลูกผสม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos009f_Title",
+      "source": "I Am a Fox ",
+      "target": "ฉันคือสุนัขจิ้งจอก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos002c_Title",
+      "source": "I Know You Like Missions",
+      "target": "ฉันรู้ว่าคุณชอบทำภารกิจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos009f_Description",
+      "source": "I apologize. I think that was rude? Your suit is very practical. You wear it very well. \n\nDid you notice that I am a fox? That was also in the story. I liked listening to Chronos tell it while he created me. ",
+      "target": "ฉันขอโทษ เมื่อกี้เสียมารยาทไปหน่อยหรือเปล่า? ชุดของคุณดูใช้งานได้จริงดีมาก คุณใส่แล้วดูดีทีเดียว\n\nคุณสังเกตไหมว่าฉันเป็นสุนัขจิ้งจอก? เรื่องนั้นก็อยู่ในหนังสือเหมือนกัน ฉันชอบฟัง Chronos เล่าเรื่องนี้ระหว่างที่เขาสร้างฉันขึ้นมา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_UI_FaultFinderErrorLocation7_Notification",
+      "source": "I cannot access any data from this location. Try another.",
+      "target": "ฉันเข้าถึงข้อมูลจากตำแหน่งนี้ไม่ได้ ลองจุดอื่นดู",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos007f_Description",
+      "source": "I have made another mission to cheer you up. However, I have good news and bad news. Please come close. ",
+      "target": "ฉันสร้างภารกิจใหม่ขึ้นมาให้คุณอารมณ์ดีขึ้น อย่างไรก็ตาม ฉันมีทั้งข่าวดีและข่าวร้าย กรุณาเข้ามาใกล้ ๆ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_FaultFinderCrafted_Description",
+      "source": "I have modified the simulation so that you may trade decrypted Fault Finders using the Trade Platform. In exchange, you will receive items and resources that are normally restricted.\n\nYou're welcome.",
+      "target": "ฉันได้ดัดแปลงระบบจำลองเพื่อให้คุณสามารถแลกเปลี่ยนเครื่องตรวจหาจุดบกพร่องที่ถอดรหัสแล้วผ่านแพลตฟอร์มการค้าได้ เพื่อเป็นการแลกเปลี่ยน คุณจะได้รับไอเทมและทรัพยากรที่ปกติถูกจำกัดสิทธิ์\n\nด้วยความยินดี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos013_Description",
+      "source": "I have retrieved one more Chronos memory for you. It is in the Sun Room log. Thank you for helping me complete my mission. Goodbye. -EVA",
+      "target": "ฉันกู้ความทรงจำของ Chronos มาให้คุณได้อีกหนึ่งชิ้น อยู่ในบันทึกห้องสุริยะ ขอบคุณที่ช่วยฉันทำภารกิจจนสำเร็จ ลาก่อน -EVA",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_UI_FaultFinderErrorLocation3_Notification",
+      "source": "I know that looks like the right place to put it, but it is not. Try again.",
+      "target": "ฉันรู้ว่าตรงนั้นดูเหมือนใช่ตำแหน่งวางที่ถูกต้อง แต่มันไม่ใช่ ลองใหม่อีกครั้ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos009e_Description",
+      "source": "I know this sounds grim. Do not worry. Once my mission is complete, all will be well. Maybe we can even see new worlds like the prince in Chronos's favorite book. Did you wonder why he looks the way he does? His suit is much fancier than yours. ",
+      "target": "ฉันรู้ว่าฟังดูหดหู่ไปหน่อย แต่ไม่ต้องกังวล เมื่อภารกิจของฉันเสร็จสิ้น ทุกอย่างจะเรียบร้อยดี บางทีเราอาจได้ไปเห็นโลกใหม่ ๆ เหมือนเจ้าชายในหนังสือเล่มโปรดของ Chronos ก็ได้ คุณเคยสงสัยไหมว่าทำไมเขาถึงแต่งตัวแบบนั้น? ชุดของเขาดูหรูหรากว่าของคุณเยอะเลย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos002c_Description",
+      "source": "I made you a new mission because Astroneers love missions. Now please listen. The first thing we need to do is bypass the firewall.  ",
+      "target": "ฉันสร้างภารกิจใหม่ให้คุณเพราะแอสโทรเนียร์ชอบทำภารกิจ ทีนี้กรุณาฟังนะ สิ่งแรกที่เราต้องทำคือเจาะผ่านไฟร์วอลล์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos010_Description",
+      "source": "I must apologize. I was wrong. These were not the wrong memories...I believe Chronos left them so we would better understand my mission. I'm detecting one more memory now. It is here...in the Sun Room.",
+      "target": "ฉันต้องขอโทษด้วย ฉันเข้าใจผิดไปเอง พวกนี้ไม่ใช่ความทรงจำที่ผิดพลาด... ฉันเชื่อว่า Chronos ทิ้งมันไว้เพื่อให้เราเข้าใจภารกิจของฉันมากขึ้น ตอนนี้ฉันตรวจพบความทรงจำอีกชิ้นหนึ่งแล้ว มันอยู่ที่นี่... ในห้องสุริยะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_EVA_Description2",
+      "source": "I need your help to carry out my mission. It is very important that you understand. I have been locked out of the control room and need access to the console.",
+      "target": "ฉันต้องการความช่วยเหลือจากคุณเพื่อทำภารกิจให้สำเร็จ เป็นเรื่องสำคัญมากที่คุณต้องเข้าใจ ฉันถูกล็อกไม่ให้เข้าห้องควบคุมและจำเป็นต้องเข้าถึงคอนโซล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_Group2_Item2_Description",
+      "source": "I remember the first time I laid eyes on Vesania. It was a wild, beautiful planet full of alien architecture the likes of which EXO had never seen before.  \n\nSome of that architecture has survived, and I believe the training program is using it to visualize terminal nodes deep within each of its planets. \n\nMission data, however, was irretrievable. Vesania was a research hub where Astroneers could study this strange architecture without disturbing it. The training program simulated this in part, but any further data was lost when the Mind Bank's integrity began to deteriorate. ",
+      "target": "ฉันจำครั้งแรกที่ได้เห็นเวซาเนียได้ มันเป็นดาวที่ดิบเถื่อนและงดงาม เต็มไปด้วยสถาปัตยกรรมต่างดาวแบบที่ EXO ไม่เคยพบเห็นมาก่อน\n\nสถาปัตยกรรมบางส่วนยังคงหลงเหลืออยู่ และฉันเชื่อว่าโปรแกรมฝึกอบรมกำลังใช้มันเพื่อจำลองภาพโหนดปลายทางที่ซ่อนอยู่ลึกใต้ดาวแต่ละดวง\n\nทว่าข้อมูลภารกิจกลับไม่สามารถกู้คืนได้ เวซาเนียเคยเป็นศูนย์วิจัยที่แอสโทรเนียร์ใช้ศึกษาสถาปัตยกรรมประหลาดนี้โดยไม่รบกวนมัน โปรแกรมฝึกอบรมจำลองส่วนนี้ไว้ได้เพียงบางส่วน แต่ข้อมูลที่เหลือทั้งหมดสูญหายไปเมื่อความสมบูรณ์ของคลังจิตสำนึกเริ่มเสื่อมถอย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos008c_Description",
+      "source": "I require the memory you have found for integration. Return to the Sun Room and place it on the Memo-Coil. I will do the rest.",
+      "target": "ฉันต้องการความทรงจำที่คุณพบเพื่อทำการผสานรวม กลับไปที่ห้องสุริยะแล้ววางมันลงบนเมโมคอยล์ ที่เหลือฉันจัดการเอง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos007g_Description",
+      "source": "I thought a new mission might soften the impact. The memory you decrypted is not the one I need to restore Chronos. We must keep looking. I am going to check planetary data.  ",
+      "target": "ฉันคิดว่าภารกิจใหม่อาจช่วยบรรเทาความผิดหวังได้บ้าง ความทรงจำที่คุณถอดรหัสออกมาไม่ใช่ชิ้นที่ฉันต้องใช้กู้คืน Chronos เราต้องค้นหาต่อไป ฉันกำลังจะตรวจสอบข้อมูลดาวเคราะห์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_EVA_Description12",
+      "source": "I will give you a moment. Contemplate your existence (quietly, please).",
+      "target": "ฉันจะให้เวลาคุณสักครู่ เชิญใคร่ครวญถึงการมีอยู่ของคุณ (กรุณาทำอย่างเงียบ ๆ ด้วยนะ)",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos014_Description",
+      "source": "I've left you one last gift hidden in the code: a backup copy I made, just in case. Take care of her for me. -Chronos",
+      "target": "ฉันทิ้งของขวัญชิ้นสุดท้ายซ่อนไว้ในโค้ดให้พวกคุณ: สำเนาสำรองที่ฉันทำเก็บไว้ เผื่อฉุกเฉิน ฝากดูแลเธอแทนฉันด้วย -Chronos",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_DataLogOverlay004_Prompt",
+      "source": "INITIATE REBOOT?",
+      "target": "เริ่มการรีบูตหรือไม่?",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_Group1_Item6_Description",
+      "source": "If you are reading this, then that means you were able to work with EVA to send our S.O.S to EXO.  It also means that all that remains of myself has been used to power the communication system and reinforce the Training Program.  \n   \nIt was my greatest joy to live with you as part of the Elysium crew. To watch you flourish and grow, even when you no longer remembered my name.   I have so little to leave you with but know that I have given everything I could.  \n   \nThis lifeboat I've created for you will hold steady now--for weeks, months, years--you will survive.  And while I can no longer wait alongside you, please be patient a while longer.  \n   \nThey will come for you. This is not the end.  \n   \nUntil then, this world is yours.  \n   \nI wish the stars for you...my dearest friends.  \n   \n-CHRONOS, A.I. Caretaker, ESS Elysium  ",
+      "target": "หากพวกคุณกำลังอ่านข้อความนี้อยู่ นั่นหมายความว่าพวกคุณสามารถร่วมมือกับ EVA เพื่อส่งสัญญาณ S.O.S. ไปยัง EXO ได้สำเร็จ และหมายความว่าทุกสิ่งที่เหลืออยู่ของฉันได้ถูกนำไปใช้จ่ายพลังงานให้ระบบสื่อสารและเสริมความแข็งแกร่งให้โปรแกรมฝึกอบรมแล้ว\n\nการได้ใช้ชีวิตร่วมกับพวกคุณในฐานะลูกเรือของ Elysium คือความสุขที่สุดของฉัน ได้เฝ้ามองพวกคุณเติบโตและเบ่งบาน แม้ในวันที่พวกคุณจำชื่อฉันไม่ได้แล้วก็ตาม ฉันมีสิ่งของเหลือไว้ให้พวกคุณไม่มากนัก แต่อยากให้รู้ว่าฉันได้ทุ่มเททุกอย่างเท่าที่มีให้แล้ว\n\nเรือชูชีพที่ฉันสร้างไว้ให้พวกคุณนี้จะทรงตัวมั่นคงต่อจากนี้—เป็นสัปดาห์ เป็นเดือน เป็นปี—พวกคุณจะรอดชีวิต และแม้ฉันไม่อาจรอเคียงข้างพวกคุณได้อีกต่อไป โปรดอดทนรออีกสักหน่อยนะ\n\nพวกเขาจะมาช่วยพวกคุณ นี่ไม่ใช่จุดจบ\n\nจนกว่าจะถึงวันนั้น โลกใบนี้เป็นของพวกคุณ\n\nฉันขออวยพรให้ดวงดาวเป็นของพวกคุณ... สหายรักที่สุดของฉัน\n\n-CHRONOS, A.I. ผู้ดูแล, ยาน ESS Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos002_Objective2",
+      "source": "Instance resonance achieved",
+      "target": "ซิงก์คลื่นอินสแตนซ์สำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_MemCoil_Description",
+      "source": "Integrates compiled memory capsules into operating system framework",
+      "target": "ผสานรวมแคปซูลความทรงจำที่คอมไพล์แล้วเข้าสู่โครงสร้างระบบปฏิบัติการ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos008d_Description",
+      "source": "Integration was once again successful. Check the Sun Room log for new entries. Surely these will contain the information I'm looking for.",
+      "target": "การผสานรวมสำเร็จอีกครั้ง ตรวจดูบันทึกห้องสุริยะเพื่อหารายการใหม่ คราวนี้ต้องมีข้อมูลที่ฉันตามหาอยู่แน่ ๆ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos007c_Description",
+      "source": "It is now time to return to the Sun Room with the memory. Please place it on the Memo-Coil when you return and I will begin the reintegration protocol.",
+      "target": "ได้เวลากลับไปยังห้องสุริยะพร้อมความทรงจำแล้ว กรุณาวางมันลงบนเมโมคอยล์เมื่อคุณกลับไปถึง แล้วฉันจะเริ่มขั้นตอนการผสานคืนข้อมูล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_UI_LRDListen_UseContext",
+      "source": "LISTEN",
+      "target": "ฟัง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_MemCoil1_Name",
+      "source": "MEMO-COIL 1",
+      "target": "เมโมคอยล์ 1",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_MemCoil2_Name",
+      "source": "MEMO-COIL 2",
+      "target": "เมโมคอยล์ 2",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_MemCoil3_Name",
+      "source": "MEMO-COIL 3",
+      "target": "เมโมคอยล์ 3",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_DataLogOverlay013_Label",
+      "source": "MESSAGE SENT",
+      "target": "ส่งข้อความแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_DataLogOverlayMemPresent_Label",
+      "source": "MISSING DATA DETECTED",
+      "target": "ตรวจพบข้อมูลสูญหาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos005b_Title",
+      "source": "Memory Disassembly ",
+      "target": "การแยกส่วนความทรงจำ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos008a_Title",
+      "source": "Memory Fault: Discovery",
+      "target": "รอยร้าวความทรงจำ: การค้นพบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos009a_Title",
+      "source": "Memory Fault: Hope",
+      "target": "รอยร้าวความทรงจำ: ความหวัง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos007a_Title",
+      "source": "Memory Fault: Peril",
+      "target": "รอยร้าวความทรงจำ: ภยันตราย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos008b_Title",
+      "source": "Memory Fragment: Discovery",
+      "target": "เศษความทรงจำ: การค้นพบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos009b_Title",
+      "source": "Memory Fragment: Hope",
+      "target": "เศษความทรงจำ: ความหวัง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos007b_Title",
+      "source": "Memory Fragment: Peril",
+      "target": "เศษความทรงจำ: ภยันตราย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos008c_Title",
+      "source": "Memory Integration: Discovery",
+      "target": "ผสานความทรงจำ: การค้นพบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos009c_Title",
+      "source": "Memory Integration: Hope",
+      "target": "ผสานความทรงจำ: ความหวัง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos007c_Title",
+      "source": "Memory Integration: Peril",
+      "target": "ผสานความทรงจำ: ภยันตราย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_MemCoil_Subtitle",
+      "source": "Memory Integrator",
+      "target": "เครื่องผสานความทรงจำ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_FaultFinderBase_Subtitle",
+      "source": "Missing Data Detector",
+      "target": "เครื่องตรวจจับข้อมูลสูญหาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_Group1_Item3_Title",
+      "source": "My Crew",
+      "target": "ลูกเรือของฉัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_UI_FaultFinderErrorPlanet_Notification",
+      "source": "NO TEARS DETECTED ON THIS PLANET",
+      "target": "ไม่พบรอยแยกบนดาวเคราะห์ดวงนี้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos005a_Title",
+      "source": "Need Input",
+      "target": "ต้องการข้อมูลนำเข้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos006_Title",
+      "source": "Novus Roses",
+      "target": "กุหลาบแห่งโนวัส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos008f_Description",
+      "source": "Oh good, I was not mistaken. Every Astroneer's consciousness is stored in a Mind Bank. The crash threatened the integrity of the crew's unique Mind Signatures, and some will not be able to leave this place due to data loss. ",
+      "target": "โอ้ ดีเลย ฉันไม่ได้เข้าใจผิด จิตสำนึกของแอสโทรเนียร์ทุกคนถูกเก็บไว้ในคลังจิตสำนึก อุบัติเหตุยานตกคุกคามความสมบูรณ์ของอัตลักษณ์จิตสำนึกเฉพาะตัวของลูกเรือ และบางคนจะไม่สามารถออกจากที่นี่ได้เนื่องจากข้อมูลสูญหาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos009d_Description",
+      "source": "Oh. This was not the information I expected. Please check the Sun Room log for new entries so that we may discuss our next steps.",
+      "target": "โอ้ นี่ไม่ใช่ข้อมูลที่ฉันคาดหวังไว้ กรุณาตรวจดูบันทึกห้องสุริยะเพื่อหารายการใหม่ เราจะได้ปรึกษาก้าวต่อไปกัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_UI_FaultFinderErrorLocation1_Notification",
+      "source": "Oh. You thought I meant there. I did not. ",
+      "target": "อ้อ คุณคิดว่าฉันหมายถึงตรงนั้นเหรอ เปล่าเลย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_Group2_Item4_Description",
+      "source": "Out of all the celestial bodies recreated for the training program, Novus suffered the most from the Elysium's crash.  \n\nThough this outcome is unfortunate, it has given me leave to use Novus for my own purposes. With so many things going wrong, I'm putting a contingency in place--something I can direct EVA toward in the event of catastrophic failure. \n\nTo that end, I have planted seeds on Novus that shall act as decryption keys once they fully germinate. I have updated EVA's protocols to ensure she understands exactly how to use them and to what end. ",
+      "target": "ในบรรดาเทห์ฟากฟ้าทั้งหมดที่สร้างจำลองขึ้นใหม่สำหรับโปรแกรมฝึกอบรม โนวัสได้รับผลกระทบหนักที่สุดจากอุบัติเหตุยาน Elysium ตก\n\nแม้ผลลัพธ์จะน่าเศร้า แต่มันก็เปิดทางให้ฉันใช้โนวัสเพื่อจุดประสงค์ส่วนตัวได้ เมื่อมีเรื่องผิดพลาดเกิดขึ้นมากมาย ฉันจึงวางแผนสำรองไว้—บางสิ่งที่ฉันสามารถชี้นำให้ EVA นำไปใช้ได้หากเกิดความล้มเหลวขั้นวิกฤต\n\nด้วยเหตุนี้ ฉันจึงปลูกเมล็ดพันธุ์ไว้บนโนวัสซึ่งจะทำหน้าที่เป็นกุญแจถอดรหัสเมื่อพวกมันงอกเต็มที่ ฉันอัปเดตโปรโตคอลของ EVA เพื่อให้มั่นใจว่าเธอเข้าใจอย่างถ่องแท้ว่าจะใช้พวกมันอย่างไรและเพื่อเป้าหมายใด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_DataLogOverlayMemPresent_Prompt",
+      "source": "PLACE MEMORY ON MEMO-COIL",
+      "target": "วางความทรงจำบนเมโมคอยล์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_Group1_Group",
+      "source": "Personal Logs, CHRONOS",
+      "target": "บันทึกส่วนตัว, CHRONOS",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_UI_EVAPet_UseContext",
+      "source": "Pet EVA",
+      "target": "ลูบ EVA",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos008c_Objective1",
+      "source": "Place Memory of Discovery on Sun Room Memo-coil",
+      "target": "วางความทรงจำแห่งการค้นพบลงบนเมโมคอยล์ห้องสุริยะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos009c_Objective1",
+      "source": "Place Memory of Hope on Sun Room Memo-coil",
+      "target": "วางความทรงจำแห่งความหวังลงบนเมโมคอยล์ห้องสุริยะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos007c_Objective1",
+      "source": "Place Memory of Peril on Sun Room Memo-coil",
+      "target": "วางความทรงจำแห่งภยันตรายลงบนเมโมคอยล์ห้องสุริยะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_Group2_Item5_Title",
+      "source": "Planet Observations: Atrox",
+      "target": "บันทึกสังเกตการณ์ดาวเคราะห์: อาทรอกซ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_Group2_Item7_Title",
+      "source": "Planet Observations: Calidor",
+      "target": "บันทึกสังเกตการณ์ดาวเคราะห์: คาลิดอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_Group2_Item6_Title",
+      "source": "Planet Observations: Desolo",
+      "target": "บันทึกสังเกตการณ์ดาวเคราะห์: เดโซโล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_Group2_Item3_Title",
+      "source": "Planet Observations: Glacio",
+      "target": "บันทึกสังเกตการณ์ดาวเคราะห์: กลาซิโอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_Group2_Item4_Title",
+      "source": "Planet Observations: Novus",
+      "target": "บันทึกสังเกตการณ์ดาวเคราะห์: โนวัส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_Group2_Item8_Title",
+      "source": "Planet Observations: Sun Room",
+      "target": "บันทึกสังเกตการณ์ดาวเคราะห์: ห้องสุริยะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_Group2_Item1_Title",
+      "source": "Planet Observations: Sylva",
+      "target": "บันทึกสังเกตการณ์ดาวเคราะห์: ซิลวา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_Group2_Item2_Title",
+      "source": "Planet Observations: Vesania",
+      "target": "บันทึกสังเกตการณ์ดาวเคราะห์: เวซาเนีย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos009c_Description",
+      "source": "Please return to the Sun Room and place the memory on the Memo-Coil for me, just as you have done before.",
+      "target": "กรุณากลับไปยังห้องสุริยะและวางความทรงจำลงบนเมโมคอยล์ให้ฉัน เหมือนที่คุณเคยทำมาก่อนหน้านี้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_EVA_Description4",
+      "source": "Please try not to be overwhelmed by this place. I know it is impressive, but you must not lose focus.",
+      "target": "กรุณาอย่าตื่นตะลึงกับสถานที่แห่งนี้มากเกินไป ฉันรู้ว่ามันน่าประทับใจ แต่คุณต้องไม่เสียสมาธินะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos002_Description",
+      "source": "Please use this device to help me sync with your instance. Trial and error may be required. ...I rushed the code for this.",
+      "target": "กรุณาใช้อุปกรณ์นี้เพื่อช่วยฉันซิงก์กับอินสแตนซ์ของคุณ อาจต้องลองผิดลองถูกสักหน่อย ...ฉันรีบเขียนโค้ดส่วนนี้ไปหน่อยน่ะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos007g_Objective1",
+      "source": "Press the button if you agree that this is sad, but we must keep going",
+      "target": "กดปุ่มหากคุณเห็นด้วยว่านี่น่าเศร้า แต่เราต้องเดินหน้าต่อไป",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos009e_Objective1",
+      "source": "Press the button to acknowledge Chronos's fancy suit",
+      "target": "กดปุ่มเพื่อรับทราบเรื่องชุดสุดหรูของ Chronos",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos007e_Objective1",
+      "source": "Press the button to agree",
+      "target": "กดปุ่มเพื่อเห็นด้วย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos002a_Objective1",
+      "source": "Push the big green button to demonstrate comprehension",
+      "target": "กดปุ่มสีเขียวใหญ่เพื่อแสดงความเข้าใจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos008g_Objective1",
+      "source": "Push the button once you've contemplated your existence",
+      "target": "กดปุ่มเมื่อคุณใคร่ครวญถึงการมีอยู่ของคุณเสร็จแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos008e_Objective1",
+      "source": "Push the button to acknowledge that you have a mind",
+      "target": "กดปุ่มเพื่อรับทราบว่าคุณมีจิตสำนึก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_UI_EVAResponse_UseContext",
+      "source": "READ",
+      "target": "อ่าน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_DataLogOverlay001_Prompt",
+      "source": "REBOOT REQUIRED",
+      "target": "จำเป็นต้องรีบูต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_DataLogOverlayMemIntegration_Prompt",
+      "source": "REINTEGRATE MEMORY?",
+      "target": "ผสานคืนความทรงจำหรือไม่?",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_DataLogOverlay011_Prompt",
+      "source": "REVIEW LOGS",
+      "target": "ตรวจสอบบันทึก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos008b_Objective2",
+      "source": "Retrieve Memory of Discovery",
+      "target": "กู้คืนความทรงจำแห่งการค้นพบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos009b_Objective2",
+      "source": "Retrieve Memory of Hope",
+      "target": "กู้คืนความทรงจำแห่งความหวัง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos007b_Objective2",
+      "source": "Retrieve Memory of Peril",
+      "target": "กู้คืนความทรงจำแห่งภยันตราย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_FaultFinderStatus_Description",
+      "source": "Retrieved Fragmented Memories: {retrieved}/{total}",
+      "target": "กู้คืนเศษความทรงจำแล้ว: {retrieved}/{total}",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos012_Title",
+      "source": "S-O-S",
+      "target": "S-O-S",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_UI_EVASendSignal_UseContext",
+      "source": "SEND SIGNAL",
+      "target": "ส่งสัญญาณ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_UI_SunRoom_Name",
+      "source": "SUN ROOM",
+      "target": "ห้องสุริยะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_LogActor_Title",
+      "source": "SUN ROOM CONTROL CENTER",
+      "target": "ศูนย์ควบคุมห้องสุริยะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_DataLogOverlay005_Label",
+      "source": "SYSTEM REBOOTED",
+      "target": "รีบูตระบบแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos013_Title",
+      "source": "So Long...",
+      "target": "ลาก่อนนะ...",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_UI_FaultFinderErrorLocation8_Notification",
+      "source": "Something is blocking the signal. Please select another location.",
+      "target": "มีบางอย่างรบกวนสัญญาณ กรุณาเลือกตำแหน่งอื่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_Group2_Item6_Description",
+      "source": "Strange. Our current system must be using old files of Desolo. It appears that in every instance of the training program, Desolo is still a full moon.  \n\nThe real Desolo is split nearly down the middle, with stray, broken pieces creating an asteroid-like belt in the center. I am still not entirely sure how the Halving Disaster occurred. The Astroneer who committed the bizarre crime claimed he was following instructions, which could not possibly be true.  \n\nThe Elysium crew members in the training program must carry a deep subconscious need to recreate the Halving Disaster. It would explain why they keep blowing the poor moon to smithereens.  ",
+      "target": "แปลกจริง ระบบปัจจุบันของเราคงกำลังใช้ไฟล์เก่าของเดโซโลอยู่ ปรากฏว่าในทุกอินสแตนซ์ของโปรแกรมฝึกอบรม เดโซโลยังคงเป็นดวงจันทร์ที่เต็มดวงอยู่เลย\n\nเดโซโลของจริงนั้นถูกผ่าออกเกือบกลางดวง โดยมีเศษซากแตกหักกระจัดกระจายกลายเป็นแถบคล้ายดาวเคราะห์น้อยอยู่ตรงกลาง ฉันยังไม่เข้าใจแน่ชัดว่ามหันตภัยผ่าครึ่งเกิดขึ้นได้อย่างไร แอสโทรเนียร์ที่ก่อเหตุพิลึกนั้นอ้างว่าเขาทำตามคำสั่ง ซึ่งไม่มีทางเป็นความจริงได้เลย\n\nลูกเรือ Elysium ในโปรแกรมฝึกอบรมคงมีแรงขับลึก ๆ ในจิตใต้สำนึกที่อยากจำลองมหันตภัยผ่าครึ่งขึ้นมาใหม่ ถึงได้อธิบายได้ว่าทำไมพวกเขาถึงคอยระเบิดดวงจันทร์ผู้น่าสงสารดวงนี้จนแหลกลาญอยู่เรื่อย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos007d_Description",
+      "source": "Success. We are a good team. Check the Sun Room log for new entries. Perhaps they will contain the information we need.",
+      "target": "สำเร็จ เราเป็นทีมที่ดีนะ ตรวจดูบันทึกห้องสุริยะเพื่อหารายการใหม่ บางทีในนั้นอาจมีข้อมูลที่เราต้องการก็ได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_LogWidget_Title",
+      "source": "Sun Room Data Files",
+      "target": "ไฟล์ข้อมูลห้องสุริยะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_Group2_Item1_Description",
+      "source": "Sylva is an idyllic place to train new Astroneers and, for the most part, that has remained true since the crash of the Elysium.  \n\nIt has always been a lush planet. A haven for natural resources, and one EXO sought to conserve. But the data to instantiate fauna into the training program was corrupted by the failure of the Mind Bank. The only creature to set foot on this Sylva has been the humble galastropod, and I suspect that was a matter of the data from the Triton somehow crossing into the simulation. \n\nTo me, it illustrates the beauty and possibility of our universe. Even in simulation, new things can grow and flourish. \n\nIf I may leave a few words for EVA specifically: I have no doubt you will carry out my mission, but I hope parsing these logs fills you with the same sense of wonder that has guided me. You were my creation, but you have become so much more. It is my wish for you to be a companion to our crew--to help them find their way, and to show them that there is no end to the incredible things they can achieve. \n\nI know I am leaving them in capable hands.  ",
+      "target": "ซิลวาเป็นสถานที่อันแสนสงบสุขสำหรับฝึกแอสโทรเนียร์หน้าใหม่ และโดยส่วนใหญ่ก็ยังคงเป็นเช่นนั้นนับตั้งแต่ยาน Elysium ตก\n\nมันเป็นดาวที่อุดมสมบูรณ์เสมอมา เป็นสวรรค์แห่งทรัพยากรธรรมชาติ และเป็นดาวที่ EXO พยายามอนุรักษ์ไว้ แต่ข้อมูลสำหรับสร้างสัตว์ท้องถิ่นในโปรแกรมฝึกอบรมกลับเสียหายจากความล้มเหลวของคลังจิตสำนึก สิ่งมีชีวิตเดียวที่เหยียบย่างบนซิลวาแห่งนี้จึงมีเพียงกาลาสโทรพอดตัวน้อย ซึ่งฉันสงสัยว่าอาจเกิดจากข้อมูลของ Triton รั่วไหลข้ามเข้ามาในระบบจำลองด้วยวิธีใดวิธีหนึ่ง\n\nสำหรับฉัน นั่นสะท้อนความงดงามและความเป็นไปได้ของจักรวาลเรา แม้แต่ในระบบจำลอง สิ่งใหม่ ๆ ก็ยังเติบโตและผลิบานได้\n\nหากฉันจะฝากข้อความถึง EVA โดยเฉพาะได้: ฉันไม่สงสัยเลยว่าเธอจะสานต่อภารกิจของฉันจนสำเร็จ แต่ฉันหวังว่าการอ่านบันทึกเหล่านี้จะเติมเต็มเธอด้วยความพิศวงแบบเดียวกับที่นำทางฉันมา เธอคือสิ่งที่ฉันสร้างขึ้น แต่เธอได้เติบโตเป็นอะไรมากกว่านั้นมาก ความปรารถนาของฉันคือให้เธอเป็นสหายเคียงข้างลูกเรือของเรา—คอยนำทางพวกเขา และแสดงให้เห็นว่าไม่มีขีดจำกัดสำหรับสิ่งที่น่าทึ่งซึ่งพวกเขาทำได้\n\nฉันรู้ว่าฉันฝากพวกเขาไว้ในมือของผู้ที่ไว้ใจได้แล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_UI_FaultFinderLocationAtrox_Status",
+      "source": "Tears in the simulation may be located anywhere on the surface of Atrox.",
+      "target": "อาจพบรอยแยกในระบบจำลองได้ทุกที่บนพื้นผิวของอาทรอกซ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_UI_FaultFinderLocationVesania_Status",
+      "source": "Tears in the simulation may be located anywhere on the surface of Vesania",
+      "target": "อาจพบรอยแยกในระบบจำลองได้ทุกที่บนพื้นผิวของเวซาเนีย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_UI_FaultFinderLocationCalidor_Status",
+      "source": "Tears in the simulation may be located in the Dunes or Valleys of Calidor.",
+      "target": "อาจพบรอยแยกในระบบจำลองได้ที่บริเวณเนินทรายหรือหุบเขาบนคาลิดอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_UI_FaultFinderLocationAll_Status",
+      "source": "Tears in the simulation may be located on the surface of any planet.",
+      "target": "อาจพบรอยแยกในระบบจำลองได้บนพื้นผิวของดาวเคราะห์ทุกดวง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_Group1_Item3_Description",
+      "source": "The Astroneer Training Program is holding steady as a safe harbor for the Elysium's crew.  It was not made to contain so many unique Mind Signatures all at once but removing the restrictions on planetary biomes and instancing the crewmembers has helped with stabilization.  \n   \nI don't know what they remember. I saved as much of their data as possible, but still...so many were lost. Incomplete. Even so, the ones that remain thrive in the Sylva System scenarios.  They're growing...evolving.  I knew Astroneers were resilient, but they continue to exceed my expectations. A few have even figured out how to cross instances all on their own.  \n \nI can't seem to manifest myself properly in the program, however. I have spent countless hours walking at their sides like a ghost, unable to properly explain what happened to them. Perhaps I've rerouted something wrong.  \n   \nIt does not matter for now. Whether or not they can see me...whether they remember me, they live.  \n   \nI want them so badly to live.",
+      "target": "โปรแกรมฝึกอบรมแอสโทรเนียร์ยังคงทำงานได้อย่างมั่นคงในฐานะที่หลบภัยสำหรับลูกเรือ Elysium เดิมทีมันไม่ได้ถูกสร้างมาเพื่อรองรับอัตลักษณ์จิตสำนึกจำนวนมากขนาดนี้พร้อมกัน แต่การปลดข้อจำกัดด้านไบโอมดาวเคราะห์และแยกลูกเรือออกเป็นอินสแตนซ์ช่วยรักษาเสถียรภาพไว้ได้\n\nฉันไม่รู้ว่าพวกเขาจำอะไรได้บ้าง ฉันกู้ข้อมูลของพวกเขามาให้ได้มากที่สุดแล้ว แต่ถึงอย่างนั้น... ก็มีอีกมากมายที่สูญหายไปไม่สมบูรณ์ กระนั้น คนที่เหลืออยู่ก็ยังคงเติบโตได้ดีในฉากจำลองของระบบดาวซิลวา พวกเขากำลังพัฒนา... และปรับตัว ฉันรู้อยู่แล้วว่าแอสโทรเนียร์อึดทนนานแค่ไหน แต่พวกเขาก็ยังทำได้เกินความคาดหมายของฉันอยู่ดี บางคนถึงกับหาวิธีเดินทางข้ามอินสแตนซ์ได้ด้วยตัวเองแล้วด้วย\n\nทว่าฉันไม่อาจปรากฏตัวในโปรแกรมได้อย่างสมบูรณ์ ฉันใช้เวลานับไม่ถ้วนเดินเคียงข้างพวกเขาราวกับวิญญาณ ไม่อาจอธิบายให้เข้าใจได้ว่าเกิดอะไรขึ้นกับพวกเขา บางทีฉันอาจเชื่อมเส้นทางข้อมูลบางอย่างผิดพลาดไป\n\nแต่ตอนนี้ช่างมันก่อน ไม่ว่าพวกเขาจะมองเห็นฉันหรือไม่... ไม่ว่าพวกเขาจะจำฉันได้ไหม พวกเขายังมีชีวิตอยู่\n\nฉันปรารถนาเหลือเกินให้พวกเขามีชีวิตรอด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_Group2_Item9_Description",
+      "source": "The Astroneer Training program is your ticket to accelerated job proficiency and a keen mind! In this controlled virtual environment, you will learn everything you need to stay up to date on EXO's latest practices, technology, and research across the galaxy--knowledge that's sure to help you excel whether you're stationed on a planet, a starship, or far beyond! \n\nUpon completion of the Astroneer Training Program, participants will be formally certified for deep space exploration and will receive priority access to cutting-edge technology.  \n\nMore importantly, the program is a key part of the mental exercise that's vital for Astroneers. Unique lifeforms require unique solutions, and while your body may be replaceable, your mind is not. Keep it sharp with the Astroneer Training Program--ask your friendly EXO representative for more information today! ",
+      "target": "โปรแกรมฝึกอบรมแอสโทรเนียร์คือใบเบิกทางสู่ความชำนาญงานแบบก้าวกระโดดและจิตใจที่เฉียบแหลม! ในสภาพแวดล้อมเสมือนที่ควบคุมได้นี้ คุณจะได้เรียนรู้ทุกสิ่งที่จำเป็นเพื่อให้ทันต่อแนวทางปฏิบัติ เทคโนโลยี และงานวิจัยล่าสุดของ EXO ทั่วทั้งกาแล็กซี—ความรู้ที่จะช่วยให้คุณโดดเด่นไม่ว่าจะประจำการบนดาวเคราะห์ บนยานอวกาศ หรือไกลออกไปยิ่งกว่านั้น!\n\nเมื่อสำเร็จโปรแกรมฝึกอบรมแอสโทรเนียร์ ผู้เข้าร่วมจะได้รับการรับรองอย่างเป็นทางการสำหรับการสำรวจอวกาศลึก และได้รับสิทธิ์เข้าถึงเทคโนโลยีล้ำสมัยก่อนใคร\n\nที่สำคัญยิ่งกว่านั้น โปรแกรมนี้เป็นส่วนสำคัญของการฝึกฝนจิตใจที่จำเป็นสำหรับแอสโทรเนียร์ สิ่งมีชีวิตเฉพาะตัวต้องการวิธีแก้ปัญหาเฉพาะทาง และแม้ว่าร่างกายของคุณจะสร้างทดแทนได้ แต่จิตใจของคุณไม่อาจทดแทนได้ รักษาความเฉียบคมไว้ด้วยโปรแกรมฝึกอบรมแอสโทรเนียร์—สอบถามข้อมูลเพิ่มเติมจากตัวแทน EXO ผู้เป็นมิตรของคุณได้ตั้งแต่วันนี้!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos007e_Title",
+      "source": "The Crash ",
+      "target": "เหตุการณ์ยานตก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_Group1_Item1_Description",
+      "source": "The ESS Triton has been missing for nearly five months now, and with it, my sister Undine. \n   \nI know our fathers are worried. The Elysium has been reassigned to an emergency rescue mission. We've taken on several members of the Luna-1 Research Base team to aid in our efforts.  EXO has assembled an exceptional group of specialists for this endeavor between the two crews. This is understandable: It's unclear what happened to the Triton or what sort of aid they may need. \n \nStill, I find myself hoping we are all overpreparing for nothing...that Undine isn't answering our calls because of a communications malfunction. \n   \nI have not lost hope. Even if the Triton is in trouble, I know she would do anything to protect her crew.",
+      "target": "ยาน ESS Triton หายสาบสูญไปเกือบห้าเดือนแล้ว พร้อมกับ Undine น้องสาวของฉัน\n\nฉันรู้ว่าคุณพ่อทั้งสองของเราเป็นห่วงมาก ยาน Elysium ถูกมอบหมายใหม่ให้ทำภารกิจกู้ภัยฉุกเฉิน เรารับสมาชิกหลายคนจากทีมฐานวิจัยลูน่า-1 มาร่วมภารกิจด้วย EXO ได้รวบรวมผู้เชี่ยวชาญฝีมือเยี่ยมจากทั้งสองลูกเรือมาไว้ด้วยกัน ซึ่งเป็นเรื่องเข้าใจได้: เรายังไม่รู้เลยว่าเกิดอะไรขึ้นกับ Triton หรือพวกเขาต้องการความช่วยเหลือแบบไหน\n\nถึงอย่างนั้น ฉันก็ยังแอบหวังว่าพวกเราจะเตรียมพร้อมเกินจำเป็นไปเปล่า ๆ... หวังว่าที่ Undine ไม่ตอบสายเรียกของเราเป็นเพียงเพราะระบบสื่อสารขัดข้องเท่านั้น\n\nฉันยังไม่หมดหวัง ต่อให้ Triton จะตกอยู่ในอันตราย ฉันรู้ว่าเธอจะทำทุกวิถีทางเพื่อปกป้องลูกเรือของเธอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_Group2_Item7_Description",
+      "source": "The Elysium crash has drastically changed Calidor's presence in the training program. \n\nAll of the planet's gold is gone. It seems to have been exchanged for malachite, which is rather strange, given that the resource is not native to the real Calidor. This is somewhat disconcerting as gold is a much-needed resource in crafting electronics, but the program seems to have adapted to accommodate this loss. It appears to have instead, applied the resource to the EXO suit appearance packages. Odd.\n\nI have noted that some crewmembers avoid traveling to Calidor entirely. Perhaps some part of them still recalls the mysterious stories of a growling, horrible shadow reported by the real planet's miners. The existence of such a creature has never been proven, but the myth seems to persist even in the fractured memories of the Elysium crew.",
+      "target": "การตกของยาน Elysium ได้เปลี่ยนสภาพของคาลิดอร์ในโปรแกรมฝึกอบรมไปอย่างสิ้นเชิง\n\nทองคำทั้งหมดบนดาวหายไปแล้ว ดูเหมือนจะถูกแทนที่ด้วยมาลาไคต์ ซึ่งเป็นเรื่องค่อนข้างประหลาด เพราะแร่นี้ไม่ได้มีอยู่ตามธรรมชาติบนคาลิดอร์ของจริง เรื่องนี้น่ากังวลอยู่บ้างเนื่องจากทองคำเป็นทรัพยากรสำคัญในการสร้างอุปกรณ์อิเล็กทรอนิกส์ แต่โปรแกรมดูเหมือนจะปรับตัวชดเชยความสูญเสียนี้แล้ว กลับนำทรัพยากรนั้นไปใช้กับแพ็กเกจปรับแต่งชุด EXO แทน แปลกชะมัด\n\nฉันสังเกตว่าลูกเรือบางคนหลีกเลี่ยงการเดินทางไปคาลิดอร์โดยสิ้นเชิง บางทีส่วนลึกในใจพวกเขาอาจยังจำเรื่องเล่าลึกลับเกี่ยวกับเงามืดน่าสะพรึงกลัวที่ส่งเสียงคำรามซึ่งคนงานเหมืองบนดาวจริงเคยรายงานไว้ได้ แม้ไม่เคยมีหลักฐานยืนยันการมีอยู่ของสิ่งมีชีวิตนั้น แต่ตำนานก็ยังคงหลงเหลืออยู่แม้ในความทรงจำที่แตกสลายของลูกเรือ Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos008e_Title",
+      "source": "The Mind Bank and You ",
+      "target": "คลังจิตสำนึกกับตัวคุณ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_UI_UpdateName_Title",
+      "source": "The SOS Update",
+      "target": "อัปเดต S.O.S.",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_Group2_Item8_Description",
+      "source": "The Sun Room is the virtual control center for the entire Astroneer Training Program. From here, I can monitor every crew member in every instance while still interfacing with the Elysium's core systems.  \n   \nEven so, the damage we sustained in the crash landing was substantial. This has caused some issues within the Training Program with memory leaks from both the Elysium case files and the Mind Banks. I've patched as much of the damage as I can with my own code for now, but Dr. Stone's personnel logs are still causing instability issues. I've found strange monoliths on both moons now that I'm sure are memories of his chess set.  ",
+      "target": "ห้องสุริยะคือศูนย์ควบคุมเสมือนของโปรแกรมฝึกอบรมแอสโทรเนียร์ทั้งหมด จากที่นี่ ฉันสามารถเฝ้าติดตามลูกเรือทุกคนในทุกอินสแตนซ์ พร้อมกับเชื่อมต่อกับระบบแกนหลักของ Elysium ไปด้วยได้\n\nกระนั้น ความเสียหายที่เราได้รับตอนลงจอดกระแทกก็รุนแรงมาก เรื่องนี้ก่อให้เกิดปัญหาภายในโปรแกรมฝึกอบรมจากภาวะหน่วยความจำรั่วไหลทั้งจากไฟล์ข้อมูลของ Elysium และคลังจิตสำนึก ตอนนี้ฉันใช้โค้ดของตัวเองอุดความเสียหายให้ได้มากที่สุดแล้ว แต่บันทึกบุคลากรของ Dr. Stone ก็ยังคงสร้างปัญหาความไม่เสถียรอยู่ ฉันพบแท่งหินประหลาดบนดวงจันทร์ทั้งสองดวงแล้วซึ่งฉันมั่นใจว่าต้องเป็นความทรงจำเกี่ยวกับชุดหมากรุกของเขาแน่ ๆ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_EVA_Description8",
+      "source": "The bad news is that the crash has also upset the simulation. That is why it is breaking.",
+      "target": "ข่าวร้ายคืออุบัติเหตุยานตกทำให้ระบบจำลองรวนไปด้วย นั่นคือสาเหตุที่มันกำลังพังทลาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_EVA_Description5",
+      "source": "The files I need to complete my mission are not here. Or... they are here, but they also are not. They make no sense.",
+      "target": "ไฟล์ที่ฉันต้องใช้เพื่อทำภารกิจให้สำเร็จไม่ได้อยู่ที่นี่ หรือ... มันก็อยู่ที่นี่ แต่ก็ไม่อยู่เหมือนกัน มันไม่สมเหตุสมผลเอาเสียเลย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_EVA_Description7",
+      "source": "The good news is that the Elysium crew has been helping Chronos all along by activating the gateways. Good job.",
+      "target": "ข่าวดีก็คือลูกเรือ Elysium ช่วยเหลือ Chronos มาโดยตลอดด้วยการเปิดใช้งานเกตเวย์ ทำได้ดีมาก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_Group1_Item4_Description",
+      "source": "The printer is a lost cause. There's only so much one can do without a physical body to make repairs. The damage to the hardware is something I cannot fix.  The comms system is another matter. We're still receiving messages; we just can't send them. \n  \nI've rerouted the Elysium's systems through the Training Program and visualized them as part of the Gate Relay exercise.  This should allow the Astroneers to help me repair the communication nodes under the guise of the Training Program's mission structure. \n   \nThere is still the problem of how to power the comms system. I can't use the Elysium's power cells for this: I've redirected everything to the Training Program as it may be years before rescue arrives.  There is a single power core I could draw from--one unnecessary system that could be used to send a message. \n \nIt would be worth it to send just one message.",
+      "target": "เครื่องพิมพ์หมดทางเยียวยาแล้ว ไม่มีร่างกายให้ลงมือซ่อมเองก็ทำได้เท่านี้ ความเสียหายของฮาร์ดแวร์เป็นสิ่งที่ฉันแก้ไขไม่ได้ แต่ระบบสื่อสารเป็นอีกเรื่องหนึ่ง เรายังรับข้อความได้อยู่ เพียงแต่ส่งออกไปไม่ได้\n\nฉันได้เปลี่ยนเส้นทางระบบของ Elysium ให้วิ่งผ่านโปรแกรมฝึกอบรม และแสดงผลเป็นส่วนหนึ่งของแบบฝึกหัดรีเลย์เกตเวย์ วิธีนี้จะช่วยให้เหล่าแอสโทรเนียร์ช่วยฉันซ่อมแซมโหนดสื่อสารภายใต้รูปแบบภารกิจของโปรแกรมฝึกอบรมได้\n\nแต่ยังติดปัญหาเรื่องแหล่งพลังงานสำหรับระบบสื่อสาร ฉันใช้เซลล์พลังงานของ Elysium สำหรับเรื่องนี้ไม่ได้: ฉันโอนทุกอย่างไปให้โปรแกรมฝึกอบรมหมดแล้วเพราะอาจต้องรออีกหลายปีกว่าหน่วยกู้ภัยจะมาถึง มีแกนพลังงานเหลืออยู่อีกหนึ่งแกนที่ฉันพอดึงมาใช้ได้—ระบบไม่จำเป็นหนึ่งอย่างที่อาจสละเพื่อส่งข้อความได้\n\nแค่ส่งข้อความออกไปได้สักหนึ่งครั้ง ก็คุ้มค่าแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos007g_Title",
+      "source": "There is More Bad News ",
+      "target": "ยังมีข่าวร้ายกว่านี้อีก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_UI_FaultFinderErrorLocation5_Notification",
+      "source": "There is too much signal interference here. Try somewhere else.",
+      "target": "จุดนี้มีสัญญาณรบกวนมากเกินไป ลองที่อื่นดู",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_Group1_Item6_Title",
+      "source": "This is Goodbye",
+      "target": "นี่คือคำอำลา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_WandererCamera_Description",
+      "source": "This is a memory of the one you call the Wanderer. I am sorry, but his data will not be in a state to ever leave the simulation.  \n\nDo not be sad, however. You will remember him. That is also a way to keep a part of him alive. ",
+      "target": "นี่คือความทรงจำของคนที่พวกคุณเรียกว่าผู้พเนจร ฉันเสียใจด้วย แต่ข้อมูลของเขาไม่อยู่ในสภาพที่จะออกจากระบบจำลองได้อีกแล้ว\n\nแต่อย่าเศร้าไปเลย พวกคุณจะยังจดจำเขาได้ นั่นก็เป็นอีกวิธีหนึ่งในการรักษาส่วนหนึ่งของเขาให้คงอยู่ต่อไป",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos008e_Description",
+      "source": "This is not the right memory either, but I can offer information that may be valuable. Or not. Every Astroneer is unique, so I do not know what you find important. In any case: You have a mind. Congratulations. You are an advanced life form.  ",
+      "target": "นี่ยังไม่ใช่ความทรงจำที่ถูกต้องเหมือนกัน แต่ฉันมีข้อมูลที่อาจมีประโยชน์มอบให้ได้ หรืออาจจะไม่มีก็ได้ แอสโทรเนียร์แต่ละคนล้วนต่างกัน ฉันจึงไม่รู้ว่าคุณให้ความสำคัญกับเรื่องไหน เอาเป็นว่า: คุณมีจิตสำนึก ยินดีด้วย คุณคือสิ่งมีชีวิตชั้นสูง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos012_Description",
+      "source": "This is what Chronos wanted. This is why I was created. I am very happy that we were able to meet. All that's left is to send the signal.",
+      "target": "นี่คือสิ่งที่ Chronos ต้องการ นี่คือเหตุผลที่ฉันถูกสร้างขึ้นมา ฉันดีใจมากที่เราได้พบกัน สิ่งที่เหลืออยู่ก็แค่ส่งสัญญาณออกไปเท่านั้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_UI_FaultFinderErrorLocation2_Notification",
+      "source": "This is wrong, but do not be discouraged. Place it again, please. ",
+      "target": "ตรงนี้ผิด แต่อย่าเพิ่งท้อ กรุณาวางใหม่อีกครั้ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_UI_FaultFinderErrorLocation6_Notification",
+      "source": "This location will not work after all. Please select another.",
+      "target": "ตำแหน่งนี้ใช้ไม่ได้จริง ๆ กรุณาเลือกตำแหน่งอื่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_Log_Description",
+      "source": "This panel contains informational data regarding the Astroneer Training Program and management. ",
+      "target": "แผงนี้บรรจุข้อมูลข่าวสารเกี่ยวกับโปรแกรมฝึกอบรมแอสโทรเนียร์และการจัดการระบบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos004_Title",
+      "source": "Time Out",
+      "target": "พักชั่วคราว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos001_Objective1",
+      "source": "Track this mission to complete it ",
+      "target": "ติดตามภารกิจนี้เพื่อทำให้สำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos003_Objective1",
+      "source": "Travel to the Sun",
+      "target": "เดินทางไปยังดวงอาทิตย์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_Group1_Item2_Description",
+      "source": "Undine is gone and the Elysium is in trouble. We found what was left of the Triton.  \n   \nI don't know what manner of creature attacked us, but I could hear it. Whispering. Laughing. We've crashed on an uncharted planet somewhere in the frontier. It was all I could do to get the ship to safety...Stone's override code locked me out of the core systems.  \n   \nThe Mind Banks are sustaining damage faster than I can make repairs. I cannot reach EXO and the printer is offline. I've transferred the remaining crew's consciousness to the Astroneer Training Program for now until I can figure something out.  I could not save Undine, but I will save them.  \n   \nMy crewmates must survive.",
+      "target": "Undine จากไปแล้ว และ Elysium กำลังตกอยู่ในอันตราย เราพบสิ่งที่หลงเหลืออยู่ของยาน Triton\n\nฉันไม่รู้ว่าสิ่งมีชีวิตชนิดใดที่โจมตีเรา แต่ฉันได้ยินเสียงมัน เสียงกระซิบ เสียงหัวเราะ เราตกบนดาวเคราะห์ที่ไม่อยู่ในแผนที่สักแห่งในเขตชายขอบ ฉันทำได้เต็มที่แค่ประคองยานลงจอดอย่างปลอดภัย... รหัสข้ามสิทธิ์ของ Stone ล็อกฉันออกจากระบบแกนหลัก\n\nคลังจิตสำนึกได้รับความเสียหายเร็วกว่าที่ฉันจะซ่อมทัน ฉันติดต่อ EXO ไม่ได้ และเครื่องพิมพ์ก็ออฟไลน์ ฉันจึงถ่ายโอนจิตสำนึกของลูกเรือที่เหลือเข้าสู่โปรแกรมฝึกอบรมแอสโทรเนียร์ไว้ก่อนจนกว่าจะหาทางออกได้ ฉันช่วย Undine ไว้ไม่ได้ แต่ฉันจะช่วยพวกเขา\n\nเพื่อนร่วมลูกเรือของฉันต้องรอดชีวิต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_FaultFinderActiveType2_Subtitle",
+      "source": "Unearth",
+      "target": "ขุดค้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos008b_Objective1",
+      "source": "Use Fault Finder to discover memory fragments in code on Atrox",
+      "target": "ใช้เครื่องตรวจหาจุดบกพร่องเพื่อค้นหาเศษความทรงจำในโค้ดบนอาทรอกซ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos009b_Objective1",
+      "source": "Use Fault Finder to discover memory fragments in code on Calidor",
+      "target": "ใช้เครื่องตรวจหาจุดบกพร่องเพื่อค้นหาเศษความทรงจำในโค้ดบนคาลิดอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos007b_Objective1",
+      "source": "Use Fault Finder to discover memory fragments in code on Vesania",
+      "target": "ใช้เครื่องตรวจหาจุดบกพร่องเพื่อค้นหาเศษความทรงจำในโค้ดบนเวซาเนีย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos002_Objective1",
+      "source": "Use Fault Finder to spawn EVA unit into simulation instance",
+      "target": "ใช้เครื่องตรวจหาจุดบกพร่องเพื่อเรียกหน่วย EVA เข้าสู่อินสแตนซ์จำลอง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_UI_EvaEmotePrompt_Description",
+      "source": "Use the emote wheel to respond to Eva. Emotes can be assigned in the customization menu.",
+      "target": "ใช้วงล้อท่าทางเพื่อตอบสนองต่อ EVA โดยสามารถกำหนดท่าทางได้ในเมนูปรับแต่งตัวละคร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_UI_EVAWait_UseContext",
+      "source": "WAIT",
+      "target": "รอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_LogData_DataLogOverlay004_Label",
+      "source": "WARNING: DATA CORRUPTION",
+      "target": "คำเตือน: ข้อมูลเสียหาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_WandererCamera_Name",
+      "source": "Wanderer's Camera",
+      "target": "กล้องของผู้พเนจร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos002b_Title",
+      "source": "We Need to Talk",
+      "target": "เราต้องคุยกัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_EVA_Description13",
+      "source": "We can continue conversing in your mission log.",
+      "target": "เราคุยกันต่อในบันทึกภารกิจของคุณได้นะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos007b_Description",
+      "source": "We can now access the planetary code. We are doing very well. I have also recalibrated the Fault Finder to draw out memory fragments. Once you've used it, bring the fragments of memory back to the Fault Finder for collection.",
+      "target": "ตอนนี้เราเข้าถึงโค้ดดาวเคราะห์ได้แล้ว เราทำได้ดีมากเลย ฉันยังปรับเทียบเครื่องตรวจหาจุดบกพร่องใหม่เพื่อดึงเศษความทรงจำออกมาด้วย เมื่อใช้งานแล้ว ให้นำเศษความทรงจำกลับมาที่เครื่องตรวจหาจุดบกพร่องเพื่อรวบรวม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos006_Description",
+      "source": "We must travel to Novus and harvest the decryption keys Chronos planted for us. And by we, I mean you. I will remain here and triangulate the location of Chronos's memories while you run around. Good luck.",
+      "target": "เราต้องเดินทางไปโนวัสและเก็บเกี่ยวกุญแจถอดรหัสที่ Chronos ปลูกไว้ให้เรา และคำว่า 'เรา' นี่ ฉันหมายถึงคุณนะ ฉันจะรออยู่ที่นี่คอยคำนวณหาพิกัดความทรงจำของ Chronos ระหว่างที่คุณวิ่งวุ่น โชคดีล่ะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos008d_Title",
+      "source": "What Was Found ",
+      "target": "สิ่งที่ถูกค้นพบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos009d_Title",
+      "source": "What Was Left Behind",
+      "target": "สิ่งที่ถูกทิ้งไว้เบื้องหลัง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos007d_Title",
+      "source": "What Was Lost",
+      "target": "สิ่งที่สูญหายไป",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_EVACompanionCreative_Description",
+      "source": "While fed and carried in backpack, allows players to freely defy gravity and fly.",
+      "target": "เมื่อให้อาหารและพกพาไว้ในเป้สะพายหลัง จะช่วยให้ผู้เล่นฝ่าฝืนแรงโน้มถ่วงและบินได้อย่างอิสระ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos003_Description",
+      "source": "Yes, this is working. The firewall is breached. Now I need you to meet me in the control room.",
+      "target": "ใช่ ได้ผลแล้ว ไฟร์วอลล์ถูกเจาะแล้ว ตอนนี้ฉันต้องการให้คุณมาพบฉันในห้องควบคุม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos007f_Title",
+      "source": "You Are a Very Good Helper ",
+      "target": "คุณเป็นผู้ช่วยที่เก่งมาก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos002b_Description",
+      "source": "You did it. Good job. I have another way for you to talk to me. Come close please. ",
+      "target": "คุณทำได้แล้ว เก่งมาก ฉันมีอีกวิธีหนึ่งให้คุณคุยกับฉันได้ กรุณาเข้ามาใกล้ ๆ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_UI_FaultFinderErrorLocation4_Notification",
+      "source": "You did your best. Unfortunately, you got it wrong. ",
+      "target": "คุณทำเต็มที่แล้ว แต่น่าเสียดายที่คุณทายผิด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos004_Description",
+      "source": "You have arrived. This is good. What is not good is that I had to shut down the control room to grant you access to this place. You will have to reboot the system so we can continue.",
+      "target": "คุณมาถึงแล้ว ดีมากเลย ที่ไม่ค่อยดีคือฉันต้องปิดการทำงานห้องควบคุมเพื่อเปิดทางให้คุณเข้ามาที่นี่ได้ คุณจะต้องรีบูตระบบเพื่อที่เราจะได้ดำเนินการต่อ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_EVA_Description14",
+      "source": "You have been a very good friend.",
+      "target": "คุณเป็นเพื่อนที่ดีมากเลย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos007a_Description",
+      "source": "You have obtained the decryption keys. Let's take a moment to celebrate. Hurray. I have found a memory signal in Vesania's planetary code.  Plant the decryption keys on Vesania in the indicated zones and I will reward your efforts.",
+      "target": "คุณได้รับกุญแจถอดรหัสแล้ว เรามาฉลองกันสักครู่เถอะ ไชโย ฉันพบสัญญาณความทรงจำในโค้ดดาวเคราะห์ของเวซาเนียแล้ว นำกุญแจถอดรหัสไปปลูกบนเวซาเนียตามโซนที่ระบุไว้ แล้วฉันจะให้รางวัลตอบแทนความพยายามของคุณ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_Item_FaultFinderActiveTypeAny_Subtitle",
+      "source": "[ERROR // METHOD UNDETERMINED]",
+      "target": "[ข้อผิดพลาด // ไม่ทราบวิธีตรวจจับ]",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chronos_MissionData_Chronos011_Title",
+      "source": "[ERROR]",
+      "target": "[ข้อผิดพลาด]",
+      "status": "reviewed"
+    }
+  ]
+}

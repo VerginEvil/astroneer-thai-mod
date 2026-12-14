@@ -1,0 +1,299 @@
+{
+  "namespace": "Vehicles",
+  "entries": [
+    {
+      "key": "Description_LargeRoverSeat",
+      "source": "A portable seat that can accommodate up to 3 crew members.",
+      "target": "ที่นั่งแบบพกพาที่รองรับลูกเรือได้สูงสุด 3 คน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_VTOL",
+      "source": "A scouting aircraft capable of vertical take-off and landing. Provides 2 small slots, 2 medium slots, and oxygen. Requires Hydrazine as fuel.",
+      "target": "อากาศยานสอดแนมที่ขึ้นลงในแนวดิ่งได้ มี 2 สล็อตเล็ก 2 สล็อตกลาง และออกซิเจน ใช้ไฮดราซีนเป็นเชื้อเพลิง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Buggy",
+      "source": "A scouting vehicle that includes an internal battery, 2 small slots, and provides oxygen.\n\nVery low power draw while active.",
+      "target": "ยานพาหนะสอดแนมพร้อมแบตเตอรี่ในตัว 2 สล็อตเล็ก และผลิตออกซิเจน\n\nใช้พลังงานต่ำมากขณะทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_GravitySphere",
+      "source": "A specialized recreational sphere that offers excellent enrichment for Astroneers (and other sentient beings).",
+      "target": "ลูกบอลนันทนาการเฉพาะทางที่ช่วยเสริมสร้างความบันเทิงชั้นเยี่ยมแก่แอสโทรเนียร์ (และสิ่งมีชีวิตทรงภูมิปัญญาอื่น ๆ)",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_LargeRover",
+      "source": "A vehicle that includes an internal battery, 2 large slots, and 1 extra large slot. Provides oxygen.\n\nDraws 1 Power while active.",
+      "target": "ยานพาหนะพร้อมแบตเตอรี่ในตัว 2 สล็อตใหญ่ และ 1 สล็อตใหญ่พิเศษ มีออกซิเจนให้\n\nใช้พลังงาน 1 หน่วยขณะทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_MediumRover",
+      "source": "A vehicle that includes an internal battery, 2 medium slots, and 1 large slot. Provides oxygen.\n\nDraws 0.5 Power while active.",
+      "target": "ยานพาหนะพร้อมแบตเตอรี่ในตัว 2 สล็อตกลาง และ 1 สล็อตใหญ่ มีออกซิเจนให้\n\nใช้พลังงาน 0.5 หน่วยขณะทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Action_Ascend",
+      "source": "ASCEND",
+      "target": "ไต่ระดับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Buggy",
+      "source": "BUGGY",
+      "target": "รถบักกี้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Buggy",
+      "source": "Buggy",
+      "target": "รถบักกี้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Action_Descend",
+      "source": "DESCEND",
+      "target": "ลดระดับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Action_Equip",
+      "source": "EQUIP",
+      "target": "สวมใส่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Trailer",
+      "source": "For use with tractors and rovers. Can be combined with storage modules to increase hauling capacity.",
+      "target": "ใช้พ่วงกับรถแทรกเตอร์และรถสำรวจ สามารถติดตั้งโมดูลเก็บของเพิ่มความจุในการขนส่งได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_GravitySphere",
+      "source": "GRAVITY GLOBE",
+      "target": "ลูกบอลแรงโน้มถ่วง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_GravitySphere",
+      "source": "Gravity Globe",
+      "target": "ลูกบอลแรงโน้มถ่วง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hoverboard",
+      "source": "HOVERBOARD",
+      "target": "โฮเวอร์บอร์ด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Hoverboard",
+      "source": "Hoverboard",
+      "target": "โฮเวอร์บอร์ด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_LargeShuttle",
+      "source": "Interplanetary vehicle. Provides power and oxygen. Includes 2 large slots. Requires thruster.",
+      "target": "ยานอวกาศระหว่างดาว มีพลังงานและออกซิเจนให้ พร้อม 2 สล็อตใหญ่ ต้องติดตั้งเครื่องขับดัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_MediumShuttle",
+      "source": "Interplanetary vehicle. Provides power and oxygen. Includes 2 medium slots. Requires thruster.",
+      "target": "ยานอวกาศระหว่างดาว มีพลังงานและออกซิเจนให้ พร้อม 2 สล็อตกลาง ต้องติดตั้งเครื่องขับดัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_SmallShuttle",
+      "source": "Interplanetary vehicle. Provides power and oxygen. Requires thruster.",
+      "target": "ยานอวกาศระหว่างดาว มีพลังงานและออกซิเจนให้ ต้องติดตั้งเครื่องขับดัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Action_Land",
+      "source": "LAND",
+      "target": "ลงจอด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Notification_CannotLand_TooSteep",
+      "source": "LANDING ZONE TOO STEEP",
+      "target": "จุดลงจอดลาดชันเกินไป",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LargeRover",
+      "source": "LARGE ROVER",
+      "target": "รถสำรวจขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LargeShuttle",
+      "source": "LARGE SHUTTLE",
+      "target": "กระสวยอวกาศขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_VTOL",
+      "source": "LIGHTWEIGHT AIRCRAFT",
+      "target": "อากาศยานน้ำหนักเบา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Buggy",
+      "source": "LIGHTWEIGHT VEHICLE",
+      "target": "ยานพาหนะน้ำหนักเบา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_LargeRover",
+      "source": "Large Rover",
+      "target": "รถสำรวจขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_LargeShuttle",
+      "source": "Large Shuttle",
+      "target": "กระสวยอวกาศขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_MediumRover",
+      "source": "MEDIUM ROVER",
+      "target": "รถสำรวจขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_MediumShuttle",
+      "source": "MEDIUM SHUTTLE",
+      "target": "กระสวยอวกาศขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Rovers",
+      "source": "MULTI-UTILITY VEHICLE",
+      "target": "ยานพาหนะอเนกประสงค์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_MediumRover",
+      "source": "Medium Rover",
+      "target": "รถสำรวจขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_MediumShuttle",
+      "source": "Medium Shuttle",
+      "target": "กระสวยอวกาศขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Trailer",
+      "source": "PORTABLE PLATFORM",
+      "target": "แพลตฟอร์มพ่วง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Hoverboard",
+      "source": "Personal, low friction mobility device. Equipped through the backpack.\n\nDraws 1 Power while active.",
+      "target": "อุปกรณ์เคลื่อนที่ส่วนบุคคลแรงเสียดทานต่ำ สวมใส่ผ่านเป้สะพายหลัง\n\nใช้พลังงาน 1 หน่วยขณะทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Forklift",
+      "source": "ROUGH TERRAIN VEHICLE",
+      "target": "ยานพาหนะลุยพื้นที่ขรุขระ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Action_SelecLandingZone",
+      "source": "SELECT LANDING ZONE",
+      "target": "เลือกจุดลงจอด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_ShuttleSmall",
+      "source": "SMALL SHUTTLE",
+      "target": "กระสวยอวกาศขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Spacecraft",
+      "source": "SPACECRAFT",
+      "target": "ยานอวกาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_ShuttleSmall",
+      "source": "Small Shuttle",
+      "target": "กระสวยอวกาศขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Action_TakeOff",
+      "source": "TAKE-OFF",
+      "target": "ขึ้นบิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Notification_CannotLand_TooHigh",
+      "source": "TOO FAR ABOVE LANDING ZONE",
+      "target": "อยู่สูงเหนือจุดลงจอดเกินไป",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Tractor",
+      "source": "TRACTOR",
+      "target": "รถแทรกเตอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Trailer",
+      "source": "TRAILER",
+      "target": "รถพ่วง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Tractor",
+      "source": "Tractor",
+      "target": "รถแทรกเตอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Trailer",
+      "source": "Trailer",
+      "target": "รถพ่วง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Action_Unequip",
+      "source": "UNEQUIP",
+      "target": "ถอดออก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_VTOL",
+      "source": "VTOL",
+      "target": "ยาน VTOL",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_VTOL",
+      "source": "VTOL",
+      "target": "ยาน VTOL",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Tractor",
+      "source": "Work vehicle with a built in seat and rechargeable battery. Can tow a limited number of trailers.\n\nLow power draw while active.",
+      "target": "ยานพาหนะใช้งานพร้อมที่นั่งในตัวและแบตเตอรี่ชาร์จได้ ลากจูงรถพ่วงได้จำนวนจำกัด\n\nใช้พลังงานต่ำขณะทำงาน",
+      "status": "reviewed"
+    }
+  ]
+}

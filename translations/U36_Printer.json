@@ -1,0 +1,59 @@
+{
+  "namespace": "U36_Printer",
+  "entries": [
+    {
+      "key": "Item_Description_MegaPrinterDrone",
+      "source": "A drone that prints Megastructures using resources from canisters placed on its platform. ",
+      "target": "โดรนสำหรับพิมพ์สิ่งปลูกสร้างขนาดยักษ์โดยใช้ทรัพยากรจากถังบรรจุที่วางบนแพลตฟอร์ม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_MegaPrinterDrone",
+      "source": "MEGA-PRINTER DRONE ",
+      "target": "โดรนเครื่องพิมพ์ขนาดยักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_MegaPrinterPlatform",
+      "source": "MEGA-PRINTER PLATFORM",
+      "target": "แพลตฟอร์มเครื่องพิมพ์ขนาดยักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_MegastructureComponentPrinter",
+      "source": "MEGASTRUCTURE COMPONENT PRINTER   ",
+      "target": "เครื่องพิมพ์ชิ้นส่วนสิ่งปลูกสร้างขนาดยักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_MegaPrinterDrone",
+      "source": "Mega-Printer Drone",
+      "target": "โดรนเครื่องพิมพ์ขนาดยักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_MegaPrinterPlatform",
+      "source": "Mega-Printer Platform",
+      "target": "แพลตฟอร์มเครื่องพิมพ์ขนาดยักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_MegastructureComponentPrinter",
+      "source": "Megastructure Component Printer",
+      "target": "เครื่องพิมพ์ชิ้นส่วนสิ่งปลูกสร้างขนาดยักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_MegaPrinterPlatform",
+      "source": "Platform for the Mega-Printer Drones. Provide canisters of resources on platform slots for Drone Printing. ",
+      "target": "แพลตฟอร์มสำหรับโดรนเครื่องพิมพ์ขนาดยักษ์ วางถังบรรจุทรัพยากรลงบนสล็อตของแพลตฟอร์มเพื่อให้โดรนทำการพิมพ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_MegastructureComponentPrinter",
+      "source": "Prints a variety of large-scale solutions for all your planetary infrastructure needs.",
+      "target": "พิมพ์โซลูชันขนาดใหญ่หลากหลายรูปแบบเพื่อรองรับโครงสร้างพื้นฐานระดับดาวเคราะห์ทั้งหมดของคุณ",
+      "status": "reviewed"
+    }
+  ]
+}

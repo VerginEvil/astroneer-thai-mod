@@ -1,0 +1,35 @@
+{
+  "namespace": "AstroDebug",
+  "entries": [
+    {
+      "key": "B1E3F7E141709C7EA35C07AF0EFAE295",
+      "source": "1 Meter",
+      "target": "1 เมตร",
+      "status": "reviewed"
+    },
+    {
+      "key": "9492D266478444A82F58D39D6338B40B",
+      "source": "10 Meters",
+      "target": "10 เมตร",
+      "status": "reviewed"
+    },
+    {
+      "key": "E01C8A6041626747CC8A22B8F318F30A",
+      "source": "20 Meters",
+      "target": "20 เมตร",
+      "status": "reviewed"
+    },
+    {
+      "key": "7DCB125F49F3E0502F703CB8BCA612DE",
+      "source": "30 Meters",
+      "target": "30 เมตร",
+      "status": "reviewed"
+    },
+    {
+      "key": "686715BE451B96318C83648291C2D4F9",
+      "source": "5 Meters",
+      "target": "5 เมตร",
+      "status": "reviewed"
+    }
+  ]
+}

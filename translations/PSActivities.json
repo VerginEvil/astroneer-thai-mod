@@ -1,0 +1,101 @@
+{
+  "namespace": "PSActivities",
+  "entries": [
+    {
+      "key": "Snails_Title",
+      "source": "Collecting New Friends",
+      "target": "ตามหาเพื่อนใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Trains_Title",
+      "source": "Discovering Trains",
+      "target": "ค้นพบขบวนรถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Awakening_Title",
+      "source": "Discovering secrets...",
+      "target": "ค้นพบความลับ...",
+      "status": "reviewed"
+    },
+    {
+      "key": "BaseMissionChain_Title",
+      "source": "Getting Started",
+      "target": "เริ่มต้นผจญภัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Multiplayer_Description",
+      "source": "Playing in a multiplayer session",
+      "target": "กำลังเล่นในเซสชันเล่นหลายคน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Glitchwalkers_Description",
+      "source": "Playing the Glitchwalkers DLC",
+      "target": "กำลังเล่น DLC Glitchwalkers",
+      "status": "reviewed"
+    },
+    {
+      "key": "Multiplayer_Title",
+      "source": "Playing with Friends",
+      "target": "เล่นกับเพื่อน",
+      "status": "reviewed"
+    },
+    {
+      "key": "JetPowerVehicles_Title",
+      "source": "Recovering Prototypes",
+      "target": "เก็บกู้ยานต้นแบบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Wanderer_Title",
+      "source": "Scanning Probes",
+      "target": "สแกนโพรบโบราณ",
+      "status": "reviewed"
+    },
+    {
+      "key": "BaseMissionChain_Description",
+      "source": "Tracking base missions",
+      "target": "ติดตามภารกิจพื้นฐาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Awakening_Description",
+      "source": "Tracking the Awakening missions",
+      "target": "ติดตามภารกิจแห่งการตื่นรู้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Description",
+      "source": "Tracking the Galastropod missions",
+      "target": "ติดตามภารกิจกาลาสโทรพอด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Wanderer_Description",
+      "source": "Tracking the Wanderer missions",
+      "target": "ติดตามภารกิจผู้พเนจร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Trains_Description",
+      "source": "Tracking the rail missions",
+      "target": "ติดตามภารกิจระบบราง",
+      "status": "reviewed"
+    },
+    {
+      "key": "JetPowerVehicles_Description",
+      "source": "Tracking the vehicle prototype missions",
+      "target": "ติดตามภารกิจยานพาหนะต้นแบบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Glitchwalkers_Title",
+      "source": "Unlocking Aeoluz",
+      "target": "ปลดล็อกเอโอลุซ",
+      "status": "reviewed"
+    }
+  ]
+}

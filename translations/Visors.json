@@ -1,0 +1,605 @@
+{
+  "namespace": "Visors",
+  "entries": [
+    {
+      "key": "Name_AllCaps_Visor_Pride_8",
+      "source": "ALLY",
+      "target": "พันธมิตรไพรด์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Pride_1",
+      "source": "ASEXUAL",
+      "target": "เอเซ็กชวล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_A_Globe",
+      "source": "AU-SOME",
+      "target": "AU-SOME",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Baublegum",
+      "source": "BAUBLEGUM",
+      "target": "บับเบิลกัม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Ornament",
+      "source": "BAUBLEHEAD",
+      "target": "ลูกแก้วประดับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Binary",
+      "source": "BINARY VISION",
+      "target": "วิสัยทัศน์ไบนารี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Carapace_2",
+      "source": "BIOHAZARD",
+      "target": "อันตรายชีวภาพ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Pride_2",
+      "source": "BISEXUAL",
+      "target": "ไบเซ็กชวล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Blackout",
+      "source": "BLACKOUT",
+      "target": "ดับมืดสนิท",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Vampire",
+      "source": "BLOODSHOT",
+      "target": "นัยน์ตาโลหิต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Occluded_Prime_Orange",
+      "source": "BNTY-HNTR",
+      "target": "BNTY-HNTR",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Carapace",
+      "source": "CARAPACE",
+      "target": "เกราะกระดอง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Glitch",
+      "source": "CIPHER SIGHT",
+      "target": "เนตรถอดรหัส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Chronos",
+      "source": "CLOUDY",
+      "target": "เมฆหมอก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Jolly",
+      "source": "COSMOSIS",
+      "target": "คอสโมซิส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Wizard",
+      "source": "CRYSTAL BALL",
+      "target": "ลูกแก้วพยากรณ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Damaged_01",
+      "source": "DAMAGE REPORT",
+      "target": "รายงานความเสียหาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Fireball_Purple",
+      "source": "DARK STAR",
+      "target": "ดาร์กสตาร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Fireball_Green",
+      "source": "DELTA WAVE",
+      "target": "คลื่นเดลตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Barren",
+      "source": "DESOLO",
+      "target": "เดโซโล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_DiscoSilver",
+      "source": "DISCO FEVER",
+      "target": "ดิสโก้ฟีเวอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Exo_Logo",
+      "source": "DYNAMIC VISION",
+      "target": "วิสัยทัศน์ EXO",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Signal_Lost",
+      "source": "EMERGENCY BROADCAST",
+      "target": "สัญญาณฉุกเฉิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Megatech",
+      "source": "EN-AMBERED",
+      "target": "เคลือบอำพัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Spooky_Skull_Purple",
+      "source": "ENDLESS",
+      "target": "ไร้ที่สิ้นสุด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Wood",
+      "source": "ENGRAINED",
+      "target": "ลายไม้สลัก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_CptPlanet",
+      "source": "ENVISION",
+      "target": "วิสัยทัศน์รักษ์โลก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Screen_Red_Error",
+      "source": "ERROR CODE",
+      "target": "รหัสข้อผิดพลาด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Ship_Emblem",
+      "source": "ESCAPE VELOCITY",
+      "target": "ความเร็วหลุดพ้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Sacred",
+      "source": "ETERNAL REVIEW",
+      "target": "บททบทวนนิรันดร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Occluded_3",
+      "source": "EXO VI-ZN",
+      "target": "EXO VI-ZN",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Angular_Stripes",
+      "source": "EXO WRAP",
+      "target": "แถบคาด EXO",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Occluded_ExtraLife",
+      "source": "EXTRA LIFE",
+      "target": "EXTRA LIFE",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Occluded_ExtraLife2",
+      "source": "EXTRA LIFE MK II",
+      "target": "EXTRA LIFE MK II",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_EmojiBlue",
+      "source": "FACE TIME",
+      "target": "ใบหน้าอิโมจิ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Fireball",
+      "source": "FOMALHAUT",
+      "target": "ดาวโฟมาลออต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Freethrow",
+      "source": "FREETHROW",
+      "target": "ฟรีโทรว์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Frosty",
+      "source": "FROSTY",
+      "target": "ฟรอสตี้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Galaxy",
+      "source": "GALACTIC",
+      "target": "กาแล็กซี่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_XGW",
+      "source": "GLITCH NEXUS",
+      "target": "กลิตช์เน็กซัส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Occluded_2",
+      "source": "HIGH OCTANE",
+      "target": "ออกเทนสูง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Homerun",
+      "source": "HOMERUN",
+      "target": "โฮมรัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Honeycomb",
+      "source": "HONEYDEW",
+      "target": "น้ำหวานรวงผึ้ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Occluded_4",
+      "source": "HUNTER",
+      "target": "นักล่า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_AlienEye_1",
+      "source": "INSIGHT",
+      "target": "หยั่งรู้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Radioactive",
+      "source": "ION-EYEZ",
+      "target": "ตาไอออน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Pride_3",
+      "source": "LESBIAN",
+      "target": "เลสเบี้ยน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Pride_7",
+      "source": "LGBTQIA+",
+      "target": "LGBTQIA+",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Checker",
+      "source": "LORD CHECKERS",
+      "target": "ลอร์ดหมากรุก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Dragon",
+      "source": "LORD DRAGON",
+      "target": "ลอร์ดมังกร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Hypno",
+      "source": "LORD HYPNO",
+      "target": "ลอร์ดสะกดจิต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Spots",
+      "source": "LORD LEO",
+      "target": "ลอร์ดลีโอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Spiral",
+      "source": "LORD ZEBRA",
+      "target": "ลอร์ดม้าลาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Lunar_Knot",
+      "source": "LUCKY LOOK",
+      "target": "สายตานำโชค",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Cogs",
+      "source": "METAL GEAR",
+      "target": "ฟันเฟืองเหล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Graphic_Leek",
+      "source": "MINONION",
+      "target": "มินิต้นหอม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Candycane_Swirl",
+      "source": "MINTED",
+      "target": "เปปเปอร์มินต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_MirrorGold",
+      "source": "MIRROR GOLD",
+      "target": "กระจกทอง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_MirrorSilver",
+      "source": "MIRROR SILVER",
+      "target": "กระจกเงิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Xbox",
+      "source": "NEXUS",
+      "target": "เน็กซัส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Pride_4",
+      "source": "NONBINARY",
+      "target": "นอนไบนารี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Skate_Stickers",
+      "source": "NOSEGRIND",
+      "target": "โนสไกรด์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_ExoticMoon",
+      "source": "NOVUS",
+      "target": "โนวัส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Offsider",
+      "source": "OFFSIDER",
+      "target": "ออฟไซเดอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_PS4",
+      "source": "ORBIS",
+      "target": "ออร์บิส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_OrbitalBlue",
+      "source": "ORBITAL BLUE",
+      "target": "น้ำเงินวงโคจร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_PAL",
+      "source": "P.A.L.",
+      "target": "P.A.L.",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Pride_5",
+      "source": "PANSEXUAL",
+      "target": "แพนเซ็กชวล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Tiger",
+      "source": "PARTY ANIMAL",
+      "target": "สายปาร์ตี้ตัวจริง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_PoisonApple",
+      "source": "PICK YOUR POISON",
+      "target": "เลือกยาพิษของคุณ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Fireball_Blue",
+      "source": "PLASMA",
+      "target": "พลาสมา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Pollen",
+      "source": "POLLEN COUNT",
+      "target": "ละอองเกสร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Pride_9",
+      "source": "PROGRESS",
+      "target": "ธงไพรด์ก้าวหน้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Pumpkin",
+      "source": "PUMPKIN",
+      "target": "ฟักทอง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_EmojiPink",
+      "source": "Q-T",
+      "target": "Q-T",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Racket",
+      "source": "RACKET",
+      "target": "แร็กเก็ต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_PAL_Red",
+      "source": "REBOOT",
+      "target": "รีบูต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Occluded_1",
+      "source": "SHELTER",
+      "target": "ที่พักพิง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_White_Noise",
+      "source": "SIGNAL LOST",
+      "target": "สัญญาณขาดหาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Snowglobe",
+      "source": "SNOWGLOBE",
+      "target": "สโนว์โกลบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Diamond",
+      "source": "SPARKLE SIGHT",
+      "target": "ประกายเพชร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Split",
+      "source": "SPLIT",
+      "target": "แบ่งซีก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_HalloweenSkull",
+      "source": "SPOOKY",
+      "target": "สยองขวัญ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Toadstool",
+      "source": "SPORE VISION",
+      "target": "วิสัยทัศน์สปอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Leopard",
+      "source": "SPOTTED VISION",
+      "target": "ลายเสือดาว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Sunrise",
+      "source": "SUNRISE",
+      "target": "รุ่งอรุณ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Sunset",
+      "source": "SUNSET",
+      "target": "อัสดง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Gingerbread",
+      "source": "SWEET OUTLOOK",
+      "target": "มุมมองแสนหวาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_SES_Logo",
+      "source": "SYSTEM ERA SUPPORTER",
+      "target": "ผู้สนับสนุน System Era",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Distress_Signal",
+      "source": "SYSTEM ERROR",
+      "target": "ระบบขัดข้อง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Tableau",
+      "source": "TABLEAU",
+      "target": "ภาพเขียนมีชีวิต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Touchdown",
+      "source": "TOUCHDOWN",
+      "target": "ทัชดาวน์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Pride_6",
+      "source": "TRANSGENDER",
+      "target": "ทรานส์เจนเดอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Gem_Cut_Green",
+      "source": "VALUABLE VIEW",
+      "target": "มุมมองล้ำค่า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Dryad",
+      "source": "VERDANT VISION",
+      "target": "วิสัยทัศน์ไพรพฤกษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Vintage",
+      "source": "VINTAGE EMBLEM",
+      "target": "ตราสัญลักษณ์วินเทจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_WIP",
+      "source": "WIP",
+      "target": "WIP",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_WIP",
+      "source": "WIP",
+      "target": "WIP",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Knitted",
+      "source": "YARN WINDER",
+      "target": "ม้วนไหมพรม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Visor_Graphic_Buddy",
+      "source": "ZINE",
+      "target": "นิตยสารซีน์",
+      "status": "reviewed"
+    }
+  ]
+}

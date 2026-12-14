@@ -1,0 +1,311 @@
+{
+  "namespace": "AnniversaryLTE",
+  "entries": [
+    {
+      "key": "Description_Anniversary_Item4",
+      "source": "&<>#?>_",
+      "target": "&<>#?>_",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Anniversary_Item2",
+      "source": "($}#@$:\"\"%",
+      "target": "($}#@$:\"\"%",
+      "status": "reviewed"
+    },
+    {
+      "key": "Event_Mission_Title_Anniversary2",
+      "source": "2 N14nv3R54rY 2",
+      "target": "2 N14nv3R54rY 2",
+      "status": "reviewed"
+    },
+    {
+      "key": "Event_Mission_Title_Anniversary3",
+      "source": "3 N14nv3R54rY 3",
+      "target": "3 N14nv3R54rY 3",
+      "status": "reviewed"
+    },
+    {
+      "key": "Event_Mission_Description_Anniversary",
+      "source": "<ERROR 555: Flagrant System Error>\n\nUNDERGROUND COMPASS ANOMALIES DETECTED.\nINVESTIGATEUNDERGROUND.\nUNDERGROUND.\nUNDER <end of file>",
+      "target": "<ERROR 555: ข้อผิดพลาดระบบร้ายแรง>\n\nตรวจพบความผิดปกติของเข็มทิศใต้ดิน\nสำรวจใต้ดิน\nใต้ดิน\nใต้ <end of file>",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Anniversary_Item5",
+      "source": "=-3+@_(%*",
+      "target": "=-3+@_(%*",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Anniversary_Item6",
+      "source": "><@>?}{^)[]230-9",
+      "target": "><@>?}{^)[]230-9",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Anniversary_Item3",
+      "source": "?><@#%$_*_*",
+      "target": "?><@#%$_*_*",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Anniversary1",
+      "source": "???",
+      "target": "???",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Anniversary_Item1",
+      "source": "@#%@)&&!",
+      "target": "@#%@)&&!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Anniversary_Item7",
+      "source": "AUTOMATON 009",
+      "target": "ออโตมาตอน 009",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Anniversary_Item7",
+      "source": "Automaton 009",
+      "target": "ออโตมาตอน 009",
+      "status": "reviewed"
+    },
+    {
+      "key": "Event_Mission_Objective_Anniversary",
+      "source": "BEGIN INVESTIGATION AT <exo_request_module>",
+      "target": "เริ่มการสืบสวนที่ <exo_request_module>",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Anniversary_Item5",
+      "source": "BURRITO?",
+      "target": "เบอร์ริโต?",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Anniversary_Item5",
+      "source": "Burrito?",
+      "target": "เบอร์ริโต?",
+      "status": "reviewed"
+    },
+    {
+      "key": "Event_Mission_Objective_Anniversary_Stages",
+      "source": "CONFIRM WITH GREEN BUTTON TO RECEIVE SAMPLE",
+      "target": "กดปุ่มสีเขียวเพื่อยืนยันและรับตัวอย่าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Event_Mission_Description_Anniversary_Stage3",
+      "source": "CORE CORE  CORE   CORE     CORE\nCORECORE\nCOR<end of file>",
+      "target": "แกนกลาง แกนกลาง  แกนกลาง   แกนกลาง     แกนกลาง\nแกนกลางแกนกลาง\nแกน<end of file>",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Anniversary_Item1",
+      "source": "COSMIC AUTOMATON",
+      "target": "ออโตมาตอนจักรวาล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Anniversary_Item3",
+      "source": "COSMIC SQUASH",
+      "target": "ฟักทองจักรวาล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Anniversary_Item1",
+      "source": "Cosmic Automaton",
+      "target": "ออโตมาตอนจักรวาล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Anniversary_Item3",
+      "source": "Cosmic Squash",
+      "target": "ฟักทองจักรวาล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Anniversary_Lore1",
+      "source": "Data Circuit Model A 1/5",
+      "target": "วงจรข้อมูล รุ่น A 1/5",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Anniversary_Lore2",
+      "source": "Data Circuit Model A 2/5",
+      "target": "วงจรข้อมูล รุ่น A 2/5",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Anniversary_Lore3",
+      "source": "Data Circuit Model A 3/5",
+      "target": "วงจรข้อมูล รุ่น A 3/5",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Anniversary_Lore4",
+      "source": "Data Circuit Model A 4/5",
+      "target": "วงจรข้อมูล รุ่น A 4/5",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Anniversary_Lore5",
+      "source": "Data Circuit Model A 5/5",
+      "target": "วงจรข้อมูล รุ่น A 5/5",
+      "status": "reviewed"
+    },
+    {
+      "key": "EventDisplayDescription_Anniversary",
+      "source": "ERROR555UNDERGROUND",
+      "target": "ERROR555ใต้ดิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "EventDisplayName_Anniversary",
+      "source": "I AM ERROR",
+      "target": "ฉันคือ ERROR",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Anniversary_Ingredient2",
+      "source": "LEEK",
+      "target": "ต้นหอม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Anniversary_Ingredient2",
+      "source": "Leek",
+      "target": "ต้นหอม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Event_Mission_Description_Anniversary_Stage2",
+      "source": "MANTLE\nMANTLE\nMANTLEMANTLEMANTLE <end of file>",
+      "target": "ชั้นแมนเทิล\nชั้นแมนเทิล\nชั้นแมนเทิลชั้นแมนเทิลชั้นแมนเทิล <end of file>",
+      "status": "reviewed"
+    },
+    {
+      "key": "Event_Mission_Title_Anniversary",
+      "source": "N14nv3R54rY",
+      "target": "N14nv3R54rY",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Anniversary_Item4",
+      "source": "NOXOMATON 002",
+      "target": "น็อกโซมาตอน 002",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Anniversary_Item4",
+      "source": "Noxomaton 002",
+      "target": "น็อกโซมาตอน 002",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Anniversary_Item6",
+      "source": "OMNUGGET",
+      "target": "ออมนักเก็ต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Anniversary_Item6",
+      "source": "Omnugget",
+      "target": "ออมนักเก็ต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Anniversary_Ingredient1",
+      "source": "RESIPOUND",
+      "target": "เรซิพาวด์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Anniversary_Ingredient1",
+      "source": "Resipound",
+      "target": "เรซิพาวด์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Anniversary_Item2",
+      "source": "SQUASHOTHANE",
+      "target": "สควอโชเทน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Anniversary_Item2",
+      "source": "Squashothane",
+      "target": "สควอโชเทน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Anniversary_Item8",
+      "source": "UNKNOWN BIOFUEL",
+      "target": "เชื้อเพลิงชีวภาพไม่ทราบชนิด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Anniversary_Item8",
+      "source": "Unknown Biofuel",
+      "target": "เชื้อเพลิงชีวภาพไม่ทราบชนิด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Anniversary_Item7",
+      "source": "“#%) { Ex0s F!r3walLs R @ J0K3 }” -???",
+      "target": "“#%) { Ex0s F!r3walLs R @ J0K3 }” -???",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Anniversary_Lore5",
+      "source": "“I thought galastropods were supposed to adapt to their environment? This one looks lost. Like me. At least we have each other now.” -- Unknown ",
+      "target": "“ไหนว่ากาลาสโทรพอดต้องปรับตัวเข้ากับสภาพแวดล้อมได้ไง? เจ้าตัวนี้ดูหลงทางเหมือนฉันเลย อย่างน้อยตอนนี้เราก็ยังมีกันและกันนะ” -- ไม่ทราบชื่อ ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Anniversary_Lore1",
+      "source": "“I wanna fix the sim as much as the next guy, but unpaid overtime ain’t part of a healthy work/life balance. \n \nMaybe the suits can beam me up an apprentice.” -- Frank ",
+      "target": "“ฉันก็อยากซ่อมระบบจำลองให้เสร็จเหมือนคนอื่นนั่นแหละ แต่การทำงานล่วงเวลาแบบไม่ได้ค่าจ้างมันไม่ใช่สมดุลชีวิตที่ดีเลย \n \nบางทีพวกเบื้องบนน่าจะส่งเด็กฝึกงานมาช่วยฉันสักคนนะ” -- Frank ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Anniversary_Ingredient1",
+      "source": "“Looks like Chronos left some instructions: ‘Do not turn it off and back on again.’  \n \nAh, nuts. Good one, Franky.” -- Frank ",
+      "target": "“ดูเหมือน Chronos จะทิ้งคำแนะนำไว้ว่า ‘ห้ามปิดแล้วเปิดใหม่’  \n \nให้ตายสิ มุกดีนี่ Franky” -- Frank ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Anniversary_Item8",
+      "source": "“Simulation’s still wonky. I better check under the hood and do the ol’ ‘turn it off and back on again.’” -- Frank ",
+      "target": "“ระบบจำลองยังรวนอยู่เลย ฉันคงต้องเปิดฝากระโปรงดูแล้วลองวิธีเก่าอย่าง ‘ปิดแล้วเปิดใหม่’ ดูสักตั้ง” -- Frank ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Anniversary_Lore2",
+      "source": "“This ordeal has given me a chance to test the simulation’s reprinting system. If I can run a wide range of scenarios, perhaps we will finally make headway in solving the larger ethical dilemmas.” -- Dr. Nishka “Lady” Bhatt ",
+      "target": "“เหตุการณ์นี้ทำให้ฉันได้ทดสอบระบบพิมพ์ซ้ำของระบบจำลอง หากฉันสามารถรันสถานการณ์ได้หลากหลายพอ บางทีเราอาจจะก้าวหน้าในการไขปัญหาจริยธรรมที่ใหญ่กว่านี้ได้เสียที” -- ดร. Nishka “Lady” Bhatt ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Anniversary_Lore4",
+      "source": "“This simulation is just full of possibility. Maybe I could even have myself a new body... but no. No sense in dreamin'.” -- Beatrice ",
+      "target": "“ระบบจำลองนี้เต็มไปด้วยความเป็นไปได้ บางทีฉันอาจจะมีร่างกายใหม่ให้ตัวเองก็ได้... แต่ไม่ล่ะ ฝันเฟื่องไปก็เท่านั้น” -- Beatrice ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Anniversary_Ingredient2",
+      "source": "“Until I can stabilize this thing, I gotta fix all the weird stuff that’s goin’ on. \n \nGonna need a lot more Starblox.” -- Frank ",
+      "target": "“จนกว่าจะทำให้เจ้านี่เสถียรได้ ฉันต้องคอยตามแก้เรื่องประหลาดที่เกิดขึ้นทั้งหมด \n \nสงสัยต้องดื่ม Starblox เพิ่มอีกเพียบแน่” -- Frank ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Anniversary_Lore3",
+      "source": "“You can keep your scenarios, Nishka. Anything and everything can happen here! Even something as improbable as you havin' a little fun.” -- Beatrice ",
+      "target": "“เก็บสถานการณ์จำลองของเธอไว้เถอะ Nishka ที่นี่อะไร ๆ ก็เกิดขึ้นได้ทั้งนั้น! แม้แต่เรื่องเหลือเชื่ออย่างการเห็นเธอรู้จักสนุกกับเขาบ้าง” -- Beatrice ",
+      "status": "reviewed"
+    }
+  ]
+}

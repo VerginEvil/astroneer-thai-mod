@@ -1,0 +1,149 @@
+{
+  "namespace": "U36_OrbitalPlatform",
+  "entries": [
+    {
+      "key": "Item_Description_OrbitalPlatformStage1Package",
+      "source": "A packaged portion of the Orbital Platform. Load into the DLS to be launched into space, where it automatically deploys.",
+      "target": "ชิ้นส่วนแพลตฟอร์มวงโคจรแบบบรรจุแพ็กเกจ บรรจุเข้า DLS เพื่อยิงขึ้นสู่อวกาศ แล้วระบบจะกางออกโดยอัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_MegaTerrainPlatform",
+      "source": "Can be placed on the edge of the Orbital Platform or another Mega-Terrain Platform to extend the edge.",
+      "target": "ติดตั้งที่ขอบของแพลตฟอร์มวงโคจรหรือแพลตฟอร์มภูมิประเทศขนาดยักษ์อีกชิ้นเพื่อขยายขอบพื้นที่",
+      "status": "reviewed"
+    },
+    {
+      "key": "UI_Notification_ErrorMTPLimitReached",
+      "source": "ERROR: Mega-Terrain Platform limit reached.",
+      "target": "ข้อผิดพลาด: แพลตฟอร์มภูมิประเทศขนาดยักษ์ถึงขีดจำกัดแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "UI_Notification_ErrorMTPRemoveChildren",
+      "source": "ERROR: Remove attached Mega-Terrain Platforms",
+      "target": "ข้อผิดพลาด: ถอดแพลตฟอร์มภูมิประเทศขนาดยักษ์ที่เชื่อมต่ออยู่ออกก่อน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_MegaMiniPlanetPaletteAsteroid",
+      "source": "MEGA-MINI ASTEROID",
+      "target": "ดาวเคราะห์น้อยเมกะมินิ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_MegaMiniPlanetSimulatorControlPanel",
+      "source": "MEGA-MINI ASTEROID SIMULATOR CONTROL PANEL",
+      "target": "แผงควบคุมจำลองดาวเคราะห์น้อยเมกะมินิ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_MegaTerrainPlatform",
+      "source": "MEGA-TERRAIN PLATFORM ",
+      "target": "แพลตฟอร์มภูมิประเทศขนาดยักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_MegaMiniPlanetPaletteAsteroid",
+      "source": "Mega-Mini Asteroid",
+      "target": "ดาวเคราะห์น้อยเมกะมินิ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_MegaMiniPlanetSimulatorControlPanel",
+      "source": "Mega-Mini Asteroid Simulator Control Panel",
+      "target": "แผงควบคุมจำลองดาวเคราะห์น้อยเมกะมินิ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_MegaTerrainPlatform",
+      "source": "Mega-Terrain Platform",
+      "target": "แพลตฟอร์มภูมิประเทศขนาดยักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_OPAnchorSlot",
+      "source": "Megastructure Anchor Slot",
+      "target": "สล็อตเสาหลักสิ่งปลูกสร้างขนาดยักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_OrbitalPlatform",
+      "source": "ORBITAL PLATFORM",
+      "target": "แพลตฟอร์มวงโคจร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_OrbitalPlatformStage1Package",
+      "source": "ORBITAL PLATFORM STAGE 1 PACKAGE ",
+      "target": "แพ็กเกจแพลตฟอร์มวงโคจร ขั้นที่ 1",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_OrbitalPlatformStage2Package",
+      "source": "ORBITAL PLATFORM STAGE 2 PACKAGE  ",
+      "target": "แพ็กเกจแพลตฟอร์มวงโคจร ขั้นที่ 2",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_OrbitalPlatformStage3Package",
+      "source": "ORBITAL PLATFORM STAGE 3 PACKAGE  ",
+      "target": "แพ็กเกจแพลตฟอร์มวงโคจร ขั้นที่ 3",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_MegaMiniPlanetSimulatorControlPanel",
+      "source": "Operates the Mega-Mini Asteroid Simulator. The control panel contains various options to change or regenerate the Mega-Mini Asteroid into various shapes.",
+      "target": "ควบคุมเครื่องจำลองดาวเคราะห์น้อยเมกะมินิ แผงควบคุมมีตัวเลือกหลากหลายสำหรับปรับเปลี่ยนหรือสร้างดาวเคราะห์น้อยเมกะมินิขึ้นใหม่ในรูปทรงต่างๆ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_OrbitalPlatform",
+      "source": "Orbital Platform",
+      "target": "แพลตฟอร์มวงโคจร",
+      "status": "reviewed"
+    },
+    {
+      "key": "UI_Label_PlatformEngineStatus",
+      "source": "Orbital Platform Engine Status",
+      "target": "สถานะเครื่องยนต์แพลตฟอร์มวงโคจร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Subtitle_OrbitialPlatformMegaModule",
+      "source": "Orbital Platform Mega-Module",
+      "target": "โมดูลขนาดยักษ์แพลตฟอร์มวงโคจร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_OrbitalPlatformStage1Package",
+      "source": "Orbital Platform Stage 1 Package",
+      "target": "แพ็กเกจแพลตฟอร์มวงโคจร ขั้นที่ 1",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_OrbitalPlatformStage2Package",
+      "source": "Orbital Platform Stage 2 Package",
+      "target": "แพ็กเกจแพลตฟอร์มวงโคจร ขั้นที่ 2",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_OrbitalPlatformStage3Package",
+      "source": "Orbital Platform Stage 3 Package",
+      "target": "แพ็กเกจแพลตฟอร์มวงโคจร ขั้นที่ 3",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_OPAnchorSlot",
+      "source": "Slot Construction Anchors here to print Megastructures on the Orbital Platform",
+      "target": "ติดตั้งเสาหลักก่อสร้างที่นี่เพื่อพิมพ์สิ่งปลูกสร้างขนาดยักษ์บนแพลตฟอร์มวงโคจร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_OrbitalPlatform",
+      "source": "Space-based observation and science platform developed by the Vastar Infrastructure Research Institute.",
+      "target": "แพลตฟอร์มสังเกตการณ์และวิทยาศาสตร์ในอวกาศ พัฒนาโดยสถาบันวิจัยโครงสร้างพื้นฐาน Vastar",
+      "status": "reviewed"
+    }
+  ]
+}

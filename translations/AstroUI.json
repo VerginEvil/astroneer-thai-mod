@@ -1,0 +1,395 @@
+{
+  "namespace": "AstroUI",
+  "entries": [
+    {
+      "key": "MOTD_featured_sale",
+      "source": "50% Off All Featured Items ",
+      "target": "ลด 50% ไอเทมแนะนำทั้งหมด ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Full_Screen_Title_Sale",
+      "source": "50% Off Featured Items",
+      "target": "ลด 50% ไอเทมแนะนำ",
+      "status": "reviewed"
+    },
+    {
+      "key": "General_Achievement",
+      "source": "ACHIEVEMENT",
+      "target": "ความสำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "General_Achievements",
+      "source": "ACHIEVEMENTS",
+      "target": "ความสำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "General_Astroneer",
+      "source": "ASTRONEER",
+      "target": "ASTRONEER",
+      "status": "reviewed"
+    },
+    {
+      "key": "Full_Screen_Message_Sale",
+      "source": "All Featured items in the Store are on sale for a limited time only",
+      "target": "ไอเทมแนะนำทั้งหมดในร้านค้ากำลังลดราคาในเวลาจำกัดเท่านั้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Notification_BackpackFull",
+      "source": "BACKPACK FULL",
+      "target": "เป้สะพายหลังเต็ม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Notification_BytesGained_Prefix",
+      "source": "BYTES GAINED: ",
+      "target": "ได้รับไบต์: ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Notification_BytesLost_Prefix",
+      "source": "BYTES LOST: ",
+      "target": "เสียไบต์: ",
+      "status": "reviewed"
+    },
+    {
+      "key": "CreativeMode_Cosmetic_Rewards",
+      "source": "COSMETIC REWARDS",
+      "target": "รางวัลของตกแต่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Warning_StorageSpaceActiveSaveTooBig",
+      "source": "CURRENT GAME '{0}' MAY BE TOO LARGE TO SAVE WITH FILE SIZE OF {1}.",
+      "target": "ไฟล์เซฟเกมปัจจุบัน '{0}' อาจใหญ่เกินไปที่จะบันทึก (ขนาดไฟล์ {1})",
+      "status": "reviewed"
+    },
+    {
+      "key": "Full_Screen_Title_Event1",
+      "source": "Celebrate with us during the Winter Event!",
+      "target": "ร่วมฉลองกับเราในอีเวนต์ฤดูหนาว!",
+      "status": "reviewed"
+    },
+    {
+      "key": "RedeemCode_AlreadyUsed",
+      "source": "FAILED - CODE ALREADY REDEEMED",
+      "target": "ล้มเหลว - โค้ดนี้ถูกใช้งานแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "RedeemCode_Timeout",
+      "source": "FAILED - COULDN'T CONTACT SERVER",
+      "target": "ล้มเหลว - ติดต่อเซิร์ฟเวอร์ไม่ได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "RedeemCode_Invalid",
+      "source": "FAILED - INVALID CODE",
+      "target": "ล้มเหลว - โค้ดไม่ถูกต้อง",
+      "status": "reviewed"
+    },
+    {
+      "key": "RedeemCode_GenericFailure",
+      "source": "FAILED TO REDEEM CODE",
+      "target": "แลกโค้ดไม่สำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MOTD_LTE_fall_ends",
+      "source": "Fall Event Ends ",
+      "target": "อีเวนต์ฤดูใบไม้ร่วงสิ้นสุดใน ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MOTD_flash_sale",
+      "source": "Flash Sale - 50% Off Featured Items",
+      "target": "Flash Sale - ลด 50% ไอเทมแนะนำ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MOTD_LTE_general2",
+      "source": "For A Limited Time Only",
+      "target": "เฉพาะช่วงเวลาจำกัดเท่านั้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Full_Screen_Linktext1_DLC",
+      "source": "Get the Bundles",
+      "target": "รับชุดบันเดิล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Full_Screen_Linktext_Blog",
+      "source": "Go to Blog",
+      "target": "ไปที่บล็อก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Full_Screen_Linktext_Sale",
+      "source": "Go to Store",
+      "target": "ไปที่ร้านค้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Full_Screen_Message_Starter_Pack",
+      "source": "Grab the Cadet Suit and 750 Qbits!",
+      "target": "รับชุด Cadet Suit และ 750 Qbits!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Notification_Hacked",
+      "source": "HACKED",
+      "target": "ถูกแฮ็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Steam_DLC_EssentialBundle_Copy",
+      "source": "Have you missed some of our themed bundles in the past and wished you could just purchase them without waiting? Well then enjoy the “Essential” bundle, containing some of our best rotating bundles in Exo Outfitters! If you have missed some in the past, here is a bundle to grab them all at once. For those of you that have been with us since the beginning, this set is a way to support System Era and future content updates for Astroneer.  \n\nThis bundle includes the Vintage “Automaton” Suit and a ton of customization options for your Astroneer. ",
+      "target": "พลาดบันเดิลตามธีมในอดีตและอยากซื้อได้เลยโดยไม่ต้องรอหรือเปล่า? ขอแนะนำบันเดิล “Essential” ที่รวมชุดยอดนิยมจากร้าน EXO Outfitters ไว้ครบในครั้งเดียว สำหรับผู้เล่นที่อยู่กับเรามาตั้งแต่ต้น ชุดนี้ยังเป็นอีกทางในการสนับสนุน System Era และการอัปเดตเนื้อหาใหม่ๆ ของ Astroneer\n\nบันเดิลนี้มาพร้อมชุด Vintage “Automaton” Suit และไอเทมปรับแต่งอีกมากมายสำหรับแอสโทรเนียร์ของคุณ ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Steam_DLC_Included_Title",
+      "source": "INCLUDED ITEMS",
+      "target": "ไอเทมในชุด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Steam_DLC_SupporterBundle2_Copy",
+      "source": "In celebration of our 7th anniversary since Early Access and our upcoming 5 year 1.0 anniversary, we are releasing this supporter bundle with a brand new Suit! For those of you that have been with us since the beginning, this set is a way to support System Era and future content updates for Astroneer. Do you feel a little guilty when we announce another roadmap filled with free updates every year? Here is a little way to thank us and ensure we can keep making awesome content. \n \nThe Athleisure Suit is a brand new Astroneer Suit exclusively available in this bundle, alongside some of our favorite cosmetic pairings. In addition to the Suit we are bringing back the much requested “Vintage” palette and visor from our archives! ",
+      "target": "เพื่อฉลองครบรอบ 7 ปีตั้งแต่เปิด Early Access และครบรอบ 5 ปีเวอร์ชัน 1.0 ที่กำลังจะมาถึง เราขอเปิดตัวชุดผู้สนับสนุนพร้อมชุดใหม่เอี่ยม! สำหรับผู้ที่อยู่เคียงข้างเรามาตลอด ชุดนี้คือวิธีสนับสนุน System Era และการอัปเดตฟรีในอนาคตของ Astroneer หากคุณรู้สึกเกรงใจเวลาเราประกาศแผนอัปเดตฟรีทุกปี นี่คือวิธีขอบคุณเล็กๆ น้อยๆ เพื่อให้เราสร้างสรรค์เนื้อหาดีๆ ต่อไปได้\n \nชุด Athleisure Suit เป็นชุดแอสโทรเนียร์ใหม่เฉพาะในบันเดิลนี้ พร้อมของตกแต่งคู่ชุดสุดโปรด และยังนำชุดสีและกระบังหน้า “Vintage” ที่หลายคนเรียกร้องกลับมาจากคลังอีกด้วย ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Steam_DLC_SupporterBundle1_Copy",
+      "source": "In celebration of our 7th anniversary since Early Access launch and our upcoming 5 year 1.0 anniversary, we are releasing this supporter bundle with a collection of some of our favorite Suits and the much requested “Vintage” set! For those of you that have been with us since the beginning, this bundle is a way to support System Era and future content updates for Astroneer. Do you feel a little guilty when we announce another roadmap filled with free updates every year? Here is a little way to thank us and ensure we can keep making awesome content. \n \nThis bundle includes three Suits as well as the Vintage palette and visor! ",
+      "target": "เพื่อฉลองครบรอบ 7 ปีตั้งแต่เปิด Early Access และครบรอบ 5 ปีเวอร์ชัน 1.0 ที่กำลังจะมาถึง เราขอเปิดตัวชุดผู้สนับสนุนที่รวบรวมชุดโปรดหลายชุดพร้อมเซต “Vintage” ที่หลายคนเรียกร้อง! สำหรับผู้ที่อยู่เคียงข้างเรามาตลอด ชุดนี้คือวิธีสนับสนุน System Era และการอัปเดตฟรีในอนาคตของ Astroneer หากคุณรู้สึกเกรงใจเวลาเราประกาศแผนอัปเดตฟรีทุกปี นี่คือวิธีขอบคุณเล็กๆ น้อยๆ เพื่อให้เราสร้างสรรค์เนื้อหาดีๆ ต่อไปได้\n \nบันเดิลนี้ประกอบด้วยชุด 3 แบบ รวมถึงชุดสีและกระบังหน้า Vintage! ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Full_Screen_Message_Event1",
+      "source": "It's time to get into the spirit by crafting and collecting during the Winter Event! Unlock exclusive cosmetic items and a suit. Read the blog for full details!",
+      "target": "ได้เวลาร่วมสนุกกับการสร้างและสะสมไอเทมในอีเวนต์ฤดูหนาว! ปลดล็อกของตกแต่งและชุดสุดพิเศษ อ่านรายละเอียดเพิ่มเติมได้ที่บล็อก!",
+      "status": "reviewed"
+    },
+    {
+      "key": "MOTD_LTE_general",
+      "source": "Join This Limited Time Event!",
+      "target": "เข้าร่วมอีเวนต์จำกัดเวลานี้!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Warning_StorageSpaceLastSaveFailedTooBig",
+      "source": "LAST ATTEMPT TO SAVE GAME '{0}' FAILED: INSUFFICIENT STORAGE SPACE FOR SAVE FILE OF SIZE {1}. USE THE 'SOLO' SECTION OF THE GAME MENU TO DELETE SAVES AND FREE UP STORAGE.",
+      "target": "การบันทึกเกม '{0}' ล่าสุดล้มเหลว: พื้นที่จัดเก็บไม่เพียงพอสำหรับไฟล์ขนาด {1} โปรดไปที่เมนู 'เล่นคนเดียว' เพื่อลบเซฟเก่าและเพิ่มพื้นที่ว่าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Warning_StorageSpaceLastSaveFailedMaxExceeded",
+      "source": "LAST ATTEMPT TO SAVE GAME '{0}' FAILED: SAVE FILE OF SIZE {1} HAS EXCEEDED MAX ALLOWED SAVE SIZE AND CANNOT BE SAVED.",
+      "target": "การบันทึกเกม '{0}' ล่าสุดล้มเหลว: ไฟล์เซฟขนาด {1} เกินขนาดสูงสุดที่กำหนดไว้และไม่สามารถบันทึกได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Notification_Loading",
+      "source": "LOADING",
+      "target": "กำลังโหลด",
+      "status": "reviewed"
+    },
+    {
+      "key": "LoadScreen_LoadingMessage",
+      "source": "LOADING SOLAR SYSTEM",
+      "target": "กำลังโหลดระบบสุริยะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MOTD_LTE_lunar",
+      "source": "Lunar New Year Event Ends ",
+      "target": "อีเวนต์ตรุษจีนสิ้นสุดใน ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Notification_NeedFuel",
+      "source": "NEED FUEL",
+      "target": "ต้องการเชื้อเพลิง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Notification_NeedThruster",
+      "source": "NEED THRUSTER",
+      "target": "ต้องการเครื่องขับดัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Notification_NoOxygen",
+      "source": "NO OXYGEN",
+      "target": "ไม่มีออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Notification_NoPower",
+      "source": "NO POWER",
+      "target": "ไม่มีพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Prompt_NintendoeShop",
+      "source": "Open Nintendo eShop",
+      "target": "เปิด Nintendo eShop",
+      "status": "reviewed"
+    },
+    {
+      "key": "CreativeMode_Switch_Progression_Warning",
+      "source": "PLAYING IN CREATIVE MODE DISABLES PROGRESS TOWARDS COSMETIC REWARDS IN THIS SAVE!",
+      "target": "การเล่นในโหมดสร้างสรรค์จะปิดความคืบหน้ารางวัลของตกแต่งในเซฟนี้!",
+      "status": "reviewed"
+    },
+    {
+      "key": "CreativeMode_ProgressionWarning",
+      "source": "PLAYING IN CREATIVE MODE DISABLES PROGRESS TOWARDS {0} IN THIS SAVE!",
+      "target": "การเล่นในโหมดสร้างสรรค์จะปิดความคืบหน้า{0}ในเซฟนี้!",
+      "status": "reviewed"
+    },
+    {
+      "key": "IndividualDedicatedServer_ProgressionWarning",
+      "source": "PLAYING ON INDIVIDUAL DEDICATED SERVER DISABLES PROGRESS TOWARDS {0} IN THIS SAVE",
+      "target": "การเล่นบนเซิร์ฟเวอร์เฉพาะส่วนบุคคลจะปิดความคืบหน้า{0}ในเซฟนี้",
+      "status": "reviewed"
+    },
+    {
+      "key": "CreativeMode_ProgressionEnabled",
+      "source": "PROGRESSION TOWARDS {0} AND EVENTS ENABLED IN THIS SAVE",
+      "target": "เปิดใช้งานความคืบหน้า{0}และอีเวนต์ในเซฟนี้แล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Full_Screen_Message1_DLC",
+      "source": "Purchase these bundles in the Steam store to support System Era and unlock the Vintage Palette and Visor!",
+      "target": "ซื้อบันเดิลเหล่านี้ในร้านค้า Steam เพื่อสนับสนุน System Era และปลดล็อกชุดสีและกระบังหน้า Vintage!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Notification_ReconnectController",
+      "source": "RECONNECT CONTROLLER",
+      "target": "โปรดเชื่อมต่อคอนโทรลเลอร์ใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Notification_ReconnectController_PS4",
+      "source": "RECONNECT CONTROLLER",
+      "target": "โปรดเชื่อมต่อคอนโทรลเลอร์ใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "RedeemCode_InProgress",
+      "source": "REDEEMING CODE",
+      "target": "กำลังแลกโค้ด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Notification_Researched_Prefix",
+      "source": "RESEARCHED: ",
+      "target": "วิจัยแล้ว: ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MOTD_ReadMore",
+      "source": "Read More",
+      "target": "อ่านเพิ่มเติม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Notification_SaveFailedNotEnoughSpace",
+      "source": "SAVE FAILED - NOT ENOUGH FREE STORAGE SPACE",
+      "target": "บันทึกล้มเหลว - พื้นที่จัดเก็บไม่เพียงพอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "General_SaveSize",
+      "source": "SAVE SIZE",
+      "target": "ขนาดเซฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Notification_SavingGame",
+      "source": "SAVING GAME",
+      "target": "กำลังบันทึกเกม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Notification_SkyObstructed",
+      "source": "SKY OBSTRUCTED",
+      "target": "ท้องฟ้าถูกบดบัง",
+      "status": "reviewed"
+    },
+    {
+      "key": "RedeemCode_Suceeded",
+      "source": "SUCCESS - CODE REDEEMED",
+      "target": "สำเร็จ - แลกโค้ดแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Notification_Suffocating",
+      "source": "SUFFOCATING",
+      "target": "กำลังขาดอากาศหายใจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MOTD_LTE_spring_ends",
+      "source": "Spring Salvage Event Ends ",
+      "target": "อีเวนต์กู้ซากฤดูใบไม้ผลิสิ้นสุดใน ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Full_Screen_Title_Starter_Pack",
+      "source": "Starter Pack",
+      "target": "ชุดเริ่มต้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "MOTD_LTE_summer_ends",
+      "source": "Summer Automation Event Ends ",
+      "target": "อีเวนต์อัตโนมัติฤดูร้อนสิ้นสุดใน ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Full_Screen_Title1_DLC",
+      "source": "Supporter Bundles are Here",
+      "target": "ชุดบันเดิลผู้สนับสนุนมาแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "General_Trophies",
+      "source": "TROPHIES",
+      "target": "ถ้วยรางวัล",
+      "status": "reviewed"
+    },
+    {
+      "key": "General_Trophy",
+      "source": "TROPHY",
+      "target": "ถ้วยรางวัล",
+      "status": "reviewed"
+    },
+    {
+      "key": "UI_Action_Unbundle_Label",
+      "source": "UNBUNDLE ITEM",
+      "target": "แกะชุดไอเทม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Notification_Unlocked_Prefix",
+      "source": "UNLOCKED: ",
+      "target": "ปลดล็อกแล้ว: ",
+      "status": "reviewed"
+    },
+    {
+      "key": "General_Warning",
+      "source": "WARNING",
+      "target": "คำเตือน",
+      "status": "reviewed"
+    }
+  ]
+}

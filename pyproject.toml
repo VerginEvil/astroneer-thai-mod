@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "astroneer-thai-mod"
+version = "1.0.0"
+description = "Automated Thai localization mod and build pipeline for ASTRONEER"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fonttools>=4.50.0",
+]
+
+[project.scripts]
+astroneer-thai = "astroneer_thai.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]

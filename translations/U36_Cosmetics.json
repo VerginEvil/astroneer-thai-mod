@@ -1,0 +1,83 @@
+{
+  "namespace": "U36_Cosmetics",
+  "entries": [
+    {
+      "key": "Cosmetic_MegatechFreeCosmetic_Palette",
+      "source": "Cosmospolitan",
+      "target": "คอสโมโพลิแทน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Cosmetic_MegatechDeluxeCosmetic_Visor",
+      "source": "En-Ambered",
+      "target": "เคลือบอำพัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Cosmetic_MegatechDeluxeCosmetic_Mask",
+      "source": "Gear Shift",
+      "target": "เปลี่ยนเกียร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Cosmetic_MegatechFreeCosmetic_Mask",
+      "source": "Haywire",
+      "target": "สายไฟช็อต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Cosmetic_MegatechDeluxeCosmetic_Palette",
+      "source": "Jewel Case",
+      "target": "กล่องอัญมณี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Cosmetic_MegatechFreeCosmetic_Hat",
+      "source": "Pardon our Dust",
+      "target": "ขออภัยในฝุ่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Megatech_FreeCosmeticUnlockCondition_Biodome",
+      "source": "Printing a Biodome",
+      "target": "พิมพ์ไบโอโดม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Megatech_FreeCosmeticUnlockCondition_Anchor",
+      "source": "Printing a second Megastructure",
+      "target": "พิมพ์เมกะสตรักเจอร์แห่งที่สอง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Megatech_FreeCosmeticUnlockCondition_Museum",
+      "source": "Printing the Museum",
+      "target": "พิมพ์พิพิธภัณฑ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Megatech_FreeCosmeticUnlockCondition_OrbitalPlatform",
+      "source": "Printing the Orbital Platform",
+      "target": "พิมพ์แพลตฟอร์มวงโคจร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Cosmetic_MegatechFreeCosmetic_Visor",
+      "source": "Tableau",
+      "target": "ภาพเขียนมีชีวิต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Cosmetic_MegatechFreeCosmetic_Hat2",
+      "source": "Under the Sun",
+      "target": "ใต้แสงตะวัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Megatech_FreeCosmeticUnlockCondition_CompleteMTP",
+      "source": "completing the Interplanetary Megastructure Initiative Training Module!",
+      "target": "สำเร็จโมดูลฝึกอบรมโครงการเมกะสตรักเจอร์ข้ามดาว!",
+      "status": "reviewed"
+    }
+  ]
+}

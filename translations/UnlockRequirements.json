@@ -1,0 +1,233 @@
+{
+  "namespace": "UnlockRequirements",
+  "entries": [
+    {
+      "key": "CosmeticUnlock_Frosty",
+      "source": "achieving an EXO Dynamics special event goal",
+      "target": "ทำเป้าหมายอีเวนต์พิเศษของ EXO Dynamics สำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "CosmeticUnlock_Frosty2",
+      "source": "achieving an EXO Dynamics special event goal",
+      "target": "ทำเป้าหมายอีเวนต์พิเศษของ EXO Dynamics สำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "CosmeticUnlock_LTE3",
+      "source": "achieving an EXO Dynamics special event goal",
+      "target": "ทำเป้าหมายอีเวนต์พิเศษของ EXO Dynamics สำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "CosmeticUnlock_Frosty3",
+      "source": "achieving the EXO Dynamics community delivery goal",
+      "target": "ทำเป้าหมายส่งของชุมชนของ EXO Dynamics สำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "CosmeticUnlock_Anniversary_5",
+      "source": "celebrating Astroneer's fifth anniversary",
+      "target": "ฉลองครบรอบ 5 ปีของเกม Astroneer",
+      "status": "reviewed"
+    },
+    {
+      "key": "CosmeticUnlock_Anniversary_1",
+      "source": "celebrating Astroneer's first anniversary",
+      "target": "ฉลองครบรอบ 1 ปีของเกม Astroneer",
+      "status": "reviewed"
+    },
+    {
+      "key": "CosmeticUnlock_Anniversary_4",
+      "source": "celebrating Astroneer's fourth anniversary",
+      "target": "ฉลองครบรอบ 4 ปีของเกม Astroneer",
+      "status": "reviewed"
+    },
+    {
+      "key": "CosmeticUnlock_Anniversary_2",
+      "source": "celebrating Astroneer's second anniversary",
+      "target": "ฉลองครบรอบ 2 ปีของเกม Astroneer",
+      "status": "reviewed"
+    },
+    {
+      "key": "CosmeticUnlock_Anniversary_7",
+      "source": "celebrating Astroneer's seventh anniversary",
+      "target": "ฉลองครบรอบ 7 ปีของเกม Astroneer",
+      "status": "reviewed"
+    },
+    {
+      "key": "CosmeticUnlock_Anniversary_6",
+      "source": "celebrating Astroneer's sixth anniversary",
+      "target": "ฉลองครบรอบ 6 ปีของเกม Astroneer",
+      "status": "reviewed"
+    },
+    {
+      "key": "CosmeticUnlock_Anniversary_3",
+      "source": "celebrating Astroneer's third anniversary",
+      "target": "ฉลองครบรอบ 3 ปีของเกม Astroneer",
+      "status": "reviewed"
+    },
+    {
+      "key": "CosmeticUnlock_Starseeker",
+      "source": "celebrating STARSEEKER",
+      "target": "ฉลองเปิดตัว STARSEEKER",
+      "status": "reviewed"
+    },
+    {
+      "key": "CosmeticUnlock_Special",
+      "source": "claiming a special collection from EXO Dynamics",
+      "target": "รับคอลเลกชันพิเศษจาก EXO Dynamics",
+      "status": "reviewed"
+    },
+    {
+      "key": "CosmeticUnlock_Summer",
+      "source": "claiming a special summertime collection from EXO Dynamics",
+      "target": "รับคอลเลกชันฤดูร้อนพิเศษจาก EXO Dynamics",
+      "status": "reviewed"
+    },
+    {
+      "key": "CosmeticUnlock_SwitchPower",
+      "source": "claiming as an Early Purchase Bonus for Nintendo Switch",
+      "target": "รับเป็นโบนัสสั่งซื้อล่วงหน้าสำหรับ Nintendo Switch",
+      "status": "reviewed"
+    },
+    {
+      "key": "CosmeticUnlock_Megatech_CompleteMTP",
+      "source": "completing the Megatech Training Program",
+      "target": "สำเร็จหลักสูตรฝึกอบรม Megatech",
+      "status": "reviewed"
+    },
+    {
+      "key": "CosmeticUnlock_CGMHardcore",
+      "source": "completing the game in SES hardcore configuration",
+      "target": "เล่นจบเกมในการตั้งค่าฮาร์ดคอร์ของ System Era",
+      "status": "reviewed"
+    },
+    {
+      "key": "CosmeticUnlock_RailsSuit",
+      "source": "confirming the final Logistics Depot shipment",
+      "target": "ยืนยันการจัดส่งสุดท้ายของคลังขนส่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "CosmeticUnlock_DizzyEmote",
+      "source": "finding and piloting a Gravity Globe at top speed",
+      "target": "ค้นหาและขับลูกโลกแรงโน้มถ่วงด้วยความเร็วสูงสุด",
+      "status": "reviewed"
+    },
+    {
+      "key": "CosmeticUnlock_Pumpkin",
+      "source": "harvesting and planting a certain kind of Spookyseed",
+      "target": "เก็บเกี่ยวและปลูก Spookyseed ชนิดพิเศษ",
+      "status": "reviewed"
+    },
+    {
+      "key": "CosmeticUnlock_Chronos",
+      "source": "helping an old friend fulfill their purpose",
+      "target": "ช่วยเพื่อนเก่าทำตามเป้าหมายให้สำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "CosmeticUnlock_Vintage",
+      "source": "making contact with a historic spacecraft on Desolo",
+      "target": "ติดต่อกับยานอวกาศประวัติศาสตร์บนดาวเดโซโล",
+      "status": "reviewed"
+    },
+    {
+      "key": "CosmeticUnlock_EarlyAccess",
+      "source": "playing Astroneer during Early Access",
+      "target": "เล่นเกม Astroneer ในช่วง Early Access",
+      "status": "reviewed"
+    },
+    {
+      "key": "CosmeticUnlock_Halloween2019",
+      "source": "playing Astroneer during Halloween 2019",
+      "target": "เล่นเกม Astroneer ในช่วงฮาโลวีน 2019",
+      "status": "reviewed"
+    },
+    {
+      "key": "CosmeticUnlock_Summer2019",
+      "source": "playing Astroneer during Summer 2019",
+      "target": "เล่นเกม Astroneer ในช่วงฤดูร้อน 2019",
+      "status": "reviewed"
+    },
+    {
+      "key": "CostmeticUnlock_CustomGameMode",
+      "source": "playing with no starting shelter for at least 2 hours",
+      "target": "เล่นโดยไม่มีที่พักพิงเริ่มต้นอย่างน้อย 2 ชั่วโมง",
+      "status": "reviewed"
+    },
+    {
+      "key": "CosmeticUnlock_Megatech_Biodome",
+      "source": "printing a Biodome",
+      "target": "พิมพ์ไบโอโดม",
+      "status": "reviewed"
+    },
+    {
+      "key": "CosmeticUnlock_Megatech_Anchor",
+      "source": "printing a second megastructure",
+      "target": "พิมพ์เมกะสตรักเจอร์แห่งที่สอง",
+      "status": "reviewed"
+    },
+    {
+      "key": "CosmeticUnlock_Megatech_Museum",
+      "source": "printing the Museum",
+      "target": "พิมพ์พิพิธภัณฑ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "CosmeticUnlock_Megatech_OrbitalPlatform",
+      "source": "printing the Orbital Platform",
+      "target": "พิมพ์แพลตฟอร์มวงโคจร",
+      "status": "reviewed"
+    },
+    {
+      "key": "CosmeticUnlock_SpecialBundle",
+      "source": "purchasing a special bundle from EXO Dynamics",
+      "target": "ซื้อชุดบันเดิลพิเศษจาก EXO Dynamics",
+      "status": "reviewed"
+    },
+    {
+      "key": "CosmeticUnlock_MTX",
+      "source": "purchasing from the EXO Outfitters Store",
+      "target": "ซื้อจากร้านค้า EXO Outfitters",
+      "status": "reviewed"
+    },
+    {
+      "key": "CosmeticUnlock_CountdownCode",
+      "source": "redeeming Astroneer: Countdown item code",
+      "target": "แลกโค้ดไอเทม Astroneer: Countdown",
+      "status": "reviewed"
+    },
+    {
+      "key": "CosmeticUnlock_PhysicalCode",
+      "source": "redeeming a physical item code",
+      "target": "แลกโค้ดไอเทมจากสินค้าจริง",
+      "status": "reviewed"
+    },
+    {
+      "key": "CosmeticUnlock_SpecialCode",
+      "source": "redeeming a special item code",
+      "target": "แลกโค้ดไอเทมพิเศษ",
+      "status": "reviewed"
+    },
+    {
+      "key": "CosmeticUnlock_SnailSuit",
+      "source": "sending the final Galastropod transmission",
+      "target": "ส่งสัญญาณกาลาสโทรพอดครั้งสุดท้าย",
+      "status": "reviewed"
+    },
+    {
+      "key": "CosmeticUnlock_Glitchwalkers",
+      "source": "stopping Bl!tZ from destroying the ATP",
+      "target": "หยุดยั้ง Bl!tZ จากการทำลาย ATP",
+      "status": "reviewed"
+    },
+    {
+      "key": "CosmeticUnlock_WandererOne",
+      "source": "using the Probe Scanner to find a certain Vintage Probe",
+      "target": "ใช้เครื่องสแกนโพรบค้นหาโพรบโบราณเฉพาะ",
+      "status": "reviewed"
+    }
+  ]
+}

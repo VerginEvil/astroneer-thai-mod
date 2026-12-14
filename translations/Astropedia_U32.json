@@ -1,0 +1,83 @@
+{
+  "namespace": "Astropedia_U32",
+  "entries": [
+    {
+      "key": "GW_Natural_Resources_Header",
+      "source": "Aeoluz Natural Resources",
+      "target": "ทรัพยากรธรรมชาติบนเอโอลุซ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Biome_Alpha",
+      "source": "Alpha Peaks",
+      "target": "ยอดเขาอัลฟา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Atmospheric_Alpha",
+      "source": "Alpha Storm Data",
+      "target": "ข้อมูลพายุอัลฟา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Biome_CyberCanyon",
+      "source": "Canyon",
+      "target": "หุบเขาลึก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Biome_Crust",
+      "source": "Crust",
+      "target": "เปลือกดาว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Biome_DeltaPeaks",
+      "source": "Delta Peaks",
+      "target": "ยอดเขาเดลตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Atmospheric_Delta",
+      "source": "Delta Storm Data",
+      "target": "ข้อมูลพายุเดลตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Biome_BooleanFields",
+      "source": "Fields",
+      "target": "ทุ่งกว้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Biome_FoundIn",
+      "source": "Found In",
+      "target": "พบได้ใน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Atmospheric_GatheredViaRuby",
+      "source": "Gathered Via RUBY in",
+      "target": "รวบรวมผ่าน RUBY ใน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Biome_AggregateHills",
+      "source": "Hills",
+      "target": "เนินเขา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Biome_ZetaPeaks",
+      "source": "Zeta Peaks",
+      "target": "ยอดเขาเซตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Atmospheric_Zeta",
+      "source": "Zeta Storm Data",
+      "target": "ข้อมูลพายุเซตา",
+      "status": "reviewed"
+    }
+  ]
+}

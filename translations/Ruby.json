@@ -1,0 +1,107 @@
+{
+  "namespace": "Ruby",
+  "entries": [
+    {
+      "key": "Description_StormData1_Name_AllCaps",
+      "source": "ALPHA STORM DATA",
+      "target": "ข้อมูลพายุแอลฟา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_StormData1_Name",
+      "source": "Alpha Storm Data",
+      "target": "ข้อมูลพายุแอลฟา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_StormData2_Name_AllCaps",
+      "source": "DELTA STORM DATA",
+      "target": "ข้อมูลพายุเดลตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_StormData2_Name",
+      "source": "Delta Storm Data",
+      "target": "ข้อมูลพายุเดลตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_StormData",
+      "source": "Encrypted Storm Data",
+      "target": "ข้อมูลพายุเข้ารหัส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_RubyState_Gathering",
+      "source": "GATHERING {resource}",
+      "target": "กำลังเก็บ {resource}",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ruby",
+      "source": "One of Frank's Inventions. Gathers and dispenses Storm Data from Hotspots in Storms. Must be placed on a platform or vehicle. Tracks nearest Hotspot when powered.\n\nStorm Data can be placed in the D-Cipher to receive more Storm Protection and to produce Counterhack Keys.\n\nDraws 5U/S power when turned on and actively gathers Storm Data from a Hotspot.",
+      "target": "หนึ่งในสิ่งประดิษฐ์ของ Frank ใช้เก็บและจ่ายข้อมูลพายุจากจุดศูนย์กลางพายุภายในพายุ ต้องติดตั้งบนแพลตฟอร์มหรือยานพาหนะ และจะติดตามจุดศูนย์กลางพายุที่ใกล้ที่สุดเมื่อมีพลังงาน\n\nนำข้อมูลพายุใส่ในเครื่อง D-Cipher เพื่อรับเกราะป้องกันพายุเพิ่มเติมและสร้างคีย์แฮ็กกลับ\n\nใช้พลังงาน 5U/s เมื่อเปิดใช้งานและกำลังเก็บข้อมูลพายุจากจุดศูนย์กลางพายุ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ruby_BaseGame",
+      "source": "One of Frank's inventions. Gathers and dispenses Storm Data from Hotspots in Storms. Must be placed on a platform or vehicle. Tracks nearest Hotspot when powered.\n\nStorm Data can be placed in the Research Chamber.\n\nDraws 5U/S power when turned on and actively gathering Storm Data from a Hotspot.",
+      "target": "หนึ่งในสิ่งประดิษฐ์ของ Frank ใช้เก็บและจ่ายข้อมูลพายุจากจุดศูนย์กลางพายุภายในพายุ ต้องติดตั้งบนแพลตฟอร์มหรือยานพาหนะ และจะติดตามจุดศูนย์กลางพายุที่ใกล้ที่สุดเมื่อมีพลังงาน\n\nสามารถนำข้อมูลพายุไปใส่ในห้องวิจัยได้\n\nใช้พลังงาน 5U/s เมื่อเปิดใช้งานและกำลังเก็บข้อมูลพายุจากจุดศูนย์กลางพายุ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ruby",
+      "source": "RUBY",
+      "target": "RUBY",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_StormData",
+      "source": "STORM DATA",
+      "target": "ข้อมูลพายุ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_StormData",
+      "source": "Storm Data",
+      "target": "ข้อมูลพายุ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_StormData1",
+      "source": "Storm Data collected from Alpha Storm via RUBY.\n\nUse in D-Cipher to decrypt information. Provides Storm Protection. Generates Counterhack Key Alpha after Second Level of Storm Protection has been gained.\n\nCan be researched for Bytes.",
+      "target": "ข้อมูลพายุที่เก็บจากพายุแอลฟาด้วย RUBY\n\nใช้ในเครื่อง D-Cipher เพื่อถอดรหัสข้อมูล ช่วยเพิ่มเกราะป้องกันพายุ และสร้างคีย์แฮ็กกลับแอลฟาหลังจากได้รับเกราะป้องกันพายุระดับที่ 2\n\nสามารถนำไปวิจัยเพื่อรับไบต์ได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_StormData2",
+      "source": "Storm Data collected from Delta Storm via RUBY.\n\nUse in D-Cipher to decrypt information. Provides Storm Protection. Generates Counterhack Key Delta after Second Level of Storm Protection has been gained.\n\nCan be researched for Bytes.",
+      "target": "ข้อมูลพายุที่เก็บจากพายุเดลตาด้วย RUBY\n\nใช้ในเครื่อง D-Cipher เพื่อถอดรหัสข้อมูล ช่วยเพิ่มเกราะป้องกันพายุ และสร้างคีย์แฮ็กกลับเดลตาหลังจากได้รับเกราะป้องกันพายุระดับที่ 2\n\nสามารถนำไปวิจัยเพื่อรับไบต์ได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_StormData3",
+      "source": "Storm Data collected from Zeta Storm via RUBY.\n\nUse in D-Cipher to decrypt information. Provides Storm Protection. Generates Counterhack Key Zeta after Second Level of Storm Protection has been gained.\n\nCan be researched for Bytes.",
+      "target": "ข้อมูลพายุที่เก็บจากพายุซีตาด้วย RUBY\n\nใช้ในเครื่อง D-Cipher เพื่อถอดรหัสข้อมูล ช่วยเพิ่มเกราะป้องกันพายุ และสร้างคีย์แฮ็กกลับซีตาหลังจากได้รับเกราะป้องกันพายุระดับที่ 2\n\nสามารถนำไปวิจัยเพื่อรับไบต์ได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_StormData",
+      "source": "Storm Data collected from a Storm in the Sylva System via RUBY.\n\nCompatible with Research Chamber. Can be researched for Bytes.",
+      "target": "ข้อมูลพายุที่เก็บจากพายุในระบบดาวซิลวาด้วย RUBY\n\nใช้งานร่วมกับห้องวิจัยได้ สามารถนำไปวิจัยเพื่อรับไบต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_StormData3_Name_AllCaps",
+      "source": "ZETA STORM DATA",
+      "target": "ข้อมูลพายุซีตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_StormData3_Name",
+      "source": "Zeta Storm Data",
+      "target": "ข้อมูลพายุซีตา",
+      "status": "reviewed"
+    }
+  ]
+}

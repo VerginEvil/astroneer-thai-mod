@@ -1,0 +1,2591 @@
+{
+  "namespace": "Items",
+  "entries": [
+    {
+      "key": "Description_Splitter",
+      "source": "A console for monitoring and managing power flow. Can be used to combine or split two lines of power flow.",
+      "target": "คอนโซลสำหรับตรวจสอบและจัดการการไหลของพลังงาน ใช้รวมหรือแยกสายพลังงานสองเส้นได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_MediumDrillHead3",
+      "source": "A drill head that attaches to rovers. Capable of drilling through all terrain.\n\nDraws 1U/s power while active.",
+      "target": "หัวเจาะสำหรับติดตั้งบนรถสำรวจ สามารถเจาะผ่านพื้นผิวทุกประเภทได้\n\nใช้พลังงาน 1U/s ขณะทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_MediumDrillHead1",
+      "source": "A drill head that attaches to rovers. Capable of drilling through hard terrain.\n\nDraws 1U/s power while active.",
+      "target": "หัวเจาะสำหรับติดตั้งบนรถสำรวจ สามารถเจาะผ่านพื้นผิวที่แข็งได้\n\nใช้พลังงาน 1U/s ขณะทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_MediumDrillHead2",
+      "source": "A drill head that attaches to rovers. Capable of drilling through harder terrain.\n\nDraws 1U/s power while active.",
+      "target": "หัวเจาะสำหรับติดตั้งบนรถสำรวจ สามารถเจาะผ่านพื้นผิวที่แข็งมากได้\n\nใช้พลังงาน 1U/s ขณะทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Shelter",
+      "source": "A permanent base. Shelters provides a save point, power and oxygen.\n\nProduces 1U/s.",
+      "target": "ฐานถาวร ที่พักพิงเป็นจุดบันทึกเกม ให้พลังงานและออกซิเจน\n\nผลิตพลังงาน 1U/s",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_AutoArmPlatformGeneral",
+      "source": "A platform with an extended frame designed to support auto arms.",
+      "target": "แพลตฟอร์มที่มีโครงยื่นออกมา ออกแบบมาเพื่อรองรับแขนกลอัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_RoverSeat",
+      "source": "A portable seat for connecting to rovers and shuttles.",
+      "target": "เบาะนั่งพกพาสำหรับติดตั้งบนรถสำรวจและกระสวยอวกาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_RecreationalSphere",
+      "source": "A recreation item that can also trigger motion sensors.",
+      "target": "ไอเทมสันทนาการที่สามารถกระตุ้นเซนเซอร์ตรวจจับการเคลื่อนไหวได้ด้วย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_SensorDefault",
+      "source": "A sensor object that includes Reaction Slots that can remotely activate usable items.",
+      "target": "อุปกรณ์เซนเซอร์ที่มีสล็อตตอบสนองสำหรับสั่งเปิดใช้งานไอเทมจากระยะไกล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Drone",
+      "source": "AERIAL ASSISTANT",
+      "target": "ผู้ช่วยทางอากาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Drone_CM",
+      "source": "AERO",
+      "target": "แอโร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_AlignmentMod",
+      "source": "ALIGNMENT MOD",
+      "target": "มอดปรับแนวระดับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_AutoArm",
+      "source": "AUTO ARM",
+      "target": "แขนกลอัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_AutoExtractor",
+      "source": "AUTO EXTRACTOR",
+      "target": "เครื่องสกัดแร่อัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_AutomationItem",
+      "source": "AUTOMATION ITEM",
+      "target": "อุปกรณ์ระบบอัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Drone_CM",
+      "source": "Aero",
+      "target": "แอโร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AlignmentMod",
+      "source": "Alignment Mod",
+      "target": "มอดปรับแนวระดับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_FixedAlignment",
+      "source": "Aligns terrain deformation to the curvature of the planet. Attach to the Terrain Tool to activate.\n\nDraws 0.5U/s power while active.",
+      "target": "ปรับการขุดแต่งภูมิประเทศให้ขนานกับความโค้งของดาวเคราะห์ ติดตั้งกับเครื่องปรับภูมิประเทศเพื่อใช้งาน\n\nใช้พลังงาน 0.5U/s ขณะทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_InhibitorMod",
+      "source": "Allows collection of resources while preventing terrain deformation. Attach to the Terrain Tool to activate.\n\nDraws 0.2U/s power while active.",
+      "target": "ช่วยให้เก็บทรัพยากรได้โดยไม่ทำให้ภูมิประเทศเปลี่ยนแปลง ติดตั้งกับเครื่องปรับภูมิประเทศเพื่อใช้งาน\n\nใช้พลังงาน 0.2U/s ขณะทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Winch",
+      "source": "An experiment that went horribly wrong...\n\n...or...right? >_> ",
+      "target": "การทดลองที่ผิดพลาดอย่างมหันต์...\n\n...หรือ...สำเร็จกันนะ? >_> ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Paver",
+      "source": "Attach to a rover to create roads wherever they are needed. Requires a Soil Canister.\n\nDraws 1U/s power while active.",
+      "target": "ติดตั้งบนรถสำรวจเพื่อสร้างถนนได้ทุกที่ที่ต้องการ ต้องใช้คู่กับถังบรรจุดิน\n\nใช้พลังงาน 1U/s ขณะทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AutoArm",
+      "source": "Auto Arm",
+      "target": "แขนกลอัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AutoExtractor",
+      "source": "Auto Extractor",
+      "target": "เครื่องสกัดแร่อัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_AutoArm",
+      "source": "Automatically transfers small items placed inside its input volume to its output volume.\n\nDraws 1U/s power while active.",
+      "target": "เคลื่อนย้ายไอเทมขนาดเล็กจากพื้นที่รับเข้าไปยังพื้นที่ส่งออกโดยอัตโนมัติ\n\nใช้พลังงาน 1U/s ขณะทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Cheat_Plinth_Backpack",
+      "source": "BACKPACK PRINTER PLINTH",
+      "target": "แท่นเสกเครื่องพิมพ์เป้สะพายหลัง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_BaseBuildingUtility",
+      "source": "BASE BUILDING ITEM",
+      "target": "อุปกรณ์สร้างฐาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Gamepiece_Basic01",
+      "source": "BASIC TYPE 01",
+      "target": "แบบพื้นฐาน 01",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Gamepiece_Basic02",
+      "source": "BASIC TYPE 02",
+      "target": "แบบพื้นฐาน 02",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_BeachBall",
+      "source": "BEACH BALL",
+      "target": "ลูกบอลชายหาด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCAPS_BeaconSmall",
+      "source": "BEACON",
+      "target": "บีคอน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Gamepiece_Bishop01",
+      "source": "BISHOP TYPE 01",
+      "target": "บิชอป แบบ 01",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Gamepiece_Bishop02",
+      "source": "BISHOP TYPE 02",
+      "target": "บิชอป แบบ 02",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_BoostMod",
+      "source": "BOOST MOD",
+      "target": "มอดเร่งความเร็ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_PrinterBackpack",
+      "source": "Backpack Printer",
+      "target": "เครื่องพิมพ์เป้สะพายหลัง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_CheatPlinth_Backpack",
+      "source": "Backpack Printer Plinth",
+      "target": "แท่นเสกเครื่องพิมพ์เป้สะพายหลัง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_BeachBall",
+      "source": "Beach Ball",
+      "target": "ลูกบอลชายหาด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_BeaconSmall",
+      "source": "Beacon",
+      "target": "บีคอน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_BoostMod",
+      "source": "Boost Mod",
+      "target": "มอดเร่งความเร็ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_TetherBundle",
+      "source": "Bundle of Tethers that extends your oxygen network when connected to an Oxygenator.",
+      "target": "ชุดสายเชื่อมออกซิเจนสำหรับขยายเครือข่ายออกซิเจนเมื่อเชื่อมต่อกับเครื่องผลิตออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Glowstick",
+      "source": "Bundle of temporary light sources to assist with navigation.",
+      "target": "ชุดแหล่งกำเนิดแสงชั่วคราวสำหรับช่วยในการนำทาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "PrinterCategoryFilter_UI_ItemLabel",
+      "source": "CATEGORY BASE ITEM",
+      "target": "ไอเทมฐานหมวดหมู่",
+      "status": "reviewed"
+    },
+    {
+      "key": "PrinterCategoryFilter_FilterLabel",
+      "source": "CATEGORY FILTER STATE",
+      "target": "สถานะตัวกรองหมวดหมู่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Consumable",
+      "source": "CONSUMABLE",
+      "target": "ใช้แล้วหมดไป",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Printers",
+      "source": "CRAFTING ITEM",
+      "target": "อุปกรณ์สร้างไอเทม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_CrashedDropship",
+      "source": "CRASHED DROPSHIP",
+      "target": "ยานขนส่งที่ตก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_CreativeItem",
+      "source": "CREATIVE ITEM",
+      "target": "ไอเทมโหมดสร้างสรรค์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_LargeFogHorn",
+      "source": "Can be attached to modules and rovers. Can be triggered directly or remotely.",
+      "target": "สามารถติดตั้งบนโมดูลและรถสำรวจ สั่งส่งเสียงได้ทั้งโดยตรงและจากระยะไกล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_HornT2-01",
+      "source": "Can be attached to modules and rovers. Triggered directly or remotely.",
+      "target": "สามารถติดตั้งบนโมดูลและรถสำรวจ สั่งส่งเสียงได้โดยตรงหรือจากระยะไกล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_PowerCellsSmall",
+      "source": "Consumable Item that increases your power capacity.",
+      "target": "ไอเทมแบบใช้แล้วหมดไปที่ช่วยเพิ่มความจุพลังงานของคุณ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_ConsumableJumpjet",
+      "source": "Consumable device that provides an additional boost when jumping.\n\nProvides 50 boosts.",
+      "target": "อุปกรณ์แบบใช้แล้วหมดไปที่ช่วยเพิ่มแรงส่งขณะกระโดด\n\nใช้ได้ 50 ครั้ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_LargeActiveStorageBoard",
+      "source": "Convertible Storage with slots that can be activated.",
+      "target": "ชั้นเก็บของแบบปรับได้ที่มีสล็อตสั่งเปิดใช้งานได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_MediumShredder",
+      "source": "Converts shreddable items into scrap that can be traded for resources via the Trade Platform. \n\nDraws 5U/s power while active.",
+      "target": "ย่อยสลายไอเทมที่ย่อยได้ให้เป็นเศษวัสดุเพื่อนำไปแลกทรัพยากรผ่านแพลตฟอร์มการค้า\n\nใช้พลังงาน 5U/s ขณะทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_SolarArray",
+      "source": "Converts sunlight into a high amount of power. \n\nProduces 14U/s.",
+      "target": "แปลงแสงอาทิตย์เป็นพลังงานปริมาณมาก\n\nผลิตพลังงาน 14U/s",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Solar",
+      "source": "Converts sunlight into power.",
+      "target": "แปลงแสงอาทิตย์เป็นพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Solar_Small",
+      "source": "Converts sunlight into power. \n\nProduces 1U/s.",
+      "target": "แปลงแสงอาทิตย์เป็นพลังงาน\n\nผลิตพลังงาน 1U/s",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_MediumSolarPanel",
+      "source": "Converts sunlight into power. \n\nProduces 4U/s.",
+      "target": "แปลงแสงอาทิตย์เป็นพลังงาน\n\nผลิตพลังงาน 4U/s",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Solar_Large",
+      "source": "Converts sunlight into power. \n\nProduces 9U/s.",
+      "target": "แปลงแสงอาทิตย์เป็นพลังงาน\n\nผลิตพลังงาน 9U/s",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Wind",
+      "source": "Converts wind energy into power.",
+      "target": "แปลงพลังงานลมเป็นพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_WindTurbineSmall",
+      "source": "Converts wind into power. \n\nProduces 1.5U/s.",
+      "target": "แปลงลมเป็นพลังงาน\n\nผลิตพลังงาน 1.5U/s",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_LargeWindTurbine",
+      "source": "Converts wind into power. \n\nProduces 10U/s.",
+      "target": "แปลงลมเป็นพลังงาน\n\nผลิตพลังงาน 10U/s",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_XLWindTurbine",
+      "source": "Converts wind into power. \n\nProduces 17U/s.",
+      "target": "แปลงลมเป็นพลังงาน\n\nผลิตพลังงาน 17U/s",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_MediumWindTurbine",
+      "source": "Converts wind into power. \n\nProduces 5U/s.",
+      "target": "แปลงลมเป็นพลังงาน\n\nผลิตพลังงาน 5U/s",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_CrashedDropship",
+      "source": "Crashed Dropship",
+      "target": "ยานขนส่งที่ตก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_LevelingBlock",
+      "source": "Creates terrain that aligns to the voxel grid.",
+      "target": "สร้างพื้นดินที่จัดแนวตรงตามตารางวอกเซล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_BeaconSmall",
+      "source": "Customizable Compass marker to assist with navigation.",
+      "target": "หมุดหมายบนเข็มทิศที่ปรับแต่งได้เพื่อช่วยในการนำทาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_DeliveryAirbag",
+      "source": "DELIVERY AIRBAG",
+      "target": "ถุงลมนิรภัยส่งของ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Gamepiece_Double01",
+      "source": "DOUBLE TYPE 01",
+      "target": "หมากคู่ แบบ 01",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Gamepiece_Double02",
+      "source": "DOUBLE TYPE 02",
+      "target": "หมากคู่ แบบ 02",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_DrillAugment1",
+      "source": "DRILL MOD 1",
+      "target": "มอดเจาะ 1",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_DrillAugment2",
+      "source": "DRILL MOD 2",
+      "target": "มอดเจาะ 2",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_DrillAugment3",
+      "source": "DRILL MOD 3",
+      "target": "มอดเจาะ 3",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_DrillHead1",
+      "source": "DRILL STRENGTH 1",
+      "target": "หัวเจาะระดับ 1",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_DrillHead2",
+      "source": "DRILL STRENGTH 2",
+      "target": "หัวเจาะระดับ 2",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_DrillHead3",
+      "source": "DRILL STRENGTH 3",
+      "target": "หัวเจาะระดับ 3",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Dynamite",
+      "source": "DYNAMITE",
+      "target": "ไดนาไมต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_DeliveryAirbag",
+      "source": "Delivery Airbag",
+      "target": "ถุงลมนิรภัยส่งของ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_TerrainAnalyzer",
+      "source": "Detects and isolates terrain colors. Attach to the Terrain Tool to activate.\n\nDraws 0.5U/s power while active.",
+      "target": "ตรวจจับและแยกสีของพื้นดิน ติดตั้งกับเครื่องปรับภูมิประเทศเพื่อใช้งาน\n\nใช้พลังงาน 0.5U/s ขณะทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_DrillAugment1",
+      "source": "Drill Mod 1",
+      "target": "มอดเจาะ 1",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_DrillAugment2",
+      "source": "Drill Mod 2",
+      "target": "มอดเจาะ 2",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_DrillAugment3",
+      "source": "Drill Mod 3",
+      "target": "มอดเจาะ 3",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_DrillHead1",
+      "source": "Drill Strength 1",
+      "target": "หัวเจาะระดับ 1",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_DrillHead2",
+      "source": "Drill Strength 2",
+      "target": "หัวเจาะระดับ 2",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_DrillHead3",
+      "source": "Drill Strength 3",
+      "target": "หัวเจาะระดับ 3",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_RTG",
+      "source": "Durable power source that requires no fuel management. \n\nProduces 4U/s.",
+      "target": "แหล่งพลังงานทนทานที่ไม่ต้องคอยเติมเชื้อเพลิง\n\nผลิตพลังงาน 4U/s",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_SRTG",
+      "source": "Durable power source that requires no fuel management. Available as rewards from EXO Dynamics or rarely found in wrecks.\n\nProduces 1U/s.",
+      "target": "แหล่งพลังงานทนทานที่ไม่ต้องคอยเติมเชื้อเพลิง ได้รับเป็นรางวัลจาก EXO Dynamics หรือพบได้ยากตามซากยาน\n\nผลิตพลังงาน 1U/s",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Dynamite",
+      "source": "Dynamite",
+      "target": "ไดนาไมต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_GatewayKey",
+      "source": "EMBEDDED IN A\nTRUNCATED\nPENTACHORON",
+      "target": "ฝังอยู่ภายใน\nเพนทาโครอน\nแบบตัดปลาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_DrillHead",
+      "source": "EXCAVATION ITEM",
+      "target": "อุปกรณ์ขุดเจาะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_ExplorationItem",
+      "source": "EXPLORATION ITEM",
+      "target": "อุปกรณ์สำรวจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Extenders",
+      "source": "EXTENDERS",
+      "target": "สายต่อพ่วง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Platform_XL_Arch",
+      "source": "EXTRA LARGE ARCH PLATFORM",
+      "target": "แพลตฟอร์มซุ้มขนาดใหญ่พิเศษ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Platform_XL_Curve",
+      "source": "EXTRA LARGE CURVED PLATFORM",
+      "target": "แพลตฟอร์มโค้งขนาดใหญ่พิเศษ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_ExtraLargePlatformA",
+      "source": "EXTRA LARGE PLATFORM A",
+      "target": "แพลตฟอร์มขนาดใหญ่พิเศษ A",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_ExtraLargePlatformB",
+      "source": "EXTRA LARGE PLATFORM B",
+      "target": "แพลตฟอร์มขนาดใหญ่พิเศษ B",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_ExtraLargePlatformC",
+      "source": "EXTRA LARGE PLATFORM C",
+      "target": "แพลตฟอร์มขนาดใหญ่พิเศษ C",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Platform_XL-C",
+      "source": "EXTRA LARGE PLATFORM C",
+      "target": "แพลตฟอร์มขนาดใหญ่พิเศษ C",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_ExtraLargeStorage",
+      "source": "EXTRA LARGE STORAGE",
+      "target": "ชั้นเก็บของขนาดใหญ่พิเศษ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_AutoExtractor",
+      "source": "Efficiently extracts Resources over time without removing terrain.\n\nDraws 8U/s power while active.",
+      "target": "สกัดทรัพยากรอย่างมีประสิทธิภาพอย่างต่อเนื่องโดยไม่ขุดทำลายพื้นดิน\n\nใช้พลังงาน 8U/s ขณะทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Extenders",
+      "source": "Extenders",
+      "target": "สายต่อพ่วง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Platform_XL_Arch",
+      "source": "Extra Large Arch Platform",
+      "target": "แพลตฟอร์มซุ้มขนาดใหญ่พิเศษ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Platform_XL_Curve",
+      "source": "Extra Large Curved Platform",
+      "target": "แพลตฟอร์มโค้งขนาดใหญ่พิเศษ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_ExtraLargePlatformA",
+      "source": "Extra Large Platform A",
+      "target": "แพลตฟอร์มขนาดใหญ่พิเศษ A",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_ExtraLargePlatformB",
+      "source": "Extra Large Platform B",
+      "target": "แพลตฟอร์มขนาดใหญ่พิเศษ B",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_ExtraLargePlatformC",
+      "source": "Extra Large Platform C",
+      "target": "แพลตฟอร์มขนาดใหญ่พิเศษ C",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Platform_XL-C",
+      "source": "Extra Large Platform C",
+      "target": "แพลตฟอร์มขนาดใหญ่พิเศษ C",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_ExtraLargeStorage",
+      "source": "Extra Large Storage",
+      "target": "ชั้นเก็บของขนาดใหญ่พิเศษ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Shelter_T2",
+      "source": "FIELD SHELTER",
+      "target": "ที่พักพิงภาคสนาม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Platform_Chessboard",
+      "source": "FIGURINE PLATFORM",
+      "target": "แพลตฟอร์มฟิกเกอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Fireworks",
+      "source": "FIREWORKS",
+      "target": "พลุสัญญาณ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Floodlight",
+      "source": "FLOODLIGHT",
+      "target": "ไฟสปอตไลต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Shelter_T2",
+      "source": "Field Shelter",
+      "target": "ที่พักพิงภาคสนาม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Platform_Chessboard",
+      "source": "Figurine Platform",
+      "target": "แพลตฟอร์มฟิกเกอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Fireworks",
+      "source": "Fireworks",
+      "target": "พลุสัญญาณ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Floodlight",
+      "source": "Floodlight",
+      "target": "ไฟสปอตไลต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_GatewayKey",
+      "source": "GEOMETRIC TRIPTYCH",
+      "target": "วัตถุเรขาคณิตสามส่วน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Glowstick",
+      "source": "GLOWSTICK",
+      "target": "แท่งเรืองแสง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_GlowstickBundle",
+      "source": "GLOWSTICKS",
+      "target": "ชุดแท่งเรืองแสง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Drone_CM",
+      "source": "GRAVITY GOT YOU DOWN? GET A BETTER VIEW WITH EXO’S LATEST COMPANION DRONE!",
+      "target": "แรงโน้มถ่วงทำให้ลำบากอยู่หรือเปล่า? มองให้กว้างขึ้นด้วยโดรนคู่ใจรุ่นล่าสุดจาก EXO!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_GatewayKey",
+      "source": "Geometric Triptych",
+      "target": "วัตถุเรขาคณิตสามส่วน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Glowstick",
+      "source": "Glowstick",
+      "target": "แท่งเรืองแสง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_GlowstickBundle",
+      "source": "Glowsticks",
+      "target": "ชุดแท่งเรืองแสง",
+      "status": "reviewed"
+    },
+    {
+      "key": "PrinterCategoryFilter_UI_Option_Filtered",
+      "source": "HIDDEN",
+      "target": "ซ่อนอยู่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Gamepiece",
+      "source": "HOLOGRAPHIC FIGURINE",
+      "target": "ฟิกเกอร์โฮโลแกรม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_HydrazineJetpack",
+      "source": "HYDRAZINE JET PACK",
+      "target": "เจ็ตแพ็กไฮดราซีน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_HydrazineThruster",
+      "source": "HYDRAZINE THRUSTER",
+      "target": "เครื่องขับดันไฮดราซีน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Gamepiece",
+      "source": "Holographic Figurine",
+      "target": "ฟิกเกอร์โฮโลแกรม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_HydrazineJetpack",
+      "source": "Hydrazine Jet Pack",
+      "target": "เจ็ตแพ็กไฮดราซีน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_HydrazineThruster",
+      "source": "Hydrazine Thruster",
+      "target": "เครื่องขับดันไฮดราซีน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_IlluminationItem",
+      "source": "ILLUMINATION ITEM",
+      "target": "อุปกรณ์ส่องสว่าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_CheatPlinth_Ingredient",
+      "source": "INGREDIENT PLINTH",
+      "target": "แท่นเสกวัตถุดิบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_InhibitorMod",
+      "source": "INHIBITOR MOD",
+      "target": "มอดยับยั้ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_BoostMod",
+      "source": "Increases deformation speed. Attach to the Terrain Tool to activate.\n\nDraws 0.75U/s power while active.",
+      "target": "เพิ่มความเร็วในการปรับแต่งภูมิประเทศ ติดตั้งกับเครื่องปรับภูมิประเทศเพื่อใช้งาน\n\nใช้พลังงาน 0.75U/s ขณะทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_CheatPlinth_Ingredient",
+      "source": "Ingredient Plinth",
+      "target": "แท่นเสกวัตถุดิบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_InhibitorMod",
+      "source": "Inhibitor Mod",
+      "target": "มอดยับยั้ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Gamepiece_King01",
+      "source": "KING TYPE 01",
+      "target": "คิง แบบ 01",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Gamepiece_King02",
+      "source": "KING TYPE 02",
+      "target": "คิง แบบ 02",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Gamepiece_Knight01",
+      "source": "KNIGHT TYPE 01",
+      "target": "ม้า แบบ 01",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Gamepiece_Knight02",
+      "source": "KNIGHT TYPE 02",
+      "target": "ม้า แบบ 02",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LandingPad",
+      "source": "LANDING PAD",
+      "target": "ลานจอดยาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LargeActiveStorageBoard",
+      "source": "LARGE ACTIVE STORAGE",
+      "target": "ชั้นเก็บของสั่งการขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_BatteryLarge",
+      "source": "LARGE BATTERY",
+      "target": "แบตเตอรี่ขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Platform_Large_Curve",
+      "source": "LARGE CURVED PLATFORM",
+      "target": "แพลตฟอร์มโค้งขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_AutoArmPlatform_Single",
+      "source": "LARGE EXTENDED PLATFORM",
+      "target": "แพลตฟอร์มต่อขยายขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Horn_T3-01",
+      "source": "LARGE FOG HORN",
+      "target": "แตรหมอกขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Platform_Lg_Hoop_A",
+      "source": "LARGE HOOP PLATFORM A",
+      "target": "แพลตฟอร์มซุ้มห่วงขนาดใหญ่ A",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Platform_Lg_Hoop_B",
+      "source": "LARGE HOOP PLATFORM B",
+      "target": "แพลตฟอร์มซุ้มห่วงขนาดใหญ่ B",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LargePlatformA",
+      "source": "LARGE PLATFORM A",
+      "target": "แพลตฟอร์มขนาดใหญ่ A",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LargePlatformB",
+      "source": "LARGE PLATFORM B",
+      "target": "แพลตฟอร์มขนาดใหญ่ B",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LargePlatformC",
+      "source": "LARGE PLATFORM C",
+      "target": "แพลตฟอร์มขนาดใหญ่ C",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_PrinterCatagoryFilter_T3",
+      "source": "LARGE PRINT FILTER",
+      "target": "ตัวกรองพิมพ์ขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_PrinterLarge",
+      "source": "LARGE PRINTER",
+      "target": "เครื่องพิมพ์ขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "PrinterCategoryFilter_UI_T3CategoryLabel",
+      "source": "LARGE PRINTER CATEGORIES",
+      "target": "หมวดหมู่เครื่องพิมพ์ขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_CheatPlinth_Large",
+      "source": "LARGE PRINTER PLINTH",
+      "target": "แท่นเสกเครื่องพิมพ์ขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_RoverSeatLarge",
+      "source": "LARGE ROVER SEAT",
+      "target": "เบาะรถสำรวจขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_RoverSeatLargeB",
+      "source": "LARGE ROVER SEAT B",
+      "target": "เบาะรถสำรวจขนาดใหญ่ B",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LargeSensorHoopA",
+      "source": "LARGE SENSOR HOOP A",
+      "target": "ห่วงเซนเซอร์ขนาดใหญ่ A",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LargeSensorHoopB",
+      "source": "LARGE SENSOR HOOP B",
+      "target": "ห่วงเซนเซอร์ขนาดใหญ่ B",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LargeSensorRing",
+      "source": "LARGE SENSOR RING",
+      "target": "วงแหวนเซนเซอร์ขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_ShuttleSeatLarge",
+      "source": "LARGE SHUTTLE SEAT",
+      "target": "เบาะกระสวยอวกาศขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_SolarLarge",
+      "source": "LARGE SOLAR PANEL",
+      "target": "แผงโซลาร์เซลล์ขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Platform_Large_Stacked",
+      "source": "LARGE STACKED PLATFORM",
+      "target": "แพลตฟอร์มซ้อนชั้นขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Horn_T3-02",
+      "source": "LARGE STARSHIP HORN",
+      "target": "แตรยานอวกาศขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LargeStorage",
+      "source": "LARGE STORAGE",
+      "target": "ชั้นเก็บของขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Storage_Ring_Large",
+      "source": "LARGE STORAGE RING",
+      "target": "วงแหวนเก็บของขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_StorageSilo_Large-A",
+      "source": "LARGE STORAGE SILO A",
+      "target": "ไซโลเก็บของขนาดใหญ่ A",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_StorageSilo_Large-B",
+      "source": "LARGE STORAGE SILO B",
+      "target": "ไซโลเก็บของขนาดใหญ่ B",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Platform_Large_T",
+      "source": "LARGE T-PLATFORM",
+      "target": "แพลตฟอร์มรูปตัว T ขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LargeWindTurbine",
+      "source": "LARGE WIND TURBINE",
+      "target": "กังหันลมขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LevelingBlock",
+      "source": "LEVELING BLOCK",
+      "target": "บล็อกปรับระดับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_LandingPad",
+      "source": "Landing Pad",
+      "target": "ลานจอดยาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_LargeActiveStorageBoard",
+      "source": "Large Active Storage",
+      "target": "ชั้นเก็บของสั่งการขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_BatteryLarge",
+      "source": "Large Battery",
+      "target": "แบตเตอรี่ขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Platform_Large_Curve",
+      "source": "Large Curved Platform",
+      "target": "แพลตฟอร์มโค้งขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AutoArmPlatform_Single",
+      "source": "Large Extended Platform",
+      "target": "แพลตฟอร์มต่อขยายขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Horn_T3-01",
+      "source": "Large Fog Horn",
+      "target": "แตรหมอกขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Platform_Lg_Hoop_A",
+      "source": "Large Hoop Platform A",
+      "target": "แพลตฟอร์มซุ้มห่วงขนาดใหญ่ A",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Platform_Lg_Hoop_B",
+      "source": "Large Hoop Platform B",
+      "target": "แพลตฟอร์มซุ้มห่วงขนาดใหญ่ B",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_LargePlatformA",
+      "source": "Large Platform A",
+      "target": "แพลตฟอร์มขนาดใหญ่ A",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_LargePlatformB",
+      "source": "Large Platform B",
+      "target": "แพลตฟอร์มขนาดใหญ่ B",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_LargePlatformC",
+      "source": "Large Platform C",
+      "target": "แพลตฟอร์มขนาดใหญ่ C",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_PrinterCatagoryFilter_T3",
+      "source": "Large Print Filter",
+      "target": "ตัวกรองพิมพ์ขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_PrinterLarge",
+      "source": "Large Printer",
+      "target": "เครื่องพิมพ์ขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_CheatPlinth_Large",
+      "source": "Large Printer Plinth",
+      "target": "แท่นเสกเครื่องพิมพ์ขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_RoverSeatLarge",
+      "source": "Large Rover Seat",
+      "target": "เบาะรถสำรวจขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_RoverSeatLargeB",
+      "source": "Large Rover Seat B",
+      "target": "เบาะรถสำรวจขนาดใหญ่ B",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_LargeSensorHoopA",
+      "source": "Large Sensor Hoop A",
+      "target": "ห่วงเซนเซอร์ขนาดใหญ่ A",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_LargeSensorHoopB",
+      "source": "Large Sensor Hoop B",
+      "target": "ห่วงเซนเซอร์ขนาดใหญ่ B",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_LargeSensorRing",
+      "source": "Large Sensor Ring",
+      "target": "วงแหวนเซนเซอร์ขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_ShuttleSeatLarge",
+      "source": "Large Shuttle Seat",
+      "target": "เบาะกระสวยอวกาศขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_SolarLarge",
+      "source": "Large Solar Panel",
+      "target": "แผงโซลาร์เซลล์ขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Platform_Larget_Stacked",
+      "source": "Large Stacked Platform",
+      "target": "แพลตฟอร์มซ้อนชั้นขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Horn_T3-02",
+      "source": "Large Starship Horn",
+      "target": "แตรยานอวกาศขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_LargeStorage",
+      "source": "Large Storage",
+      "target": "ชั้นเก็บของขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Storage_Ring_Large",
+      "source": "Large Storage Ring",
+      "target": "วงแหวนเก็บของขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_StorageSilo_Large-A",
+      "source": "Large Storage Silo A",
+      "target": "ไซโลเก็บของขนาดใหญ่ A",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_StorageSilo_Large-B",
+      "source": "Large Storage Silo B",
+      "target": "ไซโลเก็บของขนาดใหญ่ B",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Platform_Large_T",
+      "source": "Large T-Platform",
+      "target": "แพลตฟอร์มรูปตัว T ขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_LargeWindTurbine",
+      "source": "Large Wind Turbine",
+      "target": "กังหันลมขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_LevelingBlock",
+      "source": "Leveling Block",
+      "target": "บล็อกปรับระดับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_LOD_Anchor",
+      "source": "Locks the resolution of the surrounding terrain at the highest level of detail.",
+      "target": "ล็อกความละเอียดของภูมิประเทศโดยรอบไว้ที่ระดับรายละเอียดสูงสุด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_MediumBattery",
+      "source": "MEDIUM BATTERY",
+      "target": "แบตเตอรี่ขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Horn_T2-01",
+      "source": "MEDIUM BUGGY HORN",
+      "target": "แตรรถบักกี้ขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_MediumCanister",
+      "source": "MEDIUM CANISTER",
+      "target": "ถังบรรจุขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_MediumGenerator",
+      "source": "MEDIUM GENERATOR",
+      "target": "เครื่องปั่นไฟขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Platform_Med_Hoop_A",
+      "source": "MEDIUM HOOP PLATFORM A",
+      "target": "แพลตฟอร์มซุ้มห่วงขนาดกลาง A",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Platform_Med_Hoop_B",
+      "source": "MEDIUM HOOP PLATFORM B",
+      "target": "แพลตฟอร์มซุ้มห่วงขนาดกลาง B",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Allcaps_MediumPlatformA",
+      "source": "MEDIUM PLATFORM A",
+      "target": "แพลตฟอร์มขนาดกลาง A",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Allcaps_MediumPlatformB",
+      "source": "MEDIUM PLATFORM B",
+      "target": "แพลตฟอร์มขนาดกลาง B",
+      "status": "reviewed"
+    },
+    {
+      "key": "NameAllCapsMediumPlatformC",
+      "source": "MEDIUM PLATFORM C",
+      "target": "แพลตฟอร์มขนาดกลาง C",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Platform_Med-C",
+      "source": "MEDIUM PLATFORM C",
+      "target": "แพลตฟอร์มขนาดกลาง C",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_PrinterCatagoryFilter_T2",
+      "source": "MEDIUM PRINT FILTER",
+      "target": "ตัวกรองพิมพ์ขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_PrinterMedium",
+      "source": "MEDIUM PRINTER",
+      "target": "เครื่องพิมพ์ขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "PrinterCategoryFilter_UI_T2CategoryLabel",
+      "source": "MEDIUM PRINTER CATEGORIES",
+      "target": "หมวดหมู่เครื่องพิมพ์ขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_CheatPlinth_Medium",
+      "source": "MEDIUM PRINTER PLINTH",
+      "target": "แท่นเสกเครื่องพิมพ์ขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_MediumSensorArch",
+      "source": "MEDIUM SENSOR ARCH",
+      "target": "ซุ้มเซนเซอร์ขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_MediumShredder",
+      "source": "MEDIUM SHREDDER",
+      "target": "เครื่องย่อยสลายขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_MediumSolarPanel",
+      "source": "MEDIUM SOLAR PANEL",
+      "target": "แผงโซลาร์เซลล์ขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Platform_Medium_Stacked",
+      "source": "MEDIUM STACKED PLATFORM",
+      "target": "แพลตฟอร์มซ้อนชั้นขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_MediumStorage",
+      "source": "MEDIUM STORAGE",
+      "target": "ชั้นเก็บของขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Storage_Ring_Med",
+      "source": "MEDIUM STORAGE RING",
+      "target": "วงแหวนเก็บของขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_StorageSiloMedium",
+      "source": "MEDIUM STORAGE SILO",
+      "target": "ไซโลเก็บของขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Platform_Med_T",
+      "source": "MEDIUM T-PLATFORM",
+      "target": "แพลตฟอร์มรูปตัว T ขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Horn_T2-02",
+      "source": "MEDIUM TRUCK HORN",
+      "target": "แตรรถบรรทุกขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_MediumWindTurine",
+      "source": "MEDIUM WIND TURBINE",
+      "target": "กังหันลมขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_MediumBattery",
+      "source": "Medium Battery",
+      "target": "แบตเตอรี่ขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Horn_T2-01",
+      "source": "Medium Buggy Horn",
+      "target": "แตรรถบักกี้ขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_MediumCanister",
+      "source": "Medium Canister",
+      "target": "ถังบรรจุขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_MediumGenerator",
+      "source": "Medium Generator",
+      "target": "เครื่องปั่นไฟขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Platform_Med_Hoop_A",
+      "source": "Medium Hoop Platform A",
+      "target": "แพลตฟอร์มซุ้มห่วงขนาดกลาง A",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Platform_Med_Hoop_B",
+      "source": "Medium Hoop Platform B",
+      "target": "แพลตฟอร์มซุ้มห่วงขนาดกลาง B",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_MediumPlatformA",
+      "source": "Medium Platform A",
+      "target": "แพลตฟอร์มขนาดกลาง A",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_MediumPlatformB",
+      "source": "Medium Platform B",
+      "target": "แพลตฟอร์มขนาดกลาง B",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Platform_Med-C",
+      "source": "Medium Platform C",
+      "target": "แพลตฟอร์มขนาดกลาง C",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_PrinterCatagoryFilter_T2",
+      "source": "Medium Print Filter",
+      "target": "ตัวกรองพิมพ์ขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_PrinterMedium",
+      "source": "Medium Printer",
+      "target": "เครื่องพิมพ์ขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_CheatPlinth_Medium",
+      "source": "Medium Printer Plinth",
+      "target": "แท่นเสกเครื่องพิมพ์ขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_MediumSensorArch",
+      "source": "Medium Sensor Arch",
+      "target": "ซุ้มเซนเซอร์ขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_MediumShredder",
+      "source": "Medium Shredder",
+      "target": "เครื่องย่อยสลายขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_MediumSolarPanel",
+      "source": "Medium Solar Panel",
+      "target": "แผงโซลาร์เซลล์ขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Platform_Medium_Stacked",
+      "source": "Medium Stacked Platform",
+      "target": "แพลตฟอร์มซ้อนชั้นขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_MediumStorage",
+      "source": "Medium Storage",
+      "target": "ชั้นเก็บของขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Storage_Ring_Med",
+      "source": "Medium Storage Ring",
+      "target": "วงแหวนเก็บของขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_StorageSiloMedium",
+      "source": "Medium Storage Silo",
+      "target": "ไซโลเก็บของขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_MediumPlatformT",
+      "source": "Medium T-Platform",
+      "target": "แพลตฟอร์มรูปตัว T ขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Platform_Med_T",
+      "source": "Medium T-Platform",
+      "target": "แพลตฟอร์มรูปตัว T ขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Horn_T2-02",
+      "source": "Medium Truck Horn",
+      "target": "แตรรถบรรทุกขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_MediumWindTurbine",
+      "source": "Medium Wind Turbine",
+      "target": "กังหันลมขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_TallStorage",
+      "source": "Medium multipurpose storage module. Connection to a stable platform recommended.",
+      "target": "โมดูลเก็บของอเนกประสงค์ขนาดกลาง แนะนำให้เชื่อมต่อกับแพลตฟอร์มที่มั่นคง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_NarrowMod",
+      "source": "NARROW MOD",
+      "target": "มอดหัวแคบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_NarrowMod",
+      "source": "Narrow Mod",
+      "target": "มอดหัวแคบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_OxygenFilters",
+      "source": "OXYGEN FILTERS",
+      "target": "ตัวกรองออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_OxygenGenerator",
+      "source": "OXYGEN GENERATION ITEM",
+      "target": "อุปกรณ์ผลิตออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Tetherbundle",
+      "source": "OXYGEN ITEM",
+      "target": "อุปกรณ์ออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_OxygenStorage",
+      "source": "OXYGEN STORAGE ITEM",
+      "target": "อุปกรณ์เก็บออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_OxygenTank",
+      "source": "OXYGEN TANK",
+      "target": "ถังออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Oxygenator",
+      "source": "OXYGENATOR",
+      "target": "เครื่องผลิตออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_OxygenFilters",
+      "source": "Oxygen Filters",
+      "target": "ตัวกรองออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_OxygenTank",
+      "source": "Oxygen Tank",
+      "target": "ถังออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Oxygenator",
+      "source": "Oxygenator",
+      "target": "เครื่องผลิตออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Packager",
+      "source": "PACKAGER",
+      "target": "เครื่องแพ็กเก็บ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Paver",
+      "source": "PAVER",
+      "target": "เครื่องปูถนน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Gamepiece_Pawn01",
+      "source": "PAWN TYPE 01",
+      "target": "เบี้ย แบบ 01",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Gamepiece_Pawn02",
+      "source": "PAWN TYPE 02",
+      "target": "เบี้ย แบบ 02",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_PersonalMobilityItem",
+      "source": "PERSONAL MOBILITY DEVICE",
+      "target": "อุปกรณ์เคลื่อนที่ส่วนบุคคล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_PortableOxygenator",
+      "source": "PORTABLE OXYGENATOR",
+      "target": "เครื่องผลิตออกซิเจนพกพา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_PowerCellsSmall",
+      "source": "POWER CELLS",
+      "target": "เซลล์พลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_PowerExtender",
+      "source": "POWER EXTENDER",
+      "target": "สายต่อพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_PowerExtenders",
+      "source": "POWER EXTENDERS",
+      "target": "ชุดสายต่อพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_PowerGeneration",
+      "source": "POWER GENERATION ITEM",
+      "target": "อุปกรณ์ผลิตพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_PowerRouting",
+      "source": "POWER ROUTING ITEM",
+      "target": "อุปกรณ์เดินสายพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_PowerStorage",
+      "source": "POWER STORAGE ITEM",
+      "target": "อุปกรณ์เก็บพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_PowerSwitch",
+      "source": "POWER SWITCH",
+      "target": "สวิตช์พลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_VehicleBay",
+      "source": "PRINTS VEHICLES",
+      "target": "พิมพ์ยานพาหนะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_WandererScanner",
+      "source": "PROBE SCANNER",
+      "target": "เครื่องสแกนโพรบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Packager",
+      "source": "Packager",
+      "target": "เครื่องแพ็กเก็บ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Packager",
+      "source": "Packages up Items for easier carrying and transport.",
+      "target": "แพ็กเก็บไอเทมเพื่อให้พกพาและขนส่งได้ง่ายขึ้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Paver",
+      "source": "Paver",
+      "target": "เครื่องปูถนน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_PortableOxygenator",
+      "source": "Portable Oxygenator",
+      "target": "เครื่องผลิตออกซิเจนพกพา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_MediumGenerator",
+      "source": "Portable power source that runs on Carbon. \n\nProduces 9U/s.",
+      "target": "แหล่งพลังงานพกพาที่ใช้คาร์บอนเป็นเชื้อเพลิง\n\nผลิตพลังงาน 9U/s",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Generator",
+      "source": "Portable power source that runs on organic resources. \n\nProduces 2U/s.",
+      "target": "แหล่งพลังงานพกพาที่ใช้สารอินทรีย์เป็นเชื้อเพลิง\n\nผลิตพลังงาน 2U/s",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Shelter_T2",
+      "source": "Portable space base.  Shelters provides a save point, power and oxygen.\n\nProduces 0.5U/s.",
+      "target": "ฐานอวกาศแบบพกพา ที่พักพิงเป็นจุดบันทึกเกม ให้พลังงานและออกซิเจน\n\nผลิตพลังงาน 0.5U/s",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_PowerCellsSmall",
+      "source": "Power Cells",
+      "target": "เซลล์พลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_PowerExtender",
+      "source": "Power Extender",
+      "target": "สายต่อพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_PowerExtenders",
+      "source": "Power Extenders",
+      "target": "ชุดสายต่อพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_PowerSwitch",
+      "source": "Power Switch",
+      "target": "สวิตช์พลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Dynamite",
+      "source": "Powerful explosive for mining, deforming terrain and other applications.",
+      "target": "วัตถุระเบิดพลังสูงสำหรับทำเหมือง ปรับแต่งภูมิประเทศ และใช้งานอื่น ๆ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_PrinterLarge",
+      "source": "Prints extra large items from resources.\n\nDraws 5U/s power while active.",
+      "target": "พิมพ์ไอเทมขนาดใหญ่พิเศษจากทรัพยากร\n\nใช้พลังงาน 5U/s ขณะทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_PrinterMedium",
+      "source": "Prints large items from resources.\n\nDraws 2U/s power while active.",
+      "target": "พิมพ์ไอเทมขนาดใหญ่จากทรัพยากร\n\nใช้พลังงาน 2U/s ขณะทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_PrinterSmall",
+      "source": "Prints small and medium sized Items from Resources.\n\nDraws 1U/s power while active.",
+      "target": "พิมพ์ไอเทมขนาดเล็กและขนาดกลางจากทรัพยากร\n\nใช้พลังงาน 1U/s ขณะทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_PrinterBackpack",
+      "source": "Prints small items from resources.",
+      "target": "พิมพ์ไอเทมขนาดเล็กจากทรัพยากร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_WandererScanner",
+      "source": "Probe Scanner",
+      "target": "เครื่องสแกนโพรบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Gamepiece",
+      "source": "Produces a customizable hologram when activated.",
+      "target": "แสดงภาพโฮโลแกรมที่ปรับแต่งได้เมื่อเปิดใช้งาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Horn_T1-01",
+      "source": "Produces a tone when activated.",
+      "target": "ส่งเสียงสัญญาณเมื่อเปิดใช้งาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_PortableOxygenator",
+      "source": "Produces oxygen when powered.\n\nDraws 1U/s power while active.",
+      "target": "ผลิตออกซิเจนเมื่อมีพลังงาน\n\nใช้พลังงาน 1U/s ขณะทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_ResourceTapper",
+      "source": "Produces resources from tapped targets.",
+      "target": "ผลิตทรัพยากรจากเป้าหมายที่ติดตั้งหัวเจาะดูด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_OxygenFilters",
+      "source": "Provides 80 seconds of non-refillable oxygen",
+      "target": "ให้ออกซิเจนแบบเติมซ้ำไม่ได้นาน 80 วินาที",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_LandingPad",
+      "source": "Provides a Landing Zone for shuttles that can be viewed and selected from orbit.\n\nCan track and retrieve rewards from EXO missions.",
+      "target": "จัดเตรียมจุดลงจอดสำหรับกระสวยอวกาศที่สามารถมองเห็นและเลือกได้จากวงโคจร\n\nใช้ติดตามและรับรางวัลจากภารกิจของ EXO ได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Oxygenator",
+      "source": "Provides a constant oxygen flow to connected tethers, platforms and cables.",
+      "target": "จ่ายออกซิเจนอย่างต่อเนื่องไปยังสายเชื่อมออกซิเจน แพลตฟอร์ม และสายเคเบิลที่เชื่อมต่ออยู่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_ThrusterConsumable",
+      "source": "Provides a consumable thruster capable of 4 launches. ",
+      "target": "เครื่องขับดันแบบใช้แล้วหมดไป สามารถปล่อยตัวขึ้นบินได้ 4 ครั้ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_HydrazineThruster",
+      "source": "Provides a durable thruster. Requires Hydrazine as fuel.",
+      "target": "เครื่องขับดันแบบทนทาน ต้องใช้ไฮดราซีนเป็นเชื้อเพลิง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_FloodlightSmall",
+      "source": "Provides a powerful light source that can be toggled on and off.",
+      "target": "ให้แสงสว่างกำลังสูงที่สามารถเปิด-ปิดได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_WorkLight_Small",
+      "source": "Provides a small light source when powered.",
+      "target": "ให้แสงสว่างขนาดเล็กเมื่อได้รับพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_PlatformGeneral",
+      "source": "Provides power. Provides oxygen when connected to an Oxygenator network.",
+      "target": "จ่ายพลังงาน และจ่ายออกซิเจนเมื่อเชื่อมต่อกับเครือข่ายเครื่องผลิตออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_HydrazineJetpack",
+      "source": "Provides sustained directional flight. Consumes Hydrazine as fuel.",
+      "target": "ช่วยให้บินควบคุมทิศทางได้ต่อเนื่อง โดยใช้ไฮดราซีนเป็นเชื้อเพลิง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_SRTG",
+      "source": "QT-RTG",
+      "target": "QT-RTG",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_SRTG",
+      "source": "QT-RTG",
+      "target": "QT-RTG",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Gamepiece_Queen01",
+      "source": "QUEEN TYPE 01",
+      "target": "ควีน แบบ 01",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Gamepiece_Queen02",
+      "source": "QUEEN TYPE 02",
+      "target": "ควีน แบบ 02",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_RecreationalCanopy",
+      "source": "RECREATIONAL CANOPY",
+      "target": "กันสาดสันทนาการ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_RecreationalItem",
+      "source": "RECREATIONAL ITEM",
+      "target": "อุปกรณ์สันทนาการ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_RecreationalSphere",
+      "source": "RECREATIONAL SPHERE",
+      "target": "ลูกบอลสันทนาการ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Reusable",
+      "source": "REUSABLE",
+      "target": "ใช้ซ้ำได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Gamepiece_Rook01",
+      "source": "ROOK TYPE 01",
+      "target": "เรือ แบบ 01",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Gamepiece_Rook02",
+      "source": "ROOK TYPE 02",
+      "target": "เรือ แบบ 02",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_RoverSeat",
+      "source": "ROVER SEAT",
+      "target": "เบาะรถสำรวจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_RTG",
+      "source": "RTG",
+      "target": "RTG",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_MediumBattery",
+      "source": "Rechargeable power source that provides power. \n\nStores 512U. Produces 5U/s.",
+      "target": "แหล่งพลังงานแบบชาร์จซ้ำได้ที่จ่ายพลังงานได้\n\nเก็บพลังงานได้ 512U จ่ายพลังงาน 5U/s",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_BatteryLarge",
+      "source": "Rechargeable power source that provides power. \n\nStores 8192U. Produces 25U/s.",
+      "target": "แหล่งพลังงานแบบชาร์จซ้ำได้ที่จ่ายพลังงานได้\n\nเก็บพลังงานได้ 8192U จ่ายพลังงาน 25U/s",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_BatterySmall",
+      "source": "Rechargeable power source. \n\nStores 32U power. Produces 1U/s.",
+      "target": "แหล่งพลังงานแบบชาร์จซ้ำได้\n\nเก็บพลังงานได้ 32U จ่ายพลังงาน 1U/s",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_RecreationalCanopy",
+      "source": "Recreational Canopy",
+      "target": "กันสาดสันทนาการ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_RecreationalSphere",
+      "source": "Recreational Sphere",
+      "target": "ลูกบอลสันทนาการ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_NarrowMod",
+      "source": "Reduces the deformation of the Terrain Tool. Attach to the Terrain Tool to activate.\n\nDraws 0.5U/s while active.",
+      "target": "ลดขนาดพื้นที่การปรับแต่งของเครื่องปรับภูมิประเทศ ติดตั้งกับเครื่องปรับภูมิประเทศเพื่อใช้งาน\n\nใช้พลังงาน 0.5U/s ขณะทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_CanisterSmall",
+      "source": "Refillable Soil Canister for use with the Terrain Tool, Soil Centrifuge and Vehicle Drills.",
+      "target": "ถังบรรจุดินแบบเติมซ้ำได้สำหรับใช้กับเครื่องปรับภูมิประเทศ เครื่องปั่นแยกดิน และหัวเจาะยานพาหนะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_OxygenTank",
+      "source": "Refillable container that expands oxygen capacity by one backpack's worth of oxygen",
+      "target": "ถังแบบเติมซ้ำได้ที่ช่วยเพิ่มความจุออกซิเจนเทียบเท่าเป้สะพายหลังหนึ่งใบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_RoverSeat",
+      "source": "Rover Seat",
+      "target": "เบาะรถสำรวจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Shelter",
+      "source": "SHELTER",
+      "target": "ที่พักพิง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_ShuttleSeat",
+      "source": "SHUTTLE SEAT",
+      "target": "เบาะกระสวยอวกาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_BatterySmall",
+      "source": "SMALL BATTERY",
+      "target": "แบตเตอรี่ขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Camera_T1",
+      "source": "SMALL CAMERA",
+      "target": "กล้องขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_GeneratorSmall",
+      "source": "SMALL GENERATOR",
+      "target": "เครื่องปั่นไฟขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_PrinterCatagoryFilter_T1",
+      "source": "SMALL PRINT FILTER",
+      "target": "ตัวกรองพิมพ์ขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_PrinterSmall",
+      "source": "SMALL PRINTER",
+      "target": "เครื่องพิมพ์ขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "PrinterCategoryFilter_UI_T1CategoryLabel",
+      "source": "SMALL PRINTER CATEGORIES",
+      "target": "หมวดหมู่เครื่องพิมพ์ขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_CheatPlinth_Small",
+      "source": "SMALL PRINTER PLINTH",
+      "target": "แท่นเสกเครื่องพิมพ์ขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_SmallSeat",
+      "source": "SMALL SEAT",
+      "target": "เบาะขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_SolarSmall",
+      "source": "SMALL SOLAR",
+      "target": "แผงโซลาร์เซลล์ขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Horn_T1-02",
+      "source": "SMALL SQUEAKER HORN",
+      "target": "แตรบีบขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Horn_T1-01",
+      "source": "SMALL TRUMPET HORN",
+      "target": "แตรทรัมเป็ตขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_WindTurbineSmall",
+      "source": "SMALL WIND TURBINE",
+      "target": "กังหันลมขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_SolarArray",
+      "source": "SOLAR ARRAY",
+      "target": "แผงโซลาร์เซลล์รวม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_ConsumableJumpjet",
+      "source": "SOLID-FUEL JUMP JET",
+      "target": "เครื่องพ่นกระโดดเชื้อเพลิงแข็ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_ConsumableThruster",
+      "source": "SOLID-FUEL THRUSTER",
+      "target": "เครื่องขับดันเชื้อเพลิงแข็ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_ShuttleAccessory",
+      "source": "SPACECRAFT ACCESSORY",
+      "target": "อุปกรณ์เสริมยานอวกาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Splitter",
+      "source": "SPLITTER",
+      "target": "ตัวแยกสายพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_StartingPrinter",
+      "source": "STARTING MEDIUM PRINTER",
+      "target": "เครื่องพิมพ์ขนาดกลางเริ่มต้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_StartingPlatform",
+      "source": "STARTING PLATFORM",
+      "target": "แพลตฟอร์มเริ่มต้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Shelter",
+      "source": "Shelter",
+      "target": "ที่พักพิง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_ShuttleSeat",
+      "source": "Shuttle Seat",
+      "target": "เบาะกระสวยอวกาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_BatterySmall",
+      "source": "Small Battery",
+      "target": "แบตเตอรี่ขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Camera_T1",
+      "source": "Small Camera",
+      "target": "กล้องขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_GeneratorSmall",
+      "source": "Small Generator",
+      "target": "เครื่องปั่นไฟขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_PrinterCatagoryFilter_T1",
+      "source": "Small Print Filter",
+      "target": "ตัวกรองพิมพ์ขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_PrinterSmall",
+      "source": "Small Printer",
+      "target": "เครื่องพิมพ์ขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_CheatPlinth_Small",
+      "source": "Small Printer Plinth",
+      "target": "แท่นเสกเครื่องพิมพ์ขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_SmallSeat",
+      "source": "Small Seat",
+      "target": "เบาะขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_SolarSmall",
+      "source": "Small Solar",
+      "target": "แผงโซลาร์เซลล์ขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Horn_T1-02",
+      "source": "Small Squeaker Horn",
+      "target": "แตรบีบขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Horn_T1-01",
+      "source": "Small Trumpet Horn",
+      "target": "แตรทรัมเป็ตขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_WindTurbineSmall",
+      "source": "Small Wind Turbine",
+      "target": "กังหันลมขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_SolarArray",
+      "source": "Solar Array",
+      "target": "แผงโซลาร์เซลล์รวม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_ConsumableJumpjet",
+      "source": "Solid-Fuel Jump Jet",
+      "target": "เครื่องพ่นกระโดดเชื้อเพลิงแข็ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_ConsumableThruster",
+      "source": "Solid-Fuel Thruster",
+      "target": "เครื่องขับดันเชื้อเพลิงแข็ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_CheatPlinth_Ingredient",
+      "source": "Spawns any of the resource ingredient items.",
+      "target": "เสกไอเทมทรัพยากรวัตถุดิบชนิดใดก็ได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_CheatPlinth_Backpack",
+      "source": "Spawns items found within the Backpack Printer list.",
+      "target": "เสกไอเทมที่มีอยู่ในรายการเครื่องพิมพ์เป้สะพายหลัง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_CheatPlinth_Large",
+      "source": "Spawns items found within the Large Printer list.",
+      "target": "เสกไอเทมที่มีอยู่ในรายการเครื่องพิมพ์ขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_CheatPlinth_Medium",
+      "source": "Spawns items found within the Medium Printer list.",
+      "target": "เสกไอเทมที่มีอยู่ในรายการเครื่องพิมพ์ขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_CheatPlinth_Small",
+      "source": "Spawns items found within the Small Printer list.",
+      "target": "เสกไอเทมที่มีอยู่ในรายการเครื่องพิมพ์ขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Splitter",
+      "source": "Splitter",
+      "target": "ตัวแยกสายพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Fireworks",
+      "source": "Standard flare for sending colorful signals.",
+      "target": "พลุมาตรฐานสำหรับส่งสัญญาณหลากสี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_StartingPrinter",
+      "source": "Starting Medium Printer",
+      "target": "เครื่องพิมพ์ขนาดกลางเริ่มต้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_StartingPlatform",
+      "source": "Starting Platform",
+      "target": "แพลตฟอร์มเริ่มต้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_LargeStorageSiloB",
+      "source": "Stores items as needed. Provides 12 medium slots.",
+      "target": "เก็บไอเทมตามต้องการ มี 12 สล็อตขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_MediumStorageSilo",
+      "source": "Stores items as needed. Provides 24 small slots.",
+      "target": "เก็บไอเทมตามต้องการ มี 24 สล็อตขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_XL_Storage",
+      "source": "Stores items as needed. Provides 31 small slots.",
+      "target": "เก็บไอเทมตามต้องการ มี 31 สล็อตขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_LargeStorage",
+      "source": "Stores items as needed. Provides 4 medium slots.",
+      "target": "เก็บไอเทมตามต้องการ มี 4 สล็อตขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_LargeStorageSiloA",
+      "source": "Stores items as needed. Provides 8 medium slots.",
+      "target": "เก็บไอเทมตามต้องการ มี 8 สล็อตขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_MediumStorage",
+      "source": "Stores items as needed. Provides 8 small slots. Can be collapsed or expanded when activated.",
+      "target": "เก็บไอเทมตามต้องการ มี 8 สล็อตขนาดเล็ก สามารถพับหรือกางออกได้เมื่อสั่งใช้งาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_TallPlatform",
+      "source": "TALL PLATFORM",
+      "target": "แพลตฟอร์มทรงสูง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_TallStorage",
+      "source": "TALL STORAGE",
+      "target": "ชั้นเก็บของทรงสูง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_ResourceTapper",
+      "source": "TAPPER",
+      "target": "เครื่องดูดทรัพยากร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_TerrainAnalyzer",
+      "source": "TERRAIN ANALYZER",
+      "target": "เครื่องวิเคราะห์ภูมิประเทศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LOD_Anchor",
+      "source": "TERRAIN ANCHOR",
+      "target": "หมุดตรึงภูมิประเทศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Augment",
+      "source": "TERRAIN TOOL AUGMENT",
+      "target": "มอดเสริมเครื่องปรับภูมิประเทศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Tether",
+      "source": "TETHER",
+      "target": "สายเชื่อมออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_TetherBundle",
+      "source": "TETHERS",
+      "target": "ชุดสายเชื่อมออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Camera_T1",
+      "source": "Takes a photo when activated. Includes customizable photo filters.",
+      "target": "ถ่ายภาพเมื่อสั่งใช้งาน พร้อมฟิลเตอร์ภาพถ่ายที่ปรับแต่งได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_TallPlatform",
+      "source": "Tall Platform",
+      "target": "แพลตฟอร์มทรงสูง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_TallStorage",
+      "source": "Tall Storage",
+      "target": "ชั้นเก็บของทรงสูง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_ResourceTapper",
+      "source": "Tapper",
+      "target": "เครื่องดูดทรัพยากร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_TerrainAnalyzer",
+      "source": "Terrain Analyzer",
+      "target": "เครื่องวิเคราะห์ภูมิประเทศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_LOD_Anchor",
+      "source": "Terrain Anchor",
+      "target": "หมุดตรึงภูมิประเทศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Tether",
+      "source": "Tether",
+      "target": "สายเชื่อมออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Tethers",
+      "source": "Tethers",
+      "target": "ชุดสายเชื่อมออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_PowerSwitch",
+      "source": "Toggles power flow through a single power line.",
+      "target": "สลับเปิด-ปิดการไหลของพลังงานผ่านสายไฟเส้นเดียว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_PrinterCategoryFilter_Generic",
+      "source": "Toggles visibility of categories in slotted printers",
+      "target": "สลับการแสดงผลหมวดหมู่ในเครื่องพิมพ์แบบเสียบสล็อต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_GatewayKey",
+      "source": "UNCLASSIFIED\nENERGY SIGNATURE",
+      "target": "สัญญาณพลังงาน\nไม่ทราบชนิด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_ConsumableThrusterUsed",
+      "source": "USED SOLID-FUEL THRUSTER",
+      "target": "เครื่องขับดันเชื้อเพลิงแข็งที่ใช้แล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_UtilityItem",
+      "source": "UTILITY ITEM",
+      "target": "อุปกรณ์อเนกประสงค์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_DrillHead3",
+      "source": "Upgrades drilling strength to handle all terrain surfaces. Attach to the Terrain Tool to activate.\n\nDraws 0.75U/s power while active.",
+      "target": "อัปเกรดความแรงในการเจาะให้ขุดพื้นผิวทุกประเภทได้ ติดตั้งกับเครื่องปรับภูมิประเทศเพื่อใช้งาน\n\nใช้พลังงาน 0.75U/s ขณะทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_DrillHead1",
+      "source": "Upgrades drilling strength to handle hard terrain surfaces. Attach to the Terrain Tool to activate.\n\nDraws 0.25U/s power while active.",
+      "target": "อัปเกรดความแรงในการเจาะให้ขุดพื้นผิวที่แข็งได้ ติดตั้งกับเครื่องปรับภูมิประเทศเพื่อใช้งาน\n\nใช้พลังงาน 0.25U/s ขณะทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_DrillHead2",
+      "source": "Upgrades drilling strength to handle harder terrain surfaces. Attach to the Terrain Tool to activate.\n\nDraws 0.50U/s power while active.",
+      "target": "อัปเกรดความแรงในการเจาะให้ขุดพื้นผิวที่แข็งมากได้ ติดตั้งกับเครื่องปรับภูมิประเทศเพื่อใช้งาน\n\nใช้พลังงาน 0.50U/s ขณะทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_WandererScanner",
+      "source": "Use in an Auxiliary Slot to locate missing probes.\n\nDraws 0.3U/s power while active.",
+      "target": "ใช้ในช่องเสริมเพื่อค้นหาโพรบที่สูญหาย\n\nใช้พลังงาน 0.3U/s ขณะทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Extenders",
+      "source": "Use to add length to power cables. Segments will show power direction.",
+      "target": "ใช้ต่อความยาวสายไฟ โดยแต่ละท่อนจะแสดงทิศทางการไหลของพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_ConsumableThrusterUsed",
+      "source": "Used Solid-Fuel Thruster",
+      "target": "เครื่องขับดันเชื้อเพลิงแข็งที่ใช้แล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_VaultScanner",
+      "source": "VAULT SEEKER",
+      "target": "เครื่องค้นหาห้องนิรภัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_RoverSeat",
+      "source": "VEHICLE ACCESSORY",
+      "target": "อุปกรณ์เสริมยานพาหนะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_VehicleBay",
+      "source": "VEHICLE BAY",
+      "target": "แท่นสร้างยานพาหนะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "PrinterCategoryFilter_UI_Option_NotFiltered",
+      "source": "VISIBLE",
+      "target": "แสดงอยู่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_VaultScanner",
+      "source": "Vault Seeker",
+      "target": "เครื่องค้นหาห้องนิรภัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_VehicleBay",
+      "source": "Vehicle Bay",
+      "target": "แท่นสร้างยานพาหนะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_WideMod",
+      "source": "WIDE MOD",
+      "target": "มอดหัวกว้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_MediumCanister_Deposit",
+      "source": "WILL TRANSFER SOIL FROM CANISTERS IN THE DEPOSIT SLOT",
+      "target": "จะถ่ายโอนดินจากถังในสล็อตฝาก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_MediumCanister_Withdrawal",
+      "source": "WILL TRANSFER SOIL TO CANISTERS IN THE WITHDRAWAL SLOT",
+      "target": "จะถ่ายโอนดินไปยังถังในสล็อตเบิก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Winch",
+      "source": "WINCH",
+      "target": "รอกลากจูง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Worklight",
+      "source": "WORKLIGHT",
+      "target": "ไฟส่องงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_WideMod",
+      "source": "Wide Mod",
+      "target": "มอดหัวกว้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_WideMod",
+      "source": "Widens the deformation of the Terrain Tool. Attach to the Terrain Tool to activate.\n\nDraws 0.5U/s power while active.",
+      "target": "ขยายพื้นที่การปรับแต่งของเครื่องปรับภูมิประเทศ ติดตั้งกับเครื่องปรับภูมิประเทศเพื่อใช้งาน\n\nใช้พลังงาน 0.5U/s ขณะทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Winch",
+      "source": "Winch",
+      "target": "รอกลากจูง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Worklight",
+      "source": "Worklight",
+      "target": "ไฟส่องงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_AutoArmPlatform_Dual",
+      "source": "XL EXTENDED PLATFORM",
+      "target": "แพลตฟอร์มต่อขยายขนาดใหญ่พิเศษ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AutoArmPlatform_Dual",
+      "source": "XL Extended Platform",
+      "target": "แพลตฟอร์มต่อขยายขนาดใหญ่พิเศษ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_XLSensorArch",
+      "source": "XL SENSOR ARCH",
+      "target": "ซุ้มเซนเซอร์ขนาดใหญ่พิเศษ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_XLSensorCanopy",
+      "source": "XL SENSOR CANOPY",
+      "target": "กันสาดเซนเซอร์ขนาดใหญ่พิเศษ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_XLSensorHoopA",
+      "source": "XL SENSOR HOOP A",
+      "target": "ห่วงเซนเซอร์ขนาดใหญ่พิเศษ A",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_XLSensorHoopB",
+      "source": "XL SENSOR HOOP B",
+      "target": "ห่วงเซนเซอร์ขนาดใหญ่พิเศษ B",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_XLSensorArch",
+      "source": "XL Sensor Arch",
+      "target": "ซุ้มเซนเซอร์ขนาดใหญ่พิเศษ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_XLSensorCanopy",
+      "source": "XL Sensor Canopy",
+      "target": "กันสาดเซนเซอร์ขนาดใหญ่พิเศษ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_XLSensorHoopA",
+      "source": "XL Sensor Hoop A",
+      "target": "ห่วงเซนเซอร์ขนาดใหญ่พิเศษ A",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_XLSensorHoopB",
+      "source": "XL Sensor Hoop B",
+      "target": "ห่วงเซนเซอร์ขนาดใหญ่พิเศษ B",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_XLWIndTurbine",
+      "source": "XL WIND TURBINE",
+      "target": "กังหันลมขนาดใหญ่พิเศษ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_XLWindTurbine",
+      "source": "XL Wind Turbine",
+      "target": "กังหันลมขนาดใหญ่พิเศษ",
+      "status": "reviewed"
+    }
+  ]
+}

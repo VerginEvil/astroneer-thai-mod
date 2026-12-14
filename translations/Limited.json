@@ -1,0 +1,671 @@
+{
+  "namespace": "Limited",
+  "entries": [
+    {
+      "key": "Description_LTE_2020_Halloween_ItemConverterPlatform",
+      "source": "A PLATFORM TO PLACE CAULDRANGEA ON.",
+      "target": "แพลตฟอร์มสำหรับวางคอลแดรนเจีย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_LTE_2020_Halloween_CosmeticShelter",
+      "source": "A bio-engineered space base rewarded for completing a limited time event.",
+      "target": "ฐานอวกาศวิศวกรรมชีวภาพที่เป็นรางวัลจากการทำอีเวนต์จำกัดเวลาสำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_LTE_Fall_Squash_Mega",
+      "source": "A cultivated squash that has grown to massive size. Uproot to harvest several Sturdysquash Samples.",
+      "target": "ฟักทองเพาะปลูกที่เติบโตจนมีขนาดมหึมา ขุดถอนเพื่อเก็บตัวอย่างฟักทองแกร่งหลายชิ้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_LTE_Fall_Squash_Offspring",
+      "source": "A cultivated squash that has reached maturity. Uproot to harvest for a Sturdysquash Sample.",
+      "target": "ฟักทองเพาะปลูกที่โตเต็มที่แล้ว ขุดถอนเพื่อเก็บตัวอย่างฟักทองแกร่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_LUCID_Cargo",
+      "source": "A destructible container which may hold items of value. An attached warning label reads:\n\n“LU-C1D: MODIFIED LIVE EXTRACT -- PROPERTY OF EXO DYNAMICS”",
+      "target": "ภาชนะที่ทำลายได้ซึ่งอาจบรรจุไอเทมมีค่า ฉลากคำเตือนที่ติดไว้ระบุว่า:\n\n“LU-C1D: สารสกัดมีชีวิตดัดแปลง -- ทรัพย์สินของ EXO DYNAMICS”",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_LTE_Fall_Squash_Parent",
+      "source": "A large squash that is bursting at the seams with seeds. Uproot to harvest.",
+      "target": "ฟักทองขนาดใหญ่ที่อัดแน่นไปด้วยเมล็ดพันธุ์ ขุดถอนเพื่อเก็บเกี่ยว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_LTE_Fall_Squash_Offspring_Rare",
+      "source": "A rare squash with a unique color and something odd about it. Uproot to harvest.",
+      "target": "ฟักทองหายากที่มีสีสันโดดเด่นและมีความแปลกประหลาดบางอย่าง ขุดถอนเพื่อเก็บเกี่ยว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_LTE_Fall_Squash_Sample",
+      "source": "A sample from a Sturdysquash. Can be researched or used as an ingredient in producing a biofuel.",
+      "target": "ตัวอย่างจากฟักทองแกร่ง สามารถนำไปวิจัยหรือใช้เป็นส่วนประกอบผลิตเชื้อเพลิงชีวภาพได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_LTE_Fall_ItemConverter",
+      "source": "A unique plant species that converts certain ingredients into valuable biofuels. Output can be shipped to EXO Dynamics or researched for Bytes.",
+      "target": "พืชสายพันธุ์พิเศษที่แปรรูปส่วนประกอบบางชนิดเป็นเชื้อเพลิงชีวภาพมูลค่าสูง ผลผลิตสามารถส่งให้ EXO Dynamics หรือนำไปวิจัยเป็นไบต์ได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Holiday_Toy_Figurine",
+      "source": "ASTRAL FIGURINE",
+      "target": "ฟิกเกอร์ดวงดาว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Pumpkin_Seed_Astro",
+      "source": "ASTRO SPOOKYSEED",
+      "target": "เมล็ดฟักทองสยองแอสโทร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Pumpkin_Astro",
+      "source": "ASTRO SPOOKYSQUASH",
+      "target": "ฟักทองสยองแอสโทร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LTE_2020_Halloween_Biofuel2",
+      "source": "ATTAPETROL",
+      "target": "แอตตาเพโทรล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Holiday_Toy_Redfoot_Robot",
+      "source": "AUTOMATON 001",
+      "target": "ออโตมาตอน 001",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Holiday_Toy_Rollbar_Robot",
+      "source": "AUTOMATON 002",
+      "target": "ออโตมาตอน 002",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Holiday_Toy_Figurine",
+      "source": "Astral Figurine",
+      "target": "ฟิกเกอร์ดวงดาว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Pumpkin_Seed_Astro",
+      "source": "Astro Spookyseed",
+      "target": "เมล็ดฟักทองสยองแอสโทร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Pumpkin_Astro",
+      "source": "Astro Spookysquash",
+      "target": "ฟักทองสยองแอสโทร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_LTE_2020_Halloween_Biofuel2",
+      "source": "Attapetrol",
+      "target": "แอตตาเพโทรล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Holiday_Toy_Redfoot_Robot",
+      "source": "Automaton 001",
+      "target": "ออโตมาตอน 001",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Holiday_Toy_Rollbar_Robot",
+      "source": "Automaton 002",
+      "target": "ออโตมาตอน 002",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_LTE_2020_Halloween_ItemConverter",
+      "source": "BIOFUEL REFINERY",
+      "target": "โรงกลั่นเชื้อเพลิงชีวภาพ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LTE_Fall_ItemConverter2",
+      "source": "BRISK CAULDRANGEA",
+      "target": "คอลแดรนเจียรวดเร็ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_LTE_Fall_ItemConverter2",
+      "source": "Brisk Cauldrangea",
+      "target": "คอลแดรนเจียรวดเร็ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LTE_2020_Halloween_ItemConverter",
+      "source": "CAULDRANGEA",
+      "target": "คอลแดรนเจีย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LTE_2020_Halloween_ItemConverterPlatform",
+      "source": "CAULDRANGEA ROOTS",
+      "target": "รากคอลแดรนเจีย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_LTE_2020_Halloween_PumpkinSample",
+      "source": "COMBINE WITH A SPOOKYSQUASH SAMPLE IN A CAULDRANGEA TO REFINE INTO BIOFUEL.",
+      "target": "ผสมร่วมกับตัวอย่างฟักทองสยองในคอลแดรนเจียเพื่อกลั่นเป็นเชื้อเพลิงชีวภาพ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_LTE_Fall_Squash_Variety1",
+      "source": "COMMON",
+      "target": "ทั่วไป",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Holiday_Toy_Bauble",
+      "source": "COSMIC BAUBLE",
+      "target": "ลูกบอลประดับจักรวาล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Holiday_Toy_Block",
+      "source": "CUBIC OBJECT",
+      "target": "วัตถุลูกบาศก์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LTE_Fall_Squash_Offspring3",
+      "source": "CURIOUS STURDYSQUASH",
+      "target": "ฟักทองแกร่งพิศวง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_LTE_2020_Halloween_ItemConverter",
+      "source": "Cauldrangea",
+      "target": "คอลแดรนเจีย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_LTE_2020_Halloween_ItemConverterPlatform",
+      "source": "Cauldrangea Roots",
+      "target": "รากคอลแดรนเจีย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Holiday_Toy_Bauble",
+      "source": "Cosmic Bauble",
+      "target": "ลูกบอลประดับจักรวาล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Holiday_Toy_Block",
+      "source": "Cubic Object",
+      "target": "วัตถุลูกบาศก์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_LTE_Fall_Squash_Offspring3",
+      "source": "Curious Sturdysquash",
+      "target": "ฟักทองแกร่งพิศวง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_EventItem",
+      "source": "EVENT ITEM",
+      "target": "ไอเทมอีเวนต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_LTE_Fall_Biofuel3",
+      "source": "Extremely refined biofuel made from a mixture of Sturdysquash and Mutant Elegant Spewflower Seeds.",
+      "target": "เชื้อเพลิงชีวภาพกลั่นบริสุทธิ์พิเศษที่ผลิตจากส่วนผสมของฟักทองแกร่งและเมล็ดดอกพ่นพิษสง่ากลายพันธุ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Holiday_PhotoFilter_From",
+      "source": "FROM:",
+      "target": "จาก:",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Pumpkin_Parent",
+      "source": "GNARLED SPOOKYSQUASH",
+      "target": "ฟักทองสยองหงิกงอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Pumpkin_Parent",
+      "source": "Gnarled Spookysquash",
+      "target": "ฟักทองสยองหงิกงอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Holiday_PhotoFilter_HappyHolidays",
+      "source": "HAPPY HOLIDAYS",
+      "target": "สุขสันต์วันหยุด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_LTE_Fall_Biofuel2",
+      "source": "Highly refined biofuel made from a mixture of Sturdysquash and Mutant Volatile Attactus Seeds.",
+      "target": "เชื้อเพลิงชีวภาพกลั่นบริสุทธิ์สูงที่ผลิตจากส่วนผสมของฟักทองแกร่งและเมล็ดแอตแทคตัสระเบิดกลายพันธุ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Holiday_Snowman",
+      "source": "ICE-OLATED SPECIMEN",
+      "target": "ตัวอย่างถูกแช่แข็ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Toy_Block",
+      "source": "IF FOUND, RETURN VIA RECOVERY ROCKET",
+      "target": "หากพบ โปรดส่งคืนผ่านจรวดกู้คืน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Holiday_Snowman",
+      "source": "Ice-olated Specimen",
+      "target": "ตัวอย่างถูกแช่แข็ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LTE_Fall_Squash_Offspring2",
+      "source": "KNOBBLY STURDYSQUASH",
+      "target": "ฟักทองแกร่งตะปุ่มตะป่ำ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_LTE_Fall_Squash_Offspring2",
+      "source": "Knobbly Sturdysquash",
+      "target": "ฟักทองแกร่งตะปุ่มตะป่ำ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LTE_Fall_ItemConverter1",
+      "source": "LEISURELY CAULDRANGEA",
+      "target": "คอลแดรนเจียเนิบนาบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_LTE_Fall_ItemConverter1",
+      "source": "Leisurely Cauldrangea",
+      "target": "คอลแดรนเจียเนิบนาบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Pumpkin_Seed_Mega",
+      "source": "MUTATED SPOOKYSEED",
+      "target": "เมล็ดฟักทองสยองกลายพันธุ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Pumpkin_Mega",
+      "source": "MUTATED SPOOKYSQUASH",
+      "target": "ฟักทองสยองกลายพันธุ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Pumpkin_Seed_Mega",
+      "source": "Mutated Spookyseed",
+      "target": "เมล็ดฟักทองสยองกลายพันธุ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Pumpkin_Mega",
+      "source": "Mutated Spookysquash",
+      "target": "ฟักทองสยองกลายพันธุ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LTE_2020_Halloween_Biofuel3",
+      "source": "NOXOTHANE",
+      "target": "น็อกโซเทน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_LTE_2020_Halloween_Biolfuel3",
+      "source": "Noxothane",
+      "target": "น็อกโซเทน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Holiday_Package",
+      "source": "PACKAGED ITEM",
+      "target": "ไอเทมที่แพ็กแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Pumpkin_Seed",
+      "source": "PLANT TO GROW SPOOKYSQUASH VARIETAL.",
+      "target": "ปลูกเพื่อให้เติบโตเป็นฟักทองสยองสายพันธุ์ต่าง ๆ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LTE_Fall_Squash_Mega",
+      "source": "PLUMP STURDYSQUASH",
+      "target": "ฟักทองแกร่งอวบอ้วน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LTE_Fall_Squash_Seed_Mega",
+      "source": "PLUMP STURDYSQUASH SEED",
+      "target": "เมล็ดฟักทองแกร่งอวบอ้วน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LTE_2020_Halloween_CosmeticShelter",
+      "source": "PUM-KN SHELTER",
+      "target": "ที่พักพิง PUM-KN",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_LTE_2020_Halloween_CosmeticShelter",
+      "source": "PUM-KN Shelter",
+      "target": "ที่พักพิง PUM-KN",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Holiday_Toy_Generic",
+      "source": "Package and send via EXO Request Platform recovery rocket.",
+      "target": "แพ็กเก็บและส่งผ่านจรวดกู้คืนของแพลตฟอร์มคำร้อง EXO",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Holiday_Package",
+      "source": "Packaged Item",
+      "target": "ไอเทมที่แพ็กแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_LTE_Fall_Squash_Seed1",
+      "source": "Plant to grow a Sturdysquash variety.",
+      "target": "ปลูกเพื่อให้เติบโตเป็นฟักทองแกร่งสายพันธุ์ต่าง ๆ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_LTE_Fall_Squash_Seed_Mega",
+      "source": "Plant to grow a Sturdysquash variety. Guaranteed to produce a large squash.",
+      "target": "ปลูกเพื่อให้เติบโตเป็นฟักทองแกร่งสายพันธุ์ต่าง ๆ รับประกันผลผลิตขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_LTE_Fall_Squash_Mega",
+      "source": "Plump Sturdysquash",
+      "target": "ฟักทองแกร่งอวบอ้วน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_LTE_Fall_Squash_Seed_Mega",
+      "source": "Plump Sturdysquash Seed",
+      "target": "เมล็ดฟักทองแกร่งอวบอ้วน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_LTE_Fall_Squash_Variety3",
+      "source": "RARE",
+      "target": "หายาก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_LTE_2020_Halloween_Biofuel3",
+      "source": "REFINED BIOFUEL FROM ONE SPOOKYSQUASH SAMPLE AND ONE MUTANT ELEGANT SPEWFLOWER SEED.",
+      "target": "เชื้อเพลิงชีวภาพที่กลั่นจากตัวอย่างฟักทองสยอง 1 ชิ้น และเมล็ดดอกพ่นพิษสง่ากลายพันธุ์ 1 เมล็ด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_LTE_2020_Halloween_Biofuel2",
+      "source": "REFINED BIOFUEL FROM ONE SPOOKYSQUASH SAMPLE AND ONE MUTANT VOLATILE ATTACTUS SEED.",
+      "target": "เชื้อเพลิงชีวภาพที่กลั่นจากตัวอย่างฟักทองสยอง 1 ชิ้น และเมล็ดแอตแทคตัสระเบิดกลายพันธุ์ 1 เมล็ด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_LTE_2020_Halloween_Biofuel1",
+      "source": "REFINED BIOFUEL FROM TWO SPOOKYSQUASH SAMPLES.",
+      "target": "เชื้อเพลิงชีวภาพที่กลั่นจากตัวอย่างฟักทองสยอง 2 ชิ้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_LTE_2020_Halloween_ItemConverter",
+      "source": "REQUIRES SPOOKYSQUASH SAMPLE AND:\n\n• SPOOKYSQUASH SAMPLE = SQUASHOLINE\n• VOLATILE ATTACTUS SEED = ATTAPETROL\n• ELEGANT SPEWFLOWER SEED = NOXOTHANE",
+      "target": "ต้องใช้ตัวอย่างฟักทองสยองร่วมกับ:\n\n• ตัวอย่างฟักทองสยอง = สควอโชลีน\n• เมล็ดแอตแทคตัสระเบิด = แอตตาเพโทรล\n• เมล็ดดอกพ่นพิษสง่า = น็อกโซเทน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Pumpkin_Seed_Normal",
+      "source": "ROUND SPOOKYSEED",
+      "target": "เมล็ดฟักทองสยองกลม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Pumpkin_Normal",
+      "source": "ROUND SPOOKYSQUASH",
+      "target": "ฟักทองสยองกลม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LTE_Fall_Squash_Offspring1",
+      "source": "ROUND STURDYSQUASH",
+      "target": "ฟักทองแกร่งกลม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_LTE_Fall_Biofuel1",
+      "source": "Refined biofuel made of pure Sturdysquash.",
+      "target": "เชื้อเพลิงชีวภาพที่กลั่นจากฟักทองแกร่งล้วน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Pumpkin_Seed_Normal",
+      "source": "Round Spookyseed",
+      "target": "เมล็ดฟักทองสยองกลม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Pumpkin_Normal",
+      "source": "Round Spookysquash",
+      "target": "ฟักทองสยองกลม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_LTE_Fall_Squash_Offspring1",
+      "source": "Round Sturdysquash",
+      "target": "ฟักทองแกร่งกลม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Pumpkin_Seed_Smile",
+      "source": "SMILING SPOOKYSEED",
+      "target": "เมล็ดฟักทองสยองยิ้มแย้ม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Pumpkin_Smile",
+      "source": "SMILING SPOOKYSQUASH",
+      "target": "ฟักทองสยองยิ้มแย้ม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Pumpkin_Research",
+      "source": "SPOOKYSQUASH SAMPLE",
+      "target": "ตัวอย่างฟักทองสยอง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LTE_2020_Halloween_Biofuel1",
+      "source": "SQUASHOLINE",
+      "target": "สควอโชลีน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Holiday_Toy_Star",
+      "source": "STELLAR OBJECT",
+      "target": "วัตถุดวงดาว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Pumpkin_Seed_Sad",
+      "source": "STUNTED SPOOKYSEED",
+      "target": "เมล็ดฟักทองสยองแคระแกร็น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Pumpkin_Sad",
+      "source": "STUNTED SPOOKYSQUASH",
+      "target": "ฟักทองสยองแคระแกร็น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LTE_Fall_Squash_Sample",
+      "source": "STURDYSQUASH SAMPLE",
+      "target": "ตัวอย่างฟักทองแกร่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LTE_Fall_Squash_Seed1",
+      "source": "STURDYSQUASH SEED",
+      "target": "เมล็ดฟักทองแกร่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LTE_Fall_ItemConverter3",
+      "source": "SWIFT CAULDRANGEA",
+      "target": "คอลแดรนเจียฉับไว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Holiday_Toy_Bauble",
+      "source": "Send via EXO Request Platform recovery rocket.",
+      "target": "ส่งผ่านจรวดกู้คืนของแพลตฟอร์มคำร้อง EXO",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Pumpkin_Seed_Smile",
+      "source": "Smiling Spookyseed",
+      "target": "เมล็ดฟักทองสยองยิ้มแย้ม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Pumpkin_Smile",
+      "source": "Smiling Spookysquash",
+      "target": "ฟักทองสยองยิ้มแย้ม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Pumpkin_Research",
+      "source": "Spookysquash Sample",
+      "target": "ตัวอย่างฟักทองสยอง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_LTE_2020_Halloween_Biolfuel1",
+      "source": "Squasholine",
+      "target": "สควอโชลีน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Holiday_Toy_Star",
+      "source": "Stellar Object",
+      "target": "วัตถุดวงดาว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Pumpkin_Seed_Sad",
+      "source": "Stunted Spookyseed",
+      "target": "เมล็ดฟักทองสยองแคระแกร็น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Pumpkin_Sad",
+      "source": "Stunted Spookysquash",
+      "target": "ฟักทองสยองแคระแกร็น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_LTE_Fall_Squash_Sample",
+      "source": "Sturdysquash Sample",
+      "target": "ตัวอย่างฟักทองแกร่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_LTE_Fall_Squash_Seed1",
+      "source": "Sturdysquash Seed",
+      "target": "เมล็ดฟักทองแกร่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_LTE_Fall_ItemConverter3",
+      "source": "Swift Cauldrangea",
+      "target": "คอลแดรนเจียฉับไว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Holiday_PhotoFilter_To",
+      "source": "TO:",
+      "target": "ถึง:",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_LTE_Fall_Squash_Variety2",
+      "source": "UNCOMMON",
+      "target": "ไม่ธรรมดา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_LTE_2020_Halloween_PumpkinOffspring",
+      "source": "UPROOT TO FIND SPOOKYSQUASH SAMPLES AND HARVEST SPOOKYSQUASH SEEDS.",
+      "target": "ขุดถอนเพื่อค้นหาตัวอย่างฟักทองสยองและเก็บเกี่ยวเมล็ดฟักทองสยอง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Pumpkin_Parent",
+      "source": "UPROOT TO HARVEST SPOOKYSQUASH SEEDS.",
+      "target": "ขุดถอนเพื่อเก็บเกี่ยวเมล็ดฟักทองสยอง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Holiday_Snowman",
+      "source": "Uproot this suspicous snow effigy to reveal an Astral Figurine.",
+      "target": "ขุดถอนหุ่นหิมะต้องสงสัยนี้เพื่อเผยให้เห็นฟิกเกอร์ดวงดาว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LTE_Fall_Squash_Parent",
+      "source": "WILD STURDYSQUASH",
+      "target": "ฟักทองแกร่งป่า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_LTE_Fall_Squash_Parent",
+      "source": "Wild Sturdysquash",
+      "target": "ฟักทองแกร่งป่า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_EXOCares_Cargo",
+      "source": "“LU-c1D: MODIFIED LIVE EXTRACT-- IF FOUND, PLEASE RETURN TO EXO DYNAMICS”\n\nThis looks valuable…",
+      "target": "“LU-c1D: สารสกัดมีชีวิตดัดแปลง-- หากพบ โปรดส่งคืนให้ EXO DYNAMICS”\n\nเจ้านี่ดูมีค่านะ…",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_EXOCares_Cargo",
+      "source": "“MISPLACED” CARGO",
+      "target": "สินค้า “ทำหล่นหาย”",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_EXOCares_Cargo",
+      "source": "“Misplaced” Cargo",
+      "target": "สินค้า “ทำหล่นหาย”",
+      "status": "reviewed"
+    }
+  ]
+}

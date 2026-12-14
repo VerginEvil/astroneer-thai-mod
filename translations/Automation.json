@@ -1,0 +1,155 @@
+{
+  "namespace": "Automation",
+  "entries": [
+    {
+      "key": "Subtitle_Arm_Filter_Nothing",
+      "source": "ALL ITEMS",
+      "target": "ไอเทมทั้งหมด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_ArmState_Blocked",
+      "source": "BLOCKED",
+      "target": "ติดขัด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_CanisterState_Dispensing",
+      "source": "DISPENSING {resource}",
+      "target": "กำลังจ่าย {resource}",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_CanisterState_Empty",
+      "source": "EMPTY",
+      "target": "ว่างเปล่า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_ExtraLargeResourceCanister",
+      "source": "EXTRA LARGE RESOURCE CANISTER",
+      "target": "ถังเก็บทรัพยากรขนาดใหญ่พิเศษ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_ExtraLargeResourceCanister",
+      "source": "Extra Large Resource Canister",
+      "target": "ถังเก็บทรัพยากรขนาดใหญ่พิเศษ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Arm_Filter",
+      "source": "Filter: {type}",
+      "target": "ตัวกรอง: {type}",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_CanisterState_Holding",
+      "source": "HOLDING {resource}",
+      "target": "บรรจุ {resource}",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_SoilCanister",
+      "source": "Holds a substantial amount of fluid or soil.",
+      "target": "บรรจุของเหลวหรือดินได้ในปริมาณมาก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_ExtraLargeResourceCanister",
+      "source": "Holds up to 2000 nuggets of a single resource.",
+      "target": "บรรจุก้อนทรัพยากรชนิดเดียวได้สูงสุด 2,000 ก้อน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_ResourceCanister",
+      "source": "Holds up to 32 nuggets of a single resource.",
+      "target": "บรรจุก้อนทรัพยากรชนิดเดียวได้สูงสุด 32 ก้อน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_MediumGasCanister",
+      "source": "Holds up to 32 small canisters of a single atmospheric resource.",
+      "target": "บรรจุก๊าซในบรรยากาศชนิดเดียวได้สูงสุด 32 ถังเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_LargeResourceCanister",
+      "source": "Holds up to 400 nuggets of a single resource.",
+      "target": "บรรจุก้อนทรัพยากรชนิดเดียวได้สูงสุด 400 ก้อน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LargeResourceCanister",
+      "source": "LARGE RESOURCE CANISTER",
+      "target": "ถังเก็บทรัพยากรขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_LargeResourceCanister",
+      "source": "Large Resource Canister",
+      "target": "ถังเก็บทรัพยากรขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_MediumSoilCanister",
+      "source": "MEDIUM FLUID & SOIL CANISTER",
+      "target": "ถังเก็บของเหลวและดินขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_MediumGasCanister",
+      "source": "MEDIUM GAS CANISTER",
+      "target": "ถังเก็บก๊าซขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_MediumResourceCanister",
+      "source": "MEDIUM RESOURCE CANISTER",
+      "target": "ถังเก็บทรัพยากรขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_MediumSoilCanister",
+      "source": "Medium Fluid & Soil Canister",
+      "target": "ถังเก็บของเหลวและดินขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_MediumGasCanister",
+      "source": "Medium Gas Canister",
+      "target": "ถังเก็บก๊าซขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_MediumResourceCanister",
+      "source": "Medium Resource Canister",
+      "target": "ถังเก็บทรัพยากรขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_ArmState_NoPower",
+      "source": "NEEDS POWER",
+      "target": "ต้องการพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Decription_ArmState_Off",
+      "source": "OFF",
+      "target": "ปิด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_ArmState_Running",
+      "source": "RUNNING",
+      "target": "กำลังทำงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Decription_ArmState_Waiting",
+      "source": "WAITING",
+      "target": "กำลังรอ",
+      "status": "reviewed"
+    }
+  ]
+}

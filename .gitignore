@@ -1,0 +1,22 @@
+# Build & distribution artifacts
+build/
+dist/
+*.pak
+!tests/fixtures/*.pak
+
+# External tool binaries (fetched locally into tools/)
+tools/*.exe
+tools/*.zip
+
+# Python caches & virtualenvs
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+*.egg-info/
+
+# Local scratch / OS files
+.scratch/
+.DS_Store
+Thumbs.db

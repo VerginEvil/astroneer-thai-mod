@@ -1,0 +1,47 @@
+{
+  "namespace": "CustomGameAstropedia",
+  "entries": [
+    {
+      "key": "BiomeModifiers",
+      "source": "BIOME MODIFIERS",
+      "target": "ตัวปรับแต่งไบโอม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_GameConfigurationSettings",
+      "source": "GAME CONFIGURATION",
+      "target": "การตั้งค่าเกม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_GeneralSettings",
+      "source": "GENERAL",
+      "target": "ทั่วไป",
+      "status": "reviewed"
+    },
+    {
+      "key": "PlanetModifiers",
+      "source": "PLANET MODIFIERS",
+      "target": "ตัวปรับแต่งดาวเคราะห์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_ResearchCatalogSettings",
+      "source": "RESEARCH CATALOG",
+      "target": "แค็ตตาล็อกวิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_SolarSystemSettings",
+      "source": "SOLAR SYSTEM",
+      "target": "ระบบสุริยะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_StartingItemSettings",
+      "source": "STARTING ITEMS",
+      "target": "ไอเทมเริ่มต้น",
+      "status": "reviewed"
+    }
+  ]
+}

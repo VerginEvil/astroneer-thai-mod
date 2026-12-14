@@ -1,0 +1,539 @@
+{
+  "namespace": "Planets",
+  "entries": [
+    {
+      "key": "Character_Dash_Space",
+      "source": " - ",
+      "target": " - ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Character_Comma",
+      "source": ",",
+      "target": ",",
+      "status": "reviewed"
+    },
+    {
+      "key": "Character_Hyphen",
+      "source": "-",
+      "target": "-",
+      "status": "reviewed"
+    },
+    {
+      "key": "Character_Colon",
+      "source": ":",
+      "target": ":",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_GatewayStation",
+      "source": "???",
+      "target": "???",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_GatewayStation",
+      "source": "???",
+      "target": "???",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_UnknownMoon",
+      "source": "???",
+      "target": "???",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Short_Radiated",
+      "source": "AGGRESSIVE FLORA, \nTREACHEROUS TERRAIN",
+      "target": "พืชพันธุ์ดุร้าย, \nภูมิประเทศอันตราย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Radiated",
+      "source": "ATROX",
+      "target": "อาทรอกซ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Atmosphere_Average",
+      "source": "AVERAGE ATMOSPHERE",
+      "target": "ชั้นบรรยากาศปานกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_AllPlanets",
+      "source": "All Planets",
+      "target": "ดาวเคราะห์ทั้งหมด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_AridPlanet",
+      "source": "Arid Planet",
+      "target": "ดาวเคราะห์แห้งแล้ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Radiated",
+      "source": "Atrox",
+      "target": "อาทรอกซ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Short_Barren",
+      "source": "BARE ROCK, POCKMARKED",
+      "target": "หินเปลือย, หลุมบ่อทั่วพื้นผิว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Arid",
+      "source": "CALIDOR",
+      "target": "คาลิดอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Atmosphere_Choked",
+      "source": "CHOKED ATMOSPHERE",
+      "target": "ชั้นบรรยากาศหนาทึบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Arid",
+      "source": "Calidor",
+      "target": "คาลิดอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Caves",
+      "source": "Caves",
+      "target": "ถ้ำ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Core",
+      "source": "Core",
+      "target": "แกนกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Name",
+      "source": "DESCRIPTION",
+      "target": "คำอธิบาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Title_Description",
+      "source": "DESCRIPTION",
+      "target": "คำอธิบาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Barren",
+      "source": "DESOLO",
+      "target": "เดโซโล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Difficulty",
+      "source": "DIFFICULTY",
+      "target": "ระดับความยาก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Difficulty_Dangerous",
+      "source": "DIFFICULTY: DANGEROUS",
+      "target": "ความยาก: อันตราย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Difficulty_Easy",
+      "source": "DIFFICULTY: EASY",
+      "target": "ความยาก: ง่าย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Difficulty_Hard",
+      "source": "DIFFICULTY: HARD",
+      "target": "ความยาก: ยาก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Difficulty_Average",
+      "source": "DIFFICULTY: MEDIUM",
+      "target": "ความยาก: ปานกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Barren",
+      "source": "Desolo",
+      "target": "เดโซโล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Easy",
+      "source": "EASY",
+      "target": "ง่าย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_ExoticMoon",
+      "source": "Exotic Moon",
+      "target": "ดวงจันทร์แปลกประหลาด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_ExoticPlanet",
+      "source": "Exotic Planet",
+      "target": "ดาวเคราะห์แปลกประหลาด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Short_ExoMoon",
+      "source": "FORESTED, CRATERED",
+      "target": "ป่าทึบ, เต็มด้วยหลุมอุกกาบาต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Caves_Long",
+      "source": "FOUND IN CAVES",
+      "target": "พบในถ้ำ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Mountains_Long",
+      "source": "FOUND IN MOUNTAINS",
+      "target": "พบบนภูเขา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Surface_Long",
+      "source": "FOUND ON SURFACE",
+      "target": "พบบนพื้นผิว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Title_Gases",
+      "source": "GASES",
+      "target": "ก๊าซ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Tundra",
+      "source": "GLACIO",
+      "target": "กลาซิโอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Tundra",
+      "source": "Glacio",
+      "target": "กลาซิโอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Hard",
+      "source": "HARD",
+      "target": "ยาก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Title_Hazards",
+      "source": "HAZARDS",
+      "target": "อันตราย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Weather_High",
+      "source": "HIGH",
+      "target": "สูง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LandingPadStarter",
+      "source": "LANDING PAD (HOME BASE)",
+      "target": "ลานจอดยาน (ฐานหลัก)",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Weather_Low",
+      "source": "LOW",
+      "target": "ต่ำ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Short_Exotic",
+      "source": "LUSH, UNUSUAL LANDSCAPE",
+      "target": "อุดมสมบูรณ์, ภูมิประเทศแปลกตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_LandingSite",
+      "source": "Landing Site",
+      "target": "จุดลงจอด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Medium",
+      "source": "MEDIUM",
+      "target": "ปานกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Weather_Medium",
+      "source": "MEDIUM",
+      "target": "ปานกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Mountains",
+      "source": "Mountains",
+      "target": "ภูเขา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LandingPadNatural",
+      "source": "NATURAL LOCATION",
+      "target": "พื้นที่ธรรมชาติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Atmosphere_No",
+      "source": "NO ATMOSPHERE",
+      "target": "ไม่มีชั้นบรรยากาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_None",
+      "source": "NONE",
+      "target": "ไม่มี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Title_Resources",
+      "source": "NOTABLE RESOURCES",
+      "target": "ทรัพยากรเด่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_ExoMoon",
+      "source": "NOTABLE RESOURCES:\n HEMATITE, LITHIUM\n\nGASES:\n HYDROGEN, METHANE\n\nDESCRIPTION:\n THIN ATMOSPHERE, FORESTED, CRATERED\n\nHAZARDS:\n MEDIUM\n\nPOWER:\n HIGH SUN, HIGH WIND",
+      "target": "ทรัพยากรเด่น:\n ฮีมาไทต์, ลิเทียม\n\nก๊าซ:\n ไฮโดรเจน, มีเทน\n\nคำอธิบาย:\n ชั้นบรรยากาศเบาบาง, ป่าทึบ, เต็มด้วยหลุมอุกกาบาต\n\nอันตราย:\n ปานกลาง\n\nพลังงาน:\n แสงอาทิตย์สูง, ลมแรง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Exotic",
+      "source": "NOTABLE RESOURCES:\n LITHIUM, TITANITE\n\nGASES:\n HYDROGEN, ARGON, NITROGEN\n\nDESCRIPTION:\n THICK ATMOSPHERE LUSH, UNUSUAL LANDSCAPE\n\nHAZARDS:\n MEDIUM\n\nPOWER:\n LOW SUN, HIGH WIND",
+      "target": "ทรัพยากรเด่น:\n ลิเทียม, ไททาไนต์\n\nก๊าซ:\n ไฮโดรเจน, อาร์กอน, ไนโตรเจน\n\nคำอธิบาย:\n ชั้นบรรยากาศหนา, อุดมสมบูรณ์, ภูมิประเทศแปลกตา\n\nอันตราย:\n ปานกลาง\n\nพลังงาน:\n แสงอาทิตย์ต่ำ, ลมแรง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Radiated",
+      "source": "NOTABLE RESOURCES:\n NONE\n\nGASES:\n HELIUM, METHANE, NITROGEN, SULFUR\n\nDESCRIPTION:\n CHOKED ATMOSPHERE, AGGRESSIVE FLORA, \n TREACHEROUS TERRAIN\n\nHAZARDS:\n VERY HARD\n\nPOWER\n LOW SUN, LOW WIND",
+      "target": "ทรัพยากรเด่น:\n ไม่มี\n\nก๊าซ:\n ฮีเลียม, มีเทน, ไนโตรเจน, ซัลเฟอร์\n\nคำอธิบาย:\n ชั้นบรรยากาศหนาทึบ, พืชพันธุ์ดุร้าย, \n ภูมิประเทศอันตราย\n\nอันตราย:\n ยากมาก\n\nพลังงาน\n แสงอาทิตย์ต่ำ, ลมเบา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Terran",
+      "source": "NOTABLE RESOURCES:\n SPHALERITE, MALACHITE\n\nGASES:\n HYDROGEN, NITROGEN\n\nDESCRIPTION:\n AVERAGE ATMOSPHERE, TEMPERATE, PLEASANT\n\nHAZARDS:\n EASY\n\nPOWER:\n MEDIUM SUN, MEDIUM WIND",
+      "target": "ทรัพยากรเด่น:\n สฟาเลอไรต์, มาลาไคต์\n\nก๊าซ:\n ไฮโดรเจน, ไนโตรเจน\n\nคำอธิบาย:\n ชั้นบรรยากาศปานกลาง, อบอุ่นพอเหมาะ, น่าอยู่\n\nอันตราย:\n ง่าย\n\nพลังงาน:\n แสงอาทิตย์ปานกลาง, ลมปานกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Tundra",
+      "source": "NOTABLE RESOURCES:\n TITANITE, HEMATITE\n\nGASES: \n ARGON\n\nDESCRIPTION:\n THIN ATMOSPHERE, WINDSWEPT, ICY MOUNTAINS\n\nHAZARDS:\n HARD\n\nPOWER:\n VERY LOW SUN, VERY HIGH WIND",
+      "target": "ทรัพยากรเด่น:\n ไททาไนต์, ฮีมาไทต์\n\nก๊าซ: \n อาร์กอน\n\nคำอธิบาย:\n ชั้นบรรยากาศเบาบาง, ลมพัดกระหน่ำ, ภูเขาน้ำแข็ง\n\nอันตราย:\n ยาก\n\nพลังงาน:\n แสงอาทิตย์ต่ำมาก, ลมแรงมาก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Barren",
+      "source": "NOTABLE RESOURCES:\n WOLFRAMITE, SPHALERITE\n\nGASES:\n NONE\n\nDESCRIPTION:\n NO ATMOSPHERE, BARE ROCK, POCKMARKED\n\nHAZARDS:\n EASY\n\nPOWER:\n HIGH SUN, LOW WIND",
+      "target": "ทรัพยากรเด่น:\n วุลแฟรไมต์, สฟาเลอไรต์\n\nก๊าซ:\n ไม่มี\n\nคำอธิบาย:\n ไม่มีชั้นบรรยากาศ, หินเปลือย, หลุมบ่อทั่วพื้นผิว\n\nอันตราย:\n ง่าย\n\nพลังงาน:\n แสงอาทิตย์สูง, ลมเบา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Arid",
+      "source": "NOTABLE RESOURCES: \n MALACHITE, WOLFRAMITE\n\nGASES:\n HYDROGEN, SULFUR\n\nDESCRIPTION: \n AVERAGE ATMOSPHERE, SUN-BLASTED, DRY\n\nHAZARDS:\n MEDIUM\n\nPOWER:\n VERY SUNNY, LOW WIND",
+      "target": "ทรัพยากรเด่น: \n มาลาไคต์, วุลแฟรไมต์\n\nก๊าซ:\n ไฮโดรเจน, ซัลเฟอร์\n\nคำอธิบาย: \n ชั้นบรรยากาศปานกลาง, แดดจัดแผดเผา, แห้งแล้ง\n\nอันตราย:\n ปานกลาง\n\nพลังงาน:\n แดดจัดมาก, ลมเบา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_ExoticMoon",
+      "source": "NOVUS",
+      "target": "โนวัส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_ExoticMoon",
+      "source": "Novus",
+      "target": "โนวัส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Title_Planets",
+      "source": "PLANETS",
+      "target": "ดาวเคราะห์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Title_Power",
+      "source": "POWER",
+      "target": "พลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Title_Primary",
+      "source": "PRIMARY",
+      "target": "หลัก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_RadiatedPlanet",
+      "source": "Radiated Planet",
+      "target": "ดาวเคราะห์กัมมันตรังสี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Title_Secondary",
+      "source": "SECONDARY",
+      "target": "รอง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LandingPadStation",
+      "source": "STATION",
+      "target": "สถานี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Weather_Sun",
+      "source": "SUN",
+      "target": "แสงอาทิตย์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Short_Arid",
+      "source": "SUN-BLASTED, DRY",
+      "target": "แดดจัดแผดเผา, แห้งแล้ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Terran",
+      "source": "SYLVA",
+      "target": "ซิลวา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Surface",
+      "source": "Surface",
+      "target": "พื้นผิว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Terran",
+      "source": "Sylva",
+      "target": "ซิลวา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Short_Terran",
+      "source": "TEMPERATE, PLEASANT",
+      "target": "อบอุ่นพอเหมาะ, น่าอยู่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Atmosphere_Thick",
+      "source": "THICK ATMOSPHERE",
+      "target": "ชั้นบรรยากาศหนา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Atmosphere_Thin",
+      "source": "THIN ATMOSPHERE",
+      "target": "ชั้นบรรยากาศเบาบาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_TerranMoon",
+      "source": "Terran Moon",
+      "target": "ดวงจันทร์คล้ายโลก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_TerranPlanet",
+      "source": "Terran Planet",
+      "target": "ดาวเคราะห์คล้ายโลก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_TundraPlanet",
+      "source": "Tundra Planet",
+      "target": "ดาวเคราะห์ทุนดรา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_GatewayStation",
+      "source": "UNIDENTIFIED SATELLITE",
+      "target": "ดาวเทียมไม่ทราบชื่อ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_UnknownMoon",
+      "source": "UNKNOWN MOON",
+      "target": "ดวงจันทร์ไม่ทราบชื่อ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_GatewayStation",
+      "source": "Unidentified Satellite",
+      "target": "ดาวเทียมไม่ทราบชื่อ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_UnknownMoon",
+      "source": "Unknown Moon",
+      "target": "ดวงจันทร์ไม่ทราบชื่อ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_VeryHard",
+      "source": "VERY HARD",
+      "target": "ยากมาก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Weather_VeryHigh",
+      "source": "VERY HIGH",
+      "target": "สูงมาก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Weather_VeryLow",
+      "source": "VERY LOW",
+      "target": "ต่ำมาก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Exotic",
+      "source": "VESANIA",
+      "target": "เวซาเนีย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Exotic",
+      "source": "Vesania",
+      "target": "เวซาเนีย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Weather_Wind",
+      "source": "WIND",
+      "target": "ลม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Short_Tundra",
+      "source": "WINDSWEPT, ICY MOUNTAINS",
+      "target": "ลมพัดกระหน่ำ, ภูเขาน้ำแข็ง",
+      "status": "reviewed"
+    }
+  ]
+}

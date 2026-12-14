@@ -1,0 +1,35 @@
+{
+  "namespace": "U36_LogisticsComplex",
+  "entries": [
+    {
+      "key": "Item_Description_IntermodalTerminal",
+      "source": "An interplanetary transportation facility where cargo from trains can be transferred to automated shuttles. ",
+      "target": "ศูนย์ขนส่งระหว่างดาวเคราะห์ที่สามารถถ่ายโอนสินค้าจากรถไฟไปยังกระสวยอวกาศอัตโนมัติได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_IntegratedLargeHydrazineCanister",
+      "source": "Holds more than a substantial amount of Hydrazine. Part of the Intermodal Terminal.",
+      "target": "บรรจุไฮดราซีนได้มากกว่าปริมาณมหาศาล เป็นส่วนหนึ่งของสถานีขนส่งเชื่อมระบบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_IntermodalTerminal",
+      "source": "INTERMODAL TERMINAL ",
+      "target": "สถานีขนส่งเชื่อมระบบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_IntegratedLargeHydrazineCanister",
+      "source": "Integrated Large Hydrazine Canister",
+      "target": "ถังไฮดราซีนขนาดใหญ่ในตัว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_IntermodalTerminal",
+      "source": "Intermodal Terminal",
+      "target": "สถานีขนส่งเชื่อมระบบ",
+      "status": "reviewed"
+    }
+  ]
+}

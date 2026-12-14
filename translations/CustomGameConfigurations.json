@@ -1,0 +1,35 @@
+{
+  "namespace": "CustomGameConfigurations",
+  "entries": [
+    {
+      "key": "Title_PlayerCustomGameConfigurations",
+      "source": "Cloud Saved Configurations",
+      "target": "ค่าที่บันทึกบนคลาวด์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_CreateNewConfiguration",
+      "source": "Create New Configuration",
+      "target": "สร้างการตั้งค่าใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Title_CustomGameConfigurations",
+      "source": "Custom Game Configurations",
+      "target": "การตั้งค่าเกมกำหนดเอง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Title_SESCustomGameConfigurations",
+      "source": "SES Game Configurations",
+      "target": "การตั้งค่าเกมจาก System Era",
+      "status": "reviewed"
+    },
+    {
+      "key": "Title_SharedCustomGameConfigurations",
+      "source": "Shared Game Configurations",
+      "target": "การตั้งค่าเกมที่แชร์",
+      "status": "reviewed"
+    }
+  ]
+}

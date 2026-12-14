@@ -1,0 +1,263 @@
+{
+  "namespace": "U36_Biodome",
+  "entries": [
+    {
+      "key": "Item_Description_Biodome",
+      "source": "A peaceful place to plant and harvest plants. Automate the process and gain planetary buffs.",
+      "target": "พื้นที่อันเงียบสงบสำหรับเพาะปลูกและเก็บเกี่ยวพืช ทำให้เป็นระบบอัตโนมัติและรับบัฟระดับดาวเคราะห์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_AtmosphericRegulator",
+      "source": "ATMOSPHERIC REGULATOR ",
+      "target": "เครื่องปรับสภาพบรรยากาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_AutoFertilizer",
+      "source": "AUTO-FERTILIZER ",
+      "target": "เครื่องใส่ปุ๋ยอัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_AutoHarvester",
+      "source": "AUTO-HARVESTER ",
+      "target": "เครื่องเก็บเกี่ยวอัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_AutoPlanter",
+      "source": "AUTO-PLANTER ",
+      "target": "เครื่องปลูกอัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_ResourcePod",
+      "source": "Allows the installation of canisters on the Biodome to grant it storage options for automation operations like harvesting and planting.",
+      "target": "ช่วยให้ติดตั้งถังบรรจุบนไบโอโดมได้ เพื่อเพิ่มตัวเลือกการจัดเก็บสำหรับการทำงานอัตโนมัติ เช่น การเก็บเกี่ยวและการปลูก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AtmosphericRegulator",
+      "source": "Atmospheric Regulator",
+      "target": "เครื่องปรับสภาพบรรยากาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AutoFertilizer",
+      "source": "Auto-Fertilizer",
+      "target": "เครื่องใส่ปุ๋ยอัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AutoHarvester",
+      "source": "Auto-Harvester",
+      "target": "เครื่องเก็บเกี่ยวอัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AutoPlanter",
+      "source": "Auto-Planter",
+      "target": "เครื่องปลูกอัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_AutoHarvester",
+      "source": "Automatically harvests plants in the Biodome. Prioritizes fully grown plants. Harvested items will fill attached storage canisters if available.",
+      "target": "เก็บเกี่ยวพืชในไบโอโดมโดยอัตโนมัติ โดยจะเลือกพืชที่โตเต็มที่ก่อน ไอเทมที่เก็บได้จะถูกส่งเข้าถังเก็บของที่ติดตั้งไว้หากมีที่ว่าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_AutoPlanter",
+      "source": "Automatically plants seeds in the Biodome from canisters attached to it.",
+      "target": "ปลูกเมล็ดพันธุ์ในไบโอโดมโดยอัตโนมัติจากถังบรรจุที่ติดตั้งอยู่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_Biodome",
+      "source": "BIODOME ",
+      "target": "ไบโอโดม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_BiodomeExpansion",
+      "source": "BIODOME EXPANSION",
+      "target": "ส่วนขยายไบโอโดม",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlPanelUIEntry_AllCaps_BiodomeStage1",
+      "source": "BIODOME STAGE 1",
+      "target": "ไบโอโดม ขั้นที่ 1",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlPanelUIEntry_AllCaps_BiodomeStage2",
+      "source": "BIODOME STAGE 2",
+      "target": "ไบโอโดม ขั้นที่ 2",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlPanelUIEntry_AllCaps_BiodomeStage3",
+      "source": "BIODOME STAGE 3",
+      "target": "ไบโอโดม ขั้นที่ 3",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_BotanicalBioscanner",
+      "source": "BOTANICAL BIOSCANNER ",
+      "target": "เครื่องสแกนชีวภาพพฤกษา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_Biodome",
+      "source": "Biodome",
+      "target": "ไบโอโดม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_BiodomeExpansion",
+      "source": "Biodome Expansion",
+      "target": "ส่วนขยายไบโอโดม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Subtitle_BiodomeMegaModuleGeneric",
+      "source": "Biodome Mega-Module",
+      "target": "โมดูลขนาดยักษ์ไบโอโดม",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlPanelUIEntry_Name_BiodomeStage1",
+      "source": "Biodome Stage 1 ",
+      "target": "ไบโอโดม ขั้นที่ 1",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlPanelUIEntry_Name_BiodomeStage2",
+      "source": "Biodome Stage 2",
+      "target": "ไบโอโดม ขั้นที่ 2",
+      "status": "reviewed"
+    },
+    {
+      "key": "ControlPanelUIEntry_Name_BiodomeStage3",
+      "source": "Biodome Stage 3",
+      "target": "ไบโอโดม ขั้นที่ 3",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_MegaGrowLamp",
+      "source": "Boosts plant growth rate within the Biodome.",
+      "target": "เร่งอัตราการเจริญเติบโตของพืชภายในไบโอโดม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_BotanicalBioscanner",
+      "source": "Botanical Bioscanner",
+      "target": "เครื่องสแกนชีวภาพพฤกษา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_AutoFertilizer",
+      "source": "Converts Organic into fertilizer, and automatically applies it to plants in the Biodome. Fertilized plants maintain the \"Fully Grown\" state for longer.",
+      "target": "แปรรูปสารอินทรีย์เป็นปุ๋ยและใส่ให้พืชในไบโอโดมโดยอัตโนมัติ พืชที่ได้รับปุ๋ยจะคงสถานะ \"โตเต็มที่\" ได้นานขึ้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_BiodomeDynamicDead",
+      "source": "Dead in {time} seconds",
+      "target": "เหี่ยวตายใน {time} วินาที",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_BiodomeExpansion",
+      "source": "Expands the biodome with more planting space and an additional Mega Module slot",
+      "target": "ขยายไบโอโดมให้มีพื้นที่เพาะปลูกมากขึ้นและเพิ่มสล็อตโมดูลขนาดยักษ์อีก 1 ช่อง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_BiodomeDynamicFullyGrown",
+      "source": "Fully Grown in {time} seconds",
+      "target": "โตเต็มที่ใน {time} วินาที",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_MegaGrowLamp",
+      "source": "MEGA-GROW LAMP ",
+      "target": "โคมไฟเร่งโตขนาดยักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_MegaOxygenator",
+      "source": "MEGA-OXYGENATOR ",
+      "target": "เครื่องผลิตออกซิเจนขนาดยักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_MegaGrowLamp",
+      "source": "Mega-Grow Lamp",
+      "target": "โคมไฟเร่งโตขนาดยักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_MegaOxygenator",
+      "source": "Mega-Oxygenator",
+      "target": "เครื่องผลิตออกซิเจนขนาดยักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_PlotHoles",
+      "source": "PLOT HOLES ",
+      "target": "หลุมเพาะปลูก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_PlotHoles",
+      "source": "Plant seeds here and watch them grow.",
+      "target": "ปลูกเมล็ดพันธุ์ที่นี่และเฝ้าดูการเติบโต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_PlotHoles",
+      "source": "Plot Holes",
+      "target": "หลุมเพาะปลูก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_ResourcePod",
+      "source": "RESOURCE POD ",
+      "target": "พ็อดทรัพยากร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_ResourcePod",
+      "source": "Resource Pod",
+      "target": "พ็อดทรัพยากร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_MegaOxygenator",
+      "source": "SLOWS DOWN SUFFOCATION FOR PLAYERS ON THE PLANET AS MORE PLANTS ARE ADDED TO THE BIODOME",
+      "target": "ชะลอการขาดอากาศหายใจของผู้เล่นบนดาวดวงนี้เมื่อเพิ่มจำนวนพืชในไบโอโดม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_BotanicalBioscanner",
+      "source": "Scans states of plants in the Biodome and displays the aggregated state data.",
+      "target": "สแกนสถานะของพืชในไบโอโดมและแสดงข้อมูลสรุปโดยรวม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_AtmosphericRegulator",
+      "source": "Slows the wilting of plants by providing ideal atmospheric conditions.",
+      "target": "ชะลอการเหี่ยวเฉาของพืชด้วยการสร้างสภาพบรรยากาศที่เหมาะสม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_BiodomeDynamicWilting",
+      "source": "Wilting in {time} seconds",
+      "target": "เริ่มเหี่ยวเฉาใน {time} วินาที",
+      "status": "reviewed"
+    }
+  ]
+}

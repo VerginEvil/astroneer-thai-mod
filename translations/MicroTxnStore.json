@@ -1,0 +1,689 @@
+{
+  "namespace": "MicroTxnStore",
+  "entries": [
+    {
+      "key": "Name_AllCaps_StarterBundle_Description",
+      "source": "   ",
+      "target": "   ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_MediumQbits_Description",
+      "source": "(+100 BONUS!)",
+      "target": "(+โบนัส 100!)",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LargeQbits_Description",
+      "source": "(+300 BONUS!)",
+      "target": "(+โบนัส 300!)",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_XLargeQbits_Description",
+      "source": "(+500 BONUS!)",
+      "target": "(+โบนัส 500!)",
+      "status": "reviewed"
+    },
+    {
+      "key": "BuyPrompt",
+      "source": "(HOLD) BUY",
+      "target": "(กดค้าง) ซื้อ",
+      "status": "reviewed"
+    },
+    {
+      "key": "EquipPrompt",
+      "source": "(HOLD) EQUIP",
+      "target": "(กดค้าง) สวมใส่",
+      "status": "reviewed"
+    },
+    {
+      "key": "UnequipPrompt",
+      "source": "(HOLD) UNEQUIP",
+      "target": "(กดค้าง) ถอดออก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_MediumQbits_Title",
+      "source": "1000 QBITS",
+      "target": "1000 QBITS",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LargeQbits_Title",
+      "source": "2000 QBITS",
+      "target": "2000 QBITS",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_XLargeQbits_Title",
+      "source": "2500 QBITS",
+      "target": "2500 QBITS",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_SmallQBits_Title",
+      "source": "500 QBITS",
+      "target": "500 QBITS",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_StarterQbits_Title",
+      "source": "750 QBITS",
+      "target": "750 QBITS",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_SpaceWizardBundle_Description",
+      "source": "A DIVINE OUTCOME FOR FASHIONABLE SPACEFARERS",
+      "target": "ผลลัพธ์อันศักดิ์สิทธิ์สำหรับนักท่องอวกาศสายแฟชั่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_IceKnightBundle_Name",
+      "source": "ALL-KNIGHTER",
+      "target": "อัศวินโต้รุ่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LTEAutomationBundle_Name",
+      "source": "AMPP THROWBACK BUNDLE",
+      "target": "บันเดิลย้อนรำลึก AMPP",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_IceBundle_Name",
+      "source": "ARCTIC BUNDLE",
+      "target": "บันเดิลขั้วโลก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_WizardBundle_Name",
+      "source": "ASTROMANCY BUNDLE",
+      "target": "บันเดิลโหราศาสตร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Allcaps_BoxBotBundle_Name",
+      "source": "AUTOMATON BUNDLE ",
+      "target": "บันเดิลออโตมาตอน ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_BumbleBundle_Description",
+      "source": "BEE HAPPY WITH THESE NEW DUDS INSPIRED BY EVERYONES FAVORITE POLLINATORS",
+      "target": "สดใสไปกับชุดใหม่ที่ได้แรงบันดาลใจจากแมลงผสมเกสรขวัญใจทุกคน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LTEFallBundle_Name",
+      "source": "BIOFUEL THROWBACK BUNDLE",
+      "target": "บันเดิลย้อนรำลึกเชื้อเพลิงชีวภาพ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_BumbleBundle_Name",
+      "source": "BUMBLE BUNDLE",
+      "target": "บันเดิลผึ้งน้อย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LTEAutomationBundle_Description",
+      "source": "BUNDLE",
+      "target": "บันเดิล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_SalvageBundle_Description",
+      "source": "BUNDLE",
+      "target": "บันเดิล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Category_Bundles",
+      "source": "BUNDLES",
+      "target": "บันเดิล",
+      "status": "reviewed"
+    },
+    {
+      "key": "BuyPressPrompt",
+      "source": "BUY",
+      "target": "ซื้อ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_WizardBundle_Description",
+      "source": "CAST A MAGICAL LOOK WITH THIS SPELLBINDING PACK!",
+      "target": "ร่ายลุคสุดขลังด้วยแพ็กต้องมนตร์ชุดนี้!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_KnittedBundle_Name",
+      "source": "COZY TIME BUNDLE",
+      "target": "บันเดิลอบอุ่นแสนสบาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_KnittedBundle_Description",
+      "source": "CRAFT SOME COCOA AND CUDDLE UP WITH THIS HAND-KNIT LOOK!",
+      "target": "ชงโกโก้ร้อนแล้วมาซุกตัวอบอุ่นกับลุคถักมือสุดละมุน!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_VampireBundle_Name",
+      "source": "D-SANGUINE-8",
+      "target": "D-SANGUINE-8",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_PALBundle_Description",
+      "source": "DAISY...DAISY...HERE IS A SUIT SET FOR YOU!",
+      "target": "Daisy... Daisy... นี่คือชุดอวกาศสำหรับคุณ!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_AbyssalAnglerBundle_Name",
+      "source": "DEEP SPACE DIVER BUNDLE",
+      "target": "บันเดิลนักประดาน้ำห้วงอวกาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_DigitalDimension_Name",
+      "source": "DIGITAL DIMENSION BUNDLE",
+      "target": "บันเดิลมิติดิจิทัล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_DragonBundle_Name",
+      "source": "DRAGON'S HOARD",
+      "target": "ขุมทรัพย์มังกร",
+      "status": "reviewed"
+    },
+    {
+      "key": "NoSteamOverlaySubtitle",
+      "source": "ENABLE TO ALLOW PURCHASING!",
+      "target": "เปิดใช้งานเพื่อให้สามารถซื้อสินค้าได้!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_VisorBundle_Description",
+      "source": "ENVISION THE POSSIBILITIES AND SHOW YOUR SUPPORT!",
+      "target": "มองเห็นทุกความเป็นไปได้และแสดงการสนับสนุนของคุณ!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Tile_Equipped",
+      "source": "EQUIPPED",
+      "target": "สวมใส่อยู่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_EssentialBundle_Name",
+      "source": "ESSENTIAL BUNDLE ",
+      "target": "บันเดิล ESSENTIAL ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Title",
+      "source": "EXO OUTFITTERS",
+      "target": "EXO OUTFITTERS",
+      "status": "reviewed"
+    },
+    {
+      "key": "CurrencyBundle_Title",
+      "source": "EXO OUTFITTERS QBIT ACQUISITION PORTAL",
+      "target": "พอร์ทัลรับ QBITS ร้าน EXO OUTFITTERS",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_EXOTechBundle_Name",
+      "source": "EXO TECH BUNDLE",
+      "target": "บันเดิลเทคโนโลยี EXO",
+      "status": "reviewed"
+    },
+    {
+      "key": "RibbonExpired",
+      "source": "EXPIRED",
+      "target": "หมดเวลา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_ExtraLifeBundle_Name",
+      "source": "EXTRA LIFE BUNDLE",
+      "target": "บันเดิล EXTRA LIFE",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_ExtraLife2Bundle_Name",
+      "source": "EXTRA LIFE MK II BUNDLE",
+      "target": "บันเดิล EXTRA LIFE MK II",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_EXOTechBundle_Description",
+      "source": "FASHIONABLE TECH SOLUTIONS FROM EXO DYNAMICS!",
+      "target": "โซลูชันเทคโนโลยีสุดล้ำนำแฟชั่นจาก EXO Dynamics!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_VampireBundle_Description",
+      "source": "FEAST YOUR EYES ON THIS DARK NEW DRIP AND BECOME A CREATURE OF THE NIGHT.",
+      "target": "ยลโฉมชุดดาร์กสุดเท่แล้วกลายร่างเป็นสิ่งมีชีวิตแห่งรัตติกาล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Category_Featured",
+      "source": "FEATURED",
+      "target": "แนะนำ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_FlowerBundle_Name",
+      "source": "FLOWER POWER",
+      "target": "พลังบุปผา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_PrideVisorBundle_Description",
+      "source": "FLY YOUR FLAGS! EVERYONE IS WELCOME AT EXO!",
+      "target": "โบกสะบัดธงของคุณ! ทุกคนล้วนได้รับการต้อนรับที่ EXO!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LeekBundle_Description",
+      "source": "FOR REWARDING THE COMMUNITY WITH SECRET LEEKS",
+      "target": "สำหรับมอบรางวัลต้นหอมลับให้แก่ชุมชนผู้เล่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_DigitalDimension_Description",
+      "source": "FREE YOUR MIND WITH THIS REALITY BENDING GEAR!",
+      "target": "ปลดปล่อยจิตใจด้วยอุปกรณ์บิดเบือนความจริงชุดนี้!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_ToadstoolBundle_Name",
+      "source": "FUNGUY BUNDLE",
+      "target": "บันเดิลสายเห็ด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_SnailBundle_Description",
+      "source": "GET IN SYNC WITH YOUR FAVORITE SNAIL WITH MATCHING PALETTES!",
+      "target": "แมตช์สีให้เข้าจังหวะกับหอยทากตัวโปรดของคุณด้วยชุดสีเข้าคู่!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_GingerbreadBundle_Name",
+      "source": "GINGERBREAD BUNDLE",
+      "target": "บันเดิลขนมปังขิง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_PunkBundle_Name",
+      "source": "GL!TCHPUNK",
+      "target": "GL!TCHPUNK",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_FlowerBundle_Description",
+      "source": "GO GREEN AND RECHARGE YOUR LOOK.",
+      "target": "รักษ์โลกสีเขียวและชาร์จลุคใหม่ให้สดใส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_HeabyMetalBundle_Name",
+      "source": "HEAVY METAL BUNDLE",
+      "target": "บันเดิลเฮฟวีเมทัล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LTEHoliday2021Bundle_Name",
+      "source": "HOLIDAY THROWBACK BUNDLE",
+      "target": "บันเดิลย้อนรำลึกเทศกาล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_AbyssalAnglerBundle_Description",
+      "source": "ILLUMINATE THE UNKNOWN AS YOU EXPLORE!",
+      "target": "ส่องสว่างความมืดมิดที่ไม่รู้จักระหว่างออกสำรวจ!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_DryadBundle_Description",
+      "source": "INVOKE THE FOREST SPIRITS WITH SPRITELY, NATURE-INFUSED FLAIR.",
+      "target": "อัญเชิญวิญญาณแห่งพงไพรด้วยสไตล์ที่เปี่ยมเสน่ห์จากธรรมชาติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "RibbonLimited",
+      "source": "LIMITED TIME!",
+      "target": "เวลาจำกัด!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LunarBundle_Name",
+      "source": "LUNAR NEW YEAR BUNDLE",
+      "target": "บันเดิลตรุษจีน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_RecruitBundle_Description",
+      "source": "NEW GEAR TO CUSTOMIZE YOUR ASTRONEER!",
+      "target": "อุปกรณ์ใหม่สำหรับปรับแต่งแอสโทรเนียร์ของคุณ!",
+      "status": "reviewed"
+    },
+    {
+      "key": "RibbonNew",
+      "source": "NEW!",
+      "target": "ใหม่!",
+      "status": "reviewed"
+    },
+    {
+      "key": "InsufficientFundsTitle",
+      "source": "NOT ENOUGH QBITS",
+      "target": "QBITS ไม่เพียงพอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_GraphicHalftoneBundle_Name",
+      "source": "OFF-PANEL BUNDLE",
+      "target": "บันเดิลนอกกรอบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "RibbonTimeRemaining",
+      "source": "OFFER ENDS IN:",
+      "target": "ข้อเสนอสิ้นสุดใน:",
+      "status": "reviewed"
+    },
+    {
+      "key": "Category_Outfits",
+      "source": "OUTFITS",
+      "target": "ชุดแต่งกาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Tile_Owned",
+      "source": "OWNED",
+      "target": "เป็นเจ้าของแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_PALBundle_Name",
+      "source": "P.A.L. BUNDLE",
+      "target": "บันเดิล P.A.L.",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_WesternBundle_Name",
+      "source": "PARD'NER PACK",
+      "target": "แพ็กคู่หูคาวบอย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_SummerBundle_Description",
+      "source": "PARTY LIKE IT'S 2019 WITH THIS SUMMER COLLECTION!",
+      "target": "ปาร์ตี้ให้เหมือนปี 2019 ด้วยคอลเลกชันฤดูร้อนชุดนี้!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_SnailFarmerBundle_Description",
+      "source": "PLACEHOLDER TEXT",
+      "target": "ข้อความตัวอย่าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "PurchasePlatformUnavailable",
+      "source": "PLATFORM STORE IS NOT AVAILABLE",
+      "target": "ร้านค้าแพลตฟอร์มไม่พร้อมใช้งาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "PurchaseFailedSubtitle",
+      "source": "PLEASE TRY AGAIN!",
+      "target": "โปรดลองอีกครั้ง!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_PowerBundle_Name",
+      "source": "POWER BUNDLE",
+      "target": "บันเดิลพลังเต็มพิกัด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_PrideVisorBundle_Name",
+      "source": "PRIDE VISORS BUNDLE",
+      "target": "บันเดิลกระบังหน้าไพรด์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_PrideVisorBundle2_Name",
+      "source": "PRIDE VISORS BUNDLE II",
+      "target": "บันเดิลกระบังหน้าไพรด์ II",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_PunkBundle_Description",
+      "source": "PUNK ISN'T DEAD: IT'S LOST IN SPACE.",
+      "target": "พังก์ยังไม่ตาย แค่หลงทางอยู่ในอวกาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "BuyPremiumCurrency",
+      "source": "QBITS STORE",
+      "target": "ร้านค้า QBITS",
+      "status": "reviewed"
+    },
+    {
+      "key": "InsufficientFundsSubtitle",
+      "source": "QBITS are available to purchase in the STORE",
+      "target": "สามารถซื้อ QBITS ได้ที่ร้านค้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_RecruitBundle_Name",
+      "source": "RECRUIT BUNDLE",
+      "target": "บันเดิลทหารใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_RobotBundle_Description",
+      "source": "ROBOT AND ROBOT ACCESSORIES, FOR ALL YOUR ROBOT NEEDS.",
+      "target": "หุ่นยนต์และอุปกรณ์เสริมหุ่นยนต์ ตอบโจทย์ทุกความต้องการสายจักรกล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_RobotBundle_Name",
+      "source": "ROBOT BUNDLE",
+      "target": "บันเดิลหุ่นยนต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_WesternBundle_Description",
+      "source": "ROUND UP YOUR FASHION GAME.",
+      "target": "ต้อนสไตล์แฟชั่นของคุณให้เข้าที่เข้าทาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "RibbonSale",
+      "source": "SALE!",
+      "target": "ลดราคา!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_SalvageBundle_Name",
+      "source": "SALVAGE THROWBACK BUNDLE",
+      "target": "บันเดิลย้อนรำลึกกู้ซาก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LeekBundle_Name",
+      "source": "SECRET LEEKS",
+      "target": "ต้นหอมลับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_IceKnightBundle_Description",
+      "source": "SEIZE THIS COOL LOOK AND LEAD THE CHARGE INTO OUTER SPACE.",
+      "target": "คว้าลุคสุดคูลนี้แล้วนำทัพบุกสู่ห้วงอวกาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_HeabyMetalBundle_Description",
+      "source": "SHINE BRIGHT AS YOU EXPLORE THE UNIVERSE!",
+      "target": "เปล่งประกายเจิดจรัสขณะออกสำรวจจักรวาล!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_SnailFarmerBundle_Name",
+      "source": "SNAIL FARMER",
+      "target": "นักเลี้ยงหอยทาก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_SnailBundle_Name",
+      "source": "SNAIL PALETTE BUNDLE",
+      "target": "บันเดิลชุดสีหอยทาก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_DryadBundle_Title",
+      "source": "SOLSTICE BUNDLE",
+      "target": "บันเดิลอายัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_PrideVisorBundle2_Description",
+      "source": "SPACE IS FOR EVERYONE!",
+      "target": "อวกาศเป็นพื้นที่สำหรับทุกคน!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_StarterBundle_Name",
+      "source": "STARTER BUNDLE",
+      "target": "บันเดิลเริ่มต้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "NoSteamOverlayTitle",
+      "source": "STEAM OVERLAY DISABLED",
+      "target": "Steam Overlay ถูกปิดใช้งาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_ToadstoolBundle_Description",
+      "source": "STRETCH YOUR MYCELIUM AND GROW INTO THESE MAGICALLY MUSHROOMY NEW DUDS.",
+      "target": "แผ่กิ่งก้านไมซีเลียมแล้วเติบโตไปกับชุดเห็ดวิเศษสุดคูล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Category_Suits",
+      "source": "SUITS",
+      "target": "ชุดอวกาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_SummerBundle_Name",
+      "source": "SUMMER SUN BUNDLE",
+      "target": "บันเดิลตะวันฤดูร้อน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_SupporterBundle1_Name",
+      "source": "SUPPORTER BUNDLE 1",
+      "target": "บันเดิลผู้สนับสนุน 1",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_SupporterBundle2_Name",
+      "source": "SUPPORTER BUNDLE 2",
+      "target": "บันเดิลผู้สนับสนุน 2",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_DragonBundle_Description",
+      "source": "TAKE SPACE BY THE HORNS WITH THESE NEW DRAGON-INSPIRED COSMETICS.",
+      "target": "พิชิตอวกาศด้วยชุดแต่งกายที่ได้แรงบันดาลใจจากมังกรชุดใหม่นี้",
+      "status": "reviewed"
+    },
+    {
+      "key": "PurchaseSuccessfulSubtitle",
+      "source": "THANK YOU FOR YOUR PURCHASE!",
+      "target": "ขอบคุณสำหรับการสั่งซื้อ!",
+      "status": "reviewed"
+    },
+    {
+      "key": "PurchaseFailedTitle",
+      "source": "TRANSACTION  FAILED",
+      "target": "การทำรายการล้มเหลว",
+      "status": "reviewed"
+    },
+    {
+      "key": "PurchaseSuccessfulTitle",
+      "source": "TRANSACTION SUCCESSFUL",
+      "target": "การทำรายการสำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_TunicBundle_Name",
+      "source": "TUNIC BUNDLE",
+      "target": "บันเดิล TUNIC",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_SpaceWizardBundle_Name",
+      "source": "TYCHOMANCY BUNDLE",
+      "target": "บันเดิลเวทมนตร์ไทโค",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_WIPBundle_Description",
+      "source": "UNDER CONSTRUCTION, PLEASE STAND BY!",
+      "target": "กำลังก่อสร้าง โปรดรอสักครู่!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Category_Visors",
+      "source": "VISORS",
+      "target": "กระบังหน้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_VisorBundle_Name",
+      "source": "VISORS BUNDLE",
+      "target": "บันเดิลกระบังหน้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_GingerbreadBundle_Description",
+      "source": "WARM UP WITH SOME SWEET NEW GEAR!",
+      "target": "อบอุ่นหัวใจไปกับชุดใหม่แสนหวาน!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_IceBundle_Description",
+      "source": "WARM-UP THIS WINTER WITH A COOL NEW LOOK!",
+      "target": "คลายหนาวฤดูหนาวนี้ด้วยลุคสุดเท่!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_BoxBotBundle_Description",
+      "source": "WIND-UP YOUR GEAR WITH THESE MECHANIZED MARVELS!",
+      "target": "ไขลานอุปกรณ์ของคุณด้วยสิ่งประดิษฐ์จักรกลอันน่าทึ่งเหล่านี้!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_WIPBundle_Name",
+      "source": "WIP",
+      "target": "WIP",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_LunarBundle_Description",
+      "source": "WISHING YOU HAPPINESS AND PROSPERITY THIS YEAR!",
+      "target": "ขออวยพรให้คุณมีความสุขและความเจริญรุ่งเรืองในปีนี้!",
+      "status": "reviewed"
+    }
+  ]
+}

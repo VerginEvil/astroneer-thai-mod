@@ -1,0 +1,173 @@
+{
+  "namespace": "Firework_Variants",
+  "entries": [
+    {
+      "key": "Name_AllCaps_Firework_Black",
+      "source": "BLACK FIREWORK",
+      "target": "ดอกไม้ไฟสีดำ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Firework_Blue",
+      "source": "BLUE FIREWORK",
+      "target": "ดอกไม้ไฟสีน้ำเงิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Firework_Brown",
+      "source": "BROWN FIREWORK",
+      "target": "ดอกไม้ไฟสีน้ำตาล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Firework_Black",
+      "source": "Black Firework",
+      "target": "ดอกไม้ไฟสีดำ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Firework_Blue",
+      "source": "Blue Firework",
+      "target": "ดอกไม้ไฟสีน้ำเงิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Firework_Brown",
+      "source": "Brown Firework",
+      "target": "ดอกไม้ไฟสีน้ำตาล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Firework_Crafted",
+      "source": "Entirely safe handcrafted explosive",
+      "target": "วัตถุระเบิดทำมือที่ปลอดภัยแน่นอน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Firework_Gold",
+      "source": "GOLD FIREWORK",
+      "target": "ดอกไม้ไฟสีทอง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Firework_Green",
+      "source": "GREEN FIREWORK",
+      "target": "ดอกไม้ไฟสีเขียว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Firework_Gold",
+      "source": "Gold Firework",
+      "target": "ดอกไม้ไฟสีทอง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Firework_Green",
+      "source": "Green Firework",
+      "target": "ดอกไม้ไฟสีเขียว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Firework_Orange",
+      "source": "ORANGE FIREWORK",
+      "target": "ดอกไม้ไฟสีส้ม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Firework_Orange",
+      "source": "Orange Firework",
+      "target": "ดอกไม้ไฟสีส้ม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Firework_Pink",
+      "source": "PINK FIREWORK",
+      "target": "ดอกไม้ไฟสีชมพู",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Firework_Pink",
+      "source": "Pink Firework",
+      "target": "ดอกไม้ไฟสีชมพู",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_FireworksDelivery",
+      "source": "Please enjoy the items included in this package",
+      "target": "ขอให้สนุกกับไอเทมภายในแพ็กเกจนี้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Firework_Red",
+      "source": "RED FIREWORK",
+      "target": "ดอกไม้ไฟสีแดง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Firework_Red",
+      "source": "Red Firework",
+      "target": "ดอกไม้ไฟสีแดง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Firework_SIlver",
+      "source": "SILVER FIREWORK",
+      "target": "ดอกไม้ไฟสีเงิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Firework_Silver",
+      "source": "Silver Firework",
+      "target": "ดอกไม้ไฟสีเงิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Firework_Teal",
+      "source": "TEAL FIREWORK",
+      "target": "ดอกไม้ไฟสีฟ้าอมเขียว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Firework_Teal",
+      "source": "Teal Firework",
+      "target": "ดอกไม้ไฟสีฟ้าอมเขียว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Firework_Violet",
+      "source": "VIOLET FIREWORK",
+      "target": "ดอกไม้ไฟสีม่วง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Firework_Violet",
+      "source": "Violet Firework",
+      "target": "ดอกไม้ไฟสีม่วง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Firework_White",
+      "source": "WHITE FIREWORK",
+      "target": "ดอกไม้ไฟสีขาว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Firework_White",
+      "source": "White Firework",
+      "target": "ดอกไม้ไฟสีขาว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Firework_Yellow",
+      "source": "YELLOW FIREWORK",
+      "target": "ดอกไม้ไฟสีเหลือง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Firework_Yellow",
+      "source": "Yellow Firework",
+      "target": "ดอกไม้ไฟสีเหลือง",
+      "status": "reviewed"
+    }
+  ]
+}

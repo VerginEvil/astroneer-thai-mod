@@ -1,0 +1,77 @@
+{
+  "namespace": "ModiferTypeStrings",
+  "entries": [
+    {
+      "key": "BiomeWeight",
+      "source": "Biome Weight",
+      "target": "น้ำหนักไบโอม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Chess",
+      "source": "Chess",
+      "target": "หมากรุก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Props",
+      "source": "Decorators",
+      "target": "วัตถุตกแต่งฉาก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Halloween",
+      "source": "Halloween",
+      "target": "ฮาโลวีน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Harvestables",
+      "source": "Harvestables",
+      "target": "ตัวอย่างวิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Hazards",
+      "source": "Hazards",
+      "target": "สิ่งอันตราย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Holiday",
+      "source": "Holiday",
+      "target": "เทศกาล",
+      "status": "reviewed"
+    },
+    {
+      "key": "POIs",
+      "source": "POIs",
+      "target": "จุดน่าสนใจ (POI)",
+      "status": "reviewed"
+    },
+    {
+      "key": "Puzzles",
+      "source": "Puzzles",
+      "target": "ปริศนา",
+      "status": "reviewed"
+    },
+    {
+      "key": "RailMissions",
+      "source": "Rail Mission Objectives",
+      "target": "วัตถุประสงค์ภารกิจรางรถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Resources",
+      "source": "Resources",
+      "target": "ทรัพยากร",
+      "status": "reviewed"
+    },
+    {
+      "key": "SnailShells",
+      "source": "Snail Shells",
+      "target": "เปลือกหอยทาก",
+      "status": "reviewed"
+    }
+  ]
+}

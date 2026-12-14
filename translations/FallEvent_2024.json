@@ -1,0 +1,131 @@
+{
+  "namespace": "FallEvent_2024",
+  "entries": [
+    {
+      "key": "Description_Fall_Lore1",
+      "source": "\"I’M BACK, BAY-BEEE! Risin’ like the dang phoenix ovah here. Some wiseguy tried to take Ol’ Franky offline, but I found out their alias—goes by ‘Bl!tZ.’ Now who could that be?” -Frank",
+      "target": "“ฉันกลับมาแล้วจ้า! ฟื้นคืนชีพยังกะนกฟีนิกซ์เลยนะเนี่ย มีตัวแสบพยายามจะตัดระบบลุง Franky แต่ฉันสืบเจอนามแฝงมันแล้ว—ใช้ชื่อว่า ‘Bl!tZ’ ว่าแต่ใครกันนะ?” -Frank",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Fall_2024_Plant_Resipound",
+      "source": "AMAIZE",
+      "target": "อะเมซ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Fall_2024_Seed_Resipound",
+      "source": "AMAIZE SEED",
+      "target": "เมล็ดอะเมซ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Fall_2024_Plant_Resipound",
+      "source": "Amaize",
+      "target": "อะเมซ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Fall_2024_Seed_Resipound",
+      "source": "Amaize Seed",
+      "target": "เมล็ดอะเมซ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Fall_Biofuel2024",
+      "source": "An alternate fuel source requested by EXO Dynamics. Looks tasty.",
+      "target": "แหล่งเชื้อเพลิงทางเลือกที่ EXO Dynamics ร้องขอ ดูน่ากินชะมัด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Fall_Lore1",
+      "source": "Data Circuit Model D 1/5",
+      "target": "วงจรข้อมูล รุ่น D 1/5",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Fall_Lore2",
+      "source": "Data Circuit Model D 2/5",
+      "target": "วงจรข้อมูล รุ่น D 2/5",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Fall_Lore3",
+      "source": "Data Circuit Model D 3/5",
+      "target": "วงจรข้อมูล รุ่น D 3/5",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Fall_Lore4",
+      "source": "Data Circuit Model D 4/5",
+      "target": "วงจรข้อมูล รุ่น D 4/5",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Fall_Lore5",
+      "source": "Data Circuit Model D 5/5",
+      "target": "วงจรข้อมูล รุ่น D 5/5",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Fall_Mission",
+      "source": "EXO Dynamics requests your help for the Fuel Acquisition, Renewal & Maintenance event!  \n\nSturdysquash are in season and can be farmed in bulk to be processed in Cauldrangea plants and shipped off to EXO for rewards. This year you may also notice two new plants are appearing with...peculiar blooms. Tappers have been deployed to make use of their unique resources.\n\n//RUNTIME ERROR// Failure Condition: Resource file corruption detected in CAVERNS_Sylva and VALLEYS_Vesania ",
+      "target": "EXO Dynamics ขอความช่วยเหลือในอีเวนต์จัดหา ฟื้นฟู และบำรุงรักษาเชื้อเพลิง!\n\nฟักทองแกร่งกำลังอยู่ในฤดูกาล สามารถเพาะปลูกจำนวนมากเพื่อนำไปแปรรูปในต้นคอลแดรนเจียและส่งให้ EXO เพื่อรับรางวัล นอกจากนี้ปีนี้คุณอาจสังเกตเห็นพืชใหม่สองชนิดที่ออกดอก...แปลกตา สามารถติดตั้งเครื่องดูดทรัพยากรเพื่อใช้ประโยชน์จากทรัพยากรเฉพาะตัวของพวกมันได้\n\n//RUNTIME ERROR// เงื่อนไขล้มเหลว: ตรวจพบไฟล์ทรัพยากรเสียหายใน CAVERNS_Sylva และ VALLEYS_Vesania ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Fall_Biofuel2024",
+      "source": "S.O.U.P.",
+      "target": "S.O.U.P.",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Fall_2024_Plant_Leek",
+      "source": "TUBERYL",
+      "target": "ทิวเบอริล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Fall_2024_Seed_Leek",
+      "source": "TUBERYL SEED",
+      "target": "เมล็ดทิวเบอริล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Fall_2024_Plant_Leek",
+      "source": "Tuberyl",
+      "target": "ทิวเบอริล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Fall_2024_Seed_Leek",
+      "source": "Tuberyl Seed",
+      "target": "เมล็ดทิวเบอริล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Fall_Lore3",
+      "source": "“I’m concerned about the simulation’s loss of stability. Today, I tended to another poor Astroneer who was shocked during a storm. We can’t keep going like this.” -Dr. Lady",
+      "target": "“ฉันกังวลเรื่องความเสถียรของระบบจำลองที่ลดลง วันนี้ฉันเพิ่งดูแลแอสโทรเนียร์ผู้เคราะห์ร้ายอีกคนที่ถูกไฟดูดระหว่างพายุ เราปล่อยให้เป็นแบบนี้ต่อไปไม่ได้แล้ว” -ดร. Lady",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Fall_Lore5",
+      "source": "“The world is just dissolving, and nothing I try works. I wish I had someone to ask for help. What if everything disappears...and I do too?” -Unknown",
+      "target": "“โลกกำลังสลายตัวไปเรื่อย ๆ และไม่ว่าฉันจะลองทำอะไรก็ไม่ได้ผล อยากจะมีใครสักคนให้ขอความช่วยเหลือจัง ถ้าทุกอย่างหายไปหมด...แล้วฉันต้องหายไปด้วยล่ะ?” -ไม่ทราบชื่อ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Fall_Lore4",
+      "source": "“What, is Bl!tZ supposed to be some kinda Astroneer hacker? Gotta be someone with a giga-chip on their shoulder but who really knows their stuff...” -Frank",
+      "target": "“อะไรนะ Bl!tZ นี่เป็นแฮ็กเกอร์แอสโทรเนียร์เหรอ? คงต้องเป็นพวกเก็บกดที่มีปมในใจแต่ฝีมือร้ายกาจเอาเรื่องเลยนะ...” -Frank",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Fall_Lore2",
+      "source": "“{ 1v g!vn a_Ll t#e h!ntz_Y00_N33d }” -Bl!tZ",
+      "target": "“{ 1v g!vn a_Ll t#e h!ntz_Y00_N33d }” -Bl!tZ",
+      "status": "reviewed"
+    }
+  ]
+}

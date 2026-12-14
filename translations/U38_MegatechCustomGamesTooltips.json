@@ -1,0 +1,89 @@
+{
+  "namespace": "U38_MegatechCustomGamesTooltips",
+  "entries": [
+    {
+      "key": "Settings_LogisticsComplex_InfiniteFuel",
+      "source": "IF ENABLED, THE FLUID CANISTERS ON THE INTERMODAL TERMINAL WILL CONTAIN INFINITE HYDRAZINE.",
+      "target": "หากเปิดใช้งาน ถังของเหลวบนสถานีขนส่งเชื่อมระบบจะมีไฮดราซีนไม่จำกัด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_VendingMachine_MaxIngredientTypes",
+      "source": "LIMITS THE MAXIMUM NUMBER OF UNIQUE INGREDIENTS REQUIRED IN MEGASTRUCTURE COMPONENT PRINTER RECIPES",
+      "target": "จำกัดจำนวนชนิดวัตถุดิบสูงสุดที่ต้องใช้ในสูตรเครื่องพิมพ์ชิ้นส่วนสิ่งปลูกสร้างขนาดยักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_MegaPrinter_MaxIngredientTypes",
+      "source": "LIMITS THE MAXIMUM NUMBER OF UNIQUE INGREDIENTS REQUIRED IN MEGASTRUCTURE PRINTER RECIPES",
+      "target": "จำกัดจำนวนชนิดวัตถุดิบสูงสุดที่ต้องใช้ในสูตรเครื่องพิมพ์สิ่งปลูกสร้างขนาดยักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_VendingMachine_RecipeCostMultiplier",
+      "source": "SCALES THE AMOUNT OF EACH INGREDIENT REQUIRED IN MEGASTRUCTURE COMPONENT PRINTER RECIPES.",
+      "target": "ปรับสัดส่วนปริมาณวัตถุดิบแต่ละชนิดที่ใช้ในสูตรเครื่องพิมพ์ชิ้นส่วนสิ่งปลูกสร้างขนาดยักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_MegaPrinter_RecipeCostMultiplier",
+      "source": "SCALES THE AMOUNT OF EACH INGREDIENT REQUIRED IN MEGASTRUCTURE PRINTER RECIPES.",
+      "target": "ปรับสัดส่วนปริมาณวัตถุดิบแต่ละชนิดที่ใช้ในสูตรเครื่องพิมพ์สิ่งปลูกสร้างขนาดยักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_Biodome_PlantModifier_GrowthRate",
+      "source": "SCALES THE GROWTH RATE OF BIODOME PLANTS.",
+      "target": "ปรับอัตราการเจริญเติบโตของพืชในไบโอโดม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_MegaPrinter_PrintSpeedMultiplier",
+      "source": "SCALES THE PRINTING SPEED OF THE MEGA-PRINTER DRONE.",
+      "target": "ปรับความเร็วในการพิมพ์ของโดรนเครื่องพิมพ์ขนาดยักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_VendingMachine_PrintSpeedMultiplier",
+      "source": "SCALES THE PRINTING SPEED OF THE MEGASTRUCTURE COMPONENT PRINTER.",
+      "target": "ปรับความเร็วในการพิมพ์ของเครื่องพิมพ์ชิ้นส่วนสิ่งปลูกสร้างขนาดยักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_OrbitalPlatform_Gravity",
+      "source": "SCALES THE STRENGTH OF GRAVITY ON THE ORBITAL PLATFORM.",
+      "target": "ปรับความแรงของแรงโน้มถ่วงบนแพลตฟอร์มวงโคจร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_Museum_MilestoneThreshold",
+      "source": "SETS THE DONATION THRESHOLD TO REACH MILESTONE {number}.",
+      "target": "กำหนดยอดบริจาคขั้นต่ำเพื่อบรรลุเป้าหมายที่ {number}",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_Biodome_PlantModifier_TimeToWilt",
+      "source": "THE DURATION (IN SECONDS) FOR BIODOME PLANTS TO GO FROM FULLY GROWN TO WILTED.",
+      "target": "ระยะเวลา (เป็นวินาที) ก่อนที่พืชในไบโอโดมจะเปลี่ยนจากโตเต็มที่เป็นเหี่ยวเฉา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_Biodome_PlantModifier_TimeToDie",
+      "source": "THE DURATION (IN SECONDS) FOR BIODOME PLANTS TO GO FROM WILTED TO DEAD.",
+      "target": "ระยะเวลา (เป็นวินาที) ก่อนที่พืชในไบโอโดมจะเปลี่ยนจากเหี่ยวเฉาเป็นตาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_General_RecipeCostMultiplierCap",
+      "source": "THE MAXIMUM AMOUNT OF EACH INGREDIENT IS {number}.\n",
+      "target": "ปริมาณสูงสุดของวัตถุดิบแต่ละชนิดคือ {number}\n",
+      "status": "reviewed"
+    },
+    {
+      "key": "Settings_OrbitalPlatform_MTPChainLength",
+      "source": "THE MAXIMUM NUMBER OF MEGA-TERRAIN PLATFORMS ON EACH SIDE OF THE ORBITAL PLATFORM.",
+      "target": "จำนวนสูงสุดของแพลตฟอร์มภูมิประเทศขนาดยักษ์ในแต่ละด้านของแพลตฟอร์มวงโคจร",
+      "status": "reviewed"
+    }
+  ]
+}

@@ -1,0 +1,407 @@
+{
+  "namespace": "AstroneerMessages",
+  "entries": [
+    {
+      "key": "Astroneers_UI_Astroneer64_Description",
+      "source": "This is the only way. I can't save them all. -Chronos [ERRORFILE:Memory Integrity Loss] ",
+      "target": "นี่เป็นหนทางเดียว ฉันช่วยทุกคนไว้ไม่ได้ -Chronos [ERRORFILE:Memory Integrity Loss]",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer51_Description",
+      "source": "[Dec12#TRIx] After triangulating the response signal, I've rerouted it through to Triton's main comms. The captain is changing course as we speak to check it out, per EXO protocol. -Dr. Allen, ESS Triton  ",
+      "target": "[Dec12#TRIx] หลังคำนวณหาพิกัดสัญญาณตอบกลับ ฉันส่งต่อสัญญาณเข้าสู่ระบบสื่อสารหลักของ Triton แล้ว กัปตันกำลังเปลี่ยนเส้นทางเพื่อไปตรวจสอบตามระเบียบปฏิบัติของ EXO -Dr. Allen, ยาน ESS Triton",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer29_Description",
+      "source": "[Dec16#LUN1x] Doctor Allen, there was an audio disturbance in your last correspondence. Please resend. -Doctor Stone, Luna 1 Research Base ",
+      "target": "[Dec16#LUN1x] Doctor Allen การสื่อสารครั้งล่าสุดของคุณมีเสียงรบกวนแทรก กรุณาส่งใหม่อีกครั้ง -Doctor Stone, ฐานวิจัยลูน่า 1",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer52_Description",
+      "source": "[Dec16#TRIx] It won't stop whispering. Day and night, every hour...I can't sleep anymore. We're so close to answers...I can't stop now. I... [transmission unintelligible] -Dr. Allen, ESS Triton   ",
+      "target": "[Dec16#TRIx] มันไม่ยอมหยุดกระซิบเลย ทั้งวันทั้งคืน ทุกชั่วโมง... ฉันนอนไม่หลับอีกแล้ว เราเข้าใกล้คำตอบมากแล้ว... ฉันหยุดตอนนี้ไม่ได้ ฉัน... [สัญญาณสื่อสารขาดหายไม่ชัดเจน] -Dr. Allen, ยาน ESS Triton",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer53_Description",
+      "source": "[Dec17#TRIx] It's here! It's here! Hehe...I can feel it boring through my suit. It knows we're here now.  It knows we're all here. [transmission unintelligible] -Dr. Allen, ESS Triton  ",
+      "target": "[Dec17#TRIx] มันอยู่ที่นี่! มันอยู่ที่นี่แล้ว! ฮิฮิ... ฉันรู้สึกได้ว่ามันกำลังเจาะทะลุชุดของฉัน มันรู้แล้วว่าพวกเราอยู่ที่นี่ มันรู้ว่าเราทุกคนอยู่ที่นี่ [สัญญาณสื่อสารขาดหายไม่ชัดเจน] -Dr. Allen, ยาน ESS Triton",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer6_Description",
+      "source": "[ERROR#!00x] Does the sun look weird to anyone else? Is it always like this? Maybe it's just me. -Frank, ESS [ERROR:MENU] ",
+      "target": "[ERROR#!00x] มีใครรู้สึกว่าดวงอาทิตย์ดูแปลก ๆ บ้างไหม? ปกติมันเป็นแบบนี้หรือเปล่า? หรือฉันคิดไปเองคนเดียว -Frank, ยาน ESS [ERROR:MENU]",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer9_Description",
+      "source": "[ERROR#!00x] EXO isn't responding to any of our messages. We should be the only team assigned to the Sylva System, but we've found wreckage from another base here... -Dr. Lady, ESS [ERROR:MENU] ",
+      "target": "[ERROR#!00x] EXO ไม่ตอบกลับข้อความของเราเลยสักฉบับ เราน่าจะเป็นทีมเดียวที่ได้รับมอบหมายให้ประจำการในระบบดาวซิลวา แต่เรากลับพบซากฐานอื่นอยู่ที่นี่... -Dr. Lady, ยาน ESS [ERROR:MENU]",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer37_Description",
+      "source": "[ERROR#!00x] I had the oddest sense of Deja Vu today upon taking down observations with Bell. -Doctor Stone, ESS [ERROR:MENU] ",
+      "target": "[ERROR#!00x] วันนี้ฉันรู้สึกเดจาวูประหลาดมากตอนจดบันทึกสังเกตการณ์ร่วมกับ Bell -Doctor Stone, ยาน ESS [ERROR:MENU]",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer5_Description",
+      "source": "[ERROR#!00x] I keep having nightmares about my ship crashing, which doesn't make any sense.  This is my first mission...right? -Unknown, ESS [ERROR:MENU]",
+      "target": "[ERROR#!00x] ฉันฝันร้ายซ้ำ ๆ ว่ายานของตัวเองตก ทั้งที่มันไม่สมเหตุสมผลเลย นี่เป็นภารกิจแรกของฉัน... ใช่ไหม? -ไม่ทราบชื่อ, ยาน ESS [ERROR:MENU]",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer46_Description",
+      "source": "[ERROR#!00x] I know I typed up a full report on the anomalies I was seeing. So where is it? - Bell, ESS [ERROR:MENU] ",
+      "target": "[ERROR#!00x] ฉันจำได้ว่าพิมพ์รายงานฉบับเต็มเรื่องความผิดปกติที่เห็นไว้แล้ว แล้วมันหายไปไหน? -Bell, ยาน ESS [ERROR:MENU]",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer3_Description",
+      "source": "[ERROR#!00x] I know the others think I'm crazy, but there's something wrong with the sky. The stars are all wrong. I don't recognize any of these constellations anymore. -Frank, ESS [ERROR:MENU] ",
+      "target": "[ERROR#!00x] รู้ว่าคนอื่นคงคิดว่าฉันเพี้ยน แต่ท้องฟ้ามันมีอะไรผิดปกติ ดวงดาวดูผิดเพี้ยนไปหมด ฉันจำกลุ่มดาวพวกนี้ไม่ได้เลยสักกลุ่ม -Frank, ยาน ESS [ERROR:MENU]",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer1_Description",
+      "source": "[ERROR#!00x] I thought I saw another Astroneer today while I was out collecting resin. It was just for a moment, but...I should be the only Astroneer in this system. Unknown, -ESS [ERROR:MENU] ",
+      "target": "[ERROR#!00x] วันนี้ฉันนึกว่าเห็นแอสโทรเนียร์อีกคนตอนออกไปเก็บเรซิน แค่แวบเดียวเท่านั้น แต่... ฉันควรจะเป็นแอสโทรเนียร์เพียงคนเดียวในระบบดาวนี้นี่นา -ไม่ทราบชื่อ, ยาน ESS [ERROR:MENU]",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer4_Description",
+      "source": "[ERROR#!00x] I woke up on Calidor today. I don't remember landing on Calidor. -Unknown, ESS [ERROR:MENU] ",
+      "target": "[ERROR#!00x] วันนี้ฉันตื่นขึ้นมาบนคาลิดอร์ ฉันจำไม่ได้ว่าตัวเองลงจอดบนคาลิดอร์ตอนไหน -ไม่ทราบชื่อ, ยาน ESS [ERROR:MENU]",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer38_Description",
+      "source": "[ERROR#!00x] I've been assigned to work with a Conductor Bell. So far she seems quite capable and I think may prove to be a valuable colleague. -Doctor Stone, ESS [ERROR:MENU]",
+      "target": "[ERROR#!00x] ฉันได้รับมอบหมายให้ทำงานร่วมกับผู้ควบคุมยาน Bell จนถึงตอนนี้เธอดูมีความสามารถมาก และน่าจะเป็นเพื่อนร่วมงานที่มีคุณค่าทีเดียว -Doctor Stone, ยาน ESS [ERROR:MENU]",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer2_Description",
+      "source": "[ERROR#!00x] It's been a week and my partner has yet to return from the strange Gateway we found on Glacio. I know they must be out there somewhere as they haven't been through a reprint yet. -Dr. Lady, ESS [ERROR:MENU] ",
+      "target": "[ERROR#!00x] ผ่านมาหนึ่งสัปดาห์แล้วและคู่หูของฉันยังไม่กลับมาจากเกตเวย์ประหลาดที่เราพบบนกลาซิโอ ฉันรู้ว่าพวกเขาต้องอยู่ที่ไหนสักแห่งเพราะยังไม่ได้ผ่านการพิมพ์ร่างใหม่เลย -Dr. Lady, ยาน ESS [ERROR:MENU]",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer8_Description",
+      "source": "[ERROR#!00x] It's safer in the caverns. Whatever these things are, they only work outside. The signal doesn't reach down here. The lights can't reach me here. -Unknown, -ESS [ERROR:MENU]",
+      "target": "[ERROR#!00x] ในถ้ำปลอดภัยกว่า ไม่ว่าเจ้าพวกนี้จะเป็นตัวอะไร มันทำงานได้แค่ข้างนอก สัญญาณลงมาไม่ถึงที่นี่ แสงพวกนั้นเอื้อมมาไม่ถึงฉันที่นี่ -ไม่ทราบชื่อ, ยาน ESS [ERROR:MENU]",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer36_Description",
+      "source": "[ERROR#!00x] My notes are in disarray. I'm missing key pieces of information, which is... strange. -Doctor Stone, ESS [ERROR:MENU] ",
+      "target": "[ERROR#!00x] บันทึกของฉันกระจัดกระจายไปหมด ข้อมูลสำคัญบางส่วนขาดหายไป ซึ่งมัน... แปลกมาก -Doctor Stone, ยาน ESS [ERROR:MENU]",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer7_Description",
+      "source": "[ERROR#!00x] This morning I catalogued ten different specimens from Vesania. So why is the research chamber showing me specimens we've only seen on Calidor? -Dr. Lady, ESS [ERROR:MENU] ",
+      "target": "[ERROR#!00x] เช้านี้ฉันจัดหมวดหมู่ตัวอย่างจากเวซาเนียไว้สิบชนิด แล้วทำไมห้องวิจัยถึงแสดงตัวอย่างที่เราเคยเห็นเฉพาะบนคาลิดอร์ล่ะ? -Dr. Lady, ยาน ESS [ERROR:MENU]",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer47_Description",
+      "source": "[ERROR#!00x] Ugh! That idiot Stone is calling me again. With any luck, this will be the first AND the last time I ever get assigned to work with him. - Bell, ESS [ERROR:MENU] ",
+      "target": "[ERROR#!00x] เฮ้อ! เจ้าทึ่ม Stone โทรหาฉันอีกแล้ว ถ้าโชคเข้าข้าง นี่คงเป็นครั้งแรกและครั้งสุดท้ายที่ฉันต้องถูกจับคู่ทำงานกับหมอนั่น -Bell, ยาน ESS [ERROR:MENU]",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer54_Description",
+      "source": "[ERROR#356] Initializing system recovery...Clearance Code: Doctor Stone. ERROR: Triton system recovery failed. -Elysium System Log ",
+      "target": "[ERROR#356] กำลังเริ่มต้นการกู้คืนระบบ... รหัสผ่านสิทธิ์: Doctor Stone ข้อผิดพลาด: การกู้คืนระบบยาน Triton ล้มเหลว -บันทึกระบบ Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer55_Description",
+      "source": "[ERROR#357] Analysis: Triton systems at 7% capacity. Systems not viable for reboot. -Elysium System Log ",
+      "target": "[ERROR#357] ผลวิเคราะห์: ระบบของ Triton ทำงานที่ระดับ 7% ไม่สามารถรีบูตระบบได้ -บันทึกระบบ Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer56_Description",
+      "source": "[ERROR#358] Printer reboot initiated... ERROR!>\\%@ -Elysium System Log ",
+      "target": "[ERROR#358] เริ่มการรีบูตเครื่องพิมพ์แล้ว... ข้อผิดพลาด!>\\%@ -บันทึกระบบ Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer57_Description",
+      "source": "[ERROR#359] WARNING: ANOMALY DETECTED. UNAUTHORIZED AIRLOCK BREACH -Elysium System Log ",
+      "target": "[ERROR#359] คำเตือน: ตรวจพบความผิดปกติ แอร์ล็อกถูกเปิดออกโดยไม่ได้รับอนุญาต -บันทึกระบบ Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer10_Description",
+      "source": "[ERROR#377] ESS Triton debris located. Override safety procedures? Clearance Code: Doctor Stone -Elysium System Log",
+      "target": "[ERROR#377] พบซากยาน ESS Triton ต้องการข้ามขั้นตอนความปลอดภัยหรือไม่? รหัสผ่านสิทธิ์: Doctor Stone -บันทึกระบบ Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer11_Description",
+      "source": "[ERROR#378] Critical systems failure: Cabin pressure unstable. Seal bulkheads immediately. -Elysium System Log ",
+      "target": "[ERROR#378] ระบบล้มเหลววิกฤต: แรงดันห้องโดยสารไม่เสถียร ปิดผนึกผนังกั้นห้องทันที -บันทึกระบบ Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer12_Description",
+      "source": "[ERROR#379] Manual controls engaged. Auto-pilot systems suspended. Prepare for emergency landing.  -Elysium System Log ",
+      "target": "[ERROR#379] เปิดใช้งานการควบคุมด้วยมือแล้ว ระงับระบบขับเคลื่อนอัตโนมัติ เตรียมพร้อมลงจอดฉุกเฉิน -บันทึกระบบ Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer13_Description",
+      "source": "[ERROR#380] WARNING: Emergency protocol initiated. Life support systems active. -Elysium System Log ",
+      "target": "[ERROR#380] คำเตือน: เริ่มต้นมาตรการฉุกเฉิน ระบบช่วยชีวิตกำลังทำงาน -บันทึกระบบ Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer14_Description",
+      "source": "[ERROR#381] Training pod power allotment: 37%. System integrity failing. Attempting reboot... -Elysium System Log ",
+      "target": "[ERROR#381] การจัดสรรพลังงานแคปซูลฝึกอบรม: 37% ความสมบูรณ์ระบบกำลังเสื่อมถอย กำลังพยายามรีบูต... -บันทึกระบบ Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer15_Description",
+      "source": "[ERROR#382] Rebooting system... reboot failed. ERROR!&`+# - Elysium System Log ",
+      "target": "[ERROR#382] กำลังรีบูตระบบ... รีบูตล้มเหลว ข้อผิดพลาด!&`+# -บันทึกระบบ Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer16_Description",
+      "source": "[ERROR#383] Manual override activated. Terminate training protocol: Y/N? -Elysium System Log ",
+      "target": "[ERROR#383] เปิดใช้การควบคุมข้ามสิทธิ์แล้ว ยุติขั้นตอนการฝึกอบรมหรือไม่: Y/N? -บันทึกระบบ Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer17_Description",
+      "source": "[ERROR#384] Virtual command center onboard. Loading... 24%... 32%... 48% -Elysium System Log",
+      "target": "[ERROR#384] ศูนย์บัญชาการเสมือนพร้อมใช้งานบนยาน กำลังโหลด... 24%... 32%... 48% -บันทึกระบบ Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer18_Description",
+      "source": "[ERROR#385] Life support systems failing. Time to catastrophic failure: 12 minutes and 42 seconds. -Elysium System Log ",
+      "target": "[ERROR#385] ระบบช่วยชีวิตกำลังล้มเหลว เวลาที่เหลือก่อนพังทลายโดยสมบูรณ์: 12 นาที 42 วินาที -บันทึกระบบ Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer19_Description",
+      "source": "[ERROR#386] Initiate Chronos Failsafe Protocol. Initiating... -Elysium System Log ",
+      "target": "[ERROR#386] เริ่มต้นมาตรการนิรภัย Chronos กำลังดำเนินการ... -บันทึกระบบ Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer20_Description",
+      "source": "[ERROR#387] Chronos Failsafe Protocol executed. Systems stabilized. -Elysium System Log ",
+      "target": "[ERROR#387] ดำเนินมาตรการนิรภัย Chronos เสร็จสิ้น ระบบกลับมามีเสถียรภาพแล้ว -บันทึกระบบ Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer21_Description",
+      "source": "[ERROR#388] Elysium Mind Bank Integrity at 43%. Units unrecoverable: 653 Units missing data: 148. -Elysium System Log ",
+      "target": "[ERROR#388] ความสมบูรณ์คลังจิตสำนึก Elysium อยู่ที่ 43% หน่วยที่ไม่สามารถกู้คืนได้: 653 หน่วยที่ข้อมูลสูญหาย: 148 -บันทึกระบบ Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer22_Description",
+      "source": "[ERROR#389] Hazardous Environment Training offline. Storm files missing data. -Elysium System Log ",
+      "target": "[ERROR#389] การฝึกอบรมสภาพแวดล้อมอันตรายออฟไลน์ ไฟล์ข้อมูลพายุสูญหาย -บันทึกระบบ Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer23_Description",
+      "source": "[ERROR#390] Mind Bank transfer to Training Program complete. Missing data unrecoverable. Proceed? -Elysium System Log ",
+      "target": "[ERROR#390] การถ่ายโอนคลังจิตสำนึกเข้าสู่โปรแกรมฝึกอบรมเสร็จสิ้น ข้อมูลที่สูญหายไม่สามารถกู้คืนได้ ดำเนินการต่อหรือไม่? -บันทึกระบบ Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer65_Description",
+      "source": "[ERROR#391] LU-C1D systems stable.  Training Program parameters have been disabled. -Elysium System Log ",
+      "target": "[ERROR#391] ระบบ LU-C1D เสถียรแล้ว พารามิเตอร์ของโปรแกรมฝึกอบรมถูกปิดใช้งาน -บันทึกระบบ Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer66_Description",
+      "source": "[ERROR#392] Training Program Missions enabled. Advanced scenario data: Corrupted. Missing Files: 202x -Elysium System Log ",
+      "target": "[ERROR#392] เปิดใช้งานภารกิจโปรแกรมฝึกอบรมแล้ว ข้อมูลจำลองขั้นสูง: เสียหาย ไฟล์ที่สูญหาย: 202x -บันทึกระบบ Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer67_Description",
+      "source": "[ERROR#393] Chronos keysearch processing...67 recovered entries found. -Elysium System Log ",
+      "target": "[ERROR#393] กำลังประมวลผลการค้นหาด้วยคีย์ Chronos... พบรายการที่กู้คืนได้ 67 รายการ -บันทึกระบบ Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer27_Description",
+      "source": "[Jun17#ELYx] This ain't good. Ever since we got in range of that anomaly, everything's been going haywire. -Frank, ESS Elysium ",
+      "target": "[Jun17#ELYx] ท่าไม่ดีแล้ว ตั้งแต่เราเข้าใกล้ความผิดปกตินั่น ทุกอย่างก็รวนไปหมด -Frank, ยาน ESS Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer61_Description",
+      "source": "[Jun17#ELYx] We almost lost one today. Completely fine, then in critical status. Nearly needed a reprint. That anomaly did a number on us. -Dr. Lady, ESS Elysium ",
+      "target": "[Jun17#ELYx] วันนี้เราเกือบเสียลูกเรือไปคนหนึ่ง อยู่ดี ๆ ก็ทรุดลงสู่ภาวะวิกฤต เกือบต้องพิมพ์ร่างใหม่แล้ว ความผิดปกตินั่นเล่นงานเราหนักเลย -Dr. Lady, ยาน ESS Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer43_Description",
+      "source": "[Jun18#ELYx] Stone cancelled our usual meetup...again. He's been agitated lately. The ship malfunctions have us all stressed, but this isn't like him at all. -Bell, ESS Elysium ",
+      "target": "[Jun18#ELYx] Stone ยกเลิกนัดพบประจำของเรา... อีกแล้ว ช่วงนี้เขาดูหงุดหงิดงุ่นง่าน ความขัดข้องของยานทำให้เราเครียดกันหมดก็จริง แต่นี่ไม่เหมือนนิสัยเขาเลยสักนิด -Bell, ยาน ESS Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer42_Description",
+      "source": "[Jun2#ELYx] I keep waking up in the middle of the night. I swear I hear whispering, but there's no one in my cabin. - Bell, ESS Elysium ",
+      "target": "[Jun2#ELYx] ฉันสะดุ้งตื่นกลางดึกอยู่เรื่อย สาบานได้เลยว่าได้ยินเสียงกระซิบ ทั้งที่ในห้องพักไม่มีใครอยู่ -Bell, ยาน ESS Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer28_Description",
+      "source": "[Jun21#ELYx] If we can salvage some parts from the Triton, might be able to rig something to get us home. -Frank, ESS Elysium ",
+      "target": "[Jun21#ELYx] ถ้าเรากู้อะไหล่บางส่วนจาก Triton มาได้ ก็อาจจะพอต่ออะไรสักอย่างให้เรากลับบ้านได้นะ -Frank, ยาน ESS Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer62_Description",
+      "source": "[Jun21#ELYx] System \"malfunctions\" are happening too frequently for my liking. This can't be a coincidence. -Dr. Lady, ESS Elysium ",
+      "target": "[Jun21#ELYx] อาการ \"ขัดข้อง\" ของระบบเกิดขึ้นถี่เกินกว่าที่ฉันจะวางใจได้ นี่ไม่น่าใช่เรื่องบังเอิญแล้ว -Dr. Lady, ยาน ESS Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer44_Description",
+      "source": "[Jun25#ELYx]  I've worked with Dr. Stone for years now and I'm telling you, something is wrong with him.  The captain won't listen. I need to speak with Chronos. -Bell, ESS Elysium ",
+      "target": "[Jun25#ELYx] ฉันทำงานกับ Dr. Stone มาหลายปีแล้ว และขอเตือนไว้เลยว่าเขามีอะไรผิดปกติ กัปตันไม่ยอมฟัง ฉันต้องคุยกับ Chronos -Bell, ยาน ESS Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer33_Description",
+      "source": "[Jun25#ELYx] I dislike keeping Bell in the dark, but my unsanctioned work with Dr. Allen on the LRD experiment is too important.  I hope she can forgive me in time. -Doctor Stone, ESS Elysium ",
+      "target": "[Jun25#ELYx] ฉันไม่ชอบที่ต้องปิดบัง Bell เลย แต่งานวิจัยลับของฉันกับ Dr. Allen เรื่องการทดลอง LRD นั้นสำคัญเกินไป หวังว่าเธอจะให้อภัยฉันเมื่อถึงเวลา -Doctor Stone, ยาน ESS Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer45_Description",
+      "source": "[Jun26#ELYx]  I should have known he wouldn't give up on that accursed LRD work.  I don't want to believe Stone was involved in the loss of the Triton, but I have to stop him before the Elysium befalls the same fate. -Bell, ESS Elysium ",
+      "target": "[Jun26#ELYx] ฉันน่าจะรู้ทันว่าเขาไม่มีวันวางมือจากงาน LRD ต้องสาปนั่น ไม่อยากเชื่อเลยว่า Stone มีส่วนกับความสูญเสียของ Triton แต่ฉันต้องหยุดเขาก่อนที่ Elysium จะพบชะตากรรมเดียวกัน -Bell, ยาน ESS Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer63_Description",
+      "source": "[Jun26#ELYx] Chronos is under too much strain. Any more of this, and the whole mission will be compromised. What the hell did Stone do?! -Dr. Lady, ESS Elysium ",
+      "target": "[Jun26#ELYx] Chronos แบกรับภาระหนักเกินไปแล้ว ถ้าเป็นแบบนี้ต่อไป ภารกิจทั้งหมดจะพังทลายแน่ Stone ทำบ้าอะไรลงไป?! -Dr. Lady, ยาน ESS Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer35_Description",
+      "source": "[Jun26#ELYx] I can't make heads or tails of these files. Blast! I know I made a cipher. Where is it? -Doctor Stone, ESS Elysium  ",
+      "target": "[Jun26#ELYx] ฉันอ่านไฟล์พวกนี้ไม่รู้เรื่องเลย บ้าจริง! ฉันจำได้ว่าสร้างรหัสลับไว้ แล้วมันหายไปไหน? -Doctor Stone, ยาน ESS Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer34_Description",
+      "source": "[Jun26#ELYx] We've found the Triton wreckage. I've disabled the warning sensors, but it won't be long before Chronos notices the anomaly. I must locate Dr. Allen's research files before then. Whatever it takes. -Doctor Stone, ESS Elysium ",
+      "target": "[Jun26#ELYx] เราพบซากยาน Triton แล้ว ฉันปิดเซนเซอร์เตือนภัยไว้ชั่วคราว แต่อีกไม่นาน Chronos คงสังเกตเห็นความผิดปกติ ฉันต้องหาไฟล์วิจัยของ Dr. Allen ให้เจอก่อนหน้านั้น ไม่ว่าจะต้องแลกด้วยอะไรก็ตาม -Doctor Stone, ยาน ESS Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer32_Description",
+      "source": "[Jun3#ELYx] Bell has had trouble sleeping. Is it a coincidence her disturbances coincide with my attempts to decode Doctor Allen's final message? -Doctor Stone, ESS Elysium",
+      "target": "[Jun3#ELYx] Bell มีปัญหานอนไม่หลับ มันบังเอิญหรือเปล่านะที่อาการรบกวนของเธอเกิดตรงกับช่วงที่ฉันพยายามถอดรหัสข้อความสุดท้ายของ Doctor Allen พอดี? -Doctor Stone, ยาน ESS Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer26_Description",
+      "source": "[Jun5#ELYx] Someone's been messing with my equipment again. When I find out who it is... -Frank, ESS Elysium ",
+      "target": "[Jun5#ELYx] มีคนมายุ่งกับอุปกรณ์ของฉันอีกแล้ว ถ้าจับได้ว่าเป็นใครล่ะก็... -Frank, ยาน ESS Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer30_Description",
+      "source": "[May1#ELYx] As a rescue mission, this initiative is pointless. But data can still be recovered from the Triton. -Doctor Stone, ESS Elysium ",
+      "target": "[May1#ELYx] ในฐานะภารกิจกู้ภัย โครงการนี้ไร้ความหมาย แต่ข้อมูลจาก Triton ยังสามารถกู้คืนกลับมาได้ -Doctor Stone, ยาน ESS Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer40_Description",
+      "source": "[May1#ELYx] We've been reassigned to the Elysium to aid in their efforts of finding the Triton. I know Stone is particularly worried-some of his team were aboard that ship. -Bell, ESS Elysium ",
+      "target": "[May1#ELYx] เราถูกย้ายมาประจำการที่ Elysium เพื่อช่วยค้นหา Triton ฉันรู้ว่า Stone กังวลเป็นพิเศษ—ลูกทีมของเขาบางคนอยู่บนยานลำนั้นด้วย -Bell, ยาน ESS Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer31_Description",
+      "source": "[May15#ELYx] Coffee with Conductor Bell is always a refreshing distraction. Much as I enjoy her company, I wish I'd been able to dissuade her from taking this mission. -Doctor Stone, ESS Elysium ",
+      "target": "[May15#ELYx] การจิบกาแฟกับผู้ควบคุมยาน Bell ช่วยผ่อนคลายได้เสมอ แม้ฉันจะชอบอยู่เป็นเพื่อนเธอ แต่ก็อดเสียดายไม่ได้ที่ห้ามเธอไม่ให้รับภารกิจนี้ไม่สำเร็จ -Doctor Stone, ยาน ESS Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer59_Description",
+      "source": "[May15#ELYx] I've organized and re-organized the medical supplies for the twenty-first time today. So fun. -Dr. Lady, ESS Elysium ",
+      "target": "[May15#ELYx] ฉันจัดระเบียบเวชภัณฑ์แล้วจัดใหม่อีกรอบเป็นครั้งที่ยี่สิบเอ็ดของวันนี้ สนุกจังเลย -Dr. Lady, ยาน ESS Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer60_Description",
+      "source": "[May18#ELYx] The pods are malfunctioning. Chronos is supposed to fix it, but I'm keeping watch. -Dr. Lady, ESS Elysium ",
+      "target": "[May18#ELYx] แคปซูลกำลังทำงานผิดปกติ Chronos น่าจะแก้ไขอยู่ แต่ฉันคอยเฝ้าดูไว้ด้วย -Dr. Lady, ยาน ESS Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer25_Description",
+      "source": "[May18#ELYx] Turns out when you're sent on some weird mission to deep space, systems start breaking down. -Frank, ESS Elysium ",
+      "target": "[May18#ELYx] กลายเป็นว่าพอถูกส่งมาทำภารกิจประหลาด ๆ ในห้วงอวกาศลึก ระบบต่าง ๆ ก็เริ่มพังเอาดื้อ ๆ -Frank, ยาน ESS Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer41_Description",
+      "source": "[May19#ELYx] Something feels off about this mission-I can't explain it. At least Stone's here with me. He's a reliable friend and partner. -Bell, ESS Elysium ",
+      "target": "[May19#ELYx] ภารกิจนี้มีอะไรทะแม่ง ๆ อย่างบอกไม่ถูก แต่อย่างน้อย Stone ก็อยู่ที่นี่ด้วย เขาเป็นเพื่อนและคู่หูที่พึ่งพาได้เสมอ -Bell, ยาน ESS Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer24_Description",
+      "source": "[May3#ELYx] Gotta say, never had an easier job than this. Nothing breaks on this ship. -Frank, ESS Elysium  ",
+      "target": "[May3#ELYx] บอกเลยว่าไม่เคยทำงานไหนสบายเท่านี้มาก่อน ไม่มีอะไรพังเลยบนยานลำนี้ -Frank, ยาน ESS Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer58_Description",
+      "source": "[May4#ELYx] I hate jobs like this. When almost everyone's in a pod, there's nothing to monitor. -Dr. Lady, ESS Elysium ",
+      "target": "[May4#ELYx] ฉันเกลียดงานแบบนี้ชะมัด พอคนเกือบทั้งหมดเข้าไปอยู่ในแคปซูล ก็ไม่มีอะไรให้คอยตรวจตราเลย -Dr. Lady, ยาน ESS Elysium",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer39_Description",
+      "source": "[Nov10#LUN1x] New rule for every trainee: Don't touch my machines. - Bell, Luna 1 Research Base",
+      "target": "[Nov10#LUN1x] กฎใหม่สำหรับเด็กฝึกทุกคน: ห้ามแตะต้องเครื่องจักรของฉัน -Bell, ฐานวิจัยลูน่า 1",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer50_Description",
+      "source": "[Nov28#!TRIx] You were right. The signal the LRD's emit is some sort of homing transmission-and I just received a response. Whatever the cause, it lies far from Earth. -Dr. Allen, ESS Triton  ",
+      "target": "[Nov28#!TRIx] คุณพูดถูก สัญญาณที่เหล่า LRD ส่งออกมาเป็นสัญญาณนำทางบางอย่าง—และฉันเพิ่งได้รับสัญญาณตอบกลับ ไม่ว่าต้นตอจะเป็นอะไร มันอยู่ห่างไกลจากโลกมาก -Dr. Allen, ยาน ESS Triton",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer49_Description",
+      "source": "[Nov3#!TRIx] I've modified one of the smaller labs to contain the LRD away from prying eyes. So long as the anomaly team back on Luna 1 remains ignorant of #16's absence, we should be in the clear. If EXO finds out about this, it will be both our jobs. -Dr. Allen, ESS Triton",
+      "target": "[Nov3#!TRIx] ฉันดัดแปลงห้องแล็บเล็ก ๆ ห้องหนึ่งเพื่อเก็บ LRD ไว้ให้พ้นสายตาคนอื่น ตราบใดที่ทีมตรวจสอบความผิดปกติบนลูน่า 1 ยังไม่รู้ว่า #16 หายไป เราก็ยังปลอดภัย ถ้า EXO รู้เรื่องนี้เข้า เราสองคนตกงานแน่ -Dr. Allen, ยาน ESS Triton",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astroneers_UI_Astroneer48_Description",
+      "source": "[Oct30#TRIx] Doctor Stone: This channel should be secure, though we should change frequencies often. Nao is surprisingly adept at watching for unauthorized signals. -Dr. Allen, ESS Triton ",
+      "target": "[Oct30#TRIx] Doctor Stone: ช่องทางนี้น่าจะปลอดภัย แต่เราควรเปลี่ยนความถี่บ่อย ๆ Nao เก่งเรื่องจับตาดูสัญญาณที่ไม่ได้รับอนุญาตอย่างน่าทึ่งเลยล่ะ -Dr. Allen, ยาน ESS Triton",
+      "status": "reviewed"
+    }
+  ]
+}

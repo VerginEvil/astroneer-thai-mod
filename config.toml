@@ -1,0 +1,53 @@
+[game]
+install_dir = "D:/SteamLibrary/steamapps/common/ASTRONEER"
+base_pak = "Astro/Content/Paks/pakchunk0-WindowsNoEditor.pak"
+paks_dir = "Astro/Content/Paks"
+
+[localization]
+culture_target = "en"
+source_culture = "en"
+locres_relpath = "Astro/Content/Localization/Game/{culture}/Game.locres"
+translations_dir = "translations"
+
+[mod]
+mod_id = "AstroneerThai"
+name = "ASTRONEER Thai Localization"
+author = "AstroneerThai Community"
+description = "Thai language localization and typography mod for ASTRONEER (1.45.1.0 Shipping)"
+version = "1.0.0"
+sync = "client"
+priority_prefix = "000"
+
+[fonts]
+active_family = "prompt"
+target_dir = "Astro/Content/UI/fonts"
+
+[fonts.metrics]
+enabled = false
+ascent_scale = 1.0
+descent_scale = 1.0
+line_gap = 0
+
+[fonts.families.prompt]
+license = "assets/fonts/prompt/OFL.txt"
+light = "assets/fonts/prompt/Prompt-Light.ttf"
+regular = "assets/fonts/prompt/Prompt-Regular.ttf"
+bold = "assets/fonts/prompt/Prompt-Bold.ttf"
+fallback = "assets/fonts/prompt/Prompt-Regular.ttf"
+
+[fonts.families.kanit]
+license = "assets/fonts/kanit/OFL.txt"
+light = "assets/fonts/kanit/Kanit-Light.ttf"
+regular = "assets/fonts/kanit/Kanit-Regular.ttf"
+bold = "assets/fonts/kanit/Kanit-Bold.ttf"
+fallback = "assets/fonts/kanit/Kanit-Regular.ttf"
+
+[qa]
+short_label_max_source_len = 24
+length_warning_ratio = 1.6
+allow_untranslated_in_build = false
+
+[tools]
+repak_path = "tools/repak.exe"
+build_dir = "build"
+dist_dir = "dist"

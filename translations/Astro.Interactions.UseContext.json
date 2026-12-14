@@ -1,0 +1,437 @@
+{
+  "namespace": "Astro.Interactions.UseContext",
+  "entries": [
+    {
+      "key": "Activate",
+      "source": "ACTIVATE",
+      "target": "เปิดใช้งาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "AddToCatalog",
+      "source": "ADD TO CATALOG",
+      "target": "เพิ่มเข้าแค็ตตาล็อก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Befriend",
+      "source": "BEFRIEND",
+      "target": "ผูกมิตร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Cancel",
+      "source": "CANCEL",
+      "target": "ยกเลิก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Catalyze",
+      "source": "CATALYZE",
+      "target": "เร่งปฏิกิริยา",
+      "status": "reviewed"
+    },
+    {
+      "key": "ChangeColor",
+      "source": "CHANGE COLOR",
+      "target": "เปลี่ยนสี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Claim Reward",
+      "source": "CLAIM REWARD",
+      "target": "รับรางวัล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Close",
+      "source": "CLOSE",
+      "target": "ปิด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Collapse",
+      "source": "COLLAPSE",
+      "target": "พับเก็บ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Condense",
+      "source": "CONDENSE",
+      "target": "ควบแน่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Configure",
+      "source": "CONFIGURE",
+      "target": "ตั้งค่า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Cycle Modes",
+      "source": "CYCLE MODES",
+      "target": "สลับโหมด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Decrease Speed",
+      "source": "DECREASE SPEED",
+      "target": "ลดความเร็ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Deploy",
+      "source": "DEPLOY",
+      "target": "ติดตั้ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Detonate",
+      "source": "DETONATE",
+      "target": "จุดระเบิด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Disable Output",
+      "source": "DISABLE OUTPUT",
+      "target": "ปิดการส่งออก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Enable Deposit Slot",
+      "source": "ENABLE DEPOSIT SLOT",
+      "target": "เปิดช่องฝากของ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Enable Gathering",
+      "source": "ENABLE GATHERING",
+      "target": "เปิดการเก็บ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Enable Output",
+      "source": "ENABLE OUTPUT",
+      "target": "เปิดการส่งออก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Enable Withdrawal Slot",
+      "source": "ENABLE WITHDRAWAL SLOT",
+      "target": "เปิดช่องเบิกของ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Enter",
+      "source": "ENTER",
+      "target": "เข้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Enter Portal",
+      "source": "ENTER PORTAL",
+      "target": "เข้าพอร์ทัล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Equip",
+      "source": "EQUIP",
+      "target": "สวมใส่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Examine",
+      "source": "EXAMINE",
+      "target": "ตรวจสอบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Exit",
+      "source": "EXIT",
+      "target": "ออก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Expand",
+      "source": "EXPAND",
+      "target": "กางออก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Extract",
+      "source": "EXTRACT RESOURCES",
+      "target": "สกัดทรัพยากร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Flip",
+      "source": "FLIP",
+      "target": "พลิก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Gaze",
+      "source": "GAZE",
+      "target": "เพ่งมอง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Harvest",
+      "source": "HARVEST",
+      "target": "เก็บเกี่ยว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Ignite",
+      "source": "IGNITE",
+      "target": "จุดชนวน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Increase Speed",
+      "source": "INCREASE SPEED",
+      "target": "เพิ่มความเร็ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Land",
+      "source": "LAND",
+      "target": "ลงจอด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Launch",
+      "source": "LAUNCH",
+      "target": "ปล่อยตัว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Launch into Orbit",
+      "source": "LAUNCH INTO ORBIT",
+      "target": "ขึ้นสู่วงโคจร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Launch to another Planet",
+      "source": "LAUNCH TO ANOTHER PLANET",
+      "target": "เดินทางไปดาวอื่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "LiftOff",
+      "source": "LIFT OFF",
+      "target": "ทะยานขึ้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Load",
+      "source": "LOAD",
+      "target": "บรรจุ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Lock",
+      "source": "LOCK",
+      "target": "ล็อก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Next Recipe",
+      "source": "NEXT RECIPE",
+      "target": "สูตรถัดไป",
+      "status": "reviewed"
+    },
+    {
+      "key": "Open",
+      "source": "OPEN",
+      "target": "เปิด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Open Astropedia",
+      "source": "OPEN ASTROPEDIA",
+      "target": "เปิดสารานุกรมอวกาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Pack",
+      "source": "PACK",
+      "target": "แพ็กเก็บ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Pause",
+      "source": "PAUSE",
+      "target": "หยุดชั่วคราว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Place",
+      "source": "PLACE",
+      "target": "วาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Plant",
+      "source": "PLANT",
+      "target": "ปลูก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Print",
+      "source": "PRINT",
+      "target": "พิมพ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Reclaim",
+      "source": "RECLAIM",
+      "target": "เรียกคืน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Research",
+      "source": "RESEARCH",
+      "target": "วิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Resupply",
+      "source": "RESUPPLY",
+      "target": "เติมเสบียง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Scan",
+      "source": "SCAN",
+      "target": "สแกน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Select",
+      "source": "SELECT",
+      "target": "เลือก",
+      "status": "reviewed"
+    },
+    {
+      "key": "SitDown",
+      "source": "SIT DOWN",
+      "target": "นั่งลง",
+      "status": "reviewed"
+    },
+    {
+      "key": "StartSmelt",
+      "source": "SMELT",
+      "target": "หลอม",
+      "status": "reviewed"
+    },
+    {
+      "key": "StandUp",
+      "source": "STAND UP",
+      "target": "ลุกขึ้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Start",
+      "source": "START",
+      "target": "เริ่ม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Stop",
+      "source": "STOP",
+      "target": "หยุด",
+      "status": "reviewed"
+    },
+    {
+      "key": "TakeOff",
+      "source": "TAKE OFF",
+      "target": "บินขึ้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Take Photo",
+      "source": "TAKE PHOTO",
+      "target": "ถ่ายภาพ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Toggle",
+      "source": "TOGGLE",
+      "target": "สลับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Trade",
+      "source": "TRADE",
+      "target": "แลกเปลี่ยน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Transfer",
+      "source": "TRANSFER",
+      "target": "ถ่ายโอน",
+      "status": "reviewed"
+    },
+    {
+      "key": "TurnOff",
+      "source": "TURN OFF",
+      "target": "ปิด",
+      "status": "reviewed"
+    },
+    {
+      "key": "TurnOn",
+      "source": "TURN ON",
+      "target": "เปิด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Undefined",
+      "source": "UNDEFINED",
+      "target": "ไม่ระบุ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Unequip",
+      "source": "UNEQUIP",
+      "target": "ถอดออก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Unload",
+      "source": "UNLOAD",
+      "target": "ขนลง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Unlock",
+      "source": "UNLOCK",
+      "target": "ปลดล็อก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Unpack",
+      "source": "UNPACK",
+      "target": "แกะใช้งาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Use",
+      "source": "USE",
+      "target": "ใช้งาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "View Display Case Data",
+      "source": "VIEW DISPLAY CASE DATA",
+      "target": "ดูข้อมูลตู้จัดแสดง",
+      "status": "reviewed"
+    },
+    {
+      "key": "View Perk Data",
+      "source": "VIEW PERK DATA",
+      "target": "ดูข้อมูลสิทธิพิเศษ",
+      "status": "reviewed"
+    }
+  ]
+}

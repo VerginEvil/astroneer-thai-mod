@@ -1,0 +1,137 @@
+{
+  "namespace": "BiomeNotifications",
+  "entries": [
+    {
+      "key": "Biomes_UI_BiomeSurface_Label16",
+      "source": "Canyons",
+      "target": "หุบเขาลึก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Biomes_UI_BiomeCrust_Label1",
+      "source": "Caves",
+      "target": "ถ้ำ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Biomes_UI_BiomeCore_Label1",
+      "source": "Core",
+      "target": "แกนกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Biomes_UI_BiomeSurface_Label7",
+      "source": "Craters",
+      "target": "หลุมอุกกาบาต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Biomes_UI_BiomeSurface_Label4",
+      "source": "Crevasses",
+      "target": "ร่องเหว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Biomes_UI_BiomeSurface_Label8",
+      "source": "Dunes",
+      "target": "เนินทราย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Biomes_UI_BiomeSurface_Label17",
+      "source": "Error//Load",
+      "target": "ข้อผิดพลาด//โหลด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Biomes_UI_BiomeSurface_Label9",
+      "source": "Fissures",
+      "target": "รอยแยก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Biomes_UI_BiomeSurface_Label6",
+      "source": "Flats",
+      "target": "ที่ราบเรียบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Biomes_UI_BiomeSurface_Label1",
+      "source": "Forests",
+      "target": "ป่า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Biomes_UI_BiomeSurface_Label13",
+      "source": "Glaciers",
+      "target": "ธารน้ำแข็ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Biomes_UI_BiomeSurface_Label5",
+      "source": "Hills",
+      "target": "เนินเขา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Biomes_UI_BiomeSurface_Label12",
+      "source": "Ice Plains",
+      "target": "ที่ราบน้ำแข็ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Biomes_UI_BiomeMantle_Label1",
+      "source": "Mantle",
+      "target": "ชั้นแมนเทิล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Biomes_UI_BiomeSurface_Label3",
+      "source": "Mountains",
+      "target": "ภูเขา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Biomes_UI_BiomeSurface_Label2",
+      "source": "Plains",
+      "target": "ที่ราบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Biomes_UI_NotifyEnter_Label1",
+      "source": "Region:",
+      "target": "พื้นที่:",
+      "status": "reviewed"
+    },
+    {
+      "key": "Biomes_UI_BiomeSurface_Label14",
+      "source": "Rock Garden",
+      "target": "สวนหิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Biomes_UI_BiomeSurface_Label11",
+      "source": "Rolling Plains",
+      "target": "ที่ราบลูกคลื่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Biomes_UI_NotifyPlanetTravel_Label1",
+      "source": "Traveling To:",
+      "target": "กำลังเดินทางไป:",
+      "status": "reviewed"
+    },
+    {
+      "key": "Biomes_UI_BiomeSurface_Label15",
+      "source": "Tundra",
+      "target": "ทุนดรา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Biomes_UI_BiomeSurface_Label10",
+      "source": "Valleys",
+      "target": "หุบเขา",
+      "status": "reviewed"
+    }
+  ]
+}

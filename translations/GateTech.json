@@ -1,0 +1,71 @@
+{
+  "namespace": "GateTech",
+  "entries": [
+    {
+      "key": "Name_AllCaps_ActiveNode",
+      "source": "BRIGHT NODE",
+      "target": "โหนดสว่าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_CosmicNode",
+      "source": "COSMIC ELEVATION",
+      "target": "ระดับอวกาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_InactiveNode",
+      "source": "DIM NODE",
+      "target": "โหนดสลัว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_ChamberNode_Equator",
+      "source": "EQUATOR",
+      "target": "เส้นศูนย์สูตร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_EngineNode",
+      "source": "INTERIOR ELEVATION",
+      "target": "ระดับแกนใน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_ChamberNode_NorthPole",
+      "source": "NORTH",
+      "target": "ขั้วเหนือ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Heart",
+      "source": "ODD STONE",
+      "target": "หินประหลาด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_CurrentPositionNode",
+      "source": "ORIGIN NODE",
+      "target": "โหนดต้นทาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_ChamberNode_SouthPole",
+      "source": "SOUTH",
+      "target": "ขั้วใต้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_ChamberNode",
+      "source": "SURFACE ELEVATION",
+      "target": "ระดับพื้นผิว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Heart",
+      "source": "UNCLASSIFIED MINERAL",
+      "target": "แร่ธาตุไม่ระบุประเภท",
+      "status": "reviewed"
+    }
+  ]
+}

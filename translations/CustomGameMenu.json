@@ -1,0 +1,617 @@
+{
+  "namespace": "CustomGameMenu",
+  "entries": [
+    {
+      "key": "DefaultShareCode",
+      "source": "1",
+      "target": "1",
+      "status": "reviewed"
+    },
+    {
+      "key": "DeathScreen_ActiveMissionTime",
+      "source": "ACTIVE MISSION TIME: ",
+      "target": "เวลาภารกิจปัจจุบัน: ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ConfirmLeaveSettings",
+      "source": "ARE YOU SURE YOU WANT TO LEAVE CUSTOM GAMES SETTINGS? ANY UNSAVED MODIFICATIONS WILL BE LOST.",
+      "target": "แน่ใจหรือไม่ว่าต้องการออกจากตั้งค่าเกมกำหนดเอง? การเปลี่ยนแปลงที่ยังไม่บันทึกจะสูญหาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "ConfirmSettings",
+      "source": "ARE YOU SURE YOU WANT TO USE THESE SETTINGS?",
+      "target": "แน่ใจหรือไม่ว่าต้องการใช้การตั้งค่าเหล่านี้?",
+      "status": "reviewed"
+    },
+    {
+      "key": "DeathScreen_AstroneerReprintUnavailable",
+      "source": "ASTRONEER REPRINT UNAVAILABLE",
+      "target": "ไม่สามารถพิมพ์แอสโทรเนียร์ใหม่ได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "OperationCanceled",
+      "source": "Back Navigation Canceled In:",
+      "target": "ยกเลิกการย้อนกลับใน:",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_BackpackPrinterRecipes",
+      "source": "Backpack Printer Recipes",
+      "target": "สูตรเครื่องพิมพ์เป้สะพายหลัง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_RecipeBundles",
+      "source": "Bundled Recipes",
+      "target": "ชุดสูตรรวม",
+      "status": "reviewed"
+    },
+    {
+      "key": "ConfigPublished",
+      "source": "CONFIG IS PUBLISHED",
+      "target": "เผยแพร่การตั้งค่าแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "ConfigIsSavedLocally",
+      "source": "CONFIG IS SAVED LOCALLY",
+      "target": "บันทึกการตั้งค่าในเครื่องแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "CustomGameModeSettingsTitle",
+      "source": "CUSTOM GAME MODE",
+      "target": "โหมดเกมกำหนดเอง",
+      "status": "reviewed"
+    },
+    {
+      "key": "CustomGameModeSettings",
+      "source": "CUSTOM GAME MODE SETTINGS",
+      "target": "ตั้งค่าโหมดเกมกำหนดเอง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_CheckUncheckAll",
+      "source": "Check/Uncheck All",
+      "target": "เลือก/ยกเลิกทั้งหมด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_Title_EditStartingBiome",
+      "source": "Choose Starting Biomes",
+      "target": "เลือกไบโอมเริ่มต้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Share_Settings",
+      "source": "Config Share Settings",
+      "target": "ตั้งค่าการแชร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Browse",
+      "source": "Configure",
+      "target": "ปรับแต่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Playfab_CustomGameServicesDisabled",
+      "source": "Custom Game cloud services are disabled. Please try again another time.",
+      "target": "บริการคลาวด์เกมกำหนดเองถูกปิดใช้งาน โปรดลองใหม่อีกครั้งภายหลัง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_CustomGames",
+      "source": "Custom Games",
+      "target": "เกมกำหนดเอง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Days",
+      "source": "DAYS: ",
+      "target": "วัน: ",
+      "status": "reviewed"
+    },
+    {
+      "key": "RespawnTokenDefaultCount",
+      "source": "Default Respawn Limit",
+      "target": "โควตาเกิดใหม่เริ่มต้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_Disable",
+      "source": "Disable ",
+      "target": "ปิดใช้งาน ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableBaseModules",
+      "source": "Disable Base Modules",
+      "target": "ปิดใช้งานโมดูลฐาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_EnableBundle",
+      "source": "Disable Items",
+      "target": "ปิดใช้งานไอเทม",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableOxygenItems",
+      "source": "Disable Oxygen Items",
+      "target": "ปิดใช้งานอุปกรณ์ออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisablePlatforms",
+      "source": "Disable Platforms",
+      "target": "ปิดใช้งานแพลตฟอร์ม",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisablePowerGen",
+      "source": "Disable Power Generators",
+      "target": "ปิดใช้งานเครื่องกำเนิดไฟฟ้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisablePrinters",
+      "source": "Disable Printers",
+      "target": "ปิดใช้งานเครื่องพิมพ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableShuttles",
+      "source": "Disable Shuttles",
+      "target": "ปิดใช้งานกระสวยอวกาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_DisableVehicles",
+      "source": "Disable Vehicles",
+      "target": "ปิดใช้งานยานพาหนะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_Disabled",
+      "source": "Disabled",
+      "target": "ปิดใช้งานแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Warning_Switch_ModifierTruncation",
+      "source": "Due to device requirements configurations created or imported on a Nintendo Switch™ have lower max values for biome modifiers ",
+      "target": "เนื่องจากข้อกำหนดของอุปกรณ์ การตั้งค่าที่สร้างหรือนำเข้าบน Nintendo Switch™ จะมีค่าตัวปรับแต่งไบโอมสูงสุดต่ำกว่า ",
+      "status": "reviewed"
+    },
+    {
+      "key": "EditStartingBiomeTitle",
+      "source": "EDIT PREFERRED STARTING BIOME",
+      "target": "แก้ไขไบโอมเริ่มต้นที่ต้องการ",
+      "status": "reviewed"
+    },
+    {
+      "key": "EditStartingItemsTitle",
+      "source": "EDIT STARTING ITEMS",
+      "target": "แก้ไขไอเทมเริ่มต้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "EditStartingPlanet",
+      "source": "Edit Starting Planet",
+      "target": "แก้ไขดาวเคราะห์เริ่มต้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "PlayFab_ImportFailed",
+      "source": "Failed to import the config. Please check your connection and try again in a few minutes.",
+      "target": "นำเข้าการตั้งค่าไม่สำเร็จ โปรดตรวจสอบการเชื่อมต่อแล้วลองใหม่ในอีกสักครู่",
+      "status": "reviewed"
+    },
+    {
+      "key": "PlayFab_PublishFailed",
+      "source": "Failed to publish your config. Please check your connection and try again in a few minutes.",
+      "target": "เผยแพร่การตั้งค่าไม่สำเร็จ โปรดตรวจสอบการเชื่อมต่อแล้วลองใหม่ในอีกสักครู่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Option_GW_Firewalls",
+      "source": "Firewalls Disabled",
+      "target": "ปิดใช้งานไฟร์วอลล์",
+      "status": "reviewed"
+    },
+    {
+      "key": "FreeOxygen",
+      "source": "Free Oxygen",
+      "target": "ออกซิเจนไม่จำกัด",
+      "status": "reviewed"
+    },
+    {
+      "key": "GameName",
+      "source": "GAME NAME",
+      "target": "ชื่อเกม",
+      "status": "reviewed"
+    },
+    {
+      "key": "TabTitle_GlitchWalkerSettings",
+      "source": "GlitchWalkers Gameplay Settings",
+      "target": "ตั้งค่าการเล่น GlitchWalkers",
+      "status": "reviewed"
+    },
+    {
+      "key": "PowerGlobalConsumptionScalar",
+      "source": "Global Power Consumption Multiplier",
+      "target": "ตัวคูณการใช้พลังงานรวม",
+      "status": "reviewed"
+    },
+    {
+      "key": "PowerGlobalGenerationScalar",
+      "source": "Global Power Generation Multiplier",
+      "target": "ตัวคูณการผลิตพลังงานรวม",
+      "status": "reviewed"
+    },
+    {
+      "key": "GravitySliderTitle",
+      "source": "Gravity Multiplier",
+      "target": "ตัวคูณแรงโน้มถ่วง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Hours",
+      "source": "HOURS: ",
+      "target": "ชั่วโมง: ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ImportConfig",
+      "source": "IMPORT CONFIG",
+      "target": "นำเข้าการตั้งค่า",
+      "status": "reviewed"
+    },
+    {
+      "key": "ImportingConfig",
+      "source": "Importing Config",
+      "target": "กำลังนำเข้าการตั้งค่า",
+      "status": "reviewed"
+    },
+    {
+      "key": "ItemSlot",
+      "source": "Item Slot",
+      "target": "สล็อตไอเทม",
+      "status": "reviewed"
+    },
+    {
+      "key": "DSLaunchOptionsTitle",
+      "source": "LAUNCH OPTIONS",
+      "target": "ตัวเลือกการเริ่ม",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_LargePrinterRecipes",
+      "source": "Large Printer Recipes",
+      "target": "สูตรเครื่องพิมพ์ขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "RespawnTokensAreShared",
+      "source": "Limit Player Respawns Individually",
+      "target": "จำกัดการเกิดใหม่แยกรายบุคคล",
+      "status": "reviewed"
+    },
+    {
+      "key": "RespawnTokensActive",
+      "source": "Limit Respawns",
+      "target": "จำกัดการเกิดใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "ConfigEntryLoad",
+      "source": "Load configuration",
+      "target": "โหลดการตั้งค่า",
+      "status": "reviewed"
+    },
+    {
+      "key": "LocallySavedConfigurations",
+      "source": "Locally Saved Configurations",
+      "target": "การตั้งค่าที่บันทึกในเครื่อง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Minutes",
+      "source": "MINUTES: ",
+      "target": "นาที: ",
+      "status": "reviewed"
+    },
+    {
+      "key": "DeathScreen_MissionFailure",
+      "source": "MISSION FAILURE",
+      "target": "ภารกิจล้มเหลว",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_MediumPrinterRecipes",
+      "source": "Medium Printer Recipes",
+      "target": "สูตรเครื่องพิมพ์ขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Notification",
+      "source": "NOTIFICATION",
+      "target": "การแจ้งเตือน",
+      "status": "reviewed"
+    },
+    {
+      "key": "NoStartingShelter",
+      "source": "No Starting Shelter",
+      "target": "ไม่มีที่พักพิงเริ่มต้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "PlayFab_ConfigDoesNotExist",
+      "source": "No config with a matching share code has been published. Please check your entered share code and try again. ",
+      "target": "ไม่มีการตั้งค่าที่เผยแพร่ด้วยรหัสแชร์นี้ โปรดตรวจสอบรหัสแล้วลองใหม่อีกครั้ง ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ShareCodeState_Unpublished",
+      "source": "Not Published",
+      "target": "ยังไม่เผยแพร่",
+      "status": "reviewed"
+    },
+    {
+      "key": "OxygenConsumptionScalar",
+      "source": "Oxygen Consumption Multiplier",
+      "target": "ตัวคูณการใช้ออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "OxygenSettings",
+      "source": "Oxygen Settings",
+      "target": "ตั้งค่าออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "DeathScreen_ToClosePress",
+      "source": "PRESS",
+      "target": "กด",
+      "status": "reviewed"
+    },
+    {
+      "key": "DeathScreen_PressAnyKey",
+      "source": "PRESS ANY KEY TO CONTINUE",
+      "target": "กดปุ่มใดก็ได้เพื่อดำเนินการต่อ",
+      "status": "reviewed"
+    },
+    {
+      "key": "PowerSettings",
+      "source": "Power Settings",
+      "target": "ตั้งค่าพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "PublishConfig",
+      "source": "Publish Config",
+      "target": "เผยแพร่การตั้งค่า",
+      "status": "reviewed"
+    },
+    {
+      "key": "PublishedShareCode",
+      "source": "Published Share Code:",
+      "target": "รหัสแชร์ที่เผยแพร่:",
+      "status": "reviewed"
+    },
+    {
+      "key": "Publishing",
+      "source": "Publishing Config",
+      "target": "กำลังเผยแพร่การตั้งค่า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Respawn",
+      "source": "RESPAWN",
+      "target": "เกิดใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "NoShelterREspawnWarning",
+      "source": "RESPAWN WITHOUT EQUIPMENT? THIS ACTION CANNOT BE UNDONE!",
+      "target": "เกิดใหม่โดยไม่มีอุปกรณ์? การกระทำนี้ไม่สามารถย้อนกลับได้!",
+      "status": "reviewed"
+    },
+    {
+      "key": "RemainingRespawnTokens",
+      "source": "Remaining Respawn Tokens",
+      "target": "โควตาเกิดใหม่ที่เหลือ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ConfigEntryRemove",
+      "source": "Remove this configuration from your saved list",
+      "target": "ลบการตั้งค่านี้ออกจากรายการที่บันทึกไว้",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_SettingsTitle",
+      "source": "Research Catalog Settings",
+      "target": "ตั้งค่าแค็ตตาล็อกวิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchRewardScalar",
+      "source": "Research Reward Multiplier",
+      "target": "ตัวคูณรางวัลวิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchSettings",
+      "source": "Research Settings",
+      "target": "ตั้งค่าการวิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchSpeedScalar",
+      "source": "Research Speed Multiplier",
+      "target": "ตัวคูณความเร็ววิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "RespawnTokenSettings",
+      "source": "Respawn Settings",
+      "target": "ตั้งค่าการเกิดใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Seconds",
+      "source": "SECONDS: ",
+      "target": "วินาที: ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Seed",
+      "source": "SEED",
+      "target": "SEED",
+      "status": "reviewed"
+    },
+    {
+      "key": "SkipLaunchSequence",
+      "source": "SKIP LAUNCH SEQUENCE",
+      "target": "ข้ามฉากปล่อยยาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Setting_StartingBiome",
+      "source": "STARTING BIOME",
+      "target": "ไบโอมเริ่มต้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchStartingBytes",
+      "source": "STARTING RESEARCH BYTES",
+      "target": "ไบต์วิจัยเริ่มต้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "SaveConfigLocally",
+      "source": "Save Config Locally",
+      "target": "บันทึกการตั้งค่าในเครื่อง",
+      "status": "reviewed"
+    },
+    {
+      "key": "ShareCode",
+      "source": "Share Code",
+      "target": "รหัสแชร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "ShareCodeState_Published",
+      "source": "Shared",
+      "target": "แชร์แล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "ResearchCat_SmallPrinterRecipes",
+      "source": "Small Printer Recipes",
+      "target": "สูตรเครื่องพิมพ์ขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "PowerSolarGenerationScalar",
+      "source": "Solar Power Generation Multiplier",
+      "target": "ตัวคูณพลังงานโซลาร์เซลล์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Warning_Perf_Missions",
+      "source": "Some Custom Game Modifiers can negatively impact performance and block access to parts of the game including missions and items.",
+      "target": "ตัวปรับแต่งเกมกำหนดเองบางรายการอาจลดประสิทธิภาพและปิดกั้นเนื้อหาบางส่วนของเกม รวมถึงภารกิจและไอเทม",
+      "status": "reviewed"
+    },
+    {
+      "key": "PlayFab_ErrorGeneric",
+      "source": "Something went wrong with a cloud operation. Wait a few minutes before attempting to access custom games again.",
+      "target": "เกิดข้อผิดพลาดกับการทำงานบนคลาวด์ โปรดรอสักครู่ก่อนเข้าใช้งานเกมกำหนดเองอีกครั้ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Warning_Adventure_Intended",
+      "source": "Start an Adventure Game for the intended ASTRONEER experience.",
+      "target": "เริ่มเกมผจญภัยเพื่อสัมผัสประสบการณ์ ASTRONEER ตามต้นฉบับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Option_GW_VPLevel_Alpha",
+      "source": "Starting Alpha Virus Protection Level",
+      "target": "ระดับป้องกันไวรัส Alpha เริ่มต้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Option_GW_VPLevel_Delta",
+      "source": "Starting Delta Virus Protection Level",
+      "target": "ระดับป้องกันไวรัส Delta เริ่มต้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "StartingItemsTitle",
+      "source": "Starting Items",
+      "target": "ไอเทมเริ่มต้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Option_GW_VPLevel_Zeta",
+      "source": "Starting Zeta Virus Protection Level",
+      "target": "ระดับป้องกันไวรัส Zeta เริ่มต้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_GW_StormsToggle",
+      "source": "Storms Disabled",
+      "target": "ปิดใช้งานพายุ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ToolOptions_Title",
+      "source": "TERRAIN TOOL SETTINGS",
+      "target": "ตั้งค่าเครื่องปรับภูมิประเทศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "CustomGameMode_InvalidEnvironment",
+      "source": "THIS CODE IS INVALID IN YOUR CURRENT ENVIRONMENT",
+      "target": "รหัสนี้ไม่ถูกต้องในสภาพแวดล้อมปัจจุบันของคุณ",
+      "status": "reviewed"
+    },
+    {
+      "key": "DeathScreen_ToClose",
+      "source": "TO CLOSE",
+      "target": "เพื่อปิด",
+      "status": "reviewed"
+    },
+    {
+      "key": "ToolOptions_Size",
+      "source": "Tool Size",
+      "target": "ขนาดเครื่องมือ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ToolOptions_Strength",
+      "source": "Tool Strength",
+      "target": "ความแรงเครื่องมือ",
+      "status": "reviewed"
+    },
+    {
+      "key": "PowerWindGenerationScalar",
+      "source": "Wind Power Generation Multiplier",
+      "target": "ตัวคูณพลังงานกังหันลม",
+      "status": "reviewed"
+    },
+    {
+      "key": "TitleMenuOutOfLivesMessage",
+      "source": "You were removed from a game session because you have reached the respawn limit",
+      "target": "คุณถูกนำออกจากเซสชันเกมเนื่องจากใช้โควตาเกิดใหม่จนหมดแล้ว",
+      "status": "reviewed"
+    }
+  ]
+}

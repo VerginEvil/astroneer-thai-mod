@@ -1,0 +1,995 @@
+{
+  "namespace": "CharacterPalettes",
+  "entries": [
+    {
+      "key": "Name_AllCaps_Palette_Abyssal_Scales",
+      "source": "ABYSS",
+      "target": "ห้วงลึกอะบิส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Art_Deco",
+      "source": "ARCADIA",
+      "target": "อาร์คาเดีย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Arithmomania",
+      "source": "ARITHMOMANIA",
+      "target": "คลั่งตัวเลข",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_AstroRecruit",
+      "source": "ASTRO RECRUIT",
+      "target": "ทหารใหม่แอสโทร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Radiated",
+      "source": "ATROX",
+      "target": "อาทรอกซ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Triangle_Chiton",
+      "source": "AUBERGINE SHEEN",
+      "target": "เงาม่วงมะเขือ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Autumn",
+      "source": "AUTUMNAL",
+      "target": "ฤดูใบไม้ร่วง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Slick",
+      "source": "AVALANCHE",
+      "target": "หิมะถล่ม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_PoisonApple",
+      "source": "BAD APPLE",
+      "target": "แอปเปิลพิษ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Floral_Bananas",
+      "source": "BEACH READY",
+      "target": "พร้อมลุยชายหาด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Bee",
+      "source": "BEE'S KNEES",
+      "target": "ผึ้งน้อยสุดจี๊ด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Bolts",
+      "source": "BOLTED",
+      "target": "ตอกหมุดเหล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Vampire",
+      "source": "BOSSFERATU",
+      "target": "บอสเฟอราตู",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Zigzag_Xenon",
+      "source": "BRIGHT NITE",
+      "target": "ราตรีสว่างไสว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Arid",
+      "source": "CALIDOR",
+      "target": "คาลิดอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Candycane",
+      "source": "CANDY CANE",
+      "target": "แคนดี้เคน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Candy_Corn",
+      "source": "CANDY CORN",
+      "target": "แคนดี้คอร์น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_CarbonFiber",
+      "source": "CARBON FIBER",
+      "target": "คาร์บอนไฟเบอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Lights_Carbonated",
+      "source": "CARBONATED",
+      "target": "ซ่าซาบซ่าน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Ice",
+      "source": "CHILL OUT",
+      "target": "เย็นสุดขั้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Metal_Full_Blue",
+      "source": "CHROMA BLUE",
+      "target": "โครมาน้ำเงิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Metal_Full_Green",
+      "source": "CHROMA GREEN",
+      "target": "โครมาเขียว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Metal_Full_Grey",
+      "source": "CHROMA GREY",
+      "target": "โครมาเทา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Metal_Full_Orange",
+      "source": "CHROMA ORANGE",
+      "target": "โครมาส้ม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Metal_Full_Fuscia",
+      "source": "CHROMA PINK",
+      "target": "โครมาชมพู",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Metal_Full_Red",
+      "source": "CHROMA RED",
+      "target": "โครมาแดง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Metal_Full_Teal",
+      "source": "CHROMA TEAL",
+      "target": "โครมาเขียวน้ำทะเล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Metal_Full_Yellow",
+      "source": "CHROMA YELLOW",
+      "target": "โครมาเหลือง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Dragon-Black",
+      "source": "CHROMATIC BLACK",
+      "target": "โครมาติกดำ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Dragon-Green",
+      "source": "CHROMATIC GREEN",
+      "target": "โครมาติกเขียว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Dragon-Pearl",
+      "source": "CHROMATIC WHITE",
+      "target": "โครมาติกขาวมุก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Spiderwebs",
+      "source": "COBWEB",
+      "target": "ใยแมงมุม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Sacred",
+      "source": "CODED COUTURE",
+      "target": "แฟชั่นรหัสลับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_IceKnight",
+      "source": "COLD SHOULDER",
+      "target": "ไหล่เย็นชา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Graphic_Halftone",
+      "source": "CONTOUR",
+      "target": "คอนทัวร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Cooler",
+      "source": "COOLANT",
+      "target": "น้ำยาหล่อเย็น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Hammered_Copper",
+      "source": "COPPER PLATE",
+      "target": "แผ่นทองแดง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Snail_Desolo",
+      "source": "COSMIC COMPANION",
+      "target": "คู่หูดวงดาว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Skybox",
+      "source": "COSMOPOLITAN",
+      "target": "คอสโมโพลิแทน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Pastel_Fiber2",
+      "source": "CUTIE BLUE",
+      "target": "พาสเทลฟ้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Pastel_Fiber1",
+      "source": "CUTIE PINK",
+      "target": "พาสเทลชมพู",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_BlackGold",
+      "source": "CYBER STATE",
+      "target": "ไซเบอร์สเตต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Tabby_Orange",
+      "source": "DAY PROWLER",
+      "target": "นักล่ากลางวัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Chronos",
+      "source": "DAYDREAM",
+      "target": "ฝันกลางวัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Denim_Fiber",
+      "source": "DENIM DUDS",
+      "target": "ชุดยีนส์เดนิม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Snail_Calidor",
+      "source": "DESERT DWELLER",
+      "target": "ผู้อยู่กลางทะเลทราย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Barren",
+      "source": "DESOLO",
+      "target": "เดโซโล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Diamond",
+      "source": "DIAMOND IN THE BUFF",
+      "target": "เพชรแท้เปล่งประกาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Leather_Black",
+      "source": "DODGED A BULLET",
+      "target": "ชุดหนังหลบกระสุน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Binary_Dots",
+      "source": "DOT COM",
+      "target": "ดอตคอม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Stem",
+      "source": "EARTHENWARE",
+      "target": "เครื่องปั้นดินเผา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Art_Deco2",
+      "source": "ECLIPSE",
+      "target": "สุริยุปราคา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_CptPlanet",
+      "source": "ECONEER",
+      "target": "อีโคเนียร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Tuxedo",
+      "source": "EVENING ATTIRE",
+      "target": "ชุดราตรี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_ExoBlue",
+      "source": "EXO BLUE",
+      "target": "น้ำเงิน EXO",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_ExoFuchsia",
+      "source": "EXO FUCHSIA",
+      "target": "บานเย็น EXO",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_ExoGreen",
+      "source": "EXO GREEN",
+      "target": "เขียว EXO",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_ExoGrey",
+      "source": "EXO GREY",
+      "target": "เทา EXO",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_ExoOrange",
+      "source": "EXO ORANGE",
+      "target": "ส้ม EXO",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_ExoRed",
+      "source": "EXO RED",
+      "target": "แดง EXO",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_ExoDefault",
+      "source": "EXO STANDARD",
+      "target": "มาตรฐาน EXO",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Angular_Stripes",
+      "source": "EXO STRIPES",
+      "target": "ลายแถบ EXO",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_ExoTeal",
+      "source": "EXO TEAL",
+      "target": "เขียวน้ำทะเล EXO",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_ExoYellow",
+      "source": "EXO YELLOW",
+      "target": "เหลือง EXO",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Industrial_Yellow",
+      "source": "EXO-426",
+      "target": "รหัส EXO-426",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_ExtraLife",
+      "source": "EXTRA LIFE",
+      "target": "EXTRA LIFE",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_ExtraLife2",
+      "source": "EXTRA LIFE MK II",
+      "target": "EXTRA LIFE MK II",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Dryad",
+      "source": "FEY OUT LOUD",
+      "target": "ภูตไพรเจิดจ้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Plaid_Warmer",
+      "source": "FLANNEL",
+      "target": "ผ้าสักหลาดลายสกอต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Snail_Sylva",
+      "source": "FOREST FRIEND",
+      "target": "เพื่อนรักแห่งพงไพร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Snail_Glacio",
+      "source": "FROSTED FAMILIAR",
+      "target": "คู่หูเกล็ดน้ำแข็ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Frosty",
+      "source": "FROSTY",
+      "target": "ฟรอสตี้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Emissive_Fungus",
+      "source": "FUNGAL EMISSION",
+      "target": "เห็ดเรืองแสง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Galaxy",
+      "source": "GALACTIC",
+      "target": "กาแล็กซี่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Sequins2",
+      "source": "GALACTIC GLAM",
+      "target": "กลิตเตอร์กาแล็กซี่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Tundra",
+      "source": "GLACIO",
+      "target": "กลาซิโอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Sequins",
+      "source": "GLITTERATI",
+      "target": "ระยิบระยับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Holiday_Lights",
+      "source": "GLOW UP",
+      "target": "แสงไฟส่องประกาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Scrapper_02",
+      "source": "GOING GREEN",
+      "target": "รักษ์โลกสีเขียว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Olive",
+      "source": "GREEN SCHEME",
+      "target": "โทนเขียวทหาร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Circuitry3",
+      "source": "GRID LOCK",
+      "target": "กริดล็อก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Plaid_Bumblebee",
+      "source": "GRUNGE",
+      "target": "กรันจ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Punk",
+      "source": "H@ZARD!",
+      "target": "H@ZARD!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Construction",
+      "source": "HAZMATTE",
+      "target": "ฮาซแมตด้าน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_ExoFullOrange",
+      "source": "HEAVY ORANGE",
+      "target": "ส้มเข้มจัด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Plaid_Lumberjack",
+      "source": "HIBERNATE",
+      "target": "จำศีลฤดูหนาว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Dots",
+      "source": "HOT SPOT",
+      "target": "ฮอตสปอต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Wizard_Stars",
+      "source": "INCANTATION",
+      "target": "ร่ายมนตรา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Iridescent_Bug2",
+      "source": "JEWEL",
+      "target": "อัญมณี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Megatech",
+      "source": "JEWEL CASE",
+      "target": "กล่องอัญมณี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Jolly",
+      "source": "JOLLY GOOD",
+      "target": "รื่นเริงใจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Leopard",
+      "source": "KITTEN CAMO",
+      "target": "ลายพรางลูกแมว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Knitted",
+      "source": "KNITLY FIBER",
+      "target": "ไหมพรมถักทอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Tunic",
+      "source": "LEGENDARY GREEN",
+      "target": "เขียวในตำนาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Liminal_Leak",
+      "source": "LIMINAL LEAK",
+      "target": "รอยรั่วมิติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Glitch",
+      "source": "MAL-WEAR",
+      "target": "มัลแวร์สวมใส่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Toadstool",
+      "source": "MOREL CODE",
+      "target": "รหัสเห็ดมอเรล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Muted",
+      "source": "MUTED DARKNESS",
+      "target": "ความมืดหม่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Snail_Novus",
+      "source": "MYSTIC MOON",
+      "target": "จันทราลี้ลับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Tabby_Grey",
+      "source": "NIGHT STALKER",
+      "target": "นักล่ายามราตรี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Noir",
+      "source": "NOIR",
+      "target": "นัวร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_ExoticMoon",
+      "source": "NOVUS",
+      "target": "โนวัส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Circuitry2",
+      "source": "OFF GRID",
+      "target": "นอกระบบกริด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_OldGold",
+      "source": "OLD GOLD",
+      "target": "ทองโบราณ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Leek",
+      "source": "ON F-L33K",
+      "target": "สุดจี๊ด ON F-L33K",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Circuitry",
+      "source": "ON GRID",
+      "target": "เชื่อมต่อกริด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_ChromeGold",
+      "source": "OVERACHIEVER",
+      "target": "ทองเหนือระดับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_PAL",
+      "source": "P.A.L.",
+      "target": "P.A.L.",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Party",
+      "source": "PARTY TIME",
+      "target": "เวลาปาร์ตี้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Stitches",
+      "source": "PATCHWORK",
+      "target": "ปะชุนลายผ้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Peach",
+      "source": "PEACH OASIS",
+      "target": "โอเอซิสสีพีช",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Pearlescent",
+      "source": "PEARLESCENT",
+      "target": "ประกายมุก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Snail_Atrox",
+      "source": "PECULIAR PAL",
+      "target": "เพื่อนซี้สุดแปลก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Tropical",
+      "source": "PETAL PUSHER",
+      "target": "กลีบดอกไม้เขตร้อน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Skate_Teal",
+      "source": "POP CULTURE",
+      "target": "ป๊อปคัลเจอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Power",
+      "source": "POWER SUITED",
+      "target": "ชุดพลังเต็มพิกัด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Night",
+      "source": "QP MIDNIGHT",
+      "target": "ราตรี QP",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Ooze",
+      "source": "RADIOACTION",
+      "target": "กัมมันตภาพแรง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Triangle_Geometric",
+      "source": "RETRO FIT",
+      "target": "เรโทรฟิต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Starter",
+      "source": "RETROGRADE",
+      "target": "เรโทรเกรด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Bolted2",
+      "source": "RIVETING",
+      "target": "หมุดย้ำแกร่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Sequins3",
+      "source": "ROCKSTAR",
+      "target": "ร็อกสตาร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Royal",
+      "source": "ROYAL FLUSH",
+      "target": "รอยัลฟลัช",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Snail_Vasenia",
+      "source": "ROYAL REGALIA",
+      "target": "เครื่องทรงราชวงศ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Frank_HiViz",
+      "source": "SAFETY FIRST",
+      "target": "ปลอดภัยไว้ก่อน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Scrapper_03",
+      "source": "SAFETY ORANGE",
+      "target": "ส้มสะท้อนแสง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Sporty_Lemon",
+      "source": "SAFETY YELLOW",
+      "target": "เหลืองสะท้อนแสง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Scrapper",
+      "source": "SALVAGE CHIC",
+      "target": "เก็บกู้สุดชิค",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Metal_Red",
+      "source": "SANGUINE",
+      "target": "แดงโลหิต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Lunar_Scales",
+      "source": "SCALES",
+      "target": "เกล็ดจันทรา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Iridescent_Bug",
+      "source": "SCARAB",
+      "target": "แมลงสคารับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Stitches_Scarecrow",
+      "source": "SCARECROW",
+      "target": "หุ่นไล่กา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Steampunk",
+      "source": "SCRAP WRAP",
+      "target": "หุ้มเศษเหล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Shortcake",
+      "source": "SHORTCAKE",
+      "target": "ชอร์ตเค้ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Slick_Scales",
+      "source": "SLICK",
+      "target": "มันเงาลื่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Tiger",
+      "source": "SO EXOTIC",
+      "target": "ลายเสือสุดแปลก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Wizard_Stars2",
+      "source": "SPACE MAGIC",
+      "target": "เวทมนตร์อวกาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Halloween",
+      "source": "SPOOKY",
+      "target": "หลอนระทึก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Angular_Tiremarks",
+      "source": "STREET WEAR",
+      "target": "สตรีตแวร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Gingerbread",
+      "source": "SUGAR COATED",
+      "target": "เคลือบน้ำตาล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Sunrise",
+      "source": "SUNRISE",
+      "target": "รุ่งอรุณ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Sunset",
+      "source": "SUNSET",
+      "target": "อัสดง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Terran",
+      "source": "SYLVA",
+      "target": "ซิลวา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_TealPeel",
+      "source": "TEAL APPEAL",
+      "target": "เขียวน้ำทะเลจี๊ดจ๊าด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Wicker",
+      "source": "THATCH 2.0",
+      "target": "สานหวาย 2.0",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Present",
+      "source": "TINSEL TOWN",
+      "target": "เมืองแห่งสายรุ้ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Warmth",
+      "source": "TOASTY",
+      "target": "อุ่นกรุ่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_DarkBone",
+      "source": "TOMB WORTHY",
+      "target": "สมเกียรติสุสาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Dino",
+      "source": "TOXIC DINO",
+      "target": "ไดโนพิษร้าย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Zigzag_Lithium",
+      "source": "TWILLION",
+      "target": "ผ้าทอทวิลเลียน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Mech_01",
+      "source": "UNIT-01",
+      "target": "ยูนิต-01",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Mech_02",
+      "source": "UNIT-02",
+      "target": "ยูนิต-02",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Vero",
+      "source": "VERO VIOLET",
+      "target": "ม่วงเวโร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Exotic",
+      "source": "VESANIA",
+      "target": "เวซาเนีย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Vintage",
+      "source": "VINTAGE RED",
+      "target": "แดงวินเทจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_WandererBlue",
+      "source": "WANDERER BLUE",
+      "target": "น้ำเงินผู้พเนจร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_WandererFuchsia",
+      "source": "WANDERER FUCHSIA",
+      "target": "บานเย็นผู้พเนจร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_WandererGreen",
+      "source": "WANDERER GREEN",
+      "target": "เขียวผู้พเนจร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_Wanderer",
+      "source": "WANDERER GREY",
+      "target": "เทาผู้พเนจร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_WandererOrange",
+      "source": "WANDERER ORANGE",
+      "target": "ส้มผู้พเนจร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_WandererRed",
+      "source": "WANDERER RED",
+      "target": "แดงผู้พเนจร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_WandererTeal",
+      "source": "WANDERER TEAL",
+      "target": "เขียวน้ำทะเลผู้พเนจร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_WandererYellow",
+      "source": "WANDERER YELLOW",
+      "target": "เหลืองผู้พเนจร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_GrungeGreen",
+      "source": "WEATHERED METAL",
+      "target": "โลหะกรำศึก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Palette_WIP",
+      "source": "WIP",
+      "target": "WIP",
+      "status": "reviewed"
+    }
+  ]
+}

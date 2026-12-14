@@ -1,0 +1,1103 @@
+{
+  "namespace": "U36_Items",
+  "entries": [
+    {
+      "key": "Item_Description_RewardDescription",
+      "source": "A token of Earth's gratitude! Impress your friends with this shiny new trinket.",
+      "target": "ของที่ระลึกแสดงความขอบคุณจากโลก! อวดเพื่อนของคุณด้วยเครื่องประดับสุดแวววาวชิ้นนี้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_Arctichoke",
+      "source": "ARCTICHOKE",
+      "target": "อาร์กติโชก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_ArctichokeSeed",
+      "source": "ARCTICHOKE SEED",
+      "target": "เมล็ดอาร์กติโชก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_SeedBomb",
+      "source": "Activate to regenerate the surrounding environment.",
+      "target": "เปิดใช้งานเพื่อฟื้นฟูสภาพแวดล้อมโดยรอบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_Nubcap",
+      "source": "Adapted to poor soil and harsh conditions, this edible plant was successfully cultivated on degraded regions of Earth that were previously thought to be unfit for food production. ",
+      "target": "พืชกินได้ที่ปรับตัวเข้ากับดินเสื่อมโทรมและสภาพอากาศรุนแรง เพาะปลูกได้สำเร็จในพื้นที่เสื่อมสภาพบนโลกที่เคยเชื่อว่าไม่เหมาะแก่การปลูกพืชอาหาร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_Arctichoke",
+      "source": "Arctichoke",
+      "target": "อาร์กติโชก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_ArctichokeSeed",
+      "source": "Arctichoke Seed",
+      "target": "เมล็ดอาร์กติโชก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_Bubbulb",
+      "source": "BUBBULB",
+      "target": "บับบัลบ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_BubbulbSeed",
+      "source": "BUBBULB SEED",
+      "target": "เมล็ดบับบัลบ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_Bumper",
+      "source": "BUMPER",
+      "target": "บัมเปอร์พินบอล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_Bubbulb",
+      "source": "Bubbulb",
+      "target": "บับบัลบ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_BubbulbSeed",
+      "source": "Bubbulb Seed",
+      "target": "เมล็ดบับบัลบ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_Bumper",
+      "source": "Bumper",
+      "target": "บัมเปอร์พินบอล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_WalkwayBundle",
+      "source": "Bundle of Walkway posts for building elevated Walkways. Extends your oxygen and power networks.",
+      "target": "ชุดเสาทางเดินสำหรับสร้างทางเดินยกระดับ ช่วยเชื่อมต่อเครือข่ายออกซิเจนและพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_Conepod",
+      "source": "CONEPOD",
+      "target": "โคนพอด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_ConepodSeed",
+      "source": "CONEPOD SEED",
+      "target": "เมล็ดโคนพอด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_ConstructionAnchorPlinth",
+      "source": "CONSTRUCTION ANCHOR PLINTH",
+      "target": "แท่นเสาหลักก่อสร้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_Counter",
+      "source": "COUNTER ",
+      "target": "ตัวนับเลข",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_GenericPlantStateWilting",
+      "source": "Can be harvested. Get it while supplies last.",
+      "target": "เก็บเกี่ยวได้ รีบเก็บก่อนจะสาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_GenericPlantStateDead",
+      "source": "Can be harvested. It's the orbital ring of life.",
+      "target": "เก็บเกี่ยวได้ มันคือวงจรชีวิตแห่งอวกาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_GenericPlantStateGrown",
+      "source": "Can be harvested. The peak yield time is now!",
+      "target": "เก็บเกี่ยวได้ ช่วงเวลาให้ผลผลิตสูงสุดมาถึงแล้ว!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_LavaLamp",
+      "source": "Can change colors and effects for more groovy results.",
+      "target": "เปลี่ยนสีและเอฟเฟกต์ให้ได้บรรยากาศสุดแหววแนวได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_GenericPlantStateGrowing",
+      "source": "Cannot be harvested. Not quite ripe yet.",
+      "target": "ยังเก็บเกี่ยวไม่ได้ ยังไม่โตเต็มที่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_CompatibleMegaModules",
+      "source": "Compatible Mega-Modules:",
+      "target": "โมดูลขนาดยักษ์ที่รองรับ:",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_Conepod",
+      "source": "Conepod",
+      "target": "โคนพอด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_ConepodSeed",
+      "source": "Conepod Seed",
+      "target": "เมล็ดโคนพอด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_ConstructionAnchorPlinth",
+      "source": "Construction Anchor Plinth",
+      "target": "แท่นเสาหลักก่อสร้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_Counter",
+      "source": "Counter",
+      "target": "ตัวนับเลข",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_Walkway",
+      "source": "Creates and extends walkways that transfer power and oxygen. Can tunnel through terrain like rail posts.",
+      "target": "สร้างและต่อขยายทางเดินที่ส่งผ่านพลังงานและออกซิเจน สามารถเจาะทะลุภูมิประเทศได้เช่นเดียวกับเสารางรถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_Dewtrunk",
+      "source": "DEWTRUNK",
+      "target": "ดิวทรังก์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_DewtrunkSeed",
+      "source": "DEWTRUNK SEED",
+      "target": "เมล็ดดิวทรังก์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_DiscoBall",
+      "source": "DISCO BALL",
+      "target": "ลูกบอลดิสโก้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_SubtitleGenericPlantStateDead",
+      "source": "Dead",
+      "target": "เหี่ยวตาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Subtitle_DecorativeBaseItem",
+      "source": "Decorative Base Item",
+      "target": "ไอเทมตกแต่งฐาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_RoboBonsai",
+      "source": "Decorative Item. A soothing simulation of a plant that grows over time.",
+      "target": "ไอเทมตกแต่ง จำลองต้นไม้ที่ค่อย ๆ เติบโตอย่างเพลินตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_SnowGlobe",
+      "source": "Decorative Item. A space souvenir. ",
+      "target": "ไอเทมตกแต่ง ของที่ระลึกจากอวกาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_RoboHead",
+      "source": "Decorative Item. Don’t worry, it’s just a spare.",
+      "target": "ไอเทมตกแต่ง ไม่ต้องห่วง นี่แค่อะไหล่สำรอง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_Counter",
+      "source": "Decorative Item. For counting.",
+      "target": "ไอเทมตกแต่ง สำหรับใช้นับเลข",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_DiscoBall",
+      "source": "Decorative Item. For space parties.",
+      "target": "ไอเทมตกแต่ง สำหรับปาร์ตี้อวกาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_ShipInABottle",
+      "source": "Decorative Item. How did they get that in there?",
+      "target": "ไอเทมตกแต่ง เอาเข้าไปข้างในนั้นได้ยังไงกันนะ?",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_MrFriend",
+      "source": "Decorative Item. Isolation is becoming a problem.",
+      "target": "ไอเทมตกแต่ง ความโดดเดี่ยวเริ่มเป็นปัญหาแล้วสิ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_RoboEye",
+      "source": "Decorative Item. It’s always watching. Always.",
+      "target": "ไอเทมตกแต่ง มันจ้องมองอยู่เสมอ ตลอดเวลา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_ModelPlanet",
+      "source": "Decorative Item. It’s like a planet, but smaller.",
+      "target": "ไอเทมตกแต่ง เหมือนดาวเคราะห์ แต่ย่อส่วนลงมา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_Radio",
+      "source": "Decorative Item. Looks cool but can’t get a signal.",
+      "target": "ไอเทมตกแต่ง หน้าตาเท่ดีแต่รับสัญญาณไม่ได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_SimulatedAquarium",
+      "source": "Decorative Item. Now with Robo Fish! No water required.",
+      "target": "ไอเทมตกแต่ง มาพร้อมปลาหุ่นยนต์! ไม่ต้องใช้น้ำ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_RoboHand",
+      "source": "Decorative Item. Where did this come from?",
+      "target": "ไอเทมตกแต่ง นี่มันมาจากไหนกัน?",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_TetherDropper",
+      "source": "Deploys tethers from storage slots at regular intervals.",
+      "target": "วางสายเชื่อมออกซิเจนจากสล็อตเก็บของตามระยะเวลาที่กำหนด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_MegastructureDestructionObject",
+      "source": "Destroys Megastructures and Mega-Printer Platforms. \n WARNING: Resources not refunded.",
+      "target": "ใช้รื้อถอนสิ่งปลูกสร้างขนาดยักษ์และแพลตฟอร์มเครื่องพิมพ์ขนาดยักษ์\nคำเตือน: ไม่คืนทรัพยากรที่ใช้สร้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_Dewtrunk",
+      "source": "Dewtrunk",
+      "target": "ดิวทรังก์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_DewtrunkSeed",
+      "source": "Dewtrunk Seed",
+      "target": "เมล็ดดิวทรังก์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_DiscoBall",
+      "source": "Disco Ball",
+      "target": "ลูกบอลดิสโก้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_Finwheel",
+      "source": "FINWHEEL",
+      "target": "ฟินวีล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_FinwheelSeed",
+      "source": "FINWHEEL SEED",
+      "target": "เมล็ดฟินวีล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_Flipper",
+      "source": "FLIPPER ",
+      "target": "ก้านตีพินบอล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_Finwheel",
+      "source": "Finwheel",
+      "target": "ฟินวีล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_FinwheelSeed",
+      "source": "Finwheel Seed",
+      "target": "เมล็ดฟินวีล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_Flipper",
+      "source": "Flipper",
+      "target": "ก้านตีพินบอล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_SubtitleGenericPlantStateGrown",
+      "source": "Fully Grown",
+      "target": "โตเต็มที่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_PinwheelWindTurbine",
+      "source": "Functionally the same as a T1 Wind Turbine, but whimsical!",
+      "target": "ทำงานเหมือนกังหันลมระดับ 1 ทุกประการ แต่ดูน่ารักสดใสกว่า!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_SunflowerSolarPanel",
+      "source": "Functionally the same as the T1 Solar Panel, but cuter.",
+      "target": "ทำงานเหมือนแผงโซลาร์เซลล์ระดับ 1 ทุกประการ แต่ดูน่ารักกว่า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_Gate",
+      "source": "GATE ",
+      "target": "ประตูพินบอล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_Gate",
+      "source": "Gate",
+      "target": "ประตูพินบอล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_SubtitleGenericPlantStateGrowing",
+      "source": "Growing",
+      "target": "กำลังเติบโต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_HelmetLavalamp",
+      "source": "HELMET LAVA LAMP",
+      "target": "โคมไฟลาวาหมวกนักบิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_Hornstalk",
+      "source": "HORNSTALK",
+      "target": "ฮอร์นสตอล์ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_HornstalkSeed",
+      "source": "HORNSTALK SEED",
+      "target": "เมล็ดฮอร์นสตอล์ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_HelmetLavalamp",
+      "source": "Helmet Lava Lamp",
+      "target": "โคมไฟลาวาหมวกนักบิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_LargeFluidSoilCanister",
+      "source": "Holds more than a substantial amount of fluid or soil.",
+      "target": "บรรจุของเหลวหรือดินได้มากกว่าปริมาณมาก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_LargeGasCanister",
+      "source": "Holds up to 400 small canisters of a single atmospheric resource.",
+      "target": "บรรจุก๊าซในบรรยากาศชนิดเดียวได้สูงสุด 400 ถังเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_Hornstalk",
+      "source": "Hornstalk",
+      "target": "ฮอร์นสตอล์ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_HornstalkSeed",
+      "source": "Hornstalk Seed",
+      "target": "เมล็ดฮอร์นสตอล์ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_IconSign",
+      "source": "ICON SIGN",
+      "target": "ป้ายไอคอน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_IconSign",
+      "source": "Icon Sign",
+      "target": "ป้ายไอคอน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_LargeCanisterResourcePlinth",
+      "source": "LARGE CANISTER INGREDIENT PLINTH",
+      "target": "แท่นถังวัตถุดิบขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_LargeFluidSoilCanister",
+      "source": "LARGE FLUID & SOIL CANISTER ",
+      "target": "ถังเก็บของเหลวและดินขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_LargeGasCanister",
+      "source": "LARGE GAS CANISTER ",
+      "target": "ถังเก็บก๊าซขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_LavaLamp",
+      "source": "LAVA LAMP ",
+      "target": "โคมไฟลาวา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_LargeCanisterResourcePlinth",
+      "source": "Large Canister Ingredient Plinth",
+      "target": "แท่นถังวัตถุดิบขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_LargeFluidSoilCanister",
+      "source": "Large Fluid & Soil Canister",
+      "target": "ถังเก็บของเหลวและดินขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_LargeGasCanister",
+      "source": "Large Gas Canister",
+      "target": "ถังเก็บก๊าซขนาดใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_LavaLamp",
+      "source": "Lava Lamp",
+      "target": "โคมไฟลาวา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_MediumCanisterResourcePlinth",
+      "source": "MEDIUM CANISTER INGREDIENT PLINTH",
+      "target": "แท่นถังวัตถุดิบขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_MegaArctichoke",
+      "source": "MEGA-ARCTICHOKE",
+      "target": "เมกะอาร์กติโชก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_MegaArctichokeSeed",
+      "source": "MEGA-ARCTICHOKE SEED",
+      "target": "เมล็ดเมกะอาร์กติโชก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_MegaBubbulb",
+      "source": "MEGA-BUBBULB",
+      "target": "เมกะบับบัลบ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_MegaBubbulbSeed",
+      "source": "MEGA-BUBBULB SEED",
+      "target": "เมล็ดเมกะบับบัลบ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_MegaConepod",
+      "source": "MEGA-CONEPOD",
+      "target": "เมกะโคนพอด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_MegaConepodSeed",
+      "source": "MEGA-CONEPOD SEED",
+      "target": "เมล็ดเมกะโคนพอด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_MegastructureDestructionObject",
+      "source": "MEGA-DECONSTRUCTOR",
+      "target": "เครื่องรื้อถอนขนาดยักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_MegaDewtrunk",
+      "source": "MEGA-DEWTRUNK",
+      "target": "เมกะดิวทรังก์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_MegaDewtrunkSeed",
+      "source": "MEGA-DEWTRUNK SEED",
+      "target": "เมล็ดเมกะดิวทรังก์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_MegaFinwheel",
+      "source": "MEGA-FINWHEEL",
+      "target": "เมกะฟินวีล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_MegaFinwheelSeed",
+      "source": "MEGA-FINWHEEL SEED",
+      "target": "เมล็ดเมกะฟินวีล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_MegaHornstalk",
+      "source": "MEGA-HORNSTALK",
+      "target": "เมกะฮอร์นสตอล์ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_MegaHornstalkSeed",
+      "source": "MEGA-HORNSTALK SEED",
+      "target": "เมล็ดเมกะฮอร์นสตอล์ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_MegaMiniTrainingShuttle",
+      "source": "MEGA-MINI TRAINING SHUTTLE",
+      "target": "กระสวยฝึกหัดเมกะมินิ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_MegaNubcap",
+      "source": "MEGA-NUBCAP",
+      "target": "เมกะนับแคป",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_MegaNubcapSeed",
+      "source": "MEGA-NUBCAP SEED",
+      "target": "เมล็ดเมกะนับแคป",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_MusicalMushroom",
+      "source": "MELODIC MUSHROOM",
+      "target": "เห็ดดนตรี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_MusicalMushroomSeed",
+      "source": "MELODIC MUSHROOM SEED",
+      "target": "เมล็ดเห็ดดนตรี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_ModelPlanet",
+      "source": "MODEL PLANET",
+      "target": "โมเดลดาวเคราะห์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_MrFriend",
+      "source": "MR. FRIEND",
+      "target": "มิสเตอร์เฟรนด์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_MediumCanisterResourcePlinth",
+      "source": "Medium Canister Ingredient Plinth",
+      "target": "แท่นถังวัตถุดิบขนาดกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Subtitle_MegaGrowable",
+      "source": "Mega- Growable",
+      "target": "พืชปลูกขนาดยักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_MegaArctichoke",
+      "source": "Mega-Arctichoke",
+      "target": "เมกะอาร์กติโชก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_MegaArctichokeSeed",
+      "source": "Mega-Arctichoke Seed",
+      "target": "เมล็ดเมกะอาร์กติโชก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_MegaBubbulb",
+      "source": "Mega-Bubbulb",
+      "target": "เมกะบับบัลบ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_MegaBubbulbSeed",
+      "source": "Mega-Bubbulb Seed",
+      "target": "เมล็ดเมกะบับบัลบ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_MegaConepod",
+      "source": "Mega-Conepod",
+      "target": "เมกะโคนพอด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_MegaConepodSeed",
+      "source": "Mega-Conepod Seed",
+      "target": "เมล็ดเมกะโคนพอด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_MegastructureDestructionObject",
+      "source": "Mega-Deconstructor",
+      "target": "เครื่องรื้อถอนขนาดยักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_MegaDewtrunk",
+      "source": "Mega-Dewtrunk",
+      "target": "เมกะดิวทรังก์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_MegaDewtrunkSeed",
+      "source": "Mega-Dewtrunk Seed",
+      "target": "เมล็ดเมกะดิวทรังก์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_MegaFinwheel",
+      "source": "Mega-Finwheel",
+      "target": "เมกะฟินวีล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_MegaFinwheelSeed",
+      "source": "Mega-Finwheel Seed",
+      "target": "เมล็ดเมกะฟินวีล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_MegaHornstalk",
+      "source": "Mega-Hornstalk",
+      "target": "เมกะฮอร์นสตอล์ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_MegaHornstalkSeed",
+      "source": "Mega-Hornstalk Seed",
+      "target": "เมล็ดเมกะฮอร์นสตอล์ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_MegaMiniTrainingShuttle",
+      "source": "Mega-Mini Training Shuttle",
+      "target": "กระสวยฝึกหัดเมกะมินิ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_MegaNubcap",
+      "source": "Mega-Nubcap",
+      "target": "เมกะนับแคป",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_MegaNubcapSeed",
+      "source": "Mega-Nubcap Seed",
+      "target": "เมล็ดเมกะนับแคป",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_MusicalMushroom",
+      "source": "Melodic Mushroom",
+      "target": "เห็ดดนตรี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_MusicalMushroomSeed",
+      "source": "Melodic Mushroom Seed ",
+      "target": "เมล็ดเห็ดดนตรี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_ModelPlanet",
+      "source": "Model Planet",
+      "target": "โมเดลดาวเคราะห์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_MrFriend",
+      "source": "Mr. Friend",
+      "target": "มิสเตอร์เฟรนด์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_Nubcap",
+      "source": "NUBCAP",
+      "target": "นับแคป",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_NubcapSeed",
+      "source": "NUBCAP SEED",
+      "target": "เมล็ดนับแคป",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_MegaMiniTrainingShuttle",
+      "source": "Needs fuel. It looks like you’re trying to leave the planet. Would you like assistance with that?",
+      "target": "ต้องการเชื้อเพลิง ดูเหมือนคุณกำลังพยายามออกจากดาวดวงนี้ ต้องการความช่วยเหลือไหม?",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_Nubcap",
+      "source": "Nubcap",
+      "target": "นับแคป",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_NubcapSeed",
+      "source": "Nubcap Seed",
+      "target": "เมล็ดนับแคป",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_PinwheelWindTurbine",
+      "source": "PINWHEEL WIND TURBINE",
+      "target": "กังหันลมใบพัดกระดาษ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_SeedBomb",
+      "source": "PORTABLE BIOME REGENERATOR",
+      "target": "เครื่องฟื้นฟูไบโอมแบบพกพา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_Bumper",
+      "source": "Pinball bumper. Responds to objects colliding with it by bouncing them away.",
+      "target": "บัมเปอร์พินบอล ตอบสนองต่อวัตถุที่ชนโดยดีดให้กระเด็นออกไป",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_Flipper",
+      "source": "Pinball flipper. Can be used or actuated to rotate around a pivot axis.",
+      "target": "ก้านตีพินบอล กดใช้งานหรือสั่งการเพื่อหมุนเหวี่ยงรอบแกน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_Gate",
+      "source": "Pinball gate. Can be used or actuated to toggle closed state.",
+      "target": "ประตูพินบอล กดใช้งานหรือสั่งการเพื่อสลับสถานะเปิดปิด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_PinwheelWindTurbine",
+      "source": "Pinwheel Wind Turbine",
+      "target": "กังหันลมใบพัดกระดาษ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_SeedBomb",
+      "source": "Portable Biome Regenerator",
+      "target": "เครื่องฟื้นฟูไบโอมแบบพกพา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_MusicalMushroom",
+      "source": "Produces a tone when activated. Changes tone and produces it when collided with by a player.",
+      "target": "ส่งเสียงดนตรีเมื่อถูกกระตุ้น เปลี่ยนโทนเสียงและเล่นเสียงเมื่อผู้เล่นชน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_Radio",
+      "source": "RADIO ",
+      "target": "วิทยุ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_RoboBonsai",
+      "source": "ROBO BONSAI",
+      "target": "บอนไซหุ่นยนต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_RoboEye",
+      "source": "ROBO EYE ",
+      "target": "ดวงตาหุ่นยนต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_RoboHand",
+      "source": "ROBO HAND ",
+      "target": "มือหุ่นยนต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_RoboHead",
+      "source": "ROBO HEAD",
+      "target": "ศีรษะหุ่นยนต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_Radio",
+      "source": "Radio",
+      "target": "วิทยุ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_RoboBonsai",
+      "source": "Robo Bonsai",
+      "target": "บอนไซหุ่นยนต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_RoboEye",
+      "source": "Robo Eye",
+      "target": "ดวงตาหุ่นยนต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_RoboHand",
+      "source": "Robo Hand",
+      "target": "มือหุ่นยนต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_RoboHead",
+      "source": "Robo Head",
+      "target": "ศีรษะหุ่นยนต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_Allcaps_ShinyAstroStatue",
+      "source": "SHINY ASTRONEER",
+      "target": "แอสโทรเนียร์แวววาว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_Allcaps_ShinyBattery",
+      "source": "SHINY BATTERY",
+      "target": "แบตเตอรี่แวววาว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_ShipInABottle",
+      "source": "SHIP IN A BOTTLE ",
+      "target": "ยานอวกาศในขวดแก้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_SimulatedAquarium",
+      "source": "SIMULATED AQUARIUM ",
+      "target": "ตู้ปลาจำลอง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_SnowGlobe",
+      "source": "SNOW GLOBE ",
+      "target": "ลูกแก้วหิมะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_SunflowerSolarPanel",
+      "source": "SUNFLOWER SOLAR PANEL ",
+      "target": "แผงโซลาร์เซลล์ดอกทานตะวัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_ShinyAstroStatue",
+      "source": "Shiny Astroneer",
+      "target": "แอสโทรเนียร์แวววาว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_ShinyBattery",
+      "source": "Shiny Battery",
+      "target": "แบตเตอรี่แวววาว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_ShinyByte",
+      "source": "Shiny Byte",
+      "target": "ไบต์แวววาว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_ShinyPowerExtender",
+      "source": "Shiny Power Extender",
+      "target": "ตัวขยายสายไฟแวววาว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_ShinyNugget",
+      "source": "Shiny Resource Nugget",
+      "target": "ก้อนทรัพยากรแวววาว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_ShinySeed",
+      "source": "Shiny Seed",
+      "target": "เมล็ดพันธุ์แวววาว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_ShipInABottle",
+      "source": "Ship in a Bottle",
+      "target": "ยานอวกาศในขวดแก้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_SimulatedAquarium",
+      "source": "Simulated Aquarium",
+      "target": "ตู้ปลาจำลอง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_SnowGlobe",
+      "source": "Snow Globe",
+      "target": "ลูกแก้วหิมะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_ConstructionAnchorPlinth",
+      "source": "Spawns a Construction Anchor of the selected Megastructure.",
+      "target": "สร้างเสาหลักก่อสร้างของสิ่งปลูกสร้างขนาดยักษ์ที่เลือก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_LargeCanisterResourcePlinth",
+      "source": "Spawns a Large Canister full of the selected Resource",
+      "target": "สร้างถังเก็บขนาดใหญ่ที่บรรจุทรัพยากรที่เลือกไว้เต็มถัง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_MediumCanisterResourcePlinth",
+      "source": "Spawns a Medium Canister full of the selected Resource",
+      "target": "สร้างถังเก็บขนาดกลางที่บรรจุทรัพยากรที่เลือกไว้เต็มถัง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_SunflowerSolarPanel",
+      "source": "Sunflower Solar Panel",
+      "target": "แผงโซลาร์เซลล์ดอกทานตะวัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_IconSign",
+      "source": "T1 Drillable Item. Choose an icon to display from icon collection in item’s list.",
+      "target": "ไอเทมระดับ 1 เจาะเก็บได้ เลือกไอคอนที่จะแสดงจากคอลเล็กชันไอคอนในรายการของไอเทม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_TetherDropper",
+      "source": "TETHER DROPPER",
+      "target": "เครื่องวางสายเชื่อมออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "General_Setting_ToggleFlashlight",
+      "source": "TOGGLE FLASHLIGHT",
+      "target": "เปิด/ปิดไฟฉาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_TetherDropper",
+      "source": "Tether Dropper",
+      "target": "เครื่องวางสายเชื่อมออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_MegadeconstructorDisabledForWreck",
+      "source": "The DLS is permanent and can not be deconstructed.",
+      "target": "DLS เป็นโครงสร้างถาวรและไม่สามารถรื้อถอนได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_Conepod",
+      "source": "The hard, pointed sprout of this species has been discovered to be a remarkable source of nutritious plant-based protein. ",
+      "target": "หน่อแข็งปลายแหลมของพืชสายพันธุ์นี้ถูกค้นพบว่าเป็นแหล่งโปรตีนจากพืชที่มีคุณค่าทางโภชนาการสูง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_Finwheel",
+      "source": "The molecular structure of this extraterrestrial plant has inspired EXO engineers to reinvent more efficient wind turbines for increasing renewable energy generation.",
+      "target": "โครงสร้างระดับโมเลกุลของพืชต่างดาวชนิดนี้เป็นแรงบันดาลใจให้วิศวกรของ EXO ออกแบบกังหันลมที่มีประสิทธิภาพยิ่งขึ้นเพื่อเพิ่มการผลิตพลังงานหมุนเวียน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_Hornstalk",
+      "source": "This alien flora has been utilized on Earth for sustainable cloth and paper production due to its resilient fiber and extraordinary growth rate. ",
+      "target": "พืชต่างดาวชนิดนี้ถูกนำไปใช้บนโลกเพื่อผลิตผ้าและกระดาษอย่างยั่งยืน ด้วยเส้นใยที่ทนทานและอัตราการเติบโตอันน่าทึ่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_Bubbulb",
+      "source": "This extraterrestrial plant produces a sweet hydrating sap stored in hardy sacs, making it particularly useful in the desert regions of Earth. ",
+      "target": "พืชต่างดาวชนิดนี้ผลิตน้ำเลี้ยงรสหวานที่ให้ความชุ่มชื้นเก็บไว้ในถุงอันทนทาน จึงมีประโยชน์อย่างยิ่งในเขตทะเลทรายบนโลก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_Arctichoke",
+      "source": "This species retains old foliage to preserve nutrients and insulate it against the cold. Implemented on Earth as a crop in subarctic zones.  ",
+      "target": "พืชสายพันธุ์นี้คงใบเก่าไว้เพื่อรักษาสารอาหารและป้องกันความหนาวเย็น ถูกนำไปเพาะปลูกบนโลกในเขตซับอาร์กติก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_Walkway",
+      "source": "WALKWAY",
+      "target": "ทางเดิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Itend_Name_AllCaps_WalkwayBundle",
+      "source": "WALKWAY BUNDLE",
+      "target": "ชุดทางเดิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_Walkway",
+      "source": "Walkway",
+      "target": "ทางเดิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_WalkwayBundle",
+      "source": "Walkway Bundle",
+      "target": "ชุดทางเดิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_HelmetLavalamp",
+      "source": "When arts and crafts time goes too far and spare helmets are lying around. Can change colors and effects for more groovy results.",
+      "target": "เมื่อชั่วโมงศิลปะงานประดิษฐ์เลยเถิดไปหน่อยและมีหมวกนักบินเหลือทิ้งอยู่ เปลี่ยนสีและเอฟเฟกต์ให้ได้บรรยากาศสุดแหววแนวได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_Dewtrunk",
+      "source": "While inedible, this flora produces a unique dew that is utilized at EXO Dynamics as a versatile and biodegradable machine lubricant.",
+      "target": "แม้จะกินไม่ได้ แต่พืชชนิดนี้ผลิตน้ำค้างพิเศษที่ EXO Dynamics นำไปใช้เป็นสารหล่อลื่นเครื่องจักรอเนกประสงค์ที่ย่อยสลายได้ตามธรรมชาติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_SubtitleGenericPlantStateWilting",
+      "source": "Wilting",
+      "target": "กำลังเหี่ยวเฉา",
+      "status": "reviewed"
+    }
+  ]
+}

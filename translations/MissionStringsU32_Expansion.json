@@ -1,0 +1,263 @@
+{
+  "namespace": "MissionStringsU32_Expansion",
+  "entries": [
+    {
+      "key": "Mission_Hack017_Description",
+      "source": "//error3535#))...Yeowch! What the heck... Oh hey! Comms are back up! It's me, Frank! Sorry for the disappearin' act, but to be honest... I uh, kinda disappeared on myself, too. Literally!\n\nMy body's currently missing in action, but what's left of me now has access to all of Bl!tZ's system information! I AM THE ATP! HA!\n\nThing is, we need to get to the Core, stat! Bl!tZ's gettin' ready to unleash a virus in the sim and we gotta stop 'em! Find my D.E.M. in the Core and take down the Core's Firewall so we can give Bl!tZ a good talkin' to!",
+      "target": "//error3535#))...โอ๊ย! เกิดอะไรขึ้นเนี่ย... อ้าว เฮ้! สื่อสารกลับมาแล้ว! ฉันเอง Frank! ขอโทษที่หายหน้าไปนะ แต่พูดตรงๆ คือ... เอ่อ ฉันก็เผลอหายไปจากตัวเองเหมือนกัน แบบหายไปจริงๆ เลย!\n\nตอนนี้ร่างของฉันหายสาบสูญไปแล้ว แต่ส่วนที่เหลือของฉันดันเข้าถึงข้อมูลระบบทั้งหมดของ Bl!tZ ได้! ฉันนี่แหละคือ ATP! ฮ่าๆ!\n\nประเด็นคือเราต้องไปที่แกนกลางเดี๋ยวนี้! Bl!tZ กำลังเตรียมปล่อยไวรัสเข้าสู่ระบบจำลอง เราต้องหยุดมันให้ได้! ตามหา D.E.M. ของฉันในแกนกลางแล้วปิดไฟร์วอลล์ของแกนกลางซะ เราจะได้เข้าไปคุยกับ Bl!tZ ให้รู้เรื่อง!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack010_Name",
+      "source": "Bad Connection",
+      "target": "สัญญาณขัดข้อง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack017_Objective2updated",
+      "source": "Bring down the Core Firewall",
+      "target": "ปิดไฟร์วอลล์ของแกนกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack010_Objective1",
+      "source": "Check Frank's Manual on the Glitch Shelter",
+      "target": "ตรวจดูคู่มือของ Frank บนที่พักพิงกลิตช์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack018_Description",
+      "source": "Dang it, the D.E.M. didn't work! It seems Bl!tZ was one step ahead of us—my override was a bust, and she's preparing to unleash the virus! We need to manually override her Core commands.\n\nGet the 3 Core Counterhack Keys in the Storms and place them in the matching terminals.\n\nIf we can overload the Core with the keys, we might be able to save the ATP and everyone in it!",
+      "target": "บ้าเอ๊ย D.E.M. ใช้ไม่ได้ผล! ดูเหมือน Bl!tZ จะนำหน้าเราไปหนึ่งก้าว—คำสั่งแทนที่ของฉันพังไม่เป็นท่า และยัยนั่นกำลังจะปล่อยไวรัสแล้ว! เราต้องเข้าไปแทรกแซงคำสั่งแกนกลางของเธอด้วยตัวเอง\n\nตามหาคีย์แฮ็กกลับแกนกลางทั้ง 3 ดอกในพายุ แล้วนำไปเสียบในเทอร์มินัลที่ตรงกัน\n\nถ้าเราโอเวอร์โหลดแกนกลางด้วยคีย์พวกนี้ได้ เราอาจช่วย ATP และทุกคนที่อยู่ในนั้นไว้ได้!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack015_Name",
+      "source": "Data Compromised",
+      "target": "ข้อมูลถูกเจาะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack018_Name",
+      "source": "Eye of the Storm",
+      "target": "ตาพายุ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack010b_Objective1",
+      "source": "Find a Vault",
+      "target": "ค้นหาคลังนิรภัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack016_Name",
+      "source": "GGEZ",
+      "target": "GGEZ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack014_Name",
+      "source": "GLHF",
+      "target": "GLHF",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack010c_Objective2",
+      "source": "Generate Counterhack Key Alpha with D-Cipher",
+      "target": "สร้างคีย์แฮ็กกลับแอลฟาด้วย D-Cipher",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack010c_Objective1",
+      "source": "Get Level 2 Storm Protection",
+      "target": "รับเกราะป้องกันพายุระดับ 2",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack017_Objective1",
+      "source": "Get to the Core",
+      "target": "เดินทางไปยังแกนกลาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack010_Description",
+      "source": "Hey! Am I gettin’ thr00? The signal's a mess..//#23...Wait! There we go!\n\nYour blueprints got hacked, and some of your gear ain't available in this instance. Let's fix that.\n\nCheck the Glitch Shelter. I left a manual attached to it with information I gathered from scanning the planet.\n\nI know readin' ain't always fun, but if my connection goes dark, use the manual for directions. DON'T SKIP THIS STEP. IT'S REALLY IMPORTANT! This is your fallback point if ya get into trouble.\n\nI'll send ya somethin' useful after you've had a chance to look at it.",
+      "target": "เฮ้! ได้ยินฉันไหม? สัญญาณมันเละไปหมด..//#23...เดี๋ยวนะ! มาแล้ว!\n\nพิมพ์เขียวของเธอถูกแฮ็ก ทำให้อุปกรณ์บางอย่างใช้ไม่ได้ในอินสแตนซ์นี้ เรามาแก้กันเถอะ\n\nลองตรวจดูที่พักพิงกลิตช์สิ ฉันแปะคู่มือที่มีข้อมูลจากการสแกนดาวดวงนี้ไว้ให้แล้ว\n\nรู้ว่าการอ่านมันน่าเบื่อ แต่ถ้าสัญญาณฉันขาดไป ให้ใช้คู่มือนั้นนำทาง ห้ามข้ามขั้นตอนนี้เด็ดขาด มันสำคัญมาก! นี่คือแผนสำรองของเธอเผื่อเจอปัญหา\n\nพอเธออ่านเสร็จแล้ว ฉันจะส่งของที่มีประโยชน์ไปให้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack010b_Description",
+      "source": "If we’re gonna hack the hacker, we gotta access somethin’ called a Rootkit. And the only way to find those is through the Vaults I pushed over to Aeoluz for ya. Only problem is, they didn’t drop where I expected ‘em to...\n\nI tracked down the Alpha Vault and marked it on your compass to start with. It’s close, so you shouldn’t have any problems there. In the meantime, I’m cookin’ up something to pin down the locations of those other Vaults.\n\nSo here’s the plan: Find the Alpha Vault, get the Rootkit from it, and put that in the ol’ D-Cipher. Once you’ve done that, the Rootkit will provide you with a bit of Storm Protection and restore the functionality of some of your blueprints.\n\nAs a note: You'll have to solve for the encryption on each Vault to get the Rootkit. The keys may have gotten jumbled in the transfer.\n\nYou got this, pal. By the time you deal with the first Gateway Terminal, I should have new tech ready to patch through that’ll help you find the other Vaults.",
+      "target": "ถ้าเราจะแฮ็กกลับใส่แฮ็กเกอร์ เราก็ต้องเข้าถึงสิ่งที่เรียกว่ารูทคิต และทางเดียวที่จะหาเจอคือผ่านคลังนิรภัยที่ฉันส่งไปยังเอโอลุซให้เธอ ปัญหาเดียวคือมันไม่ได้ตกลงตรงจุดที่ฉันกะไว้...\n\nฉันแกะรอยคลังนิรภัยแอลฟาและปักหมุดไว้บนเข็มทิศของเธอให้ก่อนแล้ว มันอยู่ไม่ไกล เธอจัดการได้สบาย ระหว่างนี้ฉันกำลังทำตัวช่วยระบุพิกัดคลังนิรภัยที่เหลืออยู่\n\nแผนคือ: หาคลังนิรภัยแอลฟาให้เจอ เอารูทคิตออกมา แล้วใส่เข้าไปในเครื่อง D-Cipher พอทำแบบนั้นแล้ว รูทคิตจะมอบเกราะป้องกันพายุให้ส่วนหนึ่ง และกู้คืนพิมพ์เขียวบางส่วนของเธอด้วย\n\nหมายเหตุ: เธอต้องแก้รหัสของคลังนิรภัยแต่ละแห่งเพื่อเอารูทคิต ปุ่มรหัสอาจสลับมั่วไประหว่างส่งข้อมูลนะ\n\nเธอทำได้อยู่แล้วเพื่อน พอเธอจัดการเทอร์มินัลเกตเวย์แรกเสร็จ ฉันก็น่าจะมีเทคโนโลยีใหม่ส่งไปช่วยหาคลังนิรภัยที่เหลือได้ทันพอดี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack012_Name",
+      "source": "Little Bug",
+      "target": "แมลงตัวจ้อย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack010c_Description",
+      "source": "Look at that! We got some of your items back!\n\nYou also got yourself a little protection from one of the Storms. That's a good start, but we can do better.\n\nUse the Small Printer to make a RUBY and take her to get Storm Data from Hotspots in the Storms. Bring the Storm Data to the D-Cipher. It'll give you another level of Storm Protection and give us enough info to generate a Counterhack Key!\n\nThen we'll tackle a Gateway Terminal.",
+      "target": "ดูนั่นสิ! เราได้ไอเทมของเธอบางส่วนกลับมาแล้ว!\n\nแถมเธอยังได้เกราะป้องกันจากพายุลูกหนึ่งมาบ้างแล้ว นับเป็นก้าวแรกที่ดี แต่เรายังทำให้ดีกว่านี้ได้\n\nใช้เครื่องพิมพ์ขนาดเล็กสร้าง RUBY ขึ้นมา แล้วพาเธอไปเก็บข้อมูลพายุจากจุดศูนย์กลางพายุในพายุ จากนั้นนำข้อมูลพายุกลับมาใส่ D-Cipher มันจะช่วยเพิ่มระดับเกราะป้องกันพายุและให้ข้อมูลมากพอสำหรับสร้างคีย์แฮ็กกลับ!\n\nเสร็จแล้วเราค่อยไปจัดการเทอร์มินัลเกตเวย์กัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack017_Name",
+      "source": "Mustache in the Machine",
+      "target": "หนวดในเครื่องจักร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack010b_Objective2",
+      "source": "Obtain Alpha Rootkit",
+      "target": "รับรูทคิตแอลฟา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack010d_Name",
+      "source": "Overclocked",
+      "target": "โอเวอร์คล็อก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack010d_Objective3",
+      "source": "Power Alpha Gateway Terminal",
+      "target": "จ่ายพลังงานให้เทอร์มินัลเกตเวย์แอลฟา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack012_Objective3",
+      "source": "Power Delta Gateway Terminal",
+      "target": "จ่ายพลังงานให้เทอร์มินัลเกตเวย์เดลตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack014_Objective3",
+      "source": "Power Zeta Gateway Terminal",
+      "target": "จ่ายพลังงานให้เทอร์มินัลเกตเวย์ซีตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack000_ObjectiveButton",
+      "source": "Push the green button",
+      "target": "กดปุ่มสีเขียว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack010c_Name",
+      "source": "Recompile",
+      "target": "คอมไพล์ใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack010d_Objective2",
+      "source": "Repair Alpha Gateway Terminal",
+      "target": "ซ่อมแซมเทอร์มินัลเกตเวย์แอลฟา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack012_Objective2",
+      "source": "Repair Delta Gateway Terminal",
+      "target": "ซ่อมแซมเทอร์มินัลเกตเวย์เดลตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack014_Objective2",
+      "source": "Repair Zeta Gateway Terminal",
+      "target": "ซ่อมแซมเทอร์มินัลเกตเวย์ซีตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack013_Name",
+      "source": "Security Breach",
+      "target": "ช่องโหว่ความปลอดภัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack017_Objective2",
+      "source": "Stop Bl!tZ",
+      "target": "หยุดยั้ง Bl!tZ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack010b_Objective3",
+      "source": "Submit Alpha Rootkit to D-Cipher",
+      "target": "ส่งรูทคิตแอลฟาเข้าเครื่อง D-Cipher",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack011_Name",
+      "source": "System Warning",
+      "target": "คำเตือนระบบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack016_Description",
+      "source": "Ugh! You think you’re so clever, don’t you? Such a busy, busy little bee doing stupid little busy bee things, sticking your pesky little insect nose where it doesn't belong! Well, I’m done tolerating pests. Actions have consequences, and you're about to get squashed.\n\nWhen good ol' Frank wonders how his Mind File got damaged, tell him it was your fault. Tell him how I warned you and how you just couldn’t help messing with Bl!tZ.\n\nTell him how you tried your best. He'll never leave the ATP now.\n\nNow go be a tragic hero somewhere else. You may have compromised the Core, but I've already moved on to the final stage of my plan.\n\nTTYL! >:3c Bl!tZ\"",
+      "target": "แหวะ! คิดว่าตัวเองฉลาดนักหรือไง? ทำตัวเป็นผึ้งน้อยขยันขันแข็งเที่ยวยุ่งเรื่องชาวบ้าน เอาจมูกแมลงน่ารำคาญมาซุกไซ้ในที่ที่ไม่ควรอยู่! เอาเถอะ ฉันหมดความอดทนกับพวกตัวก่อกวนแล้ว ทำอะไรไว้ย่อมได้รับผลกรรม และเธอกำลังจะโดนบี้\n\nเวลาตาแก่ Frank สงสัยว่าไฟล์จิตใจของตัวเองเสียหายได้ยังไง ก็บอกเขาไปด้วยนะว่าเป็นความผิดของเธอ บอกเขาว่าฉันเตือนแล้วแต่เธอก็ดันทุรังมายุ่งกับ Bl!tZ เอง\n\nบอกเขาว่าเธอพยายามเต็มที่แล้ว เขาไม่มีวันได้ออกจาก ATP อีกต่อไป\n\nทีนี้ก็เชิญไปเป็นฮีโร่ผู้โศกเศร้าที่อื่นเถอะ ถึงเธอจะเจาะแกนกลางได้ แต่ฉันก็เดินหน้าเข้าสู่แผนขั้นสุดท้ายไปแล้ว\n\nไว้เจอกันนะ! >:3c Bl!tZ\"",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack010d_Objective1",
+      "source": "Use Counterhack Key Alpha at Alpha Gateway Terminal",
+      "target": "ใช้คีย์แฮ็กกลับแอลฟาที่เทอร์มินัลเกตเวย์แอลฟา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack012_Objective1",
+      "source": "Use Counterhack Key Delta at Delta Gateway Terminal",
+      "target": "ใช้คีย์แฮ็กกลับเดลตาที่เทอร์มินัลเกตเวย์เดลตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack014_Objective1",
+      "source": "Use Counterhack Key Zeta at Zeta Gateway Terminal",
+      "target": "ใช้คีย์แฮ็กกลับซีตาที่เทอร์มินัลเกตเวย์ซีตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack010b_Name",
+      "source": "VPN-d Message",
+      "target": "ข้อความผ่าน VPN",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack011_Description",
+      "source": "Warning! Firewall 1 is offline. Aeoluz Core security is at risk of breach.",
+      "target": "คำเตือน! ไฟร์วอลล์ 1 ออฟไลน์แล้ว ความปลอดภัยแกนกลางเอโอลุซเสี่ยงต่อการถูกเจาะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack013_Description",
+      "source": "Warning! Firewall 2 is offline. Aeoluz Core security is at increased risk of breach.",
+      "target": "คำเตือน! ไฟร์วอลล์ 2 ออฟไลน์แล้ว ความปลอดภัยแกนกลางเอโอลุซเสี่ยงถูกเจาะระดับสูง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack015_Description",
+      "source": "Warning! Firewall 3 is offline. Aeoluz Core security has been breached. Planet Core is exposed.",
+      "target": "คำเตือน! ไฟร์วอลล์ 3 ออฟไลน์แล้ว ความปลอดภัยแกนกลางเอโอลุซถูกเจาะ แกนกลางดาวเคราะห์เปิดโล่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack012_Description",
+      "source": "Well, well, well. What have we here?\n\nIt seems I’ve caught a little bug crawling around my instance. However did you manage to get in here? No doubt that idiot Frank's been helping you.\n\nI wonder how well you'll fare without his direction if I cut off his comm channel...\n\nThere. He won't be contacting you again. You're all on your own.\n\nThink of this as a teachable moment. Next time, I won't be so nice.\n\nI recommend staying far away from my remaining Firewalls and Storms.\n\n<3 Bl!tZ",
+      "target": "แหมๆ ดูสิว่าเราเจอตัวอะไรเข้า?\n\nดูเหมือนฉันจะจับแมลงตัวน้อยที่คลานเพ่นพ่านในอินสแตนซ์ของฉันได้ตัวหนึ่งแล้ว เข้ามาได้ยังไงกันนะ? คงไม่พ้นเจ้าทึ่ม Frank คอยช่วยอยู่แน่ๆ\n\nอยากรู้จังว่าเธอจะเอาตัวรอดยังไงถ้าไม่มีหมอนั่นคอยสั่งการ ถ้าฉันตัดช่องสื่อสารของเขาซะ...\n\nเรียบร้อย เขาจะติดต่อเธอไม่ได้อีกแล้ว คราวนี้เธออยู่ตัวคนเดียว\n\nถือซะว่านี่เป็นบทเรียนเตือนใจนะ คราวหน้าฉันไม่ใจดีแบบนี้แน่\n\nขอแนะนำให้อยู่ห่างๆ จากไฟร์วอลล์และพายุที่เหลือของฉันไว้จะดีกว่า\n\n<3 Bl!tZ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack010d_Description",
+      "source": "While you've been gathering data, so have I. The good news: Bl!tZ is hanging out in the Core of the planet. The bad news: there are currently three Firewalls between you and the Core.\n\nSomewhere in that Storm you've been visiting, there's a Gateway Terminal. It's a little different from the ones you're used to, but if we can access it with the Counterhack Key and fix the Gateway, we can power it up and overload the Firewall.\n\nThen we just gotta do the whole thing two more times, and we can go face off with\nBl!tZ! Super easy!",
+      "target": "ระหว่างที่เธอเก็บข้อมูล ฉันก็เก็บข้อมูลเหมือนกัน ข่าวดีคือ Bl!tZ กบดานอยู่ในแกนกลางของดาว ส่วนข่าวร้ายคือตอนนี้มีไฟร์วอลล์สามชั้นขวางระหว่างเธอกับแกนกลาง\n\nสักแห่งในพายุที่เธอเพิ่งเข้าไป มีเทอร์มินัลเกตเวย์ตั้งอยู่ หน้าตามันต่างจากอันที่เธอคุ้นเคยเล็กน้อย แต่ถ้าเราใช้คีย์แฮ็กกลับเข้าถึงและซ่อมเกตเวย์ได้ เราก็จ่ายไฟให้มันเพื่อโอเวอร์โหลดไฟร์วอลล์ได้\n\nจากนั้นเราก็แค่ทำแบบเดิมอีกสองรอบ แล้วค่อยไปเผชิญหน้ากับ\nBl!tZ! ง่ายนิดเดียว!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Mission_Hack014_Description",
+      "source": "You again? Don’t you have something better to do, little bug? You're becoming a nuisance.\n\nObviously, the first lesson didn't stick, so I'll try again. Frank is quite fond of his instance. He worked so hard to build it into a real home...somewhere he can return to after a long day of working in the Sunroom.\n\nOops. I just deleted it. Poor, sad, instance-less Frank.\n\nI suggest you leave my final Firewall alone, or the consequences of this little game of ours will need to escalate. Consider yourself warned.\n\n>[ Bl!tZ",
+      "target": "เธออีกแล้วเหรอ? ไม่มีอะไรดีกว่านี้ทำแล้วหรือไงเจ้าแมลงตัวจ้อย? เริ่มจะน่ารำคาญแล้วนะ\n\nเห็นได้ชัดว่าบทเรียนแรกยังไม่จำ งั้นฉันจะสอนใหม่อีกรอบ Frank รักอินสแตนซ์ของตัวเองมากเลยนะ เขาอุตส่าห์สร้างมันให้เป็นบ้านจริงๆ... ที่ที่กลับไปพักได้หลังทำงานเหนื่อยมาทั้งวันในซันรูม\n\nอุ๊ย ฉันเผลอลบทิ้งไปแล้วสิ น่าสงสารจัง Frank ผู้ไร้บ้านและไร้อินสแตนซ์\n\nขอแนะนำให้เลิกยุ่งกับไฟร์วอลล์สุดท้ายของฉันซะ ไม่อย่างนั้นผลลัพธ์ของเกมเล็กๆ นี้จะต้องรุนแรงขึ้น ถือว่าเตือนแล้วนะ\n\n>[ Bl!tZ",
+      "status": "reviewed"
+    }
+  ]
+}

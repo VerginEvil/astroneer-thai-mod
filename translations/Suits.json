@@ -1,0 +1,227 @@
+{
+  "namespace": "Suits",
+  "entries": [
+    {
+      "key": "Name_AllCaps_Suit_FlyFisher",
+      "source": "AQUATIC SUIT",
+      "target": "ชุดดำน้ำอควาติก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Suit_Barren",
+      "source": "ARID SUIT",
+      "target": "ชุดทะเลทรายแห้งแล้ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Suit_Athleisure",
+      "source": "ATHLEISURE SUIT",
+      "target": "ชุดสปอร์ตลำลอง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Suit_Bio",
+      "source": "BIO SUIT",
+      "target": "ชุดชีวภาพ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Suit_Bubble",
+      "source": "BUBBLE SUIT",
+      "target": "ชุดบับเบิล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Suit_Starter",
+      "source": "CADET SUIT",
+      "target": "ชุดคาเด็ต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Suit_Cage",
+      "source": "CAGE SUIT",
+      "target": "ชุดโครงเหล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Suit_Chronos",
+      "source": "CHRONOS SUIT",
+      "target": "ชุดโครนอส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Suit_Commander",
+      "source": "COMMANDER SUIT",
+      "target": "ชุดผู้บัญชาการ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Suit_Conductor",
+      "source": "CONDUCTOR SUIT",
+      "target": "ชุดคอนดักเตอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Suit_Control",
+      "source": "CONTROL SUIT",
+      "target": "ชุดควบคุม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Suit_Evo",
+      "source": "EVO SUIT",
+      "target": "ชุดอีโว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Suit_ExoMk2",
+      "source": "EXO SUIT",
+      "target": "ชุด EXO",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Suit_Exotic",
+      "source": "EXOTIC SUIT",
+      "target": "ชุดเอ็กโซติก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Suit_Expedition",
+      "source": "EXPEDITION SUIT",
+      "target": "ชุดสำรวจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Suit_Pajama",
+      "source": "FLIGHT SUIT",
+      "target": "ชุดนักบิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Suit_Robot",
+      "source": "FRAME SUIT",
+      "target": "ชุดโครงหุ่นยนต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Suit_Moo",
+      "source": "FRONTIER SUIT",
+      "target": "ชุดฟรอนเทียร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Suit_Radiated",
+      "source": "GALACTIC SUIT",
+      "target": "ชุดกาแล็กติก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Suit_SnailFarmer",
+      "source": "GALASTRO SUIT",
+      "target": "ชุดกาลาสโทร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Suit_Lyn",
+      "source": "HACKER SUIT",
+      "target": "ชุดแฮ็กเกอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Suit_Hardspace",
+      "source": "HARD SUIT",
+      "target": "ชุดเกราะหนัก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Suit_F1",
+      "source": "HYPER SUIT",
+      "target": "ชุดไฮเปอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Suit_Lab",
+      "source": "LAB SUIT",
+      "target": "ชุดห้องแล็บ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Suit_BabyMech",
+      "source": "MINI MECH SUIT",
+      "target": "ชุดมินิเมกะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Suit_OldSchool",
+      "source": "OLD SCHOOL SUIT",
+      "target": "ชุดโอลด์สคูล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Suit_Thing",
+      "source": "OUTPOST SUIT",
+      "target": "ชุดด่านหน้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Suit_Arid",
+      "source": "RADIATED SUIT",
+      "target": "ชุดกัมมันตรังสี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Suit_Retro",
+      "source": "RETRO SUIT",
+      "target": "ชุดเรโทร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Suit_Tinker",
+      "source": "SCOUT SUIT",
+      "target": "ชุดลาดตระเวน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Suit_Split",
+      "source": "SPLIT SUIT",
+      "target": "ชุดแบ่งซีก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Suit_Speed",
+      "source": "SWIFT SUIT",
+      "target": "ชุดสวิฟต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Suit_Terran",
+      "source": "TERRAN SUIT",
+      "target": "ชุดเทอร์แรน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Suit_Strength",
+      "source": "TOUGH SUIT",
+      "target": "ชุดแกร่งทนทาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Suit_Tundra",
+      "source": "TUNDRA SUIT",
+      "target": "ชุดทุนดรา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Suit_BoxBot",
+      "source": "VINTAGE SUIT",
+      "target": "ชุดวินเทจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Suit_Wanderer",
+      "source": "WANDERER SUIT",
+      "target": "ชุดผู้พเนจร",
+      "status": "reviewed"
+    }
+  ]
+}

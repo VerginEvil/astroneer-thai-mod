@@ -1,0 +1,695 @@
+{
+  "namespace": "Achievements",
+  "entries": [
+    {
+      "key": "Name_Ach_BeatGame",
+      "source": "...And Beyond",
+      "target": "...และไกลออกไป",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_ResearchInstant",
+      "source": "A Little Byte Goes a Long Way",
+      "target": "ไบต์น้อยก็มีค่า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_CollectGas",
+      "source": "A Little Gassy",
+      "target": "ก๊าซเต็มถัง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_RadiatedSolve",
+      "source": "Atrox Awakened",
+      "target": "อาทรอกซ์ตื่นขึ้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_Firework",
+      "source": "Baby You're a Firework",
+      "target": "ดอกไม้ไฟระยิบระยับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_Terrain",
+      "source": "Barrier Buster",
+      "target": "ผู้ทลายกำแพง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_RoverAir",
+      "source": "Be airborne in a rover for at least 10 seconds.",
+      "target": "ลอยอยู่กลางอากาศด้วยรถสำรวจอย่างน้อย 10 วินาที",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_Terran",
+      "source": "Blast Off",
+      "target": "ทะยานขึ้นฟ้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_BuildRover",
+      "source": "Build a rover of any type.",
+      "target": "สร้างรถสำรวจประเภทใดก็ได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_AridSolve",
+      "source": "Calidor Awakened",
+      "target": "คาลิดอร์ตื่นขึ้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_Suit",
+      "source": "Change into a different suit.",
+      "target": "เปลี่ยนไปสวมชุดอวกาศชุดอื่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_Scrap",
+      "source": "Chop Shop",
+      "target": "โรงย่อยชิ้นส่วน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_CollectGas",
+      "source": "Collect a gas with the Atmospheric Condenser.",
+      "target": "เก็บก๊าซด้วยเครื่องควบแน่นบรรยากาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_TutorialDone",
+      "source": "Complete the training missions.",
+      "target": "ทำภารกิจฝึกอบรมให้สำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_Tundra",
+      "source": "Cool As Ice",
+      "target": "เยือกเย็นดุจน้ำแข็ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_DancePlanet",
+      "source": "Dance on every planet.",
+      "target": "เต้นบนดาวเคราะห์ทุกดวง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_Mantle",
+      "source": "Delve Greedily and Deep",
+      "target": "ขุดลึกลงสู่เบื้องล่าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_BarrenSolve",
+      "source": "Desolo Awakened",
+      "target": "เดโซโลตื่นขึ้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_HazardUp",
+      "source": "Dig up a hazard.",
+      "target": "ขุดถอนสิ่งอันตรายขึ้นมา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_SoilExtract",
+      "source": "Dirt Don't Hurt",
+      "target": "ดินดีไม่มีพิษภัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_Catalyze",
+      "source": "Do Science To It",
+      "target": "ทดลองทางวิทยาศาสตร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_MPTime",
+      "source": "EXO Dynamics Outreach Advocate",
+      "target": "ผู้สนับสนุนโครงการเชื่อมสัมพันธ์ EXO Dynamics",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_MP",
+      "source": "EXO Dynamics Outreach Participant",
+      "target": "ผู้เข้าร่วมโครงการเชื่อมสัมพันธ์ EXO Dynamics",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_Platinum",
+      "source": "EXO Dynamics Solar System Mastery",
+      "target": "ผู้พิชิตระบบสุริยะ EXO Dynamics",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_TutorialDone",
+      "source": "EXO Dynamics Training Seal of Approval",
+      "target": "ตราประทับรับรองการฝึกอบรม EXO Dynamics",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_EngineFind",
+      "source": "Encounter With the Infinite",
+      "target": "เผชิญหน้ากับอนันตกาล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_EverySchematic",
+      "source": "Encyclopedic Knowledge",
+      "target": "ความรู้ระดับสารานุกรม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_SoilExtract",
+      "source": "Extract a resource using the Soil Centrifuge.",
+      "target": "สกัดทรัพยากรโดยใช้เครื่องปั่นแยกดิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_ChamberFind",
+      "source": "Find a Gateway Chamber.",
+      "target": "ค้นพบประตูเกตเวย์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_EngineFind",
+      "source": "Find a Gateway Engine.",
+      "target": "ค้นพบเครื่องยนต์เกตเวย์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_ChamberSolve",
+      "source": "First Step Into a Larger World",
+      "target": "ก้าวแรกสู่โลกที่กว้างใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_BytesGain",
+      "source": "Gain 100,000 Bytes across all games.",
+      "target": "สะสมไบต์ให้ครบ 100,000 ไบต์รวมทุกเกม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_DancePlanet",
+      "source": "Galactic Boogaloo",
+      "target": "ระบำจักรวาล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_EveryGas",
+      "source": "Gas Giant",
+      "target": "ยักษ์ใหญ่แห่งก๊าซ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_TundraSolve",
+      "source": "Glacio Awakened",
+      "target": "กลาซิโอตื่นขึ้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_Slide",
+      "source": "Hang 10-Squared",
+      "target": "ไถลสุดเหวี่ยง 10 วินาที",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_Radiated",
+      "source": "I Feel Sick",
+      "target": "รู้สึกไม่ค่อยดีเลย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_EverySeed",
+      "source": "In An Astroneer's Garden",
+      "target": "ในสวนของแอสโทรเนียร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_BytesCont",
+      "source": "Information Dump",
+      "target": "หลั่งไหลข้อมูลมหาศาล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_MPShuttle",
+      "source": "Interplanetary Road Trip",
+      "target": "โรดทริปข้ามดวงดาว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_Exotic",
+      "source": "Into the Woods",
+      "target": "เข้าสู่พงไพร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_Arid",
+      "source": "It's A Dry Heat",
+      "target": "ร้อนระอุแห้งผาก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_MP",
+      "source": "Join or host a multiplayer game session.",
+      "target": "เข้าร่วมหรือเปิดห้องเล่นเกมแบบหลายคน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_MPCore",
+      "source": "Journey To the Center of the Thing",
+      "target": "การเดินทางสู่ใจกลางพิศวง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_Trading",
+      "source": "Junk Trader",
+      "target": "พ่อค้าของเก่า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_EveryComponent",
+      "source": "Lab Rat",
+      "target": "หนูทดลองประจำแล็บ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_MPShuttle",
+      "source": "Land on a planet with another player in the same shuttle.",
+      "target": "ลงจอดบนดาวเคราะห์พร้อมผู้เล่นอื่นในกระสวยอวกาศลำเดียวกัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_Firework",
+      "source": "Launch 10 fireworks in 10 seconds.",
+      "target": "จุดดอกไม้ไฟ 10 ลูกภายใน 10 วินาที",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_MPResearch",
+      "source": "Let Me Borrow This Just a Second",
+      "target": "ขอยืมแป๊บนะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_Seed",
+      "source": "Making a New Friend",
+      "target": "ทำความรู้จักเพื่อนใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_ExoMoonSolve",
+      "source": "Novus Awakened",
+      "target": "โนวัสตื่นขึ้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_FastTravel",
+      "source": "Now You See Me...",
+      "target": "วาร์ปหายในพริบตา...",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_Platinum",
+      "source": "Obtain every Achievement in Astroneer.",
+      "target": "รับความสำเร็จทั้งหมดในเกม Astroneer",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_Moon",
+      "source": "One Small Step",
+      "target": "ก้าวเล็ก ๆ บนดวงจันทร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_BeatGame",
+      "source": "Pass through the Gateway Portal into the unknown.",
+      "target": "ก้าวผ่านพอร์ทัลเกตเวย์สู่ดินแดนที่ไม่รู้จัก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_EverySeed",
+      "source": "Plant a Spinelily, Lashleaf, Bouncevine, Wheezeweed, Thistlewhip, Popcoral, and Daggeroot seed.",
+      "target": "ปลูกเมล็ดลิลลี่หนาม ใบแส้ เถาวัลย์เด้ง หญ้าพองลม ก้านแส้หนาม ปะการังปะทุ และรากกริช",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_Seed",
+      "source": "Plant a seed.",
+      "target": "ปลูกเมล็ดพันธุ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_ResearchCh",
+      "source": "Pursuit of Knowledge",
+      "target": "การแสวงหาความรู้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_BytesCont",
+      "source": "Reach more than 150 Bytes-Per-Second of concurrent research.",
+      "target": "ทำอัตราการวิจัยพร้อมกันให้เกิน 150 ไบต์ต่อวินาที",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_BytesGain",
+      "source": "Research Scientist",
+      "target": "นักวิทยาศาสตร์การวิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_ResearchCh",
+      "source": "Research an item in the Research Chamber.",
+      "target": "วิจัยไอเทมในห้องวิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_EveryRaw",
+      "source": "Resources In the Rough",
+      "target": "ทรัพยากรดิบจากธรรมชาติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_WandererAllProbes",
+      "source": "Said hello to the Wanderer.",
+      "target": "ทักทายผู้พเนจร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_ResearchInstant",
+      "source": "Scan a Research Sample of any type.",
+      "target": "สแกนตัวอย่างวิจัยประเภทใดก็ได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_Scrap",
+      "source": "Scrap 50 objects in a Shredder.",
+      "target": "ย่อยสลายวัตถุ 50 ชิ้นในเครื่องย่อยสลาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_Shredder",
+      "source": "Scrap For the Scrapper",
+      "target": "เศษวัสดุเพื่อเครื่องย่อย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_Shredder",
+      "source": "Scrap an object in a Shredder.",
+      "target": "ย่อยสลายวัตถุในเครื่องย่อยสลาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_ChamberAll",
+      "source": "Secrets of the Universe",
+      "target": "ความลับแห่งจักรวาล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_ChamberFind",
+      "source": "Shapes and Other Shapes",
+      "target": "รูปทรงเรขาคณิต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_Slide",
+      "source": "Slide uninterrupted for at least 10 seconds.",
+      "target": "ไถลตัวอย่างต่อเนื่องอย่างน้อย 10 วินาที",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_ChamberSolve",
+      "source": "Solve a Gateway Chamber.",
+      "target": "เปิดประตูเกตเวย์สำเร็จ 1 แห่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_ChamberAll",
+      "source": "Solve all of the Gateway Chambers.",
+      "target": "เปิดประตูเกตเวย์ทั้งหมดสำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_EngineAll",
+      "source": "Solve all of the Gateway Engines.",
+      "target": "เปิดเครื่องยนต์เกตเวย์ทั้งหมดสำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_Puzzle",
+      "source": "Solve an EXO Dynamics Research Aid.",
+      "target": "แก้ปริศนากล่องวิจัย EXO Dynamics",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_RadiatedSolve",
+      "source": "Solve the Gateway Engine on Atrox.",
+      "target": "เปิดเครื่องยนต์เกตเวย์บนอาทรอกซ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_AridSolve",
+      "source": "Solve the Gateway Engine on Calidor.",
+      "target": "เปิดเครื่องยนต์เกตเวย์บนคาลิดอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_BarrenSolve",
+      "source": "Solve the Gateway Engine on Desolo.",
+      "target": "เปิดเครื่องยนต์เกตเวย์บนเดโซโล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_TundraSolve",
+      "source": "Solve the Gateway Engine on Glacio.",
+      "target": "เปิดเครื่องยนต์เกตเวย์บนกลาซิโอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_ExomoonSolve",
+      "source": "Solve the Gateway Engine on Novus.",
+      "target": "เปิดเครื่องยนต์เกตเวย์บนโนวัส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_TerranSolve",
+      "source": "Solve the Gateway Engine on Sylva.",
+      "target": "เปิดเครื่องยนต์เกตเวย์บนซิลวา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_ExoticSolve",
+      "source": "Solve the Gateway Engine on Vesania.",
+      "target": "เปิดเครื่องยนต์เกตเวย์บนเวซาเนีย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_MPTime",
+      "source": "Spend more than 4 total hours in multiplayer sessions.",
+      "target": "ใช้เวลารวมมากกว่า 4 ชั่วโมงในการเล่นหลายคน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_BuildRover",
+      "source": "Sweet New Ride",
+      "target": "รถคันใหม่สุดเท่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_TerranSolve",
+      "source": "Sylva Awakened",
+      "target": "ซิลวาตื่นขึ้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_Catalyze",
+      "source": "Synthesize a component with the Chemistry Lab.",
+      "target": "สังเคราะห์วัสดุด้วยห้องแล็บเคมี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_Puzzle",
+      "source": "Thank You For Your Continued Assistance",
+      "target": "ขอบคุณสำหรับความร่วมมืออย่างต่อเนื่อง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_WandererFirstProbe",
+      "source": "The First Discovery",
+      "target": "การค้นพบครั้งแรก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_WandererAllProbes",
+      "source": "The Wanderer's Way",
+      "target": "วิถีแห่งผู้พเนจร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_EverySmelt",
+      "source": "They Who Smelt It",
+      "target": "ผู้เชี่ยวชาญเตาหลอม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_EngineAll",
+      "source": "To Infinity...",
+      "target": "สู่อันไกลโพ้น...",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_Exomoon",
+      "source": "To the Forest Moon",
+      "target": "สู่ดวงจันทร์แห่งพงไพร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_Mantle",
+      "source": "Travel to the Mantle depth of any planet.",
+      "target": "เดินทางลงไปยังระดับความลึกชั้นแมนเทิลของดาวเคราะห์ดวงใดก็ได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_MPCore",
+      "source": "Travel to the center of any planet in a multiplayer game.",
+      "target": "เดินทางไปยังใจกลางของดาวเคราะห์ดวงใดก็ได้ในโหมดเล่นหลายคน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_EverySchematic",
+      "source": "Unlock every item in the Research Catalog.",
+      "target": "ปลดล็อกไอเทมทั้งหมดในแค็ตตาล็อกวิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_HazardUp",
+      "source": "Up By the Roots",
+      "target": "ถอนรากถอนโคน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_MPResearch",
+      "source": "Use a Research Chamber to research something in another Astroneer's game.",
+      "target": "ใช้ห้องวิจัยเพื่อวิจัยบางอย่างในเกมของแอสโทรเนียร์คนอื่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_Terrain",
+      "source": "Use a drill to deform a harder type of terrain.",
+      "target": "ใช้หัวเจาะเพื่อขุดปรับแต่งภูมิประเทศประเภทที่แข็งขึ้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_Terran",
+      "source": "Use a shuttle to leave Sylva.",
+      "target": "ใช้กระสวยอวกาศเดินทางออกจากซิลวา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_EveryGas",
+      "source": "Use the Atmospheric Condenser to collect every single type of gas.",
+      "target": "ใช้เครื่องควบแน่นบรรยากาศเก็บก๊าซครบทุกชนิด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_EveryComponent",
+      "source": "Use the Chemistry Lab to synthesize every single composite material.",
+      "target": "ใช้ห้องแล็บเคมีสังเคราะห์วัสดุสังเคราะห์ครบทุกชนิด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_WandererFirstProbe",
+      "source": "Use the Probe Scanner to find one of the mysterious Vintage Probes. ",
+      "target": "ใช้เครื่องสแกนโพรบเพื่อค้นหาโพรบโบราณปริศนา 1 เครื่อง ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_WandererAllProbesLocked",
+      "source": "Use the Probe Scanner to scan all of the Vintage Probes. ",
+      "target": "ใช้เครื่องสแกนโพรบเพื่อสแกนโพรบโบราณให้ครบทุกเครื่อง ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_EverySmelt",
+      "source": "Use the Smelter to craft every type of refined resource.",
+      "target": "ใช้เตาหลอมสร้างทรัพยากรหลอมครบทุกชนิด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_EveryRaw",
+      "source": "Use the Terrain Tool to harvest every type of raw material.",
+      "target": "ใช้เครื่องปรับภูมิประเทศขุดเก็บวัตถุดิบธรรมชาติครบทุกชนิด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_Trading",
+      "source": "Use the Trade Platform to exchange Scrap for another resource.",
+      "target": "ใช้แพลตฟอร์มการค้าแลกเศษวัสดุเป็นทรัพยากรอื่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_FastTravel",
+      "source": "Utilize the Gateway Fast Travel Network.",
+      "target": "ใช้งานเครือข่ายเดินทางด่วนเกตเวย์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_ExoticSolve",
+      "source": "Vesania Awakened",
+      "target": "เวซาเนียตื่นขึ้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_Radiated",
+      "source": "Visit Atrox.",
+      "target": "ไปเยือนอาทรอกซ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_Arid",
+      "source": "Visit Calidor.",
+      "target": "ไปเยือนคาลิดอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_Moon",
+      "source": "Visit Desolo.",
+      "target": "ไปเยือนเดโซโล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_Tundra",
+      "source": "Visit Glacio.",
+      "target": "ไปเยือนกลาซิโอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_ExoMoon",
+      "source": "Visit Novus.",
+      "target": "ไปเยือนโนวัส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Ach_Exotic",
+      "source": "Visit Vesania.",
+      "target": "ไปเยือนเวซาเนีย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_Suit",
+      "source": "Well Hello There, Fancypants",
+      "target": "โอ้โห แต่งตัวหรูเชียวนะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Ach_RoverAir",
+      "source": "Where We're Going, We Don't Need Roads",
+      "target": "ที่ที่เราจะไป ไม่ต้องใช้ถนนหรอก",
+      "status": "reviewed"
+    }
+  ]
+}

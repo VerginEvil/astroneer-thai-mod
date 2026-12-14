@@ -1,0 +1,413 @@
+{
+  "namespace": "Astropedia_Megatech",
+  "entries": [
+    {
+      "key": "Astropedia_Megatech_OP_Desc15",
+      "source": "...to relocate the Orbital Platform to other planets!",
+      "target": "...เพื่อย้ายแพลตฟอร์มวงโคจรไปยังดาวเคราะห์ดวงอื่น!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_OP_Desc12",
+      "source": "A limited number of MTPs can be chained together",
+      "target": "สามารถเชื่อมต่อ MTP ต่อกันได้ในจำนวนจำกัด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_IMT_Desc11",
+      "source": "AUTOMATIC: Shuttle launches after completing Loading Mode process",
+      "target": "อัตโนมัติ: กระสวยอวกาศจะออกตัวหลังเสร็จสิ้นขั้นตอนโหมดบรรทุก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_OP_Desc8",
+      "source": "Astronium Fuel Slot",
+      "target": "สล็อตเชื้อเพลิงแอสโทรเนียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_DLS_Desc6",
+      "source": "Buttons load Anchors into the Launch Tube",
+      "target": "ปุ่มสำหรับบรรจุเสาหลักเข้าสู่ท่อยิงปล่อย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_Museum_Desc7",
+      "source": "Claim rewards",
+      "target": "รับรางวัล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_Museum_Desc9",
+      "source": "Completed collections unlock player perks",
+      "target": "คอลเล็กชันที่สมบูรณ์จะปลดล็อกสิทธิพิเศษให้ผู้เล่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_DLS_Desc2",
+      "source": "Construction Anchor Storage Tubes",
+      "target": "ท่อเก็บเสาหลักก่อสร้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Tooltip_ContentRequiresMegatechDLC",
+      "source": "Content requires Megatech DLC",
+      "target": "เนื้อหานี้ต้องมี Megatech DLC",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_Biodome_Desc9b",
+      "source": "Dead plants offer fewer rewards",
+      "target": "พืชที่เหี่ยวตายให้ผลตอบแทนน้อยลง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_Museum_Desc2",
+      "source": "Display Cases",
+      "target": "ตู้จัดแสดง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_Museum_Desc6",
+      "source": "Donate Bytes, Power, Seeds, and Resources",
+      "target": "บริจาคไบต์ พลังงาน เมล็ดพันธุ์ และทรัพยากร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_Museum_Desc1",
+      "source": "Donate and display items on the Museum for Perks",
+      "target": "บริจาคและจัดแสดงไอเทมในพิพิธภัณฑ์เพื่อรับสิทธิพิเศษ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_Museum_Desc5",
+      "source": "Donation Stations",
+      "target": "สถานีบริจาค",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_Biodome_Desc15",
+      "source": "Expansion Modules add more Plot Holes",
+      "target": "โมดูลขยายพื้นที่ช่วยเพิ่มหลุมเพาะปลูก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_SectionTitle_FreeMegastructures",
+      "source": "Free Megastructures",
+      "target": "สิ่งปลูกสร้างขนาดยักษ์ฟรี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_IMT_Desc4",
+      "source": "Fuel Canister",
+      "target": "ถังเชื้อเพลิง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_Museum_Desc8",
+      "source": "Gather collection items",
+      "target": "รวบรวมไอเทมในคอลเล็กชัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_Biodome_Desc8",
+      "source": "Harvest Fully Grown plants to get extra seeds and resources",
+      "target": "เก็บเกี่ยวพืชที่โตเต็มที่เพื่อรับเมล็ดพันธุ์และทรัพยากรเพิ่ม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_Biodome_Desc11",
+      "source": "Harvest plants with the Auto-Harvester",
+      "target": "เก็บเกี่ยวพืชด้วยเครื่องเก็บเกี่ยวอัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_IMT_Desc2",
+      "source": "Integrated Fuel Canisters refuel Hydrazine Thrusters",
+      "target": "ถังเชื้อเพลิงในตัวใช้เติมเชื้อเพลิงให้เครื่องขับดันไฮดราซีน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_IMT_Desc5",
+      "source": "Landing Pad control panels",
+      "target": "แผงควบคุมลานจอดยาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_OP_Desc7",
+      "source": "Launch Orbital Platform and select a planet to orbit",
+      "target": "ปล่อยแพลตฟอร์มวงโคจรและเลือกดาวเคราะห์ที่จะโคจรรอบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_IMT_Desc7",
+      "source": "Launch Shuttles manually using activation Pins",
+      "target": "ปล่อยกระสวยอวกาศด้วยตนเองโดยใช้พินสั่งการ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_IMT_Desc9",
+      "source": "Load Shuttle from Rail Station",
+      "target": "ขนของขึ้นกระสวยอวกาศจากสถานีรถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_DLS_Desc7",
+      "source": "Loading an Anchor locks other Anchor Tubes",
+      "target": "การบรรจุเสาหลักจะล็อกท่อเก็บเสาหลักอื่นไว้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_IMT_Desc10",
+      "source": "MANUAL: Launch on activation signal, ignore storage.",
+      "target": "กำหนดเอง: ออกตัวเมื่อได้รับสัญญาณสั่งการ โดยไม่สนใจคลังเก็บของ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_DLS_Desc10",
+      "source": "Megastructure preview",
+      "target": "ภาพตัวอย่างสิ่งปลูกสร้างขนาดยักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_SectionTitle_Megastructures",
+      "source": "Megastructures",
+      "target": "สิ่งปลูกสร้างขนาดยักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_SectionTitle_MegatechDLCRequired",
+      "source": "Megatech DLC Required",
+      "target": "ต้องมี Megatech DLC",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_SectionOption_MegatechOverview",
+      "source": "Megatech Overview",
+      "target": "ภาพรวม Megatech",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_DLS_Desc13",
+      "source": "Place resources on the Mega-Printer Platform to print Megastructures",
+      "target": "วางทรัพยากรบนแพลตฟอร์มเครื่องพิมพ์ขนาดยักษ์เพื่อพิมพ์สิ่งปลูกสร้างขนาดยักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_Biodome_Desc7",
+      "source": "Plant seeds and watch them grow",
+      "target": "ปลูกเมล็ดพันธุ์และเฝ้าดูการเติบโต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_Biodome_Desc10",
+      "source": "Plant seeds automatically with the Auto-Planter",
+      "target": "ปลูกเมล็ดพันธุ์อัตโนมัติด้วยเครื่องปลูกอัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_Biodome_Desc4",
+      "source": "Plant seeds in Plot Holes",
+      "target": "ปลูกเมล็ดพันธุ์ในหลุมเพาะปลูก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_Biodome_Desc9",
+      "source": "Plants eventually wilt, and die",
+      "target": "พืชจะค่อยๆ เหี่ยวเฉาและตายในที่สุด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_DLS_Desc12",
+      "source": "Power Source",
+      "target": "แหล่งพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_Biodome_Desc3",
+      "source": "Power the Mega-Grow Lamp to grow plants faster",
+      "target": "จ่ายไฟให้โคมไฟเร่งโตขนาดยักษ์เพื่อให้พืชโตเร็วขึ้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_IMT_Desc13",
+      "source": "Press button to save settings",
+      "target": "กดปุ่มเพื่อบันทึกการตั้งค่า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_DLS_Desc5",
+      "source": "Print Construction Anchor Landing Pads with the Megastructure Component Printer (MCP)",
+      "target": "พิมพ์ลานจอดเสาหลักก่อสร้างด้วยเครื่องพิมพ์ชิ้นส่วนสิ่งปลูกสร้างขนาดยักษ์ (MCP)",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_Museum_Desc4",
+      "source": "Print Display Cases and Platforms with the MCP",
+      "target": "พิมพ์ตู้จัดแสดงและแพลตฟอร์มด้วย MCP",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_Biodome_Desc2",
+      "source": "Print Mega-Modules to enhance the Biodome",
+      "target": "พิมพ์โมดูลขนาดยักษ์เพื่อเสริมประสิทธิภาพไบโอโดม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_Biodome_Desc6",
+      "source": "Print Mega-Modules with the MCP",
+      "target": "พิมพ์โมดูลขนาดยักษ์ด้วย MCP",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_OP_Desc10",
+      "source": "Print Mega-Terrain Platforms with the MCP",
+      "target": "พิมพ์แพลตฟอร์มภูมิประเทศขนาดยักษ์ด้วย MCP",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_OP_Desc2",
+      "source": "Print Orbital Platform Packages",
+      "target": "พิมพ์แพ็กเกจแพลตฟอร์มวงโคจร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_OP_Desc14",
+      "source": "Provide Astronium fuel...",
+      "target": "เติมเชื้อเพลิงแอสโทรเนียม...",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_DLS_Desc4",
+      "source": "Provide initial power to the DLS",
+      "target": "จ่ายพลังงานเริ่มต้นให้ DLS",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_IMT_Desc12",
+      "source": "RECALL: Return Shuttles from destination planet or origin planet orbit.",
+      "target": "เรียกกลับ: เรียกกระสวยอวกาศกลับจากวงโคจรของดาวปลายทางหรือดาวต้นทาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_IMT_Desc6",
+      "source": "Rail Station control panel",
+      "target": "แผงควบคุมสถานีรถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_OP_Desc1",
+      "source": "Retrieve the Orbital Platform Anchor from the DLS",
+      "target": "รับเสาหลักแพลตฟอร์มวงโคจรจาก DLS",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_OP_Desc11",
+      "source": "Slot Mega-Terrain Platforms (MTP)",
+      "target": "ติดตั้งแพลตฟอร์มภูมิประเทศขนาดยักษ์ (MTP)",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_OP_Desc6",
+      "source": "Slot Package into Orbital Platform Loading Chamber",
+      "target": "บรรจุแพ็กเกจเข้าสู่ห้องบรรจุแพลตฟอร์มวงโคจร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_Biodome_Desc13",
+      "source": "Slot storage on the Resource Pod",
+      "target": "ติดตั้งช่องเก็บของบนพ็อดทรัพยากร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_Biodome_Desc14",
+      "source": "Slow suffocation with the Mega-Oxygenator",
+      "target": "ชะลอการขาดอากาศด้วยเครื่องผลิตออกซิเจนขนาดยักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_DLS_Desc14",
+      "source": "Some Megastructures have additional stages to print",
+      "target": "สิ่งปลูกสร้างขนาดยักษ์บางชนิดมีหลายขั้นตอนในการพิมพ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_OP_Desc3",
+      "source": "Stage 1: Deploys the Orbital Platform",
+      "target": "ขั้นที่ 1: กางแพลตฟอร์มวงโคจร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_OP_Desc4",
+      "source": "Stage 2: Adds MCP to the Orbital Platform",
+      "target": "ขั้นที่ 2: เพิ่ม MCP ให้แพลตฟอร์มวงโคจร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_OP_Desc5",
+      "source": "Stage 3: Unlocks flight on the Orbital Platform",
+      "target": "ขั้นที่ 3: ปลดล็อกระบบการบินบนแพลตฟอร์มวงโคจร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_Biodome_Desc12",
+      "source": "Supply the Auto-Fertilizer with Organic to delay Wilting",
+      "target": "เติมสารอินทรีย์ให้เครื่องใส่ปุ๋ยอัตโนมัติเพื่อชะลอการเหี่ยวเฉา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_OP_Desc13",
+      "source": "Terraform your MTPs",
+      "target": "ปรับแต่งภูมิประเทศบน MTP ของคุณ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_Biodome_Desc1",
+      "source": "The Biodome provides additional ways to grow plants",
+      "target": "ไบโอโดมมอบวิธีเพิ่มเติมในการเพาะปลูกพืช",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_DLS_Desc1",
+      "source": "The Distribution Launch System (DLS) launches Megastructure Construction Anchors",
+      "target": "ระบบเครื่องยิงส่งเสาหลัก (DLS) ใช้ยิงส่งเสาหลักก่อสร้างสิ่งปลูกสร้างขนาดยักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_IMT_Desc3",
+      "source": "The IMT has three separate Landing Pads with Rail Stations",
+      "target": "IMT มีลานจอดยานแยกกัน 3 แห่งพร้อมสถานีรถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_IMT_Desc1",
+      "source": "The Intermodal Terminal (IMT) enables automation of shuttles",
+      "target": "สถานีขนส่งเชื่อมระบบ (IMT) ช่วยให้ส่งกระสวยอวกาศได้แบบอัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_Museum_Desc3",
+      "source": "The Museum is unique, only one may exist",
+      "target": "พิพิธภัณฑ์มีเอกลักษณ์เฉพาะตัว สร้างได้เพียงแห่งเดียวเท่านั้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_IMT_Desc8",
+      "source": "Unload Shuttle to Rail Station",
+      "target": "ขนของลงจากกระสวยอวกาศสู่สถานีรถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_DLS_Desc8",
+      "source": "Use Construction Anchor Landing Pads to call Construction Anchors",
+      "target": "ใช้ลานจอดเสาหลักก่อสร้างเพื่อเรียกเสาหลักก่อสร้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Astropedia_Megatech_DLS_Desc9",
+      "source": "Use the Construction Anchor Control Panel to deploy the Mega-Printer Platform",
+      "target": "ใช้แผงควบคุมเสาหลักก่อสร้างเพื่อกางแพลตฟอร์มเครื่องพิมพ์ขนาดยักษ์",
+      "status": "reviewed"
+    }
+  ]
+}

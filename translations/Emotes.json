@@ -1,0 +1,485 @@
+{
+  "namespace": "Emotes",
+  "entries": [
+    {
+      "key": "Emote_Applause",
+      "source": "APPLAUSE",
+      "target": "ปรบมือ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_Beckon",
+      "source": "BECKON",
+      "target": "กวักมือเรียก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_BoomBox",
+      "source": "BOOM BOX",
+      "target": "เปิดบูมบ็อกซ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_Broom",
+      "source": "BROOM SWEEP",
+      "target": "กวาดพื้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_ChestBump",
+      "source": "CHEST BUMP",
+      "target": "ชนอก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_ChestThump",
+      "source": "CHEST THUMP",
+      "target": "ทุบอก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_Confused",
+      "source": "CONFUSED",
+      "target": "งุนงง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_CraneKick",
+      "source": "CRANE KICK",
+      "target": "เตะนกกระเรียน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_Dab",
+      "source": "DAB",
+      "target": "แด็บ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Dance_AirBass",
+      "source": "DANCE: AIR BASS",
+      "target": "เต้น: ดีดเบสอากาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Dance_AirDrum",
+      "source": "DANCE: AIR DRUMS",
+      "target": "เต้น: ตีกลองอากาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Dance_AirGuitar",
+      "source": "DANCE: AIR GUITAR",
+      "target": "เต้น: ดีดกีตาร์อากาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Dance_Uke",
+      "source": "DANCE: AIR UKULELE",
+      "target": "เต้น: ดีดอูคูเลเล่อากาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Dance_Horsey",
+      "source": "DANCE: ASTRO STYLE",
+      "target": "เต้น: แอสโทรสไตล์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Dance_Banks",
+      "source": "DANCE: BANKS SWAY",
+      "target": "เต้น: โยกสไตล์แบงก์ส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Dance_Headspin",
+      "source": "DANCE: BREAKIN'",
+      "target": "เต้น: เบรกแดนซ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Dance_ChildShow",
+      "source": "DANCE: CHILD SHOW",
+      "target": "เต้น: โชว์เด็กน้อย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Dance_CrispPrincess",
+      "source": "DANCE: CRISP PRINCESS",
+      "target": "เต้น: เจ้าหญิงสง่างาม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Dance_RiverDance",
+      "source": "DANCE: DANCE NOBILITY",
+      "target": "เต้น: เริงระบำขุนนาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Dance_FistPump",
+      "source": "DANCE: FIST PUMP",
+      "target": "เต้น: ชูกำปั้นมันส์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Dance_SquareDance",
+      "source": "DANCE: GIDDYUP",
+      "target": "เต้น: ควบม้ากิดดี้อัพ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Dance_Awkward",
+      "source": "DANCE: LITTLE KICKS",
+      "target": "เต้น: เตะขาเก้ ๆ กัง ๆ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Dance_LoneMissus",
+      "source": "DANCE: LONE MISSUS",
+      "target": "เต้น: สาวเดียวดาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Dance_Moonwalk",
+      "source": "DANCE: LUNAR SLIDE",
+      "target": "เต้น: มูนวอล์ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Dance_MashedPotato",
+      "source": "DANCE: MASH IT UP",
+      "target": "เต้น: บดมันฝรั่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Dance_Chicken",
+      "source": "DANCE: POULTRY POLKA",
+      "target": "เต้น: โพลก้าแม่ไก่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Dance_RagDoll",
+      "source": "DANCE: RAG DOLL",
+      "target": "เต้น: ตุ๊กตาผ้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Dance_Robot",
+      "source": "DANCE: ROBOT",
+      "target": "เต้น: หุ่นยนต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Dance_RunningGuy",
+      "source": "DANCE: RUNNING TIME",
+      "target": "เต้น: วิ่งอยู่กับที่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Dance_Whut",
+      "source": "DANCE: SHAKEFIELD",
+      "target": "เต้น: เขย่าตัว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Dance_Twist",
+      "source": "DANCE: TWIST IT UP",
+      "target": "เต้น: ทวิสต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Dance_Hammer",
+      "source": "DANCE: UNTOUCHABLE",
+      "target": "เต้น: แตะต้องไม่ได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_Dizzy",
+      "source": "DIZZY",
+      "target": "มึนหัว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_FacePalm",
+      "source": "FACE PALM",
+      "target": "กุมขมับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_FingerGuns",
+      "source": "FINGER GUNS",
+      "target": "ยิงปืนนิ้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_Fish",
+      "source": "FISH",
+      "target": "ตกปลา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_FlagWave",
+      "source": "FLAG WAVE",
+      "target": "โบกธง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_Flip",
+      "source": "FORWARD FLIP",
+      "target": "ตีลังกาหน้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_GiddyClapping",
+      "source": "GIDDY CLAPPING",
+      "target": "ปรบมือดีใจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_GreetTheDawn",
+      "source": "GREET THE DAWN",
+      "target": "ทักทายรุ่งอรุณ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_GunShow",
+      "source": "GUN SHOW",
+      "target": "เบ่งกล้าม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_Heart",
+      "source": "HEART",
+      "target": "ทำมือหัวใจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_HighFIve",
+      "source": "HIGH FIVE",
+      "target": "ไฮไฟว์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_Imaginate",
+      "source": "IMAGINATE",
+      "target": "จินตนาการ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_JumpForJoy",
+      "source": "JUMP FOR JOY",
+      "target": "กระโดดดีใจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_JumpScare",
+      "source": "JUMP SCARE",
+      "target": "จ๊ะเอ๋ตกใจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_JumpShot",
+      "source": "JUMP SHOT",
+      "target": "กระโดดชู้ต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_JumpJacks",
+      "source": "JUMPING JACKS",
+      "target": "กระโดดตบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_KaijuKick",
+      "source": "KAIJU KICK",
+      "target": "ลูกเตะไคจู",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_CatClean",
+      "source": "KITTY CLEANING",
+      "target": "เลียขนแบบแมว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_LaughAndCry",
+      "source": "LAUGH AND CRY",
+      "target": "หัวเราะทั้งน้ำตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_LeafPile",
+      "source": "LEAF LEAP",
+      "target": "กระโดดลงกองใบไม้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_Punish",
+      "source": "LUNAR SALUTE",
+      "target": "วันทยหัตถ์จันทรา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_NoiseMaker",
+      "source": "MAKE SOME NOISE!",
+      "target": "ส่งเสียงเฮ!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_MindBlown",
+      "source": "MIND BLOWN",
+      "target": "สมองระเบิด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_No",
+      "source": "NO",
+      "target": "ไม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_PeekaBoo",
+      "source": "PEEKA-BOO!",
+      "target": "จ๊ะเอ๋!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_PowerPose",
+      "source": "POSE OF POWER",
+      "target": "ท่าทรงพลัง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_PowerUp",
+      "source": "POWER UP",
+      "target": "ชาร์จพลัง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_RedCard",
+      "source": "RED CARD",
+      "target": "แจกใบแดง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_GrabHeartAndStagger",
+      "source": "RIGHT IN THE FEELS",
+      "target": "จุกอกซึ้งใจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_RPS",
+      "source": "ROCK/PAPER/SCISSORS",
+      "target": "เป่ายิ้งฉุบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_Selfie",
+      "source": "SELFIE",
+      "target": "เซลฟี่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_Sentai",
+      "source": "SENTAI",
+      "target": "ท่าขบวนการเซนไต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_Shiver",
+      "source": "SHIVER",
+      "target": "หนาวสั่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_SillySalute",
+      "source": "SILLY SALUTE",
+      "target": "วันทยหัตถ์กวน ๆ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_Sit",
+      "source": "SIT",
+      "target": "นั่งลง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_FistAir",
+      "source": "SOLIDARITY",
+      "target": "ชูกำปั้นสามัคคี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_StopSign",
+      "source": "STOP SIGN",
+      "target": "ป้ายหยุด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_TPose",
+      "source": "T POSE",
+      "target": "ท่า T-Pose",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_Present",
+      "source": "TA-DA!",
+      "target": "แท่นแท้น!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_Bow01",
+      "source": "TAKE A BOW",
+      "target": "โค้งคำนับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_Picture",
+      "source": "TAKE A PICTURE",
+      "target": "ถ่ายรูป",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_ThankYou",
+      "source": "THANKS",
+      "target": "ขอบคุณ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_Thinking",
+      "source": "THINKING",
+      "target": "ครุ่นคิด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_FieldGoalGood",
+      "source": "TOUCHDOWN",
+      "target": "ทัชดาวน์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_TrainWhistle",
+      "source": "TRAIN WHISTLE",
+      "target": "ดึงหวูดรถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_Wave",
+      "source": "WAVE",
+      "target": "โบกมือ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_WIP",
+      "source": "WIP",
+      "target": "WIP",
+      "status": "reviewed"
+    },
+    {
+      "key": "Emote_Yes",
+      "source": "YES",
+      "target": "ใช่",
+      "status": "reviewed"
+    }
+  ]
+}

@@ -1,0 +1,1715 @@
+{
+  "namespace": "Snails",
+  "entries": [
+    {
+      "key": "Snails_Item_SpeciesGlacio_Name_AllCaps",
+      "source": "\"BESTEFAR\"",
+      "target": "\"Bestefar\"",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_SpeciesGlacio_Name",
+      "source": "\"Bestefar\"",
+      "target": "\"Bestefar\"",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_SpeciesAtrox_Name_AllCaps",
+      "source": "\"ENOKI\"",
+      "target": "\"Enoki\"",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_SpeciesAtrox_Name",
+      "source": "\"Enoki\"",
+      "target": "\"Enoki\"",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_SpeciesVesania_Name_AllCaps",
+      "source": "\"PRINCESS\"",
+      "target": "\"Princess\"",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_SpeciesVesania_Name",
+      "source": "\"Princess\"",
+      "target": "\"Princess\"",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_SpeciesNovus_Name_AllCaps",
+      "source": "\"ROGAL\"",
+      "target": "\"Rogal\"",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_SpeciesNovus_Name",
+      "source": "\"Rogal\"",
+      "target": "\"Rogal\"",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_SpeciesCalidor_Name_AllCaps",
+      "source": "\"STILGAR\"",
+      "target": "\"Stilgar\"",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_SpeciesSylva_Name_AllCaps",
+      "source": "\"SYLVIE\"",
+      "target": "\"Sylvie\"",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_SpeciesCalidor_Name",
+      "source": "\"Stilgar\"",
+      "target": "\"Stilgar\"",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_SpeciesSylva_Name",
+      "source": "\"Sylvie\"",
+      "target": "\"Sylvie\"",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_SpeciesDesolo_Name_AllCaps",
+      "source": "\"USAGI\"",
+      "target": "\"Usagi\"",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_SpeciesDesolo_Name",
+      "source": "\"Usagi\"",
+      "target": "\"Usagi\"",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails003_Title",
+      "source": "A Breath of Fresh Air",
+      "target": "สูดอากาศบริสุทธิ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails600_Description",
+      "source": "A Galastropod has been drawn to the frigid calm of the frozen world // Scan its discarded shells found by detonating Ice Chunks in the caverns of Glacio",
+      "target": "กาลาสโทรพอดตัวหนึ่งถูกดึงดูดมายังความสงบเยือกแข็งของโลกน้ำแข็ง // สแกนเปลือกที่มันสลัดทิ้งไว้ซึ่งพบได้จากการระเบิดก้อนน้ำแข็งในถ้ำของกลาซิโอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails200_Description",
+      "source": "A Galastropod has found its way to the barren moon // Find and scan its discarded shells in the craters of Desolo",
+      "target": "กาลาสโทรพอดตัวหนึ่งเดินทางมายังดวงจันทร์รกร้าง // ค้นหาและสแกนเปลือกที่มันสลัดทิ้งไว้ในหลุมอุกกาบาตของเดโซโล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails500_Description",
+      "source": "A Galastropod has ventured to this exotic moonlet // Scan its discarded shells found inside Crumbling Stones within the caverns of Novus",
+      "target": "กาลาสโทรพอดตัวหนึ่งบุกเบิกมายังดวงจันทร์น้อยแสนแปลกประหลาดนี้ // สแกนเปลือกที่มันสลัดทิ้งไว้ภายในหินเปราะในถ้ำของโนวัส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_Specimens_Entry1Behavior_Description",
+      "source": "A brave and curious companion who emits a bright light from their body when well fed. Sylvie illuminates the darkest of places no matter where they reside.",
+      "target": "คู่หูผู้กล้าหาญและขี้สงสัยที่จะเปล่งแสงสว่างจ้าจากร่างกายเมื่อกินอิ่ม Sylvie จะส่องสว่างแม้ในที่ที่มืดมิดที่สุด ไม่ว่าจะอาศัยอยู่ที่ใดก็ตาม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_Shell_Description",
+      "source": "A discarded shell from a Galastropod. Valuable for research or scrap",
+      "target": "เปลือกที่กาลาสโทรพอดสลัดทิ้งไว้ มีค่าสำหรับนำไปวิจัยหรือย่อยเป็นเศษวัสดุ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_Specimens_Entry6Behavior_Description",
+      "source": "A grumpy, but diligent companion who enjoys digging when well fed.  Bestefar prefers to be attached to the Terrain Tool to do his best work.",
+      "target": "คู่หูขี้บ่นแต่ขยันขันแข็งที่ชอบขุดเจาะเมื่อกินอิ่ม Bestefar ชอบให้ติดตั้งไว้กับเครื่องปรับภูมิประเทศเพื่อทำงานได้เต็มประสิทธิภาพ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_Terrarium_Description",
+      "source": "A mobile habitat for a species of Galastropod",
+      "target": "ที่อยู่อาศัยแบบเคลื่อนที่สำหรับกาลาสโทรพอดสายพันธุ์หนึ่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_Specimens_Entry5Behavior_Description",
+      "source": "A mysterious and powerful companion who energizes technology when well fed. Rogal generates a surprising amount of power for one so small, no matter where they reside.",
+      "target": "คู่หูลึกลับและทรงพลังที่ช่วยจ่ายไฟให้อุปกรณ์เมื่อกินอิ่ม Rogal ผลิตพลังงานได้มากอย่างน่าทึ่งเมื่อเทียบกับขนาดตัวจิ๋ว ไม่ว่าจะอยู่ที่ใดก็ตาม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_Specimens_Entry3Behavior_Description",
+      "source": "A resilient companion who lets you breathe easily on any adventure when well fed. Stilgar is a spicy addition to any backpack: THE AIR MUST FLOW!",
+      "target": "คู่หูสุดอึดที่ช่วยให้คุณหายใจสะดวกในทุกการผจญภัยเมื่อกินอิ่ม Stilgar คือส่วนเสริมสุดจี๊ดสำหรับเป้สะพายหลัง: อากาศต้องไหลเวียน!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_Specimens_Entry4Behavior_Description",
+      "source": "A tough companion who will shield you from the harshest environments when well fed. Princess won't let you come to harm while she's riding in your backpack.",
+      "target": "คู่หูสุดแกร่งที่จะปกป้องคุณจากสภาพแวดล้อมที่โหดร้ายที่สุดเมื่อกินอิ่ม Princess จะไม่ยอมให้คุณเป็นอันตรายตราบใดที่เธออยู่ในเป้สะพายหลังของคุณ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails004_Description",
+      "source": "Access the Data Log attached to the Xenobiology Lab to learn more about the wreck",
+      "target": "เข้าถึงบันทึกข้อมูลที่ติดอยู่กับแล็บชีววิทยาต่างดาวเพื่อเรียนรู้เพิ่มเติมเกี่ยวกับซากยาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_StatusActionRequired_Label",
+      "source": "Actions Required on Xenobiology Lab",
+      "target": "ต้องดำเนินการที่แล็บชีววิทยาต่างดาว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails040_Title",
+      "source": "All Together Now",
+      "target": "รวมพลังพร้อมหน้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_WreckedLab_Description",
+      "source": "An abandoned facility once used to house and study biological samples. It is still partially functional and may contain useful information.",
+      "target": "ศูนย์วิจัยร้างที่เคยใช้เพาะเลี้ยงและศึกษาตัวอย่างชีวภาพ ยังคงทำงานได้บางส่วนและอาจมีข้อมูลที่เป็นประโยชน์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_Specimens_Entry2Behavior_Description",
+      "source": "An adventurous and playful companion who is an expert at finding shiny things when well fed. Usagi will happily help point out places to check out on any planet you’re on, no matter where she resides. ",
+      "target": "คู่หูนักผจญภัยจอมซนผู้เชี่ยวชาญในการตามหาของแวววาวเมื่อกินอิ่ม Usagi ยินดีช่วยชี้จุดน่าสนใจบนดาวทุกดวงที่คุณไปเยือน ไม่ว่าเธอจะอยู่ที่ใดก็ตาม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_Specimens_Entry7Behavior_Description",
+      "source": "An easygoing companion with exactly one brain cell who will lift your spirits when well fed. Enoki likes riding in backpacks to help lighten the load you may be carrying.",
+      "target": "คู่หูสุดชิลที่มีเซลล์สมองอยู่เซลล์เดียวพอดี ซึ่งจะช่วยให้คุณตัวเบาขึ้นเมื่อกินอิ่ม Enoki ชอบนั่งในเป้สะพายหลังเพื่อช่วยแบ่งเบาภาระของที่คุณแบกอยู่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails041_Description",
+      "source": "An encrypted message has been recovered from the Xenobiology Lab",
+      "target": "กู้คืนข้อความเข้ารหัสจากแล็บชีววิทยาต่างดาวได้แล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails102_Objective1",
+      "source": "Attach Small Horn to Completed Terrarium",
+      "target": "ติดตั้งแตรขนาดเล็กกับเทอร์ราเรียมที่สร้างเสร็จแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails202_Objective1",
+      "source": "Attach Small Horn to Completed Terrarium",
+      "target": "ติดตั้งแตรขนาดเล็กกับเทอร์ราเรียมที่สร้างเสร็จแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails302_Objective1",
+      "source": "Attach Small Horn to Completed Terrarium",
+      "target": "ติดตั้งแตรขนาดเล็กกับเทอร์ราเรียมที่สร้างเสร็จแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails402_Objective1",
+      "source": "Attach Small Horn to Completed Terrarium",
+      "target": "ติดตั้งแตรขนาดเล็กกับเทอร์ราเรียมที่สร้างเสร็จแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails502_Objective1",
+      "source": "Attach Small Horn to Completed Terrarium",
+      "target": "ติดตั้งแตรขนาดเล็กกับเทอร์ราเรียมที่สร้างเสร็จแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails602_Objective1",
+      "source": "Attach Small Horn to Completed Terrarium",
+      "target": "ติดตั้งแตรขนาดเล็กกับเทอร์ราเรียมที่สร้างเสร็จแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails702_Objective1",
+      "source": "Attach Small Horn to Completed Terrarium",
+      "target": "ติดตั้งแตรขนาดเล็กกับเทอร์ราเรียมที่สร้างเสร็จแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_UI_Status_AttachHorn_Label",
+      "source": "Attach horn to activate lure",
+      "target": "ติดตั้งแตรเพื่อเปิดใช้งานตัวล่อ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails000_Title",
+      "source": "Bait & Switch",
+      "target": "เหยื่อล่อสลับตัว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_SnailData_Entry4_Title",
+      "source": "Befriending",
+      "target": "การผูกมิตร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails020_Description",
+      "source": "Boost the tracking capability of the Xenobiology Lab to locate more Galastropods",
+      "target": "เพิ่มกำลังการติดตามของแล็บชีววิทยาต่างดาวเพื่อระบุตำแหน่งกาลาสโทรพอดเพิ่มเติม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_RiftAnchor_Error4_Description",
+      "source": "Cannot activate due to objects blocking area",
+      "target": "ไม่สามารถเปิดใช้งานได้เนื่องจากมีวัตถุขวางพื้นที่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_RiftAnchor_Error1_Description",
+      "source": "Cannot activate near landing zone",
+      "target": "ไม่สามารถเปิดใช้งานใกล้เขตลงจอดได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_RiftAnchor_Error2_Description",
+      "source": "Cannot activate on this planet",
+      "target": "ไม่สามารถเปิดใช้งานบนดาวเคราะห์ดวงนี้ได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_RiftAnchor_Error3_Description",
+      "source": "Cannot activate underground",
+      "target": "ไม่สามารถเปิดใช้งานใต้ดินได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_RiftAnchor_Error5_Description",
+      "source": "Cannot activate until drilled into terrain",
+      "target": "ไม่สามารถเปิดใช้งานได้จนกว่าจะเจาะฝังลงในภูมิประเทศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_SnailData_Entry3_Title",
+      "source": "Caretaking",
+      "target": "การดูแล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_RiftAnchor_Subtitle",
+      "source": "Chronos Case File #)0%!",
+      "target": "แฟ้มคดี Chronos #)0%!",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_RiftAnchor_Base_Description",
+      "source": "Chronos Case File #)0%! Fate of the ESS Triton // Please deploy at a safe distance from launchpad",
+      "target": "แฟ้มคดี Chronos #)0%! ชะตากรรมของยาน ESS Triton // โปรดติดตั้งในระยะปลอดภัยห่างจากแท่นปล่อยยาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails001_Description",
+      "source": "Chronos Case File #)0%! Fate of the ESS Triton//Please deploy at a safe distance away from launchpad",
+      "target": "แฟ้มคดี Chronos #)0%! ชะตากรรมของยาน ESS Triton//โปรดติดตั้งในระยะปลอดภัยห่างจากแท่นปล่อยยาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails102_Description",
+      "source": "Coax the Galastropod out of hiding and win its trust and companionship",
+      "target": "หลอกล่อกาลาสโทรพอดให้ออกจากที่ซ่อน และคว้าความไว้วางใจและมิตรภาพจากมัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails202_Description",
+      "source": "Coax the Galastropod out of hiding and win its trust and companionship",
+      "target": "หลอกล่อกาลาสโทรพอดให้ออกจากที่ซ่อน และคว้าความไว้วางใจและมิตรภาพจากมัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails302_Description",
+      "source": "Coax the Galastropod out of hiding and win its trust and companionship",
+      "target": "หลอกล่อกาลาสโทรพอดให้ออกจากที่ซ่อน และคว้าความไว้วางใจและมิตรภาพจากมัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails402_Description",
+      "source": "Coax the Galastropod out of hiding and win its trust and companionship",
+      "target": "หลอกล่อกาลาสโทรพอดให้ออกจากที่ซ่อน และคว้าความไว้วางใจและมิตรภาพจากมัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails502_Description",
+      "source": "Coax the Galastropod out of hiding and win its trust and companionship",
+      "target": "หลอกล่อกาลาสโทรพอดให้ออกจากที่ซ่อน และคว้าความไว้วางใจและมิตรภาพจากมัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails602_Description",
+      "source": "Coax the Galastropod out of hiding and win its trust and companionship",
+      "target": "หลอกล่อกาลาสโทรพอดให้ออกจากที่ซ่อน และคว้าความไว้วางใจและมิตรภาพจากมัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails702_Description",
+      "source": "Coax the Galastropod out of hiding and win its trust and companionship",
+      "target": "หลอกล่อกาลาสโทรพอดให้ออกจากที่ซ่อน และคว้าความไว้วางใจและมิตรภาพจากมัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_UI_Buff_Label",
+      "source": "Companion Benefit",
+      "target": "ประโยชน์จากคู่หู",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_PersonalFiles_Entry2_Description",
+      "source": "Despite my best efforts, Rogal continues to escape from his terrarium in favor of taking up space in my coat pocket. I fear I have spoiled him one too many times with our walks around the ship. The little ones have taken over my lab.  \n\nIncreasing personal interaction has resulted in extremely positive results. Much as I hate to admit it, the snails do seem happier and I find myself strangely energized once they’ve all been fed and sorted. I even caught Usagi singing this morning.  \n\nNao will never let me live this down. I will have to settle our bet the next time he’s free. His team has been extremely busy charting a course towards the anomaly our scanners picked up. I do hope he finds time to drop by the nursery soon. ",
+      "target": "แม้ฉันจะพยายามห้ามแค่ไหน Rogal ก็ยังหนีออกจากเทอร์ราเรียมเพื่อมุดเข้ามาอยู่ในกระเป๋าเสื้อคลุมของฉันอยู่เรื่อย สงสัยฉันจะตามใจเขาด้วยการพาเดินเล่นรอบยานมากเกินไปหน่อย เจ้าตัวเล็กพวกนี้ยึดห้องแล็บของฉันไปหมดแล้ว\n\nการเพิ่มปฏิสัมพันธ์ส่วนตัวให้ผลลัพธ์เชิงบวกอย่างมาก ถึงจะไม่อยากยอมรับนัก แต่เจ้าหอยทากพวกนี้ดูมีความสุขขึ้นจริง ๆ และฉันเองก็รู้สึกมีพลังอย่างประหลาดทุกครั้งที่ได้ให้อาหารและจัดดูแลพวกมันครบหมดแล้ว เมื่อเช้าฉันยังแอบได้ยิน Usagi ร้องเพลงด้วยซ้ำ\n\nNao คงล้อฉันไปอีกนานแน่ ไว้คราวหน้าเขาว่างเมื่อไหร่ฉันคงต้องยอมจ่ายพนันสักที ทีมของเขายุ่งกับการคำนวณเส้นทางมุ่งหน้าไปยังความผิดปกติที่เครื่องสแกนตรวจพบ หวังว่าเขาจะพอหาเวลามาแวะที่ห้องอนุบาลได้ในเร็ว ๆ นี้นะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_PersonalFiles_Group",
+      "source": "Dr. Iness Yoh, Personal Files",
+      "target": "แฟ้มส่วนตัวของ Dr. Iness Yoh",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_TerrariumEmpty_Name_AllCaps",
+      "source": "EMPTY TERRARIUM",
+      "target": "เทอร์ราเรียมเปล่า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_SnailData_Entry3_Description",
+      "source": "EXO Dynamics recommends that all Galastropods are kept securely within terrariums, both to ensure Galastropod safety and to restrict the species from becoming a detrimental ecological force. A contained and well-fed Galastropod is a happy Galastropod.",
+      "target": "EXO Dynamics แนะนำให้เก็บกาลาสโทรพอดทุกตัวไว้อย่างมิดชิดภายในเทอร์ราเรียม ทั้งเพื่อความปลอดภัยของตัวกาลาสโทรพอดเองและเพื่อป้องกันไม่ให้สายพันธุ์นี้กลายเป็นภัยคุกคามต่อระบบนิเวศ กาลาสโทรพอดที่ถูกดูแลอย่างดีและกินอิ่มคือ กาลาสโทรพอดที่มีความสุข",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_TerrariumEmpty_Name",
+      "source": "Empty Terrarium",
+      "target": "เทอร์ราเรียมเปล่า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_PersonalFiles_Entry1_Title",
+      "source": "Entry 1: RESEARCH ",
+      "target": "บันทึก 1: การวิจัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_PersonalFiles_Entry2_Title",
+      "source": "Entry 2: PROGRESS",
+      "target": "บันทึก 2: ความคืบหน้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_PersonalFiles_Entry3_Title",
+      "source": "Entry 3: CONCLUSIONS ",
+      "target": "บันทึก 3: บทสรุป",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_PersonalFiles_Entry4_Title",
+      "source": "Entry 4: S.O.S ",
+      "target": "บันทึก 4: S.O.S",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_SnailData_Entry2_Title",
+      "source": "Evolutionary Effects",
+      "target": "ผลทางวิวัฒนาการ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_SnailData_Entry2_Description",
+      "source": "Evolutionary Galastropod physiology is known to hijack a neurological response in the orbitofrontal cortex of other beings, ensuring the care and survival of the species. In response to the interaction and food given to them, Galastropods provide their protectors with temporary positive effects and influences.",
+      "target": "สรีรวิทยาเชิงวิวัฒนาการของกาลาสโทรพอดเป็นที่รู้กันว่าสามารถกระตุ้นการตอบสนองทางระบบประสาทในเปลือกสมองส่วนหน้าของสิ่งมีชีวิตอื่น เพื่อรับประกันว่าพวกมันจะได้รับการดูแลและอยู่รอดต่อไป เพื่อเป็นการตอบแทนต่อปฏิสัมพันธ์และอาหารที่ได้รับ กาลาสโทรพอดจะมอบผลดีและแรงเสริมชั่วคราวให้แก่ผู้ดูแล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_UI_FavoriteFoodSource_Label",
+      "source": "Favorite Foods",
+      "target": "อาหารโปรด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails011_Objective1",
+      "source": "Feed a Galastropod a seed",
+      "target": "ป้อนเมล็ดพืชให้กาลาสโทรพอด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails011_Description",
+      "source": "Feed your Galastropod // Galastropods can eat any seed--favorite foods increase benefits received",
+      "target": "ให้อาหารกาลาสโทรพอดของคุณ // กาลาสโทรพอดกินเมล็ดพืชได้ทุกชนิด--อาหารโปรดจะช่วยเพิ่มผลดีที่ได้รับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails041_Title",
+      "source": "Final Entry",
+      "target": "บันทึกสุดท้าย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_UI_FoodSource_Label",
+      "source": "Food:",
+      "target": "อาหาร:",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails030_Description",
+      "source": "Further boost the tracking capability of the Xenobiology Lab in order to locate the remaining Galastropods",
+      "target": "เพิ่มกำลังการติดตามของแล็บชีววิทยาต่างดาวให้สูงขึ้นอีกเพื่อระบุตำแหน่งกาลาสโทรพอดที่เหลือ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_GenusAbbr_Label",
+      "source": "G.",
+      "target": "G.",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_ShellAtrox_Name_AllCaps",
+      "source": "G. ATROX SHELL",
+      "target": "เปลือก G. atrox",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_ShellCalidor_Name_AllCaps",
+      "source": "G. CALIDOR SHELL",
+      "target": "เปลือก G. calidor",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_ShellDesolo_Name_AllCaps",
+      "source": "G. DESOLO SHELL",
+      "target": "เปลือก G. desolo",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_ShellGlacio_Name_AllCaps",
+      "source": "G. GLACIO SHELL",
+      "target": "เปลือก G. glacio",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_ShellNovus_Name_AllCaps",
+      "source": "G. NOVUS SHELL",
+      "target": "เปลือก G. novus",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_ShellSylva_Name_AllCaps",
+      "source": "G. SYLVA SHELL",
+      "target": "เปลือก G. sylva",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_ShellVesania_Name_AllCaps",
+      "source": "G. VESANIA SHELL",
+      "target": "เปลือก G. vesania",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_SpeciesAtrox_Label",
+      "source": "G. atrox",
+      "target": "G. atrox",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_ShellAtrox_Name",
+      "source": "G. atrox Shell",
+      "target": "เปลือก G. atrox",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails700_Objective1",
+      "source": "G. atrox Shells Scanned",
+      "target": "สแกนเปลือก G. atrox แล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails703_Objective1",
+      "source": "G. atrox Slotted to Xenobiology Lab",
+      "target": "นำ G. atrox ใส่ในแล็บชีววิทยาต่างดาวแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails702_Title",
+      "source": "G. atrox: Recovery",
+      "target": "G. atrox: การเก็บกู้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails700_Title",
+      "source": "G. atrox: Shells",
+      "target": "G. atrox: เปลือกหอย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails701_Title",
+      "source": "G. atrox: Terrarium",
+      "target": "G. atrox: เทอร์ราเรียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails703_Title",
+      "source": "G. atrox: Verification",
+      "target": "G. atrox: การยืนยัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_SpeciesCalidor_Label",
+      "source": "G. calidor",
+      "target": "G. calidor",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_ShellCalidor_Name",
+      "source": "G. calidor Shell",
+      "target": "เปลือก G. calidor",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails300_Objective1",
+      "source": "G. calidor Shells Scanned",
+      "target": "สแกนเปลือก G. calidor แล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails303_Objective1",
+      "source": "G. calidor Slotted to Xenobiology Lab",
+      "target": "นำ G. calidor ใส่ในแล็บชีววิทยาต่างดาวแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails302_Title",
+      "source": "G. calidor: Recovery",
+      "target": "G. calidor: การเก็บกู้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails300_Title",
+      "source": "G. calidor: Shells",
+      "target": "G. calidor: เปลือกหอย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails301_Title",
+      "source": "G. calidor: Terrarium",
+      "target": "G. calidor: เทอร์ราเรียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails303_Title",
+      "source": "G. calidor: Verification",
+      "target": "G. calidor: การยืนยัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_SpeciesDesolo_Label",
+      "source": "G. desolo ",
+      "target": "G. desolo ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_ShellDesolo_Name",
+      "source": "G. desolo Shell",
+      "target": "เปลือก G. desolo",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails200_Objective1",
+      "source": "G. desolo Shells Scanned",
+      "target": "สแกนเปลือก G. desolo แล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails203_Objective1",
+      "source": "G. desolo Slotted to Xenobiology Lab",
+      "target": "นำ G. desolo ใส่ในแล็บชีววิทยาต่างดาวแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails202_Title",
+      "source": "G. desolo: Recovery",
+      "target": "G. desolo: การเก็บกู้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails200_Title",
+      "source": "G. desolo: Shells",
+      "target": "G. desolo: เปลือกหอย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails201_Title",
+      "source": "G. desolo: Terrarium",
+      "target": "G. desolo: เทอร์ราเรียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails203_Title",
+      "source": "G. desolo: Verification",
+      "target": "G. desolo: การยืนยัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_SpeciesGlacio_Label",
+      "source": "G. glacio",
+      "target": "G. glacio",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_ShellGlacio_Name",
+      "source": "G. glacio Shell",
+      "target": "เปลือก G. glacio",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails600_Objective1",
+      "source": "G. glacio Shells Scanned",
+      "target": "สแกนเปลือก G. glacio แล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails603_Objective1",
+      "source": "G. glacio Slotted to Xenobiology Lab",
+      "target": "นำ G. glacio ใส่ในแล็บชีววิทยาต่างดาวแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails602_Title",
+      "source": "G. glacio: Recovery",
+      "target": "G. glacio: การเก็บกู้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails600_Title",
+      "source": "G. glacio: Shells",
+      "target": "G. glacio: เปลือกหอย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails601_Title",
+      "source": "G. glacio: Terrarium",
+      "target": "G. glacio: เทอร์ราเรียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails603_Title",
+      "source": "G. glacio: Verification",
+      "target": "G. glacio: การยืนยัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_SpeciesNovus_Label",
+      "source": "G. novus",
+      "target": "G. novus",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_ShellNovus_Name",
+      "source": "G. novus Shell",
+      "target": "เปลือก G. novus",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails500_Objective1",
+      "source": "G. novus Shells Scanned",
+      "target": "สแกนเปลือก G. novus แล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails503_Objective1",
+      "source": "G. novus Slotted to Xenobiology Lab",
+      "target": "นำ G. novus ใส่ในแล็บชีววิทยาต่างดาวแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails502_Title",
+      "source": "G. novus: Recovery",
+      "target": "G. novus: การเก็บกู้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails500_Title",
+      "source": "G. novus: Shells",
+      "target": "G. novus: เปลือกหอย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails501_Title",
+      "source": "G. novus: Terrarium",
+      "target": "G. novus: เทอร์ราเรียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails503_Title",
+      "source": "G. novus: Verification",
+      "target": "G. novus: การยืนยัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_SpeciesSylva_Label",
+      "source": "G. sylva ",
+      "target": "G. sylva ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_ShellSylva_Name",
+      "source": "G. sylva Shell",
+      "target": "เปลือก G. sylva",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails100_Objective1",
+      "source": "G. sylva Shells Scanned",
+      "target": "สแกนเปลือก G. sylva แล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails103_Objective1",
+      "source": "G. sylva Slotted to Xenobiology Lab",
+      "target": "นำ G. sylva ใส่ในแล็บชีววิทยาต่างดาวแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails102_Title",
+      "source": "G. sylva: Recovery",
+      "target": "G. sylva: การเก็บกู้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails100_Title",
+      "source": "G. sylva: Shells",
+      "target": "G. sylva: เปลือกหอย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails101_Title",
+      "source": "G. sylva: Terrarium",
+      "target": "G. sylva: เทอร์ราเรียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails103_Title",
+      "source": "G. sylva: Verification",
+      "target": "G. sylva: การยืนยัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_SpeciesVesania_Label",
+      "source": "G. vesania",
+      "target": "G. vesania",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_ShellVesania_Name",
+      "source": "G. vesania Shell",
+      "target": "เปลือก G. vesania",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails400_Objective1",
+      "source": "G. vesania Shells Scanned",
+      "target": "สแกนเปลือก G. vesania แล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails403_Objective1",
+      "source": "G. vesania Slotted to Xenobiology Lab",
+      "target": "นำ G. vesania ใส่ในแล็บชีววิทยาต่างดาวแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails402_Title",
+      "source": "G. vesania: Recovery",
+      "target": "G. vesania: การเก็บกู้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails400_Title",
+      "source": "G. vesania: Shells",
+      "target": "G. vesania: เปลือกหอย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails401_Title",
+      "source": "G. vesania: Terrarium",
+      "target": "G. vesania: เทอร์ราเรียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails403_Title",
+      "source": "G. vesania: Verification",
+      "target": "G. vesania: การยืนยัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_GenusAllCaps_Label",
+      "source": "GALASTROPOD",
+      "target": "กาลาสโทรพอด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_Genus_Label",
+      "source": "Galastropod",
+      "target": "กาลาสโทรพอด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails011_Title",
+      "source": "Galastropod Care",
+      "target": "การดูแลกาลาสโทรพอด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_UI_Notification_SnailSpawned_Label",
+      "source": "Galastropod located // Compass navpoint added",
+      "target": "พบตำแหน่งกาลาสโทรพอดแล้ว // เพิ่มจุดนำทางบนเข็มทิศแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_UI_Notification_WrongBiome_Label",
+      "source": "Galastropod not detected in current biome",
+      "target": "ตรวจไม่พบกาลาสโทรพอดในไบโอมปัจจุบัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_UI_Notification_WrongPlanet_Label",
+      "source": "Galastropod not detected on current planet",
+      "target": "ตรวจไม่พบกาลาสโทรพอดบนดาวเคราะห์ปัจจุบัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_UI_Notification_CaptureRange_Label",
+      "source": "Galastropod not in range",
+      "target": "กาลาสโทรพอดไม่อยู่ในระยะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_UI_Notification_CaptureNotReady_Label",
+      "source": "Galastropod not ready",
+      "target": "กาลาสโทรพอดยังไม่พร้อม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_UI_Notification_CaptureReady_Label",
+      "source": "Galastropod ready for collection",
+      "target": "กาลาสโทรพอดพร้อมให้เก็บแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails501_Description",
+      "source": "Galastropod requires a locale of security // Materials are needed for proper module creation",
+      "target": "กาลาสโทรพอดต้องการถิ่นอาศัยที่ปลอดภัย // จำเป็นต้องใช้วัสดุเพื่อสร้างโมดูลให้เหมาะสม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails101_Description",
+      "source": "Galastropod requires a mobile environment for adventure // Materials are needed for proper module creation",
+      "target": "กาลาสโทรพอดต้องการสภาพแวดล้อมเคลื่อนที่สำหรับการผจญภัย // จำเป็นต้องใช้วัสดุเพื่อสร้างโมดูลให้เหมาะสม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails701_Description",
+      "source": "Galastropod requires a peculiar ambience  // Materials are needed for proper module creation",
+      "target": "กาลาสโทรพอดต้องการบรรยากาศเฉพาะตัว // จำเป็นต้องใช้วัสดุเพื่อสร้างโมดูลให้เหมาะสม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails601_Description",
+      "source": "Galastropod requires a placid abode // Materials are needed for proper module creation",
+      "target": "กาลาสโทรพอดต้องการที่พำนักอันเงียบสงบ // จำเป็นต้องใช้วัสดุเพื่อสร้างโมดูลให้เหมาะสม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails301_Description",
+      "source": "Galastropod requires a robust containment area  // Materials are needed for proper module creation",
+      "target": "กาลาสโทรพอดต้องการพื้นที่กักกันที่แข็งแรงทนทาน // จำเป็นต้องใช้วัสดุเพื่อสร้างโมดูลให้เหมาะสม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails401_Description",
+      "source": "Galastropod requires a setting of suitable comfort  // Materials are needed for proper module creation",
+      "target": "กาลาสโทรพอดต้องการสภาพแวดล้อมที่สุขสบายเหมาะสม // จำเป็นต้องใช้วัสดุเพื่อสร้างโมดูลให้เหมาะสม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails201_Description",
+      "source": "Galastropod requires a space that is thrilling // Materials are needed for proper module creation",
+      "target": "กาลาสโทรพอดต้องการพื้นที่ที่น่าตื่นเต้นเร้าใจ // จำเป็นต้องใช้วัสดุเพื่อสร้างโมดูลให้เหมาะสม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_SnailData_Title",
+      "source": "Galastropoda aptum",
+      "target": "Galastropoda aptum",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_Specimens_Entry7_Title",
+      "source": "Galastropoda atrox // Enoki",
+      "target": "Galastropoda atrox // Enoki",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_Specimens_Entry3_Title",
+      "source": "Galastropoda calidor // Stilgar",
+      "target": "Galastropoda calidor // Stilgar",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_Specimens_Entry2_Title",
+      "source": "Galastropoda desolo // Usagi",
+      "target": "Galastropoda desolo // Usagi",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_Specimens_Entry6_Title",
+      "source": "Galastropoda glacio // Bestefar",
+      "target": "Galastropoda glacio // Bestefar",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_Specimens_Entry5_Title",
+      "source": "Galastropoda novus // Rogal",
+      "target": "Galastropoda novus // Rogal",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_Specimens_Entry1_Title",
+      "source": "Galastropoda sylva // Sylvie",
+      "target": "Galastropoda sylva // Sylvie",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_Specimens_Entry4_Title",
+      "source": "Galastropoda vesania // Princess",
+      "target": "Galastropoda vesania // Princess",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_SnailData_Entry4_Description",
+      "source": "Galastropods are known to be playful and mischievous creatures. They enjoy music, dancing, and interaction. When approaching a Galastropod for companionship, their social behavior must be considered. EXO Dynamics recommends gently coaxing them out of hiding and then attempting to appease the Galastropod’s whims. It may take several tries at playing with a Galastropod before it will allow itself to be placed within a Terrarium.",
+      "target": "กาลาสโทรพอดขึ้นชื่อว่าเป็นสิ่งมีชีวิตที่ขี้เล่นและซุกซน พวกมันชอบเสียงดนตรี การเต้นรำ และปฏิสัมพันธ์ เมื่อเข้าใกล้กาลาสโทรพอดเพื่อผูกมิตร ต้องคำนึงถึงพฤติกรรมทางสังคมของพวกมันด้วย EXO Dynamics แนะนำให้ค่อย ๆ ล่อพวกมันออกจากที่ซ่อน แล้วลองเอาใจตามความต้องการของกาลาสโทรพอด อาจต้องลองเล่นกับมันหลายครั้งกว่ามันจะยอมให้พาเข้าไปอยู่ในเทอร์ราเรียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails000_Objective1",
+      "source": "Gather Sphalerite",
+      "target": "เก็บสฟาเลอไรต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_Specimens_Entry1Buff_Description",
+      "source": "Greatly illuminates an area",
+      "target": "ส่องสว่างพื้นที่ได้เป็นอย่างดี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_PersonalFiles_Entry3_Description",
+      "source": "I may have been a bit hasty in my initial assessments regarding the Galastropods. I can understand why EXO Dynamics sought to integrate them into society rather than exterminate them—the temporary physical improvements they provide to their caretakers is an objectively beneficial increase. \n\nI have yet to quantify the more permanent positive effects they’ve had on my productivity and mood. I must admit I am glad for our temporary course diversion from Luubos Prime. I find myself strangely excited and anxious to expose the little ones to that planet. It will inevitably change them. I can only hope for the better. \n\nNao will no doubt laugh at me for this. Whatever he needs must be urgent. I can hear him calling me again.",
+      "target": "ฉันอาจด่วนสรุปเกี่ยวกับกาลาสโทรพอดเร็วเกินไปในตอนแรก ตอนนี้ฉันเข้าใจแล้วว่าทำไม EXO Dynamics ถึงเลือกที่จะนำพวกมันมาอยู่ร่วมกับสังคมแทนที่จะกำจัดทิ้ง—การเสริมสมรรถภาพทางกายชั่วคราวที่พวกมันมอบให้ผู้ดูแลนั้นเป็นประโยชน์ที่วัดผลได้อย่างชัดเจน\n\nฉันยังไม่ได้วัดผลเชิงบวกที่ถาวรกว่านั้นต่อประสิทธิภาพการทำงานและอารมณ์ของตัวเองเลย ต้องยอมรับว่าฉันดีใจกับการเบี่ยงเส้นทางชั่วคราวจากลูบอสไพรม์ในครั้งนี้ ฉันรู้สึกตื่นเต้นและกังวลอย่างประหลาดที่จะให้เจ้าตัวเล็กได้สัมผัสกับดาวดวงนั้น มันย่อมเปลี่ยนแปลงพวกมันอย่างหลีกเลี่ยงไม่ได้ ฉันก็ได้แต่หวังว่าจะเป็นไปในทางที่ดีขึ้น\n\nNao คงหัวเราะเยาะฉันเรื่องนี้แน่ ๆ ไม่รู้เขาต้องการอะไรถึงเรียกอีกแล้ว ดูท่าจะด่วนน่าดู ฉันได้ยินเสียงเขาเรียกฉันอีกแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails003_Objective1",
+      "source": "Install Oxygenator in Xenobiology Lab on Sylva",
+      "target": "ติดตั้งเครื่องผลิตออกซิเจนในแล็บชีววิทยาต่างดาวบนซิลวา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails002_Title",
+      "source": "Jumper Cables",
+      "target": "สายพ่วงแบตเตอรี่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails004_Title",
+      "source": "Know Thy Galastropod",
+      "target": "รู้จักกาลาสโทรพอดของคุณ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_DataLog_WreckedLab_Name",
+      "source": "Lab Records & Analysis",
+      "target": "บันทึกและผลวิเคราะห์ของแล็บ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_UI_LikedFoodSource_Label",
+      "source": "Liked Foods",
+      "target": "อาหารที่ชอบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_UI_LovedFoodSource_Label",
+      "source": "Loved Foods",
+      "target": "อาหารสุดโปรด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_UI_Notification_LureDeactivated_Label",
+      "source": "Lure signal deactivated. Galastropod has retreated.",
+      "target": "ปิดสัญญาณตัวล่อแล้ว กาลาสโทรพอดถอยกลับเข้าที่ซ่อนแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_PersonalFiles_Entry1_Description",
+      "source": "My research continues en route to Luubos Prime. This is my first time working with the natal specimens before they’ve undergone environmental adaptation.  All seven Galastropods remain in good health. Nothing substantial to report. \n\nOn a personal note: I question the value of our current mission.  Extensive research has already been provided on Galastropoda aptum and I fail to see the added value that exposure to Luubos Prime will bring. EXO’s solutions for containment are questionable at best, turning a species with such invasive qualities into house pets.   \n\nAdditionally, crewman Nao has taken to spending all his free hours in the nursery, interrupting my work. His insipid cooing and insistence on naming them is irritating. I dread the hours he’s not on shift. ",
+      "target": "งานวิจัยของฉันดำเนินต่อไประหว่างเดินทางไปยังลูบอสไพรม์ นี่เป็นครั้งแรกที่ฉันได้ทำงานกับตัวอย่างแรกเกิดก่อนที่พวกมันจะปรับตัวเข้ากับสภาพแวดล้อม กาลาสโทรพอดทั้งเจ็ดตัวยังมีสุขภาพแข็งแรงดี ไม่มีอะไรสำคัญต้องรายงาน\n\nในมุมมองส่วนตัว: ฉันตั้งคำถามถึงความคุ้มค่าของภารกิจปัจจุบันของเรา งานวิจัยเกี่ยวกับ Galastropoda aptum มีอยู่มากมายแล้ว และฉันไม่เห็นประโยชน์เพิ่มเติมจากการนำพวกมันไปสัมผัสกับลูบอสไพรม์ มาตรการกักกันของ EXO ก็น่ากังขาเต็มที ดันเปลี่ยนสายพันธุ์ที่มีนิสัยรุกรานแบบนี้ให้กลายเป็นสัตว์เลี้ยงประจำบ้าน\n\nนอกจากนี้ ลูกเรือ Nao ยังเอาเวลาว่างทั้งหมดมาขลุกอยู่ในห้องอนุบาล คอยขัดจังหวะการทำงานของฉัน เสียงออดอ้อนน่ารำคาญและการดึงดันจะตั้งชื่อให้พวกมันชวนหงุดหงิดชะมัด ฉันกลัวช่วงเวลาที่เขาไม่ได้เข้ากะเหลือเกิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_TerrariumEmpty_Description",
+      "source": "Needs to be filled with specific items before it is ready",
+      "target": "ต้องเติมไอเทมเฉพาะให้ครบก่อนจึงจะพร้อมใช้งาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_UI_Notification_SpawnFailed_Label",
+      "source": "No Galastropod nearby. Try activating lure somewhere else.",
+      "target": "ไม่มีกาลาสโทรพอดอยู่ใกล้เคียง ลองเปิดใช้งานตัวล่อที่จุดอื่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_UI_Action_EmoteWheel_Label",
+      "source": "Open Emote Wheel",
+      "target": "เปิดวงล้อท่าทาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_SnailData_Entry1_Description",
+      "source": "Origin planet: Unknown \n \nGalastropoda aptum is an invasive species that was first discovered in 0256 N.C.E. While their origin planet is unknown, Galastropod eggs hitch rides on “nursery comets” until such a time that they crash into or encounter more solid ground for hatching. Young Galastropods quickly adapt to the planetary environmental conditions they are exposed to, presenting a variety of features when fully grown to help them survive in nearly any circumstances.",
+      "target": "ดาวเคราะห์ต้นกำเนิด: ไม่ทราบ\n\nGalastropoda aptum เป็นสายพันธุ์ต่างถิ่นรุกรานที่ถูกค้นพบครั้งแรกในปี 0256 N.C.E. แม้ยังไม่ทราบดาวเคราะห์ต้นกำเนิด แต่ไข่ของกาลาสโทรพอดจะเกาะมากับ “ดาวหางอนุบาล” จนกว่าจะพุ่งชนหรือพบพื้นผิวที่มั่นคงเพียงพอสำหรับการฟักตัว กาลาสโทรพอดวัยอ่อนจะปรับตัวเข้ากับสภาพแวดล้อมของดาวเคราะห์ที่สัมผัสอย่างรวดเร็ว และพัฒนารูปลักษณ์หลากหลายเมื่อโตเต็มวัยเพื่อช่วยให้เอาชีวิตรอดได้ในแทบทุกสภาวะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails030_Title",
+      "source": "Overcharged",
+      "target": "ชาร์จพลังเกินพิกัด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_Specimens_Entry3Buff_Description",
+      "source": "Passively produces oxygen that fills tanks and tether networks ",
+      "target": "ผลิตออกซิเจนอย่างต่อเนื่องเพื่อเติมถังและเครือข่ายสายเชื่อมออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails702_Objective2",
+      "source": "Perform Proper Emotes for G. atrox",
+      "target": "แสดงท่าทางที่เหมาะสมให้ G. atrox",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails302_Objective2",
+      "source": "Perform Proper Emotes for G. calidor",
+      "target": "แสดงท่าทางที่เหมาะสมให้ G. calidor",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails202_Objective2",
+      "source": "Perform Proper Emotes for G. desolo",
+      "target": "แสดงท่าทางที่เหมาะสมให้ G. desolo",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails602_Objective2",
+      "source": "Perform Proper Emotes for G. glacio",
+      "target": "แสดงท่าทางที่เหมาะสมให้ G. glacio",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails502_Objective2",
+      "source": "Perform Proper Emotes for G. novus",
+      "target": "แสดงท่าทางที่เหมาะสมให้ G. novus",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails102_Objective2",
+      "source": "Perform Proper Emotes for G. sylva",
+      "target": "แสดงท่าทางที่เหมาะสมให้ G. sylva",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails402_Objective2",
+      "source": "Perform Proper Emotes for G. vesania",
+      "target": "แสดงท่าทางที่เหมาะสมให้ G. vesania",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_UI_Action_EmoteWheel_Title",
+      "source": "Performing Emotes",
+      "target": "การแสดงท่าทาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_UI_Behavior_Label",
+      "source": "Personality/Behavior",
+      "target": "นิสัย/พฤติกรรม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_UI_Action_PetSnail_Label",
+      "source": "Pet Galastropod",
+      "target": "ลูบหัวกาลาสโทรพอด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails001_Objective1",
+      "source": "Place and Activate the Strange Object on the surface of Sylva",
+      "target": "วางและเปิดใช้งานวัตถุประหลาดบนพื้นผิวของซิลวา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails021_Objective1",
+      "source": "Plant a Seed to farm food for Galastropod",
+      "target": "ปลูกเมล็ดพืชเพื่อเพาะเป็นอาหารให้กาลาสโทรพอด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails021_Description",
+      "source": "Plant and harvest flora to provide more food for Galastropod",
+      "target": "ปลูกและเก็บเกี่ยวพืชพันธุ์เพื่อจัดหาอาหารเพิ่มเติมให้กาลาสโทรพอด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_Specimens_Entry5Buff_Description",
+      "source": "Produces a significant amount of power",
+      "target": "ผลิตพลังงานในปริมาณมาก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails030_Objective1",
+      "source": "Provide EXO Chips to Xenobiology Lab",
+      "target": "มอบชิป EXO ให้แล็บชีววิทยาต่างดาว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails601_Objective2",
+      "source": "Provide Terrarium with Argon",
+      "target": "เติมอาร์กอนให้เทอร์ราเรียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails101_Objective3",
+      "source": "Provide Terrarium with Bouncevine Seed",
+      "target": "เติมเมล็ดเถาวัลย์เด้งให้เทอร์ราเรียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails301_Objective2",
+      "source": "Provide Terrarium with Copper",
+      "target": "เติมทองแดงให้เทอร์ราเรียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails201_Objective3",
+      "source": "Provide Terrarium with Daggeroot Seed",
+      "target": "เติมเมล็ดรากกริชให้เทอร์ราเรียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails701_Objective2",
+      "source": "Provide Terrarium with Helium",
+      "target": "เติมฮีเลียมให้เทอร์ราเรียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails501_Objective2",
+      "source": "Provide Terrarium with Iron",
+      "target": "เติมเหล็กให้เทอร์ราเรียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails401_Objective3",
+      "source": "Provide Terrarium with Lashleaf Seed",
+      "target": "เติมเมล็ดใบแส้ให้เทอร์ราเรียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails401_Objective2",
+      "source": "Provide Terrarium with Lithium",
+      "target": "เติมลิเทียมให้เทอร์ราเรียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails601_Objective3",
+      "source": "Provide Terrarium with Popcoral Seed",
+      "target": "เติมเมล็ดปะการังปะทุให้เทอร์ราเรียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails101_Objective1",
+      "source": "Provide Terrarium with Soil",
+      "target": "เติมดินให้เทอร์ราเรียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails201_Objective1",
+      "source": "Provide Terrarium with Soil",
+      "target": "เติมดินให้เทอร์ราเรียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails301_Objective1",
+      "source": "Provide Terrarium with Soil",
+      "target": "เติมดินให้เทอร์ราเรียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails401_Objective1",
+      "source": "Provide Terrarium with Soil",
+      "target": "เติมดินให้เทอร์ราเรียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails501_Objective1",
+      "source": "Provide Terrarium with Soil",
+      "target": "เติมดินให้เทอร์ราเรียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails601_Objective1",
+      "source": "Provide Terrarium with Soil",
+      "target": "เติมดินให้เทอร์ราเรียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails701_Objective1",
+      "source": "Provide Terrarium with Soil",
+      "target": "เติมดินให้เทอร์ราเรียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails701_Objective3",
+      "source": "Provide Terrarium with Spinelily Seed",
+      "target": "เติมเมล็ดลิลลี่หนามให้เทอร์ราเรียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails501_Objective3",
+      "source": "Provide Terrarium with Thistlewhip Seed",
+      "target": "เติมเมล็ดก้านแส้หนามให้เทอร์ราเรียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails201_Objective2",
+      "source": "Provide Terrarium with Tungsten",
+      "target": "เติมทังสเตนให้เทอร์ราเรียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails301_Objective3",
+      "source": "Provide Terrarium with Wheezeweed Seed",
+      "target": "เติมเมล็ดหญ้าพองลมให้เทอร์ราเรียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails101_Objective2",
+      "source": "Provide Terrarium with Zinc",
+      "target": "เติมสังกะสีให้เทอร์ราเรียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails020_Objective1",
+      "source": "Provide an EXO Chip to Xenobiology Lab",
+      "target": "มอบชิป EXO ให้แล็บชีววิทยาต่างดาว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails010_Description",
+      "source": "Provide more power to activate the tracking capability of the Xenobiology Lab to locate other Galastropods",
+      "target": "จ่ายพลังงานเพิ่มเติมเพื่อเปิดใช้งานระบบติดตามของแล็บชีววิทยาต่างดาวในการค้นหากาลาสโทรพอดตัวอื่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails010_Objective1",
+      "source": "Provide more power to the Xenobiology Lab on Sylva",
+      "target": "จ่ายพลังงานเพิ่มเติมให้แล็บชีววิทยาต่างดาวบนซิลวา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails030_Objective2",
+      "source": "Provide more power to the Xenobiology Lab on Sylva",
+      "target": "จ่ายพลังงานเพิ่มเติมให้แล็บชีววิทยาต่างดาวบนซิลวา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails002_Objective1",
+      "source": "Provide power to the Xenobiology Lab on Sylva",
+      "target": "จ่ายพลังงานให้แล็บชีววิทยาต่างดาวบนซิลวา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_UI_Status_RemoveHorn_Label",
+      "source": "Remove horn to reset lure",
+      "target": "ถอดแตรเพื่อรีเซ็ตตัวล่อ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_UI_BuffRequirement_Label",
+      "source": "Requirement",
+      "target": "เงื่อนไข",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails100_Description",
+      "source": "Retrieval of local Galastropod requires data // Find and scan its discarded shells in the forests of Sylva",
+      "target": "การตามหากาลาสโทรพอดประจำถิ่นจำเป็นต้องใช้ข้อมูล // ค้นหาและสแกนเปลือกที่มันสลัดทิ้งไว้ในป่าของซิลวา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_Shell_Name_AllCaps",
+      "source": "SHELL",
+      "target": "เปลือก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_RiftAnchor_Name_AllCaps",
+      "source": "STRANGE OBJECT",
+      "target": "วัตถุประหลาด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails000_Description",
+      "source": "Samples of Sphalerite are needed to initiate local fauna examinations",
+      "target": "จำเป็นต้องใช้ตัวอย่างสฟาเลอไรต์เพื่อเริ่มต้นการตรวจสอบสัตว์ประจำถิ่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails040_Description",
+      "source": "Send a transmission of Galastropod findings using the Xenobiology Lab's built-in Sonic Array",
+      "target": "ส่งสัญญาณข้อมูลที่ค้นพบเกี่ยวกับกาลาสโทรพอดโดยใช้แผงส่งคลื่นเสียงในตัวของแล็บชีววิทยาต่างดาว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_Shell_Name",
+      "source": "Shell",
+      "target": "เปลือก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails020_Title",
+      "source": "Signal Boost",
+      "target": "ขยายสัญญาณ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails040_Objective2",
+      "source": "Slot All Galastropods to Sonic Array",
+      "target": "นำกาลาสโทรพอดทั้งหมดใส่ในแผงส่งคลื่นเสียง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_SnailData_Group",
+      "source": "Snail Data",
+      "target": "ข้อมูลหอยทาก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_Specimens_Group",
+      "source": "Specimens",
+      "target": "ตัวอย่างสิ่งมีชีวิต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_RiftAnchor_Name",
+      "source": "Strange Object",
+      "target": "วัตถุประหลาด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails001_Title",
+      "source": "Strange Object",
+      "target": "วัตถุประหลาด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_Terrarium_Name_AllCaps",
+      "source": "TERRARIUM",
+      "target": "เทอร์ราเรียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_Terrarium_Name",
+      "source": "Terrarium",
+      "target": "เทอร์ราเรียม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails703_Description",
+      "source": "The Xenobiology Lab requires scan of G. atrox // Place Galastropod on input slot for analysis",
+      "target": "แล็บชีววิทยาต่างดาวต้องการสแกน G. atrox // วางกาลาสโทรพอดลงบนสล็อตรับเข้าเพื่อวิเคราะห์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails303_Description",
+      "source": "The Xenobiology Lab requires scan of G. calidor // Place Galastropod on input slot for analysis",
+      "target": "แล็บชีววิทยาต่างดาวต้องการสแกน G. calidor // วางกาลาสโทรพอดลงบนสล็อตรับเข้าเพื่อวิเคราะห์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails203_Description",
+      "source": "The Xenobiology Lab requires scan of G. desolo // Place Galastropod on input slot for analysis",
+      "target": "แล็บชีววิทยาต่างดาวต้องการสแกน G. desolo // วางกาลาสโทรพอดลงบนสล็อตรับเข้าเพื่อวิเคราะห์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails603_Description",
+      "source": "The Xenobiology Lab requires scan of G. glacio // Place Galastropod on input slot for analysis",
+      "target": "แล็บชีววิทยาต่างดาวต้องการสแกน G. glacio // วางกาลาสโทรพอดลงบนสล็อตรับเข้าเพื่อวิเคราะห์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails503_Description",
+      "source": "The Xenobiology Lab requires scan of G. novus // Place Galastropod on input slot for analysis",
+      "target": "แล็บชีววิทยาต่างดาวต้องการสแกน G. novus // วางกาลาสโทรพอดลงบนสล็อตรับเข้าเพื่อวิเคราะห์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails103_Description",
+      "source": "The Xenobiology Lab requires scan of G. sylva // Place Galastropod on input slot for analysis",
+      "target": "แล็บชีววิทยาต่างดาวต้องการสแกน G. sylva // วางกาลาสโทรพอดลงบนสล็อตรับเข้าเพื่อวิเคราะห์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails403_Description",
+      "source": "The Xenobiology Lab requires scan of G. vesania // Place Galastropod on input slot for analysis",
+      "target": "แล็บชีววิทยาต่างดาวต้องการสแกน G. vesania // วางกาลาสโทรพอดลงบนสล็อตรับเข้าเพื่อวิเคราะห์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails003_Description",
+      "source": "The Xenobiology Lab wreck must be re-oxygenated for safety //Check the surrounding debris for a functioning Oxygenator",
+      "target": "ซากแล็บชีววิทยาต่างดาวต้องได้รับออกซิเจนอีกครั้งเพื่อความปลอดภัย //ตรวจสอบเศษซากรอบ ๆ เพื่อหาเครื่องผลิตออกซิเจนที่ยังใช้งานได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails300_Description",
+      "source": "The dry dunes of the arid world have attracted a Galastropod // Find and scan its discarded shells on blades of rock deep in the caverns of Calidor",
+      "target": "เนินทรายแห้งแล้งของโลกกันดารดึงดูดกาลาสโทรพอดตัวหนึ่งไว้ // ค้นหาและสแกนเปลือกที่มันสลัดทิ้งไว้บนยอดหินคมลึกเข้าไปในถ้ำของคาลิดอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails700_Description",
+      "source": "The noxious planet has a curious appeal for a Galastropod // Scan its discarded shells that have been consumed by the Spewflowers of Atrox",
+      "target": "ดาวเคราะห์เป็นพิษกลับมีเสน่ห์น่าพิศวงต่อกาลาสโทรพอดตัวหนึ่ง // สแกนเปลือกที่มันสลัดทิ้งไว้ซึ่งถูกดอกพ่นพิษแห่งอาทรอกซ์กลืนกินเข้าไป",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails400_Description",
+      "source": "The wilds of an improbable world have called to a Galastropod // Find and scan its discarded shells hidden on the high hills of Vesania",
+      "target": "ผืนป่าของโลกสุดเหลือเชื่อได้เรียกหากาลาสโทรพอดตัวหนึ่ง // ค้นหาและสแกนเปลือกที่มันสลัดทิ้งไว้ซึ่งซ่อนอยู่บนเนินเขาสูงของเวซาเนีย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails002_Description",
+      "source": "The wrecked Xenobiology Lab needs its internal power recharged //Find a working cable port on its structure",
+      "target": "ซากแล็บชีววิทยาต่างดาวจำเป็นต้องชาร์จพลังงานภายในใหม่ //ค้นหาพอร์ตสายไฟที่ยังใช้งานได้บนโครงสร้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_DataLog_WreckedLab_Online_Description",
+      "source": "This panel contains data and scientific analysis from the ESS Triton.",
+      "target": "แผงนี้บรรจุข้อมูลและผลวิเคราะห์ทางวิทยาศาสตร์จากยาน ESS Triton",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_DataLog_WreckedLab_Broken_Description",
+      "source": "This panel is offline due to insufficient power.",
+      "target": "แผงนี้ออฟไลน์เนื่องจากพลังงานไม่เพียงพอ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_PersonalFiles_Entry4_Description",
+      "source": "This will be my final entry. The Triton is under attack.  \n\nI am the only one left.  \n\nI’ve sealed the nursery, but it won’t be long before they find me. Nao called to me earlier…or whatever that thing is pretending to be Nao did. There’s no way off the ship for me, but I’ve set the command to jettison the nursery. All that’s left is to push the button. \n\nIf you’re reading this, please take care of these little ones. I cannot save the Triton, but maybe I can save them.",
+      "target": "นี่จะเป็นบันทึกสุดท้ายของฉัน ยาน Triton กำลังถูกโจมตี\n\nฉันเหลือรอดอยู่เพียงคนเดียว\n\nฉันปิดผนึกห้องอนุบาลไว้แล้ว แต่คงอีกไม่นานก่อนที่พวกมันจะหาฉันเจอ เมื่อกี้ Nao เรียกฉัน... หรืออะไรก็ตามที่แสร้งทำเป็น Nao เรียกฉัน ไม่มีทางหนีออกจากยานสำหรับฉันอีกแล้ว แต่ฉันตั้งคำสั่งดีดห้องอนุบาลออกจากยานไว้เรียบร้อย เหลือเพียงแค่กดปุ่มเท่านั้น\n\nหากคุณกำลังอ่านข้อความนี้อยู่ ได้โปรดดูแลเจ้าตัวเล็กพวกนี้ด้วย ฉันไม่อาจช่วยยาน Triton ไว้ได้ แต่อย่างน้อยฉันอาจช่วยพวกมันไว้ได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails010_Title",
+      "source": "Tracking Power",
+      "target": "พลังงานระบบติดตาม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_StatusOpenHatch_Label",
+      "source": "Use Button to Activate Sonic Array",
+      "target": "กดปุ่มเพื่อเปิดใช้งานแผงส่งคลื่นเสียง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_StatusPrompt_Label",
+      "source": "Use Button to Activate Tracker",
+      "target": "กดปุ่มเพื่อเปิดใช้งานตัวติดตาม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails040_Objective1",
+      "source": "Use Data Log to Activate Sonic Array Hatch",
+      "target": "ใช้บันทึกข้อมูลเพื่อเปิดฝาครอบแผงส่งคลื่นเสียง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails004_Objective1",
+      "source": "Use Data Log to Activate Xenobiology Lab's Tracker",
+      "target": "ใช้บันทึกข้อมูลเพื่อเปิดใช้งานตัวติดตามของแล็บชีววิทยาต่างดาว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails010_Objective2",
+      "source": "Use Data Log to Activate Xenobiology Lab's Tracker",
+      "target": "ใช้บันทึกข้อมูลเพื่อเปิดใช้งานตัวติดตามของแล็บชีววิทยาต่างดาว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails020_Objective2",
+      "source": "Use Data Log to Activate Xenobiology Lab's Tracker",
+      "target": "ใช้บันทึกข้อมูลเพื่อเปิดใช้งานตัวติดตามของแล็บชีววิทยาต่างดาว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails030_Objective3",
+      "source": "Use Data Log to Activate Xenobiology Lab's Tracker",
+      "target": "ใช้บันทึกข้อมูลเพื่อเปิดใช้งานตัวติดตามของแล็บชีววิทยาต่างดาว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails041_Objective1",
+      "source": "Use Data Log to Check Dr. Iness' New Entry",
+      "target": "ใช้บันทึกข้อมูลเพื่อตรวจสอบบันทึกใหม่ของ Dr. Iness",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails702_Objective3",
+      "source": "Use Terrarium to Collect G. atrox",
+      "target": "ใช้เทอร์ราเรียมเก็บ G. atrox",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails302_Objective3",
+      "source": "Use Terrarium to Collect G. calidor",
+      "target": "ใช้เทอร์ราเรียมเก็บ G. calidor",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails202_Objective3",
+      "source": "Use Terrarium to Collect G. desolo",
+      "target": "ใช้เทอร์ราเรียมเก็บ G. desolo",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails602_Objective3",
+      "source": "Use Terrarium to Collect G. glacio",
+      "target": "ใช้เทอร์ราเรียมเก็บ G. glacio",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails502_Objective3",
+      "source": "Use Terrarium to Collect G. novus",
+      "target": "ใช้เทอร์ราเรียมเก็บ G. novus",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails102_Objective3",
+      "source": "Use Terrarium to Collect G. sylva",
+      "target": "ใช้เทอร์ราเรียมเก็บ G. sylva",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails402_Objective3",
+      "source": "Use Terrarium to Collect G. vesania",
+      "target": "ใช้เทอร์ราเรียมเก็บ G. vesania",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_UI_Description_EmoteWheel_Label",
+      "source": "Use the emote wheel to dance with the Galastropod. Dance emotes can be assigned in the customization menu.",
+      "target": "ใช้วงล้อท่าทางเพื่อเต้นกับกาลาสโทรพอด สามารถกำหนดท่าทางเต้นได้ในเมนูปรับแต่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_TerrariumEmptyCapture_Description",
+      "source": "Use to retrieve a nearby Galastropod",
+      "target": "ใช้สำหรับเก็บกาลาสโทรพอดที่อยู่ใกล้เคียง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_Specimens_Entry6Buff_Description",
+      "source": "While attached to the Terrain Tool, improves its width, boost, and drilling ability",
+      "target": "ขณะติดตั้งบนเครื่องปรับภูมิประเทศ จะเพิ่มความกว้าง แรงเร่ง และพลังการเจาะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_Specimens_Entry7Buff_Description",
+      "source": "While carried in the backpack, increases jump height, sprint speed, and reduces movement penalty for carrying heavy items",
+      "target": "ขณะพกพาในเป้สะพายหลัง จะเพิ่มความสูงการกระโดด ความเร็วในการวิ่ง และลดการช้าลงเมื่อถือของหนัก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_Specimens_Entry4Buff_Description",
+      "source": "While carried in the backpack, prevents all forms of damage aside from suffocation",
+      "target": "ขณะพกพาในเป้สะพายหลัง จะป้องกันความเสียหายทุกรูปแบบยกเว้นการขาดออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_Specimens_Entry2Buff_Description",
+      "source": "While on the current planet, tracks the nearest valuable curiosities on the Compass",
+      "target": "ขณะอยู่บนดาวเคราะห์ปัจจุบัน จะติดตามสิ่งน่าสนใจมีค่าที่อยู่ใกล้ที่สุดบนเข็มทิศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_MissionData_Snails021_Title",
+      "source": "Wholesome Produce",
+      "target": "ผลผลิตเปี่ยมคุณค่า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_WreckedLab_Name_AllCaps",
+      "source": "XENOBIOLOGY LAB WRECKAGE",
+      "target": "ซากแล็บชีววิทยาต่างดาว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_UI_UpdateName_Title",
+      "source": "XENOBIOLOGY UPDATE",
+      "target": "อัปเดตชีววิทยาต่างดาว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_WreckedLab_Name",
+      "source": "Xenobiology Lab Wreckage",
+      "target": "ซากแล็บชีววิทยาต่างดาว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_WreckedLabDataLog_SectionHeader",
+      "source": "Xenobiology, ESS Triton",
+      "target": "ชีววิทยาต่างดาว, ยาน ESS Triton",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_Item_Species_Label",
+      "source": "aptum",
+      "target": "aptum",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_Specimens_NameComposite_Title",
+      "source": "{genus} {species}",
+      "target": "{genus} {species}",
+      "status": "reviewed"
+    },
+    {
+      "key": "Snails_LogData_Specimens_Nickname_Subtitle",
+      "source": "{nickname}",
+      "target": "{nickname}",
+      "status": "reviewed"
+    }
+  ]
+}

@@ -1,0 +1,323 @@
+{
+  "namespace": "VintageProbes",
+  "entries": [
+    {
+      "key": "Description_UndiscoveredProbe",
+      "source": "ATTACH A PROBE SCANNER",
+      "target": "ติดตั้งเครื่องสแกนโพรบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "OtherPlayer_AnyProbeDiscovered",
+      "source": "Another Astroneer Discovered a Relic from History",
+      "target": "แอสโทรเนียร์อีกคนค้นพบวัตถุโบราณทางประวัติศาสตร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "OtherPlayer_Hubble",
+      "source": "Another Astroneer Discovered the Hubble Space Telescope",
+      "target": "แอสโทรเนียร์อีกคนค้นพบกล้องโทรทรรศน์อวกาศฮับเบิล",
+      "status": "reviewed"
+    },
+    {
+      "key": "OtherPlayer_Kepler",
+      "source": "Another Astroneer Discovered the Kepler Space Telescope",
+      "target": "แอสโทรเนียร์อีกคนค้นพบกล้องโทรทรรศน์อวกาศเคปเลอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "OtherPlayer_Mariner",
+      "source": "Another Astroneer Discovered the Mariner X Probe",
+      "target": "แอสโทรเนียร์อีกคนค้นพบยานสำรวจมาริเนอร์ X",
+      "status": "reviewed"
+    },
+    {
+      "key": "OtherPlayer_Horizons",
+      "source": "Another Astroneer Discovered the New Horizons Probe",
+      "target": "แอสโทรเนียร์อีกคนค้นพบยานสำรวจนิวฮอไรซันส์",
+      "status": "reviewed"
+    },
+    {
+      "key": "OtherPlayer_Pioneer",
+      "source": "Another Astroneer Discovered the Pioneer I Spacecraft",
+      "target": "แอสโทรเนียร์อีกคนค้นพบยานอวกาศไพโอเนียร์ I",
+      "status": "reviewed"
+    },
+    {
+      "key": "OtherPlayer_Sputnik",
+      "source": "Another Astroneer Discovered the Sputnik Satellite",
+      "target": "แอสโทรเนียร์อีกคนค้นพบดาวเทียมสปุตนิก",
+      "status": "reviewed"
+    },
+    {
+      "key": "OtherPlayer_Voyager2",
+      "source": "Another Astroneer Discovered the Voyager 2 Probe",
+      "target": "แอสโทรเนียร์อีกคนค้นพบยานสำรวจวอยเอจเจอร์ 2",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Sputnik",
+      "source": "DATABASE ENTRY 1957.10.04",
+      "target": "บันทึกฐานข้อมูล 1957.10.04",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Pioneer",
+      "source": "DATABASE ENTRY 1958.10.11",
+      "target": "บันทึกฐานข้อมูล 1958.10.11",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Mariner",
+      "source": "DATABASE ENTRY 1973.11.03",
+      "target": "บันทึกฐานข้อมูล 1973.11.03",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Voyager2",
+      "source": "DATABASE ENTRY 1977.08.20",
+      "target": "บันทึกฐานข้อมูล 1977.08.20",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Hubble",
+      "source": "DATABASE ENTRY 1990.04.25",
+      "target": "บันทึกฐานข้อมูล 1990.04.25",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Horizons",
+      "source": "DATABASE ENTRY 2006.01.19",
+      "target": "บันทึกฐานข้อมูล 2006.01.19",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Kepler",
+      "source": "DATABASE ENTRY 2009.03.07",
+      "target": "บันทึกฐานข้อมูล 2009.03.07",
+      "status": "reviewed"
+    },
+    {
+      "key": "Discovered_Hubble",
+      "source": "Discovered the Hubble Space Telescope",
+      "target": "ค้นพบกล้องโทรทรรศน์อวกาศฮับเบิลแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Discovered_Kepler",
+      "source": "Discovered the Kepler Space Telescope",
+      "target": "ค้นพบกล้องโทรทรรศน์อวกาศเคปเลอร์แล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Discovered_Mariner",
+      "source": "Discovered the Mariner X Probe",
+      "target": "ค้นพบยานสำรวจมาริเนอร์ X แล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Discovered_Horizons",
+      "source": "Discovered the New Horizons Probe",
+      "target": "ค้นพบยานสำรวจนิวฮอไรซันส์แล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Discovered_Pioneer",
+      "source": "Discovered the Pioneer I Spacecraft",
+      "target": "ค้นพบยานอวกาศไพโอเนียร์ I แล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Discovered_Sputnik",
+      "source": "Discovered the Sputnik Satellite",
+      "target": "ค้นพบดาวเทียมสปุตนิกแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Discovered_Voyager2",
+      "source": "Discovered the Voyager 2 Probe",
+      "target": "ค้นพบยานสำรวจวอยเอจเจอร์ 2 แล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_RealityTear",
+      "source": "EINSTEIN-ROSEN BRIDGE",
+      "target": "สะพานไอน์สไตน์-โรเซน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_HistoricalProbe",
+      "source": "HISTORICAL PROBE",
+      "target": "โพรบประวัติศาสตร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hubble",
+      "source": "HUBBLE SPACE TELESCOPE",
+      "target": "กล้องโทรทรรศน์อวกาศฮับเบิล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Hubble",
+      "source": "Hubble Space Telescope",
+      "target": "กล้องโทรทรรศน์อวกาศฮับเบิล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Kepler",
+      "source": "KEPLER SPACE TELESCOPE",
+      "target": "กล้องโทรทรรศน์อวกาศเคปเลอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Kepler",
+      "source": "Kepler Space Telescope",
+      "target": "กล้องโทรทรรศน์อวกาศเคปเลอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mariner",
+      "source": "MARINER X PROBE",
+      "target": "ยานสำรวจมาริเนอร์ X",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Mariner",
+      "source": "Mariner X Probe",
+      "target": "ยานสำรวจมาริเนอร์ X",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Horizons",
+      "source": "NEW HORIZONS PROBE",
+      "target": "ยานสำรวจนิวฮอไรซันส์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Horizons",
+      "source": "New Horizons Probe",
+      "target": "ยานสำรวจนิวฮอไรซันส์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Pioneer",
+      "source": "PIONEER I SPACECRAFT",
+      "target": "ยานอวกาศไพโอเนียร์ I",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Pioneer",
+      "source": "Pioneer I Spacecraft",
+      "target": "ยานอวกาศไพโอเนียร์ I",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Status_Scanned",
+      "source": "SCANNED",
+      "target": "สแกนแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Sputnik",
+      "source": "SPUTNIK SATELLITE",
+      "target": "ดาวเทียมสปุตนิก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Sputnik",
+      "source": "Sputnik Satellite",
+      "target": "ดาวเทียมสปุตนิก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Wanderer",
+      "source": "UNCLASSIFIED HUMANOID",
+      "target": "ร่างคล้ายมนุษย์ไม่ระบุประเภท",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_UndiscoveredProbe",
+      "source": "UNCLASSIFIED PROBE",
+      "target": "โพรบไม่ระบุประเภท",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Status_Unscanned",
+      "source": "UNSCANNED",
+      "target": "ยังไม่สแกน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Wanderer",
+      "source": "Unclassified Humanoid",
+      "target": "ร่างคล้ายมนุษย์ไม่ระบุประเภท",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_UndiscoveredProbe",
+      "source": "Unclassified Probe",
+      "target": "โพรบไม่ระบุประเภท",
+      "status": "reviewed"
+    },
+    {
+      "key": "UnlockPalette_Hubble",
+      "source": "Unlocked the Hubble Palette",
+      "target": "ปลดล็อกชุดสีฮับเบิลแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "UnlockPalette_Kepler",
+      "source": "Unlocked the Kepler Palette",
+      "target": "ปลดล็อกชุดสีเคปเลอร์แล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "UnlockPalette_Mariner",
+      "source": "Unlocked the Mariner X Palette",
+      "target": "ปลดล็อกชุดสีมาริเนอร์ X แล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "UnlockPalette_Horizons",
+      "source": "Unlocked the New Horizons Palette",
+      "target": "ปลดล็อกชุดสีนิวฮอไรซันส์แล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "UnlockPalette_Pioneer",
+      "source": "Unlocked the Pioneer I Palette",
+      "target": "ปลดล็อกชุดสีไพโอเนียร์ I แล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "UnlockPalette_Sputnik",
+      "source": "Unlocked the Sputnik Palette",
+      "target": "ปลดล็อกชุดสีสปุตนิกแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "UnlockPalette_Voyager",
+      "source": "Unlocked the Voyager Palette",
+      "target": "ปลดล็อกชุดสีวอยเอจเจอร์แล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Voyager2",
+      "source": "VOYAGER 2 PROBE",
+      "target": "ยานสำรวจวอยเอจเจอร์ 2",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Voyager2",
+      "source": "Voyager 2 Probe",
+      "target": "ยานสำรวจวอยเอจเจอร์ 2",
+      "status": "reviewed"
+    },
+    {
+      "key": "Subtitle_Wanderer",
+      "source": "WANTS TO CAPTURE THIS MOMENT IN SPACETIME",
+      "target": "ต้องการบันทึกช่วงเวลานี้ไว้ในกาลอวกาศ",
+      "status": "reviewed"
+    }
+  ]
+}

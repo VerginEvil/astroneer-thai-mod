@@ -1,0 +1,35 @@
+{
+  "namespace": "GlitchwalkerPortal",
+  "entries": [
+    {
+      "key": "GlitchwalkerPortalSpawner_Item_Description",
+      "source": "Creates a portal to Bl!tZ's instance when planted.",
+      "target": "สร้างพอร์ทัลไปยังอินสแตนซ์ของ Bl!tZ เมื่อปลูก",
+      "status": "reviewed"
+    },
+    {
+      "key": "GlitchwalkerPortal_Item_Name",
+      "source": "Glitch Portal",
+      "target": "กลิตช์พอร์ทัล",
+      "status": "reviewed"
+    },
+    {
+      "key": "GlitchwalkerPortalSpawner_Item_Name",
+      "source": "Glitch Portal Anchor",
+      "target": "สมอกลิตช์พอร์ทัล",
+      "status": "reviewed"
+    },
+    {
+      "key": "GlitchwalkerPortal_Item_Subtitle",
+      "source": "Instance Portal Device",
+      "target": "อุปกรณ์พอร์ทัลอินสแตนซ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "GlitchwalkerPortal_Item_Description",
+      "source": "This portal leads to Bl!tZ's instanced world.\n\n\"Whew! The Firewall protection that hacker's got up is really something. I'm not sure how your gear will fare goin' through this thing, but you should be fine... I hope.\"\n\n-Frank",
+      "target": "พอร์ทัลนี้นำไปยังโลกอินสแตนซ์ของ Bl!tZ\n\n\"ว้าว! ระบบป้องกันไฟร์วอลล์ที่แฮ็กเกอร์คนนั้นวางไว้ไม่ธรรมดาเลยจริง ๆ ฉันไม่แน่ใจว่าอุปกรณ์ของเธอจะรอดตอนผ่านเจ้านี่ไปไหม แต่ก็น่าจะไหวแหละ... หวังว่างั้นนะ\"\n\n-Frank",
+      "status": "reviewed"
+    }
+  ]
+}

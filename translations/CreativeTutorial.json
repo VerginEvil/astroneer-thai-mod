@@ -1,0 +1,299 @@
+{
+  "namespace": "CreativeTutorial",
+  "entries": [
+    {
+      "key": "OptionTitle_Add",
+      "source": "ADD",
+      "target": "เพิ่มดิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_SunOrbit",
+      "source": "ADJUST THE ANGLE OF THE SUN'S ORBIT",
+      "target": "ปรับมุมวงโคจรของดวงอาทิตย์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_TimeMultiplier",
+      "source": "ADJUST THE LENGTH OF THE DAY AND NIGHT CYCLE",
+      "target": "ปรับความยาวของรอบกลางวันและกลางคืน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_FlightSpeed",
+      "source": "ADJUST THE SPEED OF FLIGHT MODE",
+      "target": "ปรับความเร็วของโหมดบิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_TimeOfDay",
+      "source": "ADJUST THE SUN'S POSITION IN THE SKY",
+      "target": "ปรับตำแหน่งของดวงอาทิตย์บนท้องฟ้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Controls_ChangeDeformSize",
+      "source": "CHANGE BRUSH SIZE",
+      "target": "เปลี่ยนขนาดแปรง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Controls_ChangeDeformSpeed",
+      "source": "CHANGE DEFORM SPEED",
+      "target": "เปลี่ยนความเร็วปรับแต่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Tutorial_Title_CreativeCatalog",
+      "source": "CREATIVE CATALOG",
+      "target": "แค็ตตาล็อกโหมดสร้างสรรค์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Tutorial_Title_CreativeControls",
+      "source": "CREATIVE CONTROLS",
+      "target": "การควบคุมโหมดสร้างสรรค์",
+      "status": "reviewed"
+    },
+    {
+      "key": "OptionTitle_GameplayOptions",
+      "source": "CREATIVE GAME MODE GAMEPLAY OPTIONS",
+      "target": "ตัวเลือกการเล่นโหมดสร้างสรรค์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Tutorial_Title_CreativeOptions",
+      "source": "CREATIVE OPTIONS",
+      "target": "ตัวเลือกโหมดสร้างสรรค์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Controls_CycleTerrain",
+      "source": "CYCLE TERRAIN TOOL MODE",
+      "target": "สลับโหมดเครื่องปรับภูมิประเทศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Controls_DecreaseBrushSize",
+      "source": "DECREASE BRUSH SIZE",
+      "target": "ลดขนาดแปรง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Controls_DecreaseBrushIntensity",
+      "source": "DECREASE DEFORM SPEED",
+      "target": "ลดความเร็วปรับแต่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Controls_Delete",
+      "source": "DELETE HELD ITEM",
+      "target": "ลบไอเทมที่ถืออยู่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Controls_Duplicate",
+      "source": "DUPLICATE HELD ITEM",
+      "target": "ทำสำเนาไอเทมที่ถืออยู่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_CursorLighting",
+      "source": "ENABLE LIGHTING ON TERRAIN TOOL CURSOR",
+      "target": "เปิดไฟส่องสว่างที่เคอร์เซอร์เครื่องปรับภูมิประเทศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_ResourceGathering",
+      "source": "ENABLE TO PREVENT RESOURCE GATHERING",
+      "target": "เปิดเพื่อปิดการเก็บทรัพยากร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Controls_FlightMode",
+      "source": "ENTER / EXIT FLIGHT MODE",
+      "target": "เข้า / ออกจากโหมดบิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "OptionTitle_EyeDropper",
+      "source": "EYEDROPPER",
+      "target": "ดูดสี",
+      "status": "reviewed"
+    },
+    {
+      "key": "OptionTitle_Flatten",
+      "source": "FLATTEN",
+      "target": "ปรับเรียบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Controls_FlightAscend",
+      "source": "FLIGHT MODE ASCEND",
+      "target": "บินขึ้น (โหมดบิน)",
+      "status": "reviewed"
+    },
+    {
+      "key": "Controls_FlightDescend",
+      "source": "FLIGHT MODE DESCEND",
+      "target": "บินลง (โหมดบิน)",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_HazardsReact",
+      "source": "HAZARDS WILL NO LONGER REACT TO PLAYER",
+      "target": "สิ่งอันตรายจะไม่ตอบสนองต่อผู้เล่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Controls_IncreaseBrush",
+      "source": "INCREASE BRUSH SIZE",
+      "target": "เพิ่มขนาดแปรง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Controls_IncreaseBrushIntensity",
+      "source": "INCREASE DEFORM SPEED",
+      "target": "เพิ่มความเร็วปรับแต่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Controls_Flatten",
+      "source": "Levels terrain to create a flat surface",
+      "target": "ปรับระดับพื้นดินให้เรียบเสมอกัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Tutorial_Title_CreativeNewInteractions",
+      "source": "NEW INTERACTIONS",
+      "target": "การโต้ตอบใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Tutorial_Title_CreativeNewItems",
+      "source": "NEW ITEMS",
+      "target": "ไอเทมใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Controls_OpenTerrainToolMenu",
+      "source": "OPEN TERRAIN TOOL MENU",
+      "target": "เปิดเมนูเครื่องปรับภูมิประเทศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Controls_TerrainToolMenu",
+      "source": "OPEN TERRAIN TOOL MENU",
+      "target": "เปิดเมนูเครื่องปรับภูมิประเทศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "OptionTitle_Paint",
+      "source": "PAINT",
+      "target": "ทาสี",
+      "status": "reviewed"
+    },
+    {
+      "key": "OptionTitle_PlayerControls",
+      "source": "PLAYER CONTROLS",
+      "target": "การควบคุมผู้เล่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_Invincible",
+      "source": "PLAYER WILL NO LONGER TAKE DAMAGE",
+      "target": "ผู้เล่นจะไม่ได้รับความเสียหายอีกต่อไป",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_PlayerDamage",
+      "source": "PLAYER WILL NO LONGER TAKE DAMAGE",
+      "target": "ผู้เล่นจะไม่ได้รับความเสียหายอีกต่อไป",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_OxygenConsumption",
+      "source": "PLAYERS NO LONGER NEED TO MANAGE OXYGEN CONSUMPTION",
+      "target": "ผู้เล่นไม่ต้องจัดการการใช้ออกซิเจนอีกต่อไป",
+      "status": "reviewed"
+    },
+    {
+      "key": "Controls_Paint",
+      "source": "Paint the selected color and material on terrain",
+      "target": "ทาสีและวัสดุที่เลือกลงบนภูมิประเทศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_TerrainAnchor",
+      "source": "SHOW TERRAIN ANCHOR AREA OF EFFECT AND POWER STATUS",
+      "target": "แสดงระยะทำงานและสถานะพลังงานของสมอภูมิประเทศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Optiontitle_Subtract",
+      "source": "SUBTRACT",
+      "target": "ขุดดิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Controls_EyeDropper",
+      "source": "Selects the current terrain color and material for painting",
+      "target": "เลือกสีและวัสดุของภูมิประเทศปัจจุบันเพื่อนำไปทาสี",
+      "status": "reviewed"
+    },
+    {
+      "key": "OptionTitle_TerrainControls",
+      "source": "TERRAIN CONTROLS",
+      "target": "การควบคุมภูมิประเทศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Tutorial_Title_CreativeTerrainTool",
+      "source": "TERRAIN TOOL MENU",
+      "target": "เมนูเครื่องปรับภูมิประเทศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "OptionTitle_TerrainModes",
+      "source": "TERRAIN TOOL MODES",
+      "target": "โหมดเครื่องปรับภูมิประเทศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_CreativeMode",
+      "source": "TOGGLE TO ENABLE OR DISABLE CREATIVE MODE",
+      "target": "สลับเพื่อเปิดหรือปิดโหมดสร้างสรรค์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_BackpackPower",
+      "source": "UNLIMITED BACKPACK POWER",
+      "target": "พลังงานเป้สะพายหลังไม่จำกัด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Controls_Add",
+      "source": "Use to add terrain into the world",
+      "target": "ใช้เพื่อเพิ่มดินลงในโลก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Controls_Subtract",
+      "source": "Use to subtract terrain and gather soil",
+      "target": "ใช้เพื่อขุดดินและเก็บสะสมดิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_VehicleFuel",
+      "source": "VEHICLES NO LONGER REQUIRE FUEL",
+      "target": "ยานพาหนะไม่ต้องใช้เชื้อเพลิงอีกต่อไป",
+      "status": "reviewed"
+    },
+    {
+      "key": "Options_DecoratorsDestroy",
+      "source": "WHEN IN PAINTING MODE, DECORATORS WILL BE DESTROYED",
+      "target": "ทำลายวัตถุตกแต่งฉากอัตโนมัติเมื่ออยู่ในโหมดทาสี",
+      "status": "reviewed"
+    }
+  ]
+}

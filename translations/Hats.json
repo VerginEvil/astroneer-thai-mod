@@ -1,0 +1,1031 @@
+{
+  "namespace": "Hats",
+  "entries": [
+    {
+      "key": "Name_AllCaps_Mask_Tusks",
+      "source": "10,000 BC",
+      "target": "10,000 ปีก่อนคริสตกาล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Fish_Angler",
+      "source": "3X3 EYE",
+      "target": "ตา 3x3",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Scrapper",
+      "source": "4ML A-TYRE",
+      "target": "หมวกยางสแครปเปอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Afro",
+      "source": "AFR-0",
+      "target": "แอฟโฟร-0",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Mohawk",
+      "source": "ALPHA CENTURION",
+      "target": "อัลฟาเซนทูเรียน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Toadstool",
+      "source": "AMANITA MINUTE",
+      "target": "เห็ดอามานิตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Birthday_1",
+      "source": "ANNIVERSARY ITEM MK I",
+      "target": "ไอเทมครบรอบ MK I",
+      "status": "reviewed"
+    },
+    {
+      "key": "NameAllCaps_Hat_Birthday_2",
+      "source": "ANNIVERSARY ITEM MK II",
+      "target": "ไอเทมครบรอบ MK II",
+      "status": "reviewed"
+    },
+    {
+      "key": "NameAllCaps_Hat_Birthday_3",
+      "source": "ANNIVERSARY ITEM MK III",
+      "target": "ไอเทมครบรอบ MK III",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Birthday_4",
+      "source": "ANNIVERSARY ITEM MK IV",
+      "target": "ไอเทมครบรอบ MK IV",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Birthday_5",
+      "source": "ANNIVERSARY ITEM MK V",
+      "target": "ไอเทมครบรอบ MK V",
+      "status": "reviewed"
+    },
+    {
+      "key": "NameAllCaps_Hat_Birthday_6",
+      "source": "ANNIVERSARY ITEM MK VI",
+      "target": "ไอเทมครบรอบ MK VI",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Birthday_7",
+      "source": "ANNIVERSARY ITEM MK VII",
+      "target": "ไอเทมครบรอบ MK VII",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Antlers_Holiday",
+      "source": "ANT-10A",
+      "target": "เขากวาง ANT-10A",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Aperture",
+      "source": "APERTURE",
+      "target": "ช่องรับแสง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Buccaneer",
+      "source": "ARM-80",
+      "target": "หมวกโจรสลัด ARM-80",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Bowler",
+      "source": "ASTRODOME",
+      "target": "แอสโทรโดม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_ArmillarySphere",
+      "source": "ASTROLABE",
+      "target": "วงแหวนดาราศาสตร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Flower_Pot",
+      "source": "AVANT GARDENER",
+      "target": "นักจัดสวนล้ำยุค",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Bicycle",
+      "source": "BESPOKE BUCKET",
+      "target": "ถังปั่นสั่งทำ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Beanie",
+      "source": "BOREAL BEANIE",
+      "target": "บีนนี่ขั้วโลก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_BrainSlug",
+      "source": "BRAIN BUDDY",
+      "target": "คู่หูสมอง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_IceKnight",
+      "source": "BRAVE FACE",
+      "target": "หน้ากากผู้กล้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Radio_Antenna",
+      "source": "BROADCAST BEACONS",
+      "target": "บีคอนกระจายเสียง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Dryad",
+      "source": "BUCK UP",
+      "target": "เขากวางไพรพฤกษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Bug_Eyes",
+      "source": "BUGGED OUT",
+      "target": "ตาแมลง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Crown_Gumdrop",
+      "source": "CANDY CROWN",
+      "target": "มงกุฎลูกกวาด",
+      "status": "reviewed"
+    },
+    {
+      "key": "NameAllCaps_Hat_Mullet",
+      "source": "CAPTAIN'S C01-F",
+      "target": "ทรงผมกัปตัน C01-F",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Snail_Shell_Glacio",
+      "source": "CHILLY SHELL",
+      "target": "เปลือกหอยเย็นยะเยือก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Aero_Drone",
+      "source": "CLOSER LOOK",
+      "target": "ซูมระยะใกล้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Chicken",
+      "source": "CLUCKINATOR 500",
+      "target": "ไก่จักรกล 500",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Cone_Traffic",
+      "source": "CO-N3",
+      "target": "กรวย CO-N3",
+      "status": "reviewed"
+    },
+    {
+      "key": "NameAllCaps_Hat_Cog-nition",
+      "source": "COG-NITION",
+      "target": "เฟืองความคิด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Cog_Monocle",
+      "source": "COGPIECE",
+      "target": "แว่นตาเฟืองเดี่ยว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Fungus",
+      "source": "CONTAINMENT BREACH",
+      "target": "สปอร์รั่วไหล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Mecha_Crab",
+      "source": "CONTROL UNIT",
+      "target": "หน่วยควบคุมปู",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Reading_Glasses",
+      "source": "CORRECTIVE VISION",
+      "target": "แว่นสายตาอ่านหนังสือ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Railguard",
+      "source": "COW PLOW",
+      "target": "แผงกันชนรถไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_CrowSkull",
+      "source": "CREEPY CROW",
+      "target": "กะโหลกอีกาหลอน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Captain",
+      "source": "CRUISE CONTROL",
+      "target": "หมวกกัปตันคุมเส้นทาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_ButtonEyes",
+      "source": "CUTE-AS-A",
+      "target": "น่ารักปุ๊กปิ๊ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Aero_Sunglasses",
+      "source": "DANGER ZONE",
+      "target": "แว่นเขตอันตราย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Cowboy_1",
+      "source": "DEEP SPACE DESPERADO",
+      "target": "คาวบอยห้วงอวกาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Football",
+      "source": "DEFENSIVE MEASURE",
+      "target": "หมวกกันกระแทก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_DualMonitor",
+      "source": "DUAL MONITOR",
+      "target": "หน้าจอคู่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Bat_Ears",
+      "source": "ECHO LOCATORS",
+      "target": "หูจับคลื่นเสียง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Deer_Stalker",
+      "source": "ELEMENTARY",
+      "target": "หมวกนักสืบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_EmergencyLight",
+      "source": "EMERGENCY LAMP",
+      "target": "ไฟฉุกเฉิน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_MothAntennae",
+      "source": "ENCRYPTID CREEPERS",
+      "target": "หนวดผีเสื้อปริศนา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Eyepatch",
+      "source": "ESCAPE PATCH",
+      "target": "ผ้าปิดตาหลบหนี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Smokestack",
+      "source": "EXHAUST PORT",
+      "target": "ปล่องไอเสีย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Exhaust",
+      "source": "EXHAUSTED",
+      "target": "ท่อไอเสียคู่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Dynamite",
+      "source": "EXPLOSIVE PERSONALITY",
+      "target": "ระเบิดอารมณ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Third_Eye",
+      "source": "EXTRA EYE",
+      "target": "ตาที่สาม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Spider",
+      "source": "FACE CUDDLER",
+      "target": "ตัวเกาะหน้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Snail_Shell_Vesania",
+      "source": "FANCY SHELL",
+      "target": "เปลือกหอยหรูหรา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_JetEngine",
+      "source": "FANDOM",
+      "target": "พัดลมไอพ่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Fascinator",
+      "source": "FASCINATING",
+      "target": "หมวกหรูชวนหลงใหล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Mecha_Fin",
+      "source": "FASTER BLASTER",
+      "target": "ครีบเร่งความเร็ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "NameAllCaps_Hat_Antennae",
+      "source": "FEELERS",
+      "target": "หนวดรับสัมผัส",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Bow",
+      "source": "FESTIVE CHAPBOW",
+      "target": "โบว์เทศกาล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Wreath",
+      "source": "FESTIVE FRINGE",
+      "target": "พวงหรีดเทศกาล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Hair_Spiky",
+      "source": "FINAL FORM",
+      "target": "ร่างสุดยอด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Firebreather",
+      "source": "FIREBREATHER",
+      "target": "มังกรพ่นไฟ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Nubs",
+      "source": "FIRST IMPACT",
+      "target": "ปะทะแรก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Scan_Visor",
+      "source": "FORGE AHEAD",
+      "target": "มุ่งหน้าสู่เตาหลอม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Snail_Face",
+      "source": "FRIENDLY FACE",
+      "target": "ใบหน้าเป็นมิตร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Snail_Shell_Sylva",
+      "source": "FRIENDLY SHELL",
+      "target": "เปลือกหอยเป็นมิตร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Frosty",
+      "source": "FROSTY",
+      "target": "ฟรอสตี้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Propeller",
+      "source": "G2T-CHOPPER",
+      "target": "ใบพัด G2T-CHOPPER",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_SnailFarmer",
+      "source": "GALASTRO CAP",
+      "target": "หมวกนักเลี้ยงหอย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Megatech",
+      "source": "GEAR SHIFT",
+      "target": "เปลี่ยนเกียร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Coghawk",
+      "source": "GEARHEAD",
+      "target": "หัวเฟือง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Crown",
+      "source": "GOLDEN OPPORTUNITY",
+      "target": "โอกาสทอง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Graduation",
+      "source": "GRAD-U-8",
+      "target": "หมวกรับปริญญา GRAD-U-8",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Bug_Horns3",
+      "source": "GRAZERS",
+      "target": "เขาแมลงกินพืช",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Mecha_Diadem",
+      "source": "GUARDIAN",
+      "target": "รัดเกล้าผู้พิทักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Fish_Angler",
+      "source": "GUIDING LITE",
+      "target": "โคมนำทางแองเกลอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Leaf",
+      "source": "HAIL TO THE LEAF",
+      "target": "สรรเสริญใบไม้",
+      "status": "reviewed"
+    },
+    {
+      "key": "NameAllCaps_Hat_PunkHawk",
+      "source": "HAKR HAWK",
+      "target": "โมฮอว์กแฮ็กเกอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Pumpkin",
+      "source": "HALLOWED HELM",
+      "target": "หมวกฟักทองฮาโลวีน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Wires",
+      "source": "HAYWIRE",
+      "target": "สายไฟช็อต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_LandingLights",
+      "source": "HEAD LIGHTS",
+      "target": "ไฟส่องทาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_GoldenNose",
+      "source": "HEAVEN-SCENT",
+      "target": "จมูกทองรับกลิ่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Wizard",
+      "source": "HOCUS POCUS",
+      "target": "หมวกพ่อมดจอมคาถา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Tophat_Holiday",
+      "source": "HOLIDAY TOP HAT",
+      "target": "หมวกทรงสูงเทศกาล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Glitch",
+      "source": "HOLO-UMET",
+      "target": "หมวกโฮโลแกรม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Straw",
+      "source": "HONEST LIVING",
+      "target": "วิถีพอเพียง",
+      "status": "reviewed"
+    },
+    {
+      "key": "NameAllCaps_Hat_Horn_of_Plenty",
+      "source": "HORN OF PLENTY",
+      "target": "เขาสัตว์อุดมสมบูรณ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Bug_Horns",
+      "source": "HORNED",
+      "target": "เขาแหลม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Umbrella",
+      "source": "HYDRATION DEFLECTOR",
+      "target": "ร่มกันละอองน้ำ",
+      "status": "reviewed"
+    },
+    {
+      "key": "NameAllCaps_Hat_IceKnight",
+      "source": "ICEBREAKER",
+      "target": "ผู้ทลายน้ำแข็ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Cable_Ribbon",
+      "source": "JACKED IN",
+      "target": "เชื่อมต่อสาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hats_Ooze",
+      "source": "LAB LEAK",
+      "target": "แล็บรั่ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Holiday_RedNose",
+      "source": "LANDING LIGHT",
+      "target": "ไฟนำร่องจมูกแดง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Jester",
+      "source": "LAUGH TRACK",
+      "target": "หมวกตัวตลก",
+      "status": "reviewed"
+    },
+    {
+      "key": "NameAllCaps_Hat_Jolly",
+      "source": "LIGHT HEADED",
+      "target": "หัวใสเบิกบาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Crown_Chronos",
+      "source": "LITTLE PRINCE",
+      "target": "เจ้าชายน้อย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Mecha_Trucker",
+      "source": "LONG HAUL",
+      "target": "หมวกสิงห์ทางไกล",
+      "status": "reviewed"
+    },
+    {
+      "key": "NameAllCaps_Hat_Looking_Sharp",
+      "source": "LOOKING SHARP",
+      "target": "คมกริบดูดี",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Lunar_Lantern",
+      "source": "LUNAR LAMP",
+      "target": "โคมจันทรา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Snail_Shell_Desolo",
+      "source": "LUNAR SHELL",
+      "target": "เปลือกหอยจันทรา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Mecha_Snail",
+      "source": "MECHA SNAIL",
+      "target": "เมกะหอยทาก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Weld_Goggles",
+      "source": "MICRO MANAGER",
+      "target": "แว่นช่างเชื่อมจิ๋ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Mecha_Pigtails",
+      "source": "MOON RABBIT",
+      "target": "กระต่ายดวงจันทร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Gasmask",
+      "source": "MOUTH BREATHER",
+      "target": "หน้ากากกรองอากาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Diamond",
+      "source": "MULTI-FACETED",
+      "target": "เหลี่ยมเพชรหลายมิติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_TendrilFungus",
+      "source": "MUTATION",
+      "target": "กลายพันธุ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "NameAllCaps_Hat_Vampire",
+      "source": "NIGHT COWL",
+      "target": "ฮู้ดรัตติกาล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Armor_Visor",
+      "source": "NO-SCOP3",
+      "target": "หน้ากาก NO-SCOP3",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Rhino_Horn",
+      "source": "NOT-A-TUBA",
+      "target": "ไม่ใช่แตรทูบา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Halo",
+      "source": "ORBITAL HEADLAMP",
+      "target": "ไฟฉายวงโคจร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Cap",
+      "source": "OUTFIELDER",
+      "target": "หมวกแก๊ปนักสำรวจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Scouter",
+      "source": "OVR-9000",
+      "target": "สเกาเตอร์ OVR-9000",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Construction_2",
+      "source": "PARDON OUR DUST",
+      "target": "ขออภัยในฝุ่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Beard_Short",
+      "source": "PERSONAL GROWTH",
+      "target": "หนวดเคราเติบโต",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Wood_Plank",
+      "source": "PLANKED",
+      "target": "แป้นไม้ปิดหน้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Mecha_Crown",
+      "source": "PRIME TIME",
+      "target": "มงกุฎไพรม์ไทม์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Scarf",
+      "source": "PUDDING WARMER",
+      "target": "ผ้าพันคออุ่นใจ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Cat_Ears",
+      "source": "PURRFECTION",
+      "target": "หูแมวสุดเพอร์เฟกต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Catwhiskers",
+      "source": "PURRFESSOR",
+      "target": "หนวดเหมียว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Duck",
+      "source": "QUACKERS",
+      "target": "ก้าบ ๆ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_HotRod",
+      "source": "QUICK THINKING",
+      "target": "หัวไวสายซิ่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_DeathMoth",
+      "source": "QUID PRO QUO",
+      "target": "หน้ากากผีเสื้อหัวกะโหลก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Bowtie",
+      "source": "R.S.V.P.",
+      "target": "หูกระต่าย R.S.V.P.",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Ram_Horn",
+      "source": "RAM ROD",
+      "target": "เขาแกะจอมพุ่งชน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Goggles",
+      "source": "RAY GONNS",
+      "target": "แว่นกันลมเรย์กอน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Headband_Recruit",
+      "source": "RECRUIT",
+      "target": "ผ้าคาดหัวทหารใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Headphones_Lofi",
+      "source": "REMIX",
+      "target": "หูฟังรีมิกซ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Respir-8",
+      "source": "RESPIR-8",
+      "target": "เครื่องช่วยหายใจ RESPIR-8",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Mecha_Emblem",
+      "source": "ROBO RUDDER",
+      "target": "หางเสือจักรกล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Headphones",
+      "source": "ROCK-IT SHIPPER",
+      "target": "หูฟังร็อกอินสเปซ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Cage_Loader",
+      "source": "SAFETY NET",
+      "target": "ตาข่ายนิรภัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Welding_Mask",
+      "source": "SAFETY PROTOCOL",
+      "target": "หน้ากากเชื่อมนิรภัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Mistletoe",
+      "source": "SEASONAL ALLURE",
+      "target": "มิสเซิลโทเทศกาล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Elf_Holiday",
+      "source": "SEASONAL HELPER",
+      "target": "หมวกผู้ช่วยเทศกาล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Leek",
+      "source": "SECRET STALK",
+      "target": "ต้นหอมลับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Mustache",
+      "source": "SECRET STASHE",
+      "target": "หนวดลับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Ninja",
+      "source": "SHADOW SCIENCE",
+      "target": "ศาสตร์แห่งเงา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Snowgoggles",
+      "source": "SNOWDRIFTERS",
+      "target": "แว่นลุยหิมะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Sunflower",
+      "source": "SOLAR POWER",
+      "target": "พลังแสงอาทิตย์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Conical",
+      "source": "SOLAR SHIELD",
+      "target": "งอบกันแดด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Bandana",
+      "source": "SPACE COWBOY",
+      "target": "ผ้าปิดปากคาวบอยอวกาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Snail_Shell_Calidor",
+      "source": "SPICY SHELL",
+      "target": "เปลือกหอยเผ็ดร้อน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Bug_Horns2",
+      "source": "SPIKED",
+      "target": "หนามแหลม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Cage_Mask",
+      "source": "SPORT PORT",
+      "target": "หน้ากากกีฬา",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Longhorn",
+      "source": "STEERING STABILIZER",
+      "target": "เขาโคทรงตัว",
+      "status": "reviewed"
+    },
+    {
+      "key": "NameAllCaps_Hat_PoisonApple",
+      "source": "STEM THE TIDE",
+      "target": "แอปเปิลต้องพิษ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Snail_Shell_Atrox",
+      "source": "STRANGE SHELL",
+      "target": "เปลือกหอยพิศวง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Motorcycle",
+      "source": "STUNT TEAM",
+      "target": "หมวกทีมสตั๊นต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Sunglasses",
+      "source": "SUN OUT / FUN OUT",
+      "target": "แว่นรับแดดสุดชิล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Sur+",
+      "source": "SUR+",
+      "target": "หน้ากาก SUR+",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Snail_Shell_Novus",
+      "source": "SWEET SHELL",
+      "target": "เปลือกหอยแสนหวาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Aero_Fin",
+      "source": "TAILWIND",
+      "target": "ครีบรับลมส่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Cowboy_2",
+      "source": "TEN-GALLON TECH",
+      "target": "คาวบอยไฮเทค",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Chicken",
+      "source": "THE BEAKER",
+      "target": "จะงอยไก่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Fez",
+      "source": "THE FEZHANT",
+      "target": "หมวกเฟซ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Neo_Sunglasses",
+      "source": "THE ONE",
+      "target": "แว่นผู้ถูกเลือก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Scrapper_Visor",
+      "source": "TURRET-A-PORTER",
+      "target": "หน้ากากป้อมสแครปเปอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Construction",
+      "source": "UNDER CONSTRUCTION",
+      "target": "หมวกนิรภัยก่อสร้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Sunflower",
+      "source": "UNDER THE SUN",
+      "target": "ใต้แสงตะวัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_VTech",
+      "source": "V TECH",
+      "target": "หน้ากาก V TECH",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Safety_Goggles",
+      "source": "VR VISION",
+      "target": "แว่น VR",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Wheatstalk",
+      "source": "WHEAT TWEAT",
+      "target": "รวงข้าว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Leaf",
+      "source": "WILD CHILD",
+      "target": "เด็กซนแห่งพงไพร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Unicorn_Horn",
+      "source": "WILD HUNT",
+      "target": "เขายูนิคอร์น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Crown_Snowflake",
+      "source": "WINTER COURTIER",
+      "target": "มงกุฎเกล็ดหิมะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_WIP",
+      "source": "WIP",
+      "target": "WIP",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_WIP",
+      "source": "WIP",
+      "target": "WIP",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Hat_Cable_Hair",
+      "source": "WIRED",
+      "target": "ผมสายเคเบิล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Mask_Xsmile",
+      "source": "X-OUT",
+      "target": "รอยยิ้ม X-OUT",
+      "status": "reviewed"
+    }
+  ]
+}

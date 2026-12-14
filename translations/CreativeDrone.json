@@ -1,0 +1,53 @@
+{
+  "namespace": "CreativeDrone",
+  "entries": [
+    {
+      "key": "HUD_Altitude",
+      "source": "ASCEND/\nDESCEND",
+      "target": "ขึ้น/\nลง",
+      "status": "reviewed"
+    },
+    {
+      "key": "General_Drone",
+      "source": "DRONE",
+      "target": "โดรน",
+      "status": "reviewed"
+    },
+    {
+      "key": "HUD_ToggleCamera",
+      "source": "HOLD DRONE POSITION",
+      "target": "ตรึงตำแหน่งโดรน",
+      "status": "reviewed"
+    },
+    {
+      "key": "HUD_MovementControl",
+      "source": "MOVEMENT",
+      "target": "เคลื่อนที่",
+      "status": "reviewed"
+    },
+    {
+      "key": "HUD_RecallDrone",
+      "source": "RECALL DRONE",
+      "target": "เรียกโดรนกลับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "HUD_ChangeSpeed",
+      "source": "SPEED",
+      "target": "ความเร็ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "HUD_TakePhoto",
+      "source": "TAKE PHOTO",
+      "target": "ถ่ายภาพ",
+      "status": "reviewed"
+    },
+    {
+      "key": "HUD_Zoom",
+      "source": "ZOOM",
+      "target": "ซูม",
+      "status": "reviewed"
+    }
+  ]
+}

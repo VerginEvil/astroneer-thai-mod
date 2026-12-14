@@ -1,0 +1,59 @@
+{
+  "namespace": "BiomeSettingsStrings",
+  "entries": [
+    {
+      "key": "AddModifier",
+      "source": "Add Modifier",
+      "target": "เพิ่มตัวปรับแต่ง",
+      "status": "reviewed"
+    },
+    {
+      "key": "AddPlanetModifier",
+      "source": "Add Planet Modifier",
+      "target": "เพิ่มตัวปรับแต่งดาวเคราะห์",
+      "status": "reviewed"
+    },
+    {
+      "key": "BiomeGenerationSettings",
+      "source": "Biome Generation Settings",
+      "target": "ตั้งค่าการสร้างไบโอม",
+      "status": "reviewed"
+    },
+    {
+      "key": "BiomeName:",
+      "source": "Biome: ",
+      "target": "ไบโอม: ",
+      "status": "reviewed"
+    },
+    {
+      "key": "AddBiome",
+      "source": "Modify Biome",
+      "target": "ปรับแต่งไบโอม",
+      "status": "reviewed"
+    },
+    {
+      "key": "AddPlanet",
+      "source": "Modify Planet",
+      "target": "ปรับแต่งดาวเคราะห์",
+      "status": "reviewed"
+    },
+    {
+      "key": "PlanetGenerationSettings",
+      "source": "Planet Generation Settings",
+      "target": "ตั้งค่าการสร้างดาวเคราะห์",
+      "status": "reviewed"
+    },
+    {
+      "key": "PlanetName",
+      "source": "Planet: ",
+      "target": "ดาวเคราะห์: ",
+      "status": "reviewed"
+    },
+    {
+      "key": "SolarSystemGenerationSettings",
+      "source": "Solar System Settings",
+      "target": "ตั้งค่าระบบสุริยะ",
+      "status": "reviewed"
+    }
+  ]
+}

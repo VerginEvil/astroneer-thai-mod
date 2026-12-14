@@ -1,0 +1,77 @@
+{
+  "namespace": "ItemDriveLTEs_Missions",
+  "entries": [
+    {
+      "key": "LTEs_MissionData_LTEFall001_Objective1",
+      "source": "Activate Event via EXO Request Platform",
+      "target": "เปิดใช้อีเวนต์ผ่านแพลตฟอร์มคำร้อง EXO",
+      "status": "reviewed"
+    },
+    {
+      "key": "LTEs_MissionData_LTESpring001_Objective1",
+      "source": "Activate Event via EXO Request Platform",
+      "target": "เปิดใช้อีเวนต์ผ่านแพลตฟอร์มคำร้อง EXO",
+      "status": "reviewed"
+    },
+    {
+      "key": "LTEs_MissionData_LTESummer001_Objective1",
+      "source": "Activate Event via EXO Request Platform",
+      "target": "เปิดใช้อีเวนต์ผ่านแพลตฟอร์มคำร้อง EXO",
+      "status": "reviewed"
+    },
+    {
+      "key": "LTEs_MissionData_LTEWinter001_Objective1",
+      "source": "Activate Event via EXO Request Platform",
+      "target": "เปิดใช้อีเวนต์ผ่านแพลตฟอร์มคำร้อง EXO",
+      "status": "reviewed"
+    },
+    {
+      "key": "LTEs_MissionData_LTESpring001_Description",
+      "source": "EXO Dynamics is accepting a variety of salvage types which can be collected from exploration or crafted, destroyed, and shredded.\n\nShip off your bundled or packaged scrap for points and rewards!",
+      "target": "EXO Dynamics กำลังรับซื้อซากวัสดุหลากหลายประเภทที่เก็บได้จากการออกสำรวจ หรือจากการสร้าง ทำลาย และย่อยสลาย\n\nส่งเศษวัสดุที่มัดรวมหรือแพ็กเก็บแล้วออกไปเพื่อรับแต้มและรางวัล!",
+      "status": "reviewed"
+    },
+    {
+      "key": "LTEs_MissionData_LTESummer001_Description",
+      "source": "EXO Dynamics is asking for your help in the creation of large quantities of valuable resource nuggets to aid in their operations resupply.\n\nCheck the EXO Request Platform for accepted resources to send off for points and rewards!",
+      "target": "EXO Dynamics ขอความร่วมมือในการผลิตก้อนทรัพยากรมีค่าจำนวนมากเพื่อช่วยเติมเสบียงการปฏิบัติงาน\n\nตรวจสอบทรัพยากรที่รับรองบนแพลตฟอร์มคำร้อง EXO แล้วส่งออกไปเพื่อรับแต้มและรางวัล!",
+      "status": "reviewed"
+    },
+    {
+      "key": "LTEs_MissionData_LTEWinter001_Description",
+      "source": "EXO Dynamics is requesting your assistance in a toy drive! \n\nRetrieve scattered toys from errant shipping containers or print your own for export.\n\nShip your gift wrapped packages for points and rewards!",
+      "target": "EXO Dynamics ขอความช่วยเหลือในการระดมของเล่น!\n\nเก็บกู้ของเล่นที่กระจัดกระจายจากตู้คอนเทนเนอร์ขนส่งที่ตกหล่น หรือพิมพ์ขึ้นมาใหม่เพื่อส่งออก\n\nส่งกล่องของขวัญที่ห่อแล้วออกไปเพื่อรับแต้มและรางวัล!",
+      "status": "reviewed"
+    },
+    {
+      "key": "LTEs_MissionData_LTEFall001_Description",
+      "source": "EXO Dynamics requests your help for the Fuel Acquisition, Renewal & Maintenance event! \n\nSturdysquash are in season and can be farmed in bulk to be processed in Cauldrangea plants.\n\nShip off the products to EXO for points and rewards!",
+      "target": "EXO Dynamics ขอความช่วยเหลือในอีเวนต์จัดหา ฟื้นฟู และบำรุงรักษาเชื้อเพลิง!\n\nฟักทองแกร่งกำลังอยู่ในฤดูกาล สามารถเพาะปลูกจำนวนมากเพื่อนำไปแปรรูปในต้นคอลแดรนเจียได้\n\nส่งผลผลิตกลับไปยัง EXO เพื่อรับแต้มและรางวัล!",
+      "status": "reviewed"
+    },
+    {
+      "key": "LTEs_MissionData_LTESummer001_Title",
+      "source": "SPECIAL EVENT: A.M.P.P.",
+      "target": "อีเวนต์พิเศษ: A.M.P.P.",
+      "status": "reviewed"
+    },
+    {
+      "key": "LTEs_MissionData_LTESpring001_Title",
+      "source": "SPECIAL EVENT: EXO CARES",
+      "target": "อีเวนต์พิเศษ: EXO CARES",
+      "status": "reviewed"
+    },
+    {
+      "key": "LTEs_MissionData_LTEFall001_Title",
+      "source": "SPECIAL EVENT: EXO F.A.R.M.",
+      "target": "อีเวนต์พิเศษ: EXO F.A.R.M.",
+      "status": "reviewed"
+    },
+    {
+      "key": "LTEs_MissionData_LTEWinter001_Title",
+      "source": "SPECIAL EVENT: PROJECT CHEER DELIVERY",
+      "target": "อีเวนต์พิเศษ: โครงการส่งความสุข",
+      "status": "reviewed"
+    }
+  ]
+}

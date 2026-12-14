@@ -1,0 +1,551 @@
+{
+  "namespace": "ServerMenu",
+  "entries": [
+    {
+      "key": "ServerSessionManagement_Option_NewGameSaveName",
+      "source": "<ENTER NEW SAVE NAME>",
+      "target": "<ป้อนชื่อเซฟใหม่>",
+      "status": "reviewed"
+    },
+    {
+      "key": "ServerList_ManageServerOption_EnterPassword",
+      "source": "<ENTER PASSWORD>",
+      "target": "<ป้อนรหัสผ่าน>",
+      "status": "reviewed"
+    },
+    {
+      "key": "ServerAdmin_AddToWhitelist_EnterPlayerName",
+      "source": "<ENTER PLAYER NAME>",
+      "target": "<ป้อนชื่อผู้เล่น>",
+      "status": "reviewed"
+    },
+    {
+      "key": "ServerList_ManageServerOption_EnterServerNickName",
+      "source": "<ENTER SERVER NICKNAME>",
+      "target": "<ป้อนชื่อเล่นเซิร์ฟเวอร์>",
+      "status": "reviewed"
+    },
+    {
+      "key": "ServerList_ManageServerOption_EnterServerURL",
+      "source": "<ENTER SERVER URL>",
+      "target": "<ป้อน URL เซิร์ฟเวอร์>",
+      "status": "reviewed"
+    },
+    {
+      "key": "ServerAdmin_PasswordOption_Unset",
+      "source": "<UNSET>",
+      "target": "<UNSET>",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_ServerInfo_ManagePlayer_ReportReason_AbusiveBehavior",
+      "source": "ABUSIVE BEHAVIOR",
+      "target": "พฤติกรรมไม่เหมาะสม",
+      "status": "reviewed"
+    },
+    {
+      "key": "ServerInfo_AchievementProgression",
+      "source": "ACHIEVEMENT PROGRESSION",
+      "target": "ความคืบหน้าความสำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_AddWhitelistedPlayer_Add",
+      "source": "ADD PLAYER TO WHITELIST",
+      "target": "เพิ่มผู้เล่นเข้าไวต์ลิสต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_ServerList_ManageServer_AddToFavorites",
+      "source": "ADD SERVER TO FAVORITES",
+      "target": "เพิ่มเซิร์ฟเวอร์ในรายการโปรด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_ServerAdmin_ManagePlayer_AddToAdmins",
+      "source": "ADD TO ADMINS",
+      "target": "ตั้งเป็นผู้ดูแล",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_Admins",
+      "source": "ADMINS",
+      "target": "ผู้ดูแลระบบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ServerAdmin_AllowOnlyWhitelistedPlayers",
+      "source": "ALLOW ONLY WHITELISTED PLAYERS TO JOIN",
+      "target": "อนุญาตเฉพาะผู้เล่นในไวต์ลิสต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_AreYouSure_Reboot_Title",
+      "source": "ARE YOU SURE?\nREBOOTING WILL DISCONNECT ANY PLAYERS \nCURRENTLY PLAYING ON THE DEDICATED SERVER",
+      "target": "แน่ใจหรือไม่?\nการรีบูตจะตัดการเชื่อมต่อผู้เล่นทั้งหมด\nที่กำลังเล่นบนเซิร์ฟเวอร์เฉพาะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_ServerAdmin_ManagePlayer_AddToBlacklist",
+      "source": "BAN PLAYER",
+      "target": "แบนผู้เล่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_BannedPlayers",
+      "source": "BANNED PLAYERS",
+      "target": "ผู้เล่นที่ถูกแบน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_ConnectedPlayers",
+      "source": "CONNECTED PLAYERS",
+      "target": "ผู้เล่นที่เชื่อมต่อ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Error_UsedCheatCommands",
+      "source": "CONSOLE COMMANDS WERE USED WHICH ARE DISALLOWED IN NETPLAY.  YOU MUST RESTART THE GAME TO CREATE A MATCH",
+      "target": "มีการใช้คำสั่งคอนโซลที่ไม่อนุญาตในการเล่นออนไลน์ โปรดรีสตาร์ตเกมเพื่อสร้างห้องใหม่",
+      "status": "reviewed"
+    },
+    {
+      "key": "Error_SigninLost",
+      "source": "CONTROLLING PLAYER SIGNED OUT",
+      "target": "ผู้เล่นหลักออกจากระบบแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "ServerInfo_CreativeMode",
+      "source": "CREATIVE MODE",
+      "target": "โหมดสร้างสรรค์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Error_DataError",
+      "source": "DATA ERROR: FAILED TO START MAP",
+      "target": "ข้อมูลผิดพลาด: เริ่มแผนที่ไม่สำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MenuEntry_DedicatedServer",
+      "source": "DEDICATED SERVER",
+      "target": "เซิร์ฟเวอร์เฉพาะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MenuEntry_DedicatedServers",
+      "source": "DEDICATED SERVERS",
+      "target": "เซิร์ฟเวอร์เฉพาะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ServerList_PSNEnableCrossplay",
+      "source": "ENABLE CROSS SERVICE PLAY",
+      "target": "เปิดใช้งานการเล่นข้ามแพลตฟอร์ม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Error_NetworkInit",
+      "source": "ERROR INITIALIZING NETWORK",
+      "target": "เกิดข้อผิดพลาดในการเริ่มต้นเครือข่าย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Error_JoinConnectionFailed",
+      "source": "FAILED TO CONNECT TO HOST",
+      "target": "เชื่อมต่อกับโฮสต์ไม่สำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Error_FailedToCreateNetGame",
+      "source": "FAILED TO CREATE ONLINE GAME",
+      "target": "สร้างเกมออนไลน์ไม่สำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Error_ClientTravelFailed",
+      "source": "FAILED TO JOIN SERVER MAP",
+      "target": "เข้าร่วมแผนที่เซิร์ฟเวอร์ไม่สำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Error_FailedToJoinSession",
+      "source": "FAILED TO JOIN SESSION",
+      "target": "เข้าร่วมเซสชันไม่สำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Error_AlreadyInSession",
+      "source": "FAILED TO JOIN: ALREADY IN SESSION",
+      "target": "เข้าร่วมไม่สำเร็จ: อยู่ในเซสชันอยู่แล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Error_CouldNotFindSession",
+      "source": "FAILED TO JOIN: COULD NOT FIND SESSION",
+      "target": "เข้าร่วมไม่สำเร็จ: ไม่พบเซสชัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Error_JoinFailedCouldNotFindSession",
+      "source": "FAILED TO JOIN: COULD NOT FIND SESSION",
+      "target": "เข้าร่วมไม่สำเร็จ: ไม่พบเซสชัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Error_JoinFailedCouldNotFindUser",
+      "source": "FAILED TO JOIN: COULD NOT FIND USER",
+      "target": "เข้าร่วมไม่สำเร็จ: ไม่พบผู้ใช้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Error_JoinGameIsPrivate",
+      "source": "FAILED TO JOIN: GAME IS PRIVATE",
+      "target": "เข้าร่วมไม่สำเร็จ: เกมเป็นส่วนตัว",
+      "status": "reviewed"
+    },
+    {
+      "key": "Error_JoinIncorrectPassword",
+      "source": "FAILED TO JOIN: INCORRECT PASSWORD",
+      "target": "เข้าร่วมไม่สำเร็จ: รหัสผ่านไม่ถูกต้อง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Error_JoinFailedNotFriendsWithHost",
+      "source": "FAILED TO JOIN: NOT FRIENDS WITH HOST",
+      "target": "เข้าร่วมไม่สำเร็จ: ไม่ได้เป็นเพื่อนกับโฮสต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Error_JoinPlayerIsBanned",
+      "source": "FAILED TO JOIN: PLAYER NOT ALLOWED IN THIS GAME",
+      "target": "เข้าร่วมไม่สำเร็จ: ผู้เล่นไม่ได้รับอนุญาตให้เข้าเกมนี้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Error_JoinServerFull",
+      "source": "FAILED TO JOIN: SERVER IS FULL",
+      "target": "เข้าร่วมไม่สำเร็จ: เซิร์ฟเวอร์เต็ม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Error_FailedToStartMap",
+      "source": "FAILED TO START MAP",
+      "target": "เริ่มแผนที่ไม่สำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_FavoriteServers",
+      "source": "FAVORITE SERVERS",
+      "target": "เซิร์ฟเวอร์โปรด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_Information",
+      "source": "INFORMATION",
+      "target": "ข้อมูล",
+      "status": "reviewed"
+    },
+    {
+      "key": "StatusMessage_JoiningHost",
+      "source": "JOINING HOST",
+      "target": "กำลังเชื่อมต่อโฮสต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_ServerAdmin_ManagePlayer_KickPlayer",
+      "source": "KICK PLAYER",
+      "target": "เตะผู้เล่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_KnownPlayers",
+      "source": "KNOWN PLAYERS",
+      "target": "ผู้เล่นที่รู้จัก",
+      "status": "reviewed"
+    },
+    {
+      "key": "MenuEntry_HowToHostDedicatedServer",
+      "source": "LEARN HOW TO HOST A DEDICATED SERVER",
+      "target": "เรียนรู้วิธีเปิดเซิร์ฟเวอร์เฉพาะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ServerAdmin_ManageGameSession",
+      "source": "MANAGE GAME SESSION",
+      "target": "จัดการเซสชันเกม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Error_MapLoadFailure",
+      "source": "MAP LOAD FAILURE",
+      "target": "โหลดแผนที่ไม่สำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_NotConnectedToServer",
+      "source": "NOT CONNECTED TO SERVER",
+      "target": "ไม่ได้เชื่อมต่อเซิร์ฟเวอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_ServerList_NotPreferred",
+      "source": "NOT PREFERRED",
+      "target": "ไม่ใช่รายการแนะนำ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_ServerInfo_ManagePlayer_ReportReason_OffensiveContent",
+      "source": "OFFENSIVE OR INAPPROPRIATE CONTENT",
+      "target": "เนื้อหาไม่เหมาะสมหรือหยาบคาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_ServerInfo_ManagePlayer_ReportReason_OffensiveName",
+      "source": "OFFENSIVE USER NAME",
+      "target": "ชื่อผู้ใช้ไม่เหมาะสม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_ServerList_Offline",
+      "source": "OFFLINE",
+      "target": "ออฟไลน์",
+      "status": "reviewed"
+    },
+    {
+      "key": "ServerSessionManagement_SaveGameName",
+      "source": "OPTIONAL SAVE GAME NAME",
+      "target": "ชื่อไฟล์เซฟ (ไม่บังคับ)",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_ServerList_ManageServer_Password",
+      "source": "PASSWORD",
+      "target": "รหัสผ่าน",
+      "status": "reviewed"
+    },
+    {
+      "key": "ServerInfo_Ping",
+      "source": "PING",
+      "target": "PING",
+      "status": "reviewed"
+    },
+    {
+      "key": "ServerInfo_PlayerCount",
+      "source": "PLAYER COUNT",
+      "target": "จำนวนผู้เล่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_ServerAdmin_PlayerName",
+      "source": "PLAYER NAME",
+      "target": "ชื่อผู้เล่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "ServerInfo_Preferred",
+      "source": "PREFERRED",
+      "target": "แนะนำ",
+      "status": "reviewed"
+    },
+    {
+      "key": "ServerAdmin_RebootServer",
+      "source": "REBOOT SERVER",
+      "target": "รีบูตเซิร์ฟเวอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_RecentServers",
+      "source": "RECENT SERVERS",
+      "target": "เซิร์ฟเวอร์ล่าสุด",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_ServerList_ManageServer_RemoveFromFavorites",
+      "source": "REMOVE SERVER FROM FAVORITES",
+      "target": "ลบออกจากเซิร์ฟเวอร์โปรด",
+      "status": "reviewed"
+    },
+    {
+      "key": "MenuEntry_RentDedicatedServer",
+      "source": "RENT DEDICATED SERVER",
+      "target": "เช่าเซิร์ฟเวอร์เฉพาะ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_ServerInfo_ManagePlayer_ReportUser",
+      "source": "REPORT USER",
+      "target": "รายงานผู้ใช้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_ServerInfo_ManagePlayer_ReportPlayerTitle",
+      "source": "REPORT USER {0}?",
+      "target": "รายงานผู้ใช้ {0}?",
+      "status": "reviewed"
+    },
+    {
+      "key": "ServerInfo_RequiresPassword",
+      "source": "REQUIRES PASSWORD",
+      "target": "ต้องใช้รหัสผ่าน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_ServerAdmin_ManagePlayer_ResetPlayerPermissions",
+      "source": "RESET PERMISSIONS",
+      "target": "รีเซ็ตสิทธิ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "ServerSessionManagement_SaveGameAs",
+      "source": "SAVE GAME AS",
+      "target": "บันทึกเกมเป็น",
+      "status": "reviewed"
+    },
+    {
+      "key": "SubMenu_ServerAdmin",
+      "source": "SERVER ADMIN",
+      "target": "ผู้ดูแลเซิร์ฟเวอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "SubMenu_ServerInfo",
+      "source": "SERVER INFO",
+      "target": "ข้อมูลเซิร์ฟเวอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Submenu_ServerList",
+      "source": "SERVER LIST",
+      "target": "รายชื่อเซิร์ฟเวอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_ServerList_ManageServer_ServerNickname",
+      "source": "SERVER NICKNAME",
+      "target": "ชื่อเล่นเซิร์ฟเวอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "ServerInfo_ServerOwner",
+      "source": "SERVER OWNER",
+      "target": "เจ้าของเซิร์ฟเวอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_ServerSettings",
+      "source": "SERVER SETTINGS",
+      "target": "ตั้งค่าเซิร์ฟเวอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "ServerInfo_ServerURL",
+      "source": "SERVER URL",
+      "target": "URL เซิร์ฟเวอร์",
+      "status": "reviewed"
+    },
+    {
+      "key": "SubMenu_ServerSessionManagement",
+      "source": "SESSION MANAGEMENT",
+      "target": "จัดการเซสชัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "ServerAdmin_SetPassword",
+      "source": "SET PASSWORD",
+      "target": "ตั้งรหัสผ่าน",
+      "status": "reviewed"
+    },
+    {
+      "key": "StatusMessage_JoinSuccessful",
+      "source": "SUCCESSFULLY JOINED HOST",
+      "target": "เข้าร่วมโฮสต์สำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Error_ProtocolFailure",
+      "source": "THE MATCH YOU ARE TRYING TO JOIN HAS INCOMPATIBLE DATA",
+      "target": "ห้องที่คุณพยายามเข้าร่วมมีข้อมูลไม่เข้ากัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Error_ServerOutdated",
+      "source": "THE MATCH YOU ARE TRYING TO JOIN IS RUNNING AN INCOMPATIBLE VERSION OF THE GAME",
+      "target": "ห้องที่คุณพยายามเข้าร่วมใช้เวอร์ชันเกมที่ไม่เข้ากัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Error_ClientOutdated",
+      "source": "THE MATCH YOU ARE TRYING TO JOIN IS RUNNING AN INCOMPATIBLE VERSION OF THE GAME.  PLEASE TRY UPDATING YOUR GAME VERSION",
+      "target": "ห้องที่คุณพยายามเข้าร่วมใช้เวอร์ชันเกมที่ไม่เข้ากัน โปรดลองอัปเดตเกมของคุณ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_ServerList_CanNotJoin_Tooltip",
+      "source": "THIS DEDICATED SERVER IS RUNNING A GLITCHWALKERS GAME SESSION. YOU WILL BE UNABLE TO JOIN THIS GAME SESSION AS YOU DO NOT OWN THE GLITCHWALKERS CONTENT",
+      "target": "เซิร์ฟเวอร์เฉพาะนี้กำลังเล่นเนื้อหา GLITCHWALKERS คุณไม่สามารถเข้าร่วมได้เนื่องจากยังไม่มีเนื้อหา GLITCHWALKERS",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_ServerList_CanNotJoin_Tooltip_MT",
+      "source": "THIS DEDICATED SERVER IS RUNNING A MEGATECH GAME SESSION. YOU WILL BE UNABLE TO JOIN THIS GAME SESSION AS YOU DO NOT OWN THE MEGATECH DLC",
+      "target": "เซิร์ฟเวอร์เฉพาะนี้กำลังเล่นเนื้อหา MEGATECH คุณไม่สามารถเข้าร่วมได้เนื่องจากยังไม่มี DLC MEGATECH",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_ServerAdmin_ManagePlayer_RemoveFromBlacklist",
+      "source": "UNBAN PLAYER",
+      "target": "ปลดแบนผู้เล่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "ServerList_NonPSNUserWarning",
+      "source": "WARNING: DEDICATED SERVERS MAY CONTAIN PLAYERS FROM OTHER PLATFORMS",
+      "target": "คำเตือน: เซิร์ฟเวอร์เฉพาะอาจมีผู้เล่นจากแพลตฟอร์มอื่นร่วมอยู่ด้วย",
+      "status": "reviewed"
+    },
+    {
+      "key": "ServerList_NonLiveUsersWarning",
+      "source": "WARNING: DEDICATED SERVERS MAY CONTAIN PLAYERS ON NON XBOX LIVE GAMING SERVICES",
+      "target": "คำเตือน: เซิร์ฟเวอร์เฉพาะอาจมีผู้เล่นที่ไม่ได้ใช้บริการ Xbox Live ร่วมอยู่ด้วย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Popout_ServerAdmin_ManagePlayer_AddToWhitelist",
+      "source": "WHITELIST PLAYER",
+      "target": "เพิ่มเข้าไวต์ลิสต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Section_WhitelistedPlayers",
+      "source": "WHITELISTED PLAYERS",
+      "target": "ผู้เล่นในไวต์ลิสต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "ServerList_ManageServerOption_LiveCanOnlyJoinPreferred",
+      "source": "XBOX LIVE USERS CAN ONLY CONNECT TO PREFERRED SERVERS",
+      "target": "ผู้ใช้ Xbox Live เชื่อมต่อได้เฉพาะเซิร์ฟเวอร์ที่แนะนำเท่านั้น",
+      "status": "reviewed"
+    },
+    {
+      "key": "Error_ConnectionFailedKicked",
+      "source": "YOU WERE KICKED FROM THE HOST SESSION",
+      "target": "คุณถูกเตะออกจากเซสชันของโฮสต์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Error_ConnectionFailed",
+      "source": "YOUR CONNECTION TO THE HOST HAS BEEN LOST",
+      "target": "การเชื่อมต่อกับโฮสต์ขาดหาย",
+      "status": "reviewed"
+    },
+    {
+      "key": "Error_ServerLostConnection",
+      "source": "YOUR NETWORK CONNECTION HAS BEEN LOST",
+      "target": "การเชื่อมต่อเครือข่ายของคุณขาดหาย",
+      "status": "reviewed"
+    }
+  ]
+}

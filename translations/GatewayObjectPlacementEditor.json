@@ -1,0 +1,41 @@
+{
+  "namespace": "GatewayObjectPlacementEditor",
+  "entries": [
+    {
+      "key": "ApplyChamberPlacementPreset",
+      "source": "Apply Preset",
+      "target": "ใช้ค่าที่ตั้งไว้",
+      "status": "reviewed"
+    },
+    {
+      "key": "ChamberPlacementCoords",
+      "source": "Chamber Placement Coordinates",
+      "target": "พิกัดวางประตูเกตเวย์",
+      "status": "reviewed"
+    },
+    {
+      "key": "ChamberPlacementRotation",
+      "source": "Chamber Placement Rotation",
+      "target": "มุมหมุนวางประตูเกตเวย์",
+      "status": "reviewed"
+    },
+    {
+      "key": "ChamberProperties",
+      "source": "Chamber Properties",
+      "target": "คุณสมบัติประตูเกตเวย์",
+      "status": "reviewed"
+    },
+    {
+      "key": "EngineProperties",
+      "source": "Engine Properties",
+      "target": "คุณสมบัติเครื่องยนต์เกตเวย์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Indicator Properties",
+      "source": "Indicator Properties",
+      "target": "คุณสมบัติตัวบ่งชี้",
+      "status": "reviewed"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "namespace": "U36_CustomGames",
+  "entries": [
+    {
+      "key": "CableSnapWarning_Title",
+      "source": "CABLE SNAP WARNING",
+      "target": "คำเตือนสายไฟตึงขาด",
+      "status": "reviewed"
+    },
+    {
+      "key": "CableSnapWarning_Tooltip",
+      "source": "IF ENABLED POWER CABLES WILL NOT SNAP WHEN OVERSTRETCHED, INSTEAD THEY WILL GIVE A WARNING AND SNAP WHEN THE ITEM BEING MOVED IS DROPPED",
+      "target": "หากเปิดใช้งาน สายไฟจะไม่ขาดทันทีเมื่อถูกดึงตึงเกินไป แต่จะแสดงคำเตือนก่อนและขาดเมื่อวางไอเทมที่กำลังเคลื่อนย้าย",
+      "status": "reviewed"
+    }
+  ]
+}

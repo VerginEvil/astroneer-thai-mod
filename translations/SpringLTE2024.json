@@ -1,0 +1,83 @@
+{
+  "namespace": "SpringLTE2024",
+  "entries": [
+    {
+      "key": "Description_Spring_Lore4",
+      "source": "\"I don't like to complain, but the oncoming weather is doing my joints no favors. Something big is on its way.\" -- Dr. Lady",
+      "target": "“ฉันไม่อยากจะบ่นหรอกนะ แต่อากาศที่กำลังเปลี่ยนไปนี่ไม่เป็นมิตรกับข้อต่อของฉันเลย เหมือนจะมีเรื่องใหญ่กำลังมา” -- ดร. Lady",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Spring_Lore3",
+      "source": "\"This blustery day would be perfect for tea. If only I could still drink it. Or anything for that matter.\" -- Beatrice",
+      "target": "“วันลมแรงแบบนี้น่าจิบน้ำชาที่สุดเลย เสียดายที่ฉันดื่มมันไม่ได้อีกแล้ว หรือดื่มอะไรไม่ได้เลยด้วยซ้ำ” -- Beatrice",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_AllCaps_Spring_EventItem1",
+      "source": "</-/4|\\|4>",
+      "target": "</-/4|\\|4>",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Spring_EventItem1",
+      "source": "</-/4|\\|4>",
+      "target": "</-/4|\\|4>",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Spring_Lore1",
+      "source": "Data Circuit Model B 1/5",
+      "target": "วงจรข้อมูล รุ่น B 1/5",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Spring_Lore2",
+      "source": "Data Circuit Model B 2/5",
+      "target": "วงจรข้อมูล รุ่น B 2/5",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Spring_Lore3",
+      "source": "Data Circuit Model B 3/5",
+      "target": "วงจรข้อมูล รุ่น B 3/5",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Spring_Lore4",
+      "source": "Data Circuit Model B 4/5",
+      "target": "วงจรข้อมูล รุ่น B 4/5",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Spring_Lore5",
+      "source": "Data Circuit Model B 5/5",
+      "target": "วงจรข้อมูล รุ่น B 5/5",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Spring_Lore2",
+      "source": "“//RUNTIME ERROR// Failure Condition: Sync data corrupted. Emergency Virtual Avatar OFFLINE. Please contact Support. Code: #578929-B\" -- EVA",
+      "target": "“//RUNTIME ERROR// เงื่อนไขล้มเหลว: ข้อมูลซิงก์เสียหาย อวาตาร์เสมือนฉุกเฉินออฟไลน์ โปรดติดต่อฝ่ายสนับสนุน รหัส: #578929-B\" -- EVA",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Spring_Lore1",
+      "source": "“Hold the horn. Simulation’s undoing all my patches, like it knows what I’m gonna do before I do it. Like maybe it’s... doin’ stuff all on its own?” -- Frank",
+      "target": "“เดี๋ยวก่อนนะ ระบบจำลองกำลังย้อนคืนแพตช์ทั้งหมดของฉัน เหมือนมันรู้ว่าฉันจะทำอะไรก่อนที่ฉันจะลงมือเสียอีก เหมือนกับว่ามัน... ทำอะไร ๆ ได้เองอย่างนั้นแหละ?” -- Frank",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Spring_Lore5",
+      "source": "“My snail's shell started looking all flickery and now... My only friend is just gone.” -- Unknown",
+      "target": "“เปลือกหอยทากของฉันเริ่มกะพริบแปลก ๆ แล้วจู่ ๆ... เพื่อนเพียงคนเดียวของฉันก็หายไปเลย” -- ไม่ทราบชื่อ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Description_Spring_EventItem1",
+      "source": "“M’kay, I’ve had it up to here. Someone’s gotta fix all this glitch business, and it might as well be ol’ Franky. Break’s over. Back to work!” -- Frank",
+      "target": "“เอาล่ะ ฉันหมดความอดทนแล้ว ต้องมีคนแก้เรื่องกลิตช์พวกนี้ให้จบ ๆ และคนนั้นก็คงหนีไม่พ้นลุง Franky คนนี้นี่แหละ หมดเวลาพักแล้ว กลับไปทำงาน!” -- Frank",
+      "status": "reviewed"
+    }
+  ]
+}

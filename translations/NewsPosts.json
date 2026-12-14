@@ -1,0 +1,77 @@
+{
+  "namespace": "NewsPosts",
+  "entries": [
+    {
+      "key": "News_Event_WinterLTE_FoundonGlacio",
+      "source": "(Found on Glacio)",
+      "target": "(พบได้บนกลาซิโอ)",
+      "status": "reviewed"
+    },
+    {
+      "key": "News_Event_WinterLTE_PrintableSmallPrinter",
+      "source": "(Printable from Small Printer)",
+      "target": "(พิมพ์ได้จากเครื่องพิมพ์ขนาดเล็ก)",
+      "status": "reviewed"
+    },
+    {
+      "key": "News_Event_WinterLTE_Copy1",
+      "source": "Container wrecks have been spotted on Sylva, Desolo, Calidor, and Glacio surrounded by various toys and debris. Production-minded Astroneers can create fresh toys via the Small Printer using Scrap and other resources. \n\nTo get started, print the EXO Request Platform. You can unlock this blueprint on the third page of your Research Catalog and print it with the Medium Printer using 2 pieces of Resin and 1 piece of Ceramic, which is refined from smelting raw Clay. You can find both raw resources on the surface of any planet or extract them using the Soil Centrifuge. ",
+      "target": "พบซากตู้คอนเทนเนอร์บนซิลวา เดโซโล คาลิดอร์ และกลาซิโอ โดยมีของเล่นและเศษซากกระจายอยู่รอบ ๆ แอสโทรเนียร์สายผลิตสามารถสร้างของเล่นใหม่ได้จากเครื่องพิมพ์ขนาดเล็กโดยใช้เศษวัสดุและทรัพยากรอื่น ๆ\n\nในการเริ่มต้น ให้พิมพ์แพลตฟอร์มคำร้อง EXO โดยคุณสามารถปลดล็อกพิมพ์เขียวนี้ได้ในหน้าสามของแค็ตตาล็อกวิจัย แล้วพิมพ์ด้วยเครื่องพิมพ์ขนาดกลางโดยใช้เรซิน 2 ชิ้น และเซรามิก 1 ชิ้น ซึ่งหลอมได้จากดินเหนียวดิบ คุณสามารถหาทรัพยากรดิบทั้งสองชนิดนี้ได้บนพื้นผิวของดาวทุกดวง หรือสกัดโดยใช้เครื่องปั่นแยกดิน ",
+      "status": "reviewed"
+    },
+    {
+      "key": "News_Event_LTE_previous_years",
+      "source": "Contains cosmetics rewarded from previous years: ",
+      "target": "ประกอบด้วยของตกแต่งรางวัลจากปีก่อนหน้า: ",
+      "status": "reviewed"
+    },
+    {
+      "key": "News_Event_WinterLTE_Title_rewards",
+      "source": "EXO Dynamics rewards packages received with: ",
+      "target": "แพ็กเกจรางวัลจาก EXO Dynamics ที่จะได้รับ: ",
+      "status": "reviewed"
+    },
+    {
+      "key": "News_Event_WinterLTE_Copy2",
+      "source": "EXO Dynamics supplies useful items and resources along the way to boost your recovery or production efforts. Randomized recurring rewards are available after completing the main event including:",
+      "target": "EXO Dynamics จะส่งมอบไอเทมและทรัพยากรที่มีประโยชน์ให้ตลอดทางเพื่อช่วยสนับสนุนภารกิจเก็บกู้หรือการผลิตของคุณ นอกจากนี้ยังมีรางวัลสุ่มต่อเนื่องให้รับหลังจบอีเวนต์หลัก ได้แก่:",
+      "status": "reviewed"
+    },
+    {
+      "key": "News_Event_WinterLTE_Copy3",
+      "source": "Multi-colored lights return to adorn the tether lines of intrepid Astroneers! Use them as decorations, in support of your construction projects, or simply enjoy their merry glow.",
+      "target": "ไฟประดับหลากสีสันกลับมาตกแต่งสายเชื่อมออกซิเจนของแอสโทรเนียร์ผู้กล้าอีกครั้ง! ใช้ประดับตกแต่ง ช่วยส่องสว่างในโครงการก่อสร้าง หรือแค่ชมแสงไฟอันรื่นเริงก็เพลินตาแล้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "News_Event_WinterLTE_Title_Points",
+      "source": "Packaged toys are worth different point amounts when shipped: ",
+      "target": "ของเล่นที่แพ็กแล้วแต่ละชิ้นมีแต้มต่างกันเมื่อส่งออก: ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Small_Power_Items",
+      "source": "Small Power Items",
+      "target": "ไอเทมพลังงานขนาดเล็ก",
+      "status": "reviewed"
+    },
+    {
+      "key": "Name_Tether_Toppers",
+      "source": "Tether Toppers",
+      "target": "หัวประดับสายเชื่อมออกซิเจน",
+      "status": "reviewed"
+    },
+    {
+      "key": "News_Event_Availability",
+      "source": "This event will be available from",
+      "target": "อีเวนต์นี้จะเปิดให้ร่วมสนุกตั้งแต่",
+      "status": "reviewed"
+    },
+    {
+      "key": "News_Event_CustomGameConfig",
+      "source": "Use Custom Game [#00000] to start your adventure on planet Glacio!",
+      "target": "ใช้เกมกำหนดเอง [#00000] เพื่อเริ่มต้นการผจญภัยของคุณบนดาวกลาซิโอ!",
+      "status": "reviewed"
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "namespace": "U36_Anchor",
+  "entries": [
+    {
+      "key": "Item_Description_DLSConstructionAnchor",
+      "source": "A deployable Megastructure construction kit. ",
+      "target": "ชุดอุปกรณ์ก่อสร้างสิ่งปลูกสร้างขนาดยักษ์แบบกางได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Description_OrbitalPlatformConstructionAnchor",
+      "source": "A deployable Megastructure construction kit. Must be deployed on the same planet as the the DLS.",
+      "target": "ชุดอุปกรณ์ก่อสร้างสิ่งปลูกสร้างขนาดยักษ์แบบกางได้ ต้องกางบนดาวเคราะห์ดวงเดียวกับ DLS",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_BiodomeConstructionAnchor",
+      "source": "BIODOME CONSTRUCTION ANCHOR ",
+      "target": "เสาหลักก่อสร้างไบโอโดม",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_BiodomeConstructionAnchor",
+      "source": "Biodome Construction Anchor",
+      "target": "เสาหลักก่อสร้างไบโอโดม",
+      "status": "reviewed"
+    },
+    {
+      "key": "TooltipName_AnchorDeploymentControPanel_ActivationButton",
+      "source": "Construction Anchor Deployment Button",
+      "target": "ปุ่มกางเสาหลักก่อสร้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "TooltipName_AnchorDeploymentControPanel_SafetyToggle",
+      "source": "Construction Anchor Deployment Safety Toggle",
+      "target": "สวิตช์นิรภัยการกางเสาหลักก่อสร้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_DLSConstructionAnchor",
+      "source": "DLS CONSTRUCTION ANCHOR ",
+      "target": "เสาหลักก่อสร้าง DLS",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_DLSConstructionAnchor",
+      "source": "DLS Construction Anchor",
+      "target": "เสาหลักก่อสร้าง DLS",
+      "status": "reviewed"
+    },
+    {
+      "key": "TooltipSubtitle_AnchorDeploymentControPanel_ActivationButtonActivated",
+      "source": "Deploying...",
+      "target": "กำลังกางโครงสร้าง...",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_IntermodalTerminalConstructionAnchor",
+      "source": "INTERMODAL TERMINAL CONSTRUCTION ANCHOR ",
+      "target": "เสาหลักก่อสร้างสถานีขนส่งเชื่อมระบบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_IntermodalTerminalConstructionAnchor",
+      "source": "Intermodal Terminal Construction Anchor",
+      "target": "เสาหลักก่อสร้างสถานีขนส่งเชื่อมระบบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_MuseumConstructionAnchor",
+      "source": "MUSEUM CONSTRUCTION ANCHOR",
+      "target": "เสาหลักก่อสร้างพิพิธภัณฑ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_MuseumConstructionAnchor",
+      "source": "Museum Construction Anchor",
+      "target": "เสาหลักก่อสร้างพิพิธภัณฑ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_AllCaps_OrbitalPlatformConstructionAnchor",
+      "source": "ORBITAL PLATFORM CONSTRUCTION ANCHOR ",
+      "target": "เสาหลักก่อสร้างแพลตฟอร์มวงโคจร",
+      "status": "reviewed"
+    },
+    {
+      "key": "Item_Name_OrbitalPlatformConstructionAnchor",
+      "source": "Orbital Platform Construction Anchor",
+      "target": "เสาหลักก่อสร้างแพลตฟอร์มวงโคจร",
+      "status": "reviewed"
+    },
+    {
+      "key": "TooltipDescription_AnchorDeploymentControlPanel_ActivationButton",
+      "source": "Press to deploy the Construction Anchor",
+      "target": "กดเพื่อกางเสาหลักก่อสร้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "TooltipSubtitle_AnchorDeploymentControPanel_ActivationButtonUnactivated",
+      "source": "Ready for deployment",
+      "target": "พร้อมกางโครงสร้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "TooltipSubtitle_AnchorDeploymentControPanel_SafetyToggleOff",
+      "source": "Safety Off ",
+      "target": "ปิดระบบนิรภัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "TooltipSubtitle_AnchorDeploymentControPanel_SafetyToggleOn",
+      "source": "Safety On",
+      "target": "เปิดระบบนิรภัย",
+      "status": "reviewed"
+    },
+    {
+      "key": "TooltipDescription_AnchorDeploymentControPanel_SafetyOn",
+      "source": "Toggle to disable the Construction Anchor Deployment Safety",
+      "target": "สลับเพื่อปิดระบบนิรภัยการกางเสาหลักก่อสร้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "TooltipDescription_AnchorDeploymentControPanel_SafetyOff",
+      "source": "Toggle to enable the Construction Anchor Deployment Safety",
+      "target": "สลับเพื่อเปิดระบบนิรภัยการกางเสาหลักก่อสร้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "TooltipDescription_AnchorDeploymentControPanel_GenericWarning",
+      "source": "WARNING: Deploying the Contruction Anchor will perform destructive terrain changes. Choose deployment zone carefully. ",
+      "target": "คำเตือน: การกางเสาหลักก่อสร้างจะปรับเปลี่ยนทำลายภูมิประเทศอย่างถาวร โปรดเลือกพื้นที่อย่างระมัดระวัง",
+      "status": "reviewed"
+    }
+  ]
+}

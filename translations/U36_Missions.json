@@ -1,0 +1,611 @@
+{
+  "namespace": "U36_Missions",
+  "entries": [
+    {
+      "key": "MissionData_Description_Museum001 ",
+      "source": "\"Would you like to know more about the Museum?  \nSELECT>>YES \n\nI can help with that! Please print the Museum Stage 1 to begin your tour! Beepy Fact: Museums are special! You can only have one at a time!\"",
+      "target": "\"ต้องการทราบข้อมูลเพิ่มเติมเกี่ยวกับพิพิธภัณฑ์หรือไม่?  \nเลือก>>ใช่ \n\nฉันช่วยได้! โปรดพิมพ์พิพิธภัณฑ์ ขั้นที่ 1 เพื่อเริ่มการเยี่ยมชม! เกร็ดความรู้จาก Beepy: พิพิธภัณฑ์นั้นพิเศษมาก! คุณสร้างได้ครั้งละหนึ่งแห่งเท่านั้น!\"",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_TitleWreck003",
+      "source": "Anchors Away",
+      "target": "ถอนสมอออกเดินทาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_TitleLogisticsComplex003",
+      "source": "Auto Pilot",
+      "target": "นำร่องอัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_Description_Biodome003-1",
+      "source": "Automation makes farming better than ever, and by printing the upgraded Biodome Stage 3 unit, you'll gain a whole new suite of set-it-and-forget-it options for all your plant-related needs!",
+      "target": "ระบบอัตโนมัติทำให้การทำฟาร์มดีขึ้นกว่าที่เคย และเมื่อพิมพ์ยูนิตไบโอโดม ขั้นที่ 3 ที่อัปเกรดแล้ว คุณจะได้ชุดคำสั่งอัตโนมัติใหม่ครบครันสำหรับทุกความต้องการด้านพืชพรรณ!",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_TitleWreck004",
+      "source": "Breaking Ground",
+      "target": "เปิดหน้าดินก่อสร้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveWreck003_3",
+      "source": "Call the Construction Anchor to the Construction Anchor Landing Pad",
+      "target": "เรียกเสาหลักก่อสร้างมายังลานลงจอดเสาหลักก่อสร้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_TitleMegaFinal001",
+      "source": "Cert Complete",
+      "target": "รับรองผลสำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveWreck001",
+      "source": "Claim Distribution Launcher System Anchor",
+      "target": "รับเสาหลักระบบปล่อยกระจายโครงสร้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_TitleMuseum001-1",
+      "source": "Collections Plan",
+      "target": "แผนจัดหาคอลเลกชัน",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_Objective_Museum002-1_3",
+      "source": "Complete a Display Case collection",
+      "target": "รวบรวมคอลเลกชันตู้จัดแสดงให้ครบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveOrbitalPlatform004",
+      "source": "Complete the upgrade to Stage 2 of the Orbital Platform",
+      "target": "อัปเกรดแพลตฟอร์มวงโคจรเป็นขั้นที่ 2 ให้สำเร็จ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_Description_MegaFinal002",
+      "source": "Congratulations, [AstroneerName]! The Interplanetary Megastructure Initiative Training Module certification will be added to your Mind File data.\n\nThank you for allowing me to assist you in your training. Remember: Your contributions matter! EXO Dynamics: Together, we can rebuild our future!\n\nWas this helpful to you?\nSELECT>>ERROR:FILE MISSING ",
+      "target": "ยินดีด้วย [AstroneerName]! ใบรับรองหลักสูตรฝึกอบรมโครงการเมกะสตรักเจอร์ระหว่างดาวจะถูกเพิ่มลงในข้อมูลไฟล์จิตใจของคุณ\n\nขอบคุณที่ให้ฉันช่วยดูแลการฝึกอบรมของคุณ โปรดจำไว้ว่า: ทุกผลงานของคุณมีความหมาย! EXO Dynamics: ร่วมกันเราสร้างอนาคตใหม่ได้!\n\nข้อมูลนี้เป็นประโยชน์กับคุณหรือไม่?\nเลือก>>ข้อผิดพลาด: ไม่พบไฟล์ ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_TitleOrbitalPlatform001",
+      "source": "Constellation Prize",
+      "target": "รางวัลหมู่ดาว",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_TitleMuseum002",
+      "source": "Curation Station",
+      "target": "สถานีภัณฑารักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "ObjectiveWreck001",
+      "source": "Deploy Mega-Printer Platform",
+      "target": "ติดตั้งแพลตฟอร์มเครื่องพิมพ์ยักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveWreck004_1",
+      "source": "Deploy a Construction Anchor ",
+      "target": "ติดตั้งเสาหลักก่อสร้าง ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveWreck003_2",
+      "source": "Deploy a Construction Anchor Landing Pad ",
+      "target": "ติดตั้งลานลงจอดเสาหลักก่อสร้าง ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveOrbitalPlatform001_2",
+      "source": "Deploy the Orbital Platform Anchor",
+      "target": "ติดตั้งเสาหลักแพลตฟอร์มวงโคจร",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_Description_Biodome002-1",
+      "source": "Did you know the Biodome Stage 2 unit comes equipped with a Mega-Grow Light?\n\nLight is just one of the many resources that can help flora grow! If you're struggling to see results in your farming, remember: plants respond to light, polite conversation, and dancing. A happy plant is a harvest-ready plant! ",
+      "target": "รู้หรือไม่ว่ายูนิตไบโอโดม ขั้นที่ 2 มาพร้อมไฟเร่งโตขนาดยักษ์ในตัว?\n\nแสงเป็นเพียงหนึ่งในทรัพยากรมากมายที่ช่วยให้พืชเติบโต! หากคุณยังไม่เห็นผลลัพธ์ในการเพาะปลูก จำไว้ว่า: พืชตอบสนองต่อแสง การพูดคุยอย่างสุภาพ และการเต้นรำ พืชที่มีความสุขคือพืชที่พร้อมเก็บเกี่ยว! ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_Description_Wreck001_1 ",
+      "source": "Did you know the Mega-Printer Drones will print the Distribution Launcher System for you? It’s true! To print the Distribution Launcher System, please attach the necessary resources to the Mega-Printer Platform for the Mega-Printer Drones to utilize.",
+      "target": "รู้หรือไม่ว่าโดรนเครื่องพิมพ์ยักษ์จะพิมพ์ระบบปล่อยกระจายโครงสร้างให้คุณได้? เรื่องจริงนะ! หากต้องการพิมพ์ระบบปล่อยกระจายโครงสร้าง โปรดนำทรัพยากรที่จำเป็นมาติดบนแพลตฟอร์มเครื่องพิมพ์ยักษ์เพื่อให้โดรนเครื่องพิมพ์ยักษ์นำไปใช้งาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_TitleLogisticsComplex001 ",
+      "source": "Distribution Solutions",
+      "target": "โซลูชันการกระจายสินค้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveMuseum001-1_2",
+      "source": "Donate a Byte ",
+      "target": "บริจาคไบต์ ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveMuseum001-1_1",
+      "source": "Donate a Resource Nugget",
+      "target": "บริจาคก้อนทรัพยากร",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveMuseum001-1_4",
+      "source": "Donate a Seed",
+      "target": "บริจาคเมล็ดพันธุ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveMuseum001-1_3",
+      "source": "Donate a Unit of Power",
+      "target": "บริจาคหน่วยพลังงาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_Description_Museum001-2",
+      "source": "Donating donations to the different donation centers is daunting! Why not focus on one of the Museum's needs? Let's hit a milestone! This training assistant will cheer you on! Yay! ",
+      "target": "การบริจาคให้ศูนย์รับบริจาคหลายแห่งพร้อมกันอาจดูท้าทาย! ลองโฟกัสที่ความต้องการด้านใดด้านหนึ่งของพิพิธภัณฑ์ดูไหม? มาพิชิตเป้าหมายหลักแรกกันเถอะ! ผู้ช่วยฝึกอบรมคนนี้จะคอยเชียร์คุณเอง! เย้! ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_TitleMuseum001-3",
+      "source": "Donation Drive",
+      "target": "มหกรรมรับบริจาค",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_TitleMegaFinal002",
+      "source": "Dream Big",
+      "target": "ฝันให้ใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_TitleMuseum002-1",
+      "source": "Exhibit A",
+      "target": "นิทรรศการ A",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_TitleMuseum001-2",
+      "source": "Fun-dable",
+      "target": "ทุนสร้างสุข",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveOrbitalPlatform001_1",
+      "source": "Get the Orbital Platform Anchor from the DLS",
+      "target": "รับเสาหลักแพลตฟอร์มวงโคจรจาก DLS",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_TitleBiodome002",
+      "source": "Growth Chart",
+      "target": "กราฟการเติบโต",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveBiodome001-2",
+      "source": "Harvest a plant before it wilts",
+      "target": "เก็บเกี่ยวพืชก่อนที่มันจะเหี่ยวเฉา",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_Description_Museum002",
+      "source": "Hi again! It's me, Beepy! \n\nIt looks like you're ready to expand the Museum. Nice work! Please print the Museum Stage 2 to continue with this module. ",
+      "target": "สวัสดีอีกครั้ง! ฉันเอง Beepy! \n\nดูเหมือนคุณจะพร้อมขยายพิพิธภัณฑ์แล้ว เยี่ยมมาก! โปรดพิมพ์พิพิธภัณฑ์ ขั้นที่ 2 เพื่อดำเนินการต่อในหลักสูตรนี้ ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveMuseum001-2",
+      "source": "Hit a milestone for any resource donation",
+      "target": "บรรลุเป้าหมายการบริจาคทรัพยากรประเภทใดก็ได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveMuseum001-3_3",
+      "source": "Hit the Final Byte Donation Milestone",
+      "target": "บรรลุเป้าหมายการบริจาคไบต์ขั้นสุดท้าย",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveMuseum001-3_2",
+      "source": "Hit the Final Power Donation Milestone",
+      "target": "บรรลุเป้าหมายการบริจาคพลังงานขั้นสุดท้าย",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveMuseum001-3_1",
+      "source": "Hit the Final Resource Donation Milestone",
+      "target": "บรรลุเป้าหมายการบริจาคทรัพยากรขั้นสุดท้าย",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveMuseum001-3_4",
+      "source": "Hit the Final Seed Donation Milestone",
+      "target": "บรรลุเป้าหมายการบริจาคเมล็ดพันธุ์ขั้นสุดท้าย",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_TitleBiodome001-1",
+      "source": "I Beg Your Garden",
+      "target": "ขออภัยในความสวน",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_Description_Wreck004",
+      "source": "I see that you have successfully sent a Megastructure Construction Anchor to a Construction Anchor Landing Pad location. Would you like assistance completing this part of the module? \nSELECT>>YES\n\nNo Problem! Please deploy the Construction Anchor in a pleasing location. Then print your desired Megastructure using the Mega-Printer Drones.",
+      "target": "ฉันเห็นว่าคุณส่งเสาหลักก่อสร้างเมกะสตรักเจอร์ไปยังตำแหน่งลานลงจอดเสาหลักก่อสร้างสำเร็จแล้ว ต้องการความช่วยเหลือในการทำบทเรียนนี้ให้สมบูรณ์หรือไม่? \nเลือก>>ใช่\n\nไม่มีปัญหา! โปรดติดตั้งเสาหลักก่อสร้างในจุดที่ถูกใจ จากนั้นพิมพ์เมกะสตรักเจอร์ที่ต้องการโดยใช้โดรนเครื่องพิมพ์ยักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_Description_LogisticsComplex002",
+      "source": "I see you've acquired an Intermodal Terminal! Intermodal Terminals connect to other Intermodal Terminals. To send cargo between planets, please build another Intermodal Terminal on a different planet. ",
+      "target": "เห็นว่าคุณมีเทอร์มินัลขนส่งต่อเนื่องแล้ว! เทอร์มินัลขนส่งต่อเนื่องจะเชื่อมต่อกับเทอร์มินัลขนส่งต่อเนื่องแห่งอื่น หากต้องการส่งสินค้าระหว่างดาวเคราะห์ โปรดสร้างเทอร์มินัลขนส่งต่อเนื่องอีกแห่งบนดาวดวงอื่น ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_Description_Biodome001",
+      "source": "In this section of the module, you'll be learning all about the advancements in space farming!\n\nTo start, please print a Biodome and choose an adequate location for it to reside. Did you know you can have one Biodome per planet in this system? ",
+      "target": "ในบทเรียนส่วนนี้ คุณจะได้เรียนรู้ทุกอย่างเกี่ยวกับความก้าวหน้าในการทำฟาร์มอวกาศ!\n\nเริ่มต้นด้วยการพิมพ์ไบโอโดมและเลือกทำเลที่เหมาะสมสำหรับตั้งฐาน รู้หรือไม่ว่าคุณสามารถมีไบโอโดมได้แห่งละหนึ่งหลังต่อดาวเคราะห์ในระบบนี้? ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_Description_LogisticsComplex001 ",
+      "source": "It appears that you've unlocked the next part of the module! Are you ready to build your Intermodal Terminal?\n\nGetting things from here to there can be a logistical nightmare! The Intermodal Terminal serves as a hub where cargo can be transferred to shuttles for interplanetary delivery. Please note: You may only build one Intermodal Terminal per planet.",
+      "target": "ดูเหมือนคุณจะปลดล็อกบทเรียนถัดไปแล้ว! พร้อมที่จะสร้างเทอร์มินัลขนส่งต่อเนื่องหรือยัง?\n\nการขนส่งของจากจุดหนึ่งไปอีกจุดอาจเป็นฝันร้ายด้านโลจิสติกส์! เทอร์มินัลขนส่งต่อเนื่องทำหน้าที่เป็นศูนย์กลางสำหรับถ่ายโอนสินค้าขึ้นกระสวยอวกาศเพื่อจัดส่งข้ามดาว หมายเหตุ: คุณสร้างเทอร์มินัลขนส่งต่อเนื่องได้เพียงแห่งเดียวต่อดาวเคราะห์หนึ่งดวง",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_Description_OrbitalPlatform002",
+      "source": "It looks like you're ready to print the Orbital Platform Stage 1 Package. Would you like my assistance with that?\nSELECT>>ERROR//Missing Data\n\nYou've got it covered? That's great!",
+      "target": "ดูเหมือนคุณจะพร้อมพิมพ์แพ็กเกจแพลตฟอร์มวงโคจร ขั้นที่ 1 แล้ว ต้องการให้ฉันช่วยเรื่องนั้นไหม?\nเลือก>>ข้อผิดพลาด//ไม่พบข้อมูล\n\nจัดการเองได้เรียบร้อยแล้วเหรอ? ยอดเยี่ยมเลย!",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_Description_Wreck003",
+      "source": "It looks like you're trying to launch a Construction Anchor without a Construction Anchor Landing Pad.\n \nPlease deploy a Construction Anchor Landing Pad at your desired location for your chosen Megastructure. Once you've set up a Construction Anchor Landing Pad, you may deploy your chosen Construction Anchor to that location! ",
+      "target": "ดูเหมือนคุณกำลังพยายามยิงส่งเสาหลักก่อสร้างโดยยังไม่มีลานลงจอดเสาหลักก่อสร้าง\n \nโปรดติดตั้งลานลงจอดเสาหลักก่อสร้าง ณ ตำแหน่งที่ต้องการสำหรับเมกะสตรักเจอร์ที่คุณเลือก เมื่อตั้งค่าลานลงจอดเสาหลักก่อสร้างแล้ว คุณจึงจะส่งเสาหลักก่อสร้างไปยังจุดนั้นได้! ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveMegaFinal001",
+      "source": "It looks like you've completed the Interplanetary Megastructure Initiative Training Module! \n\nPlease retrieve the celebration reward from your Launch Pad so we may commemorate this achievement.",
+      "target": "ดูเหมือนคุณจะจบหลักสูตรฝึกอบรมโครงการเมกะสตรักเจอร์ระหว่างดาวแล้ว! \n\nโปรดรับรางวัลฉลองความสำเร็จจากลานปล่อยยานของคุณเพื่อเป็นที่ระลึกในความสำเร็จครั้งนี้",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_Description_Museum001-3",
+      "source": "It looks like you've got donations down, but there are many more milestones still to hit! Give it all you've got!\n\nDid you know Museums provide helpful boosts once you've completed all the donation milestones? It's true! Those boosts also scale if you continue donating once the milestone is complete! \n\nDid you find this information useful?\nSELECT>>YES ",
+      "target": "ดูเหมือนคุณจะเข้าใจระบบบริจาคแล้ว แต่ยังมีเป้าหมายให้พิชิตอีกเพียบ! ใส่ให้เต็มที่เลย!\n\nรู้หรือไม่ว่าพิพิธภัณฑ์จะมอบโบนัสเสริมพลังที่เป็นประโยชน์เมื่อคุณบรรลุเป้าหมายการบริจาคทั้งหมด? เรื่องจริงนะ! และโบนัสเหล่านั้นยังแรงขึ้นอีกหากคุณบริจาคต่อเนื่องหลังจบเป้าหมายแล้ว! \n\nข้อมูลนี้เป็นประโยชน์หรือไม่?\nเลือก>>ใช่ ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_Description_Wreck002",
+      "source": "It looks like your DLS is ready for use! Please choose a Construction Anchor and load it into the Distribution Launcher. ",
+      "target": "ดูเหมือน DLS ของคุณจะพร้อมใช้งานแล้ว! โปรดเลือกเสาหลักก่อสร้างแล้วบรรจุเข้าไปในเครื่องปล่อยกระจายโครงสร้าง ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_Description_Museum002-1",
+      "source": "It's time to set up an exhibit. Please print a Display Case and curate your first Museum display. Your Museum Stage 2 Unit comes preloaded with a Megastructure Component Printer for all your Display Case needs!  ",
+      "target": "ได้เวลาจัดนิทรรศการแล้ว โปรดพิมพ์ตู้จัดแสดงและคัดสรรสิ่งของเข้าแสดงชิ้นแรกของคุณ ยูนิตพิพิธภัณฑ์ ขั้นที่ 2 มาพร้อมเครื่องพิมพ์ชิ้นส่วนเมกะสตรักเจอร์ในตัวสำหรับทุกความต้องการเรื่องตู้จัดแสดง!  ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_TitleWreck001",
+      "source": "Large Scale Learning",
+      "target": "เรียนรู้ระดับยักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_TitleBiodome003",
+      "source": "Largest Harvest",
+      "target": "เก็บเกี่ยวครั้งใหญ่",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_TitleLogisticsComplex002",
+      "source": "Last-Mile Delivery",
+      "target": "จัดส่งถึงปลายทาง",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveLogisticsComplex003_2",
+      "source": "Launch a shuttle using automation rules",
+      "target": "ปล่อยกระสวยอวกาศโดยใช้กฎอัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveOrbitalPlatform003_2",
+      "source": "Launch the Orbital Platform Package to your chosen planet",
+      "target": "ปล่อยแพ็กเกจแพลตฟอร์มวงโคจรไปยังดาวเคราะห์ที่เลือก",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_TitleBiodome001",
+      "source": "Leaf of Faith",
+      "target": "ก้าวแรกแห่งพฤกษา",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_TitleBiodome002-1",
+      "source": "Light Bloomer",
+      "target": "บานสะพรั่งรับแสง",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveWreck002",
+      "source": "Load a Construction Anchor into the DLS ",
+      "target": "บรรจุเสาหลักก่อสร้างลงใน DLS ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveOrbitalPlatform003_1",
+      "source": "Load the Orbital Platform Package into the DLS",
+      "target": "บรรจุแพ็กเกจแพลตฟอร์มวงโคจรลงใน DLS",
+      "status": "reviewed"
+    },
+    {
+      "key": "Megatech_Thankyou_Title",
+      "source": "MEGATECH",
+      "target": "MEGATECH",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_TitleMuseum001 ",
+      "source": "On Display",
+      "target": "จัดแสดงสู่สายตา",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_Description_Biodome003",
+      "source": "On a scale of 1-10, you are doing exceptionally well! Would you like to pursue the next upgrade?",
+      "target": "ถ้าเต็ม 10 คุณทำได้ยอดเยี่ยมระดับทะลุปรอทเลยล่ะ! ต้องการลุยการอัปเกรดขั้นถัดไปต่อไหม?",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_TitleOrbitalPlatform003",
+      "source": "Out of This World",
+      "target": "หลุดพ้นขอบฟ้า",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_TitleOrbitalPlatform002",
+      "source": "Phone Drone",
+      "target": "โทรเรียกโดรน",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_Objective_Museum002-1_2",
+      "source": "Place a Display Case on a Display Case Platform",
+      "target": "วางตู้จัดแสดงบนแพลตฟอร์มตู้จัดแสดง",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveBiodome001-1",
+      "source": "Plant a seed in the Biodome",
+      "target": "ปลูกเมล็ดพันธุ์ในไบโอโดม",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveBiodome002-1",
+      "source": "Plant a seed in the Biodome under the Mega-Grow Light.",
+      "target": "ปลูกเมล็ดพันธุ์ในไบโอโดมใต้ไฟเร่งโตขนาดยักษ์",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveBiodome002",
+      "source": "Print Biodome Stage 2 Package",
+      "target": "พิมพ์แพ็กเกจไบโอโดม ขั้นที่ 2",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveBiodome003",
+      "source": "Print Biodome Stage 3 Package",
+      "target": "พิมพ์แพ็กเกจไบโอโดม ขั้นที่ 3",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_Objective_Museum002-1_1",
+      "source": "Print Display Case Platform",
+      "target": "พิมพ์แพลตฟอร์มตู้จัดแสดง",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveWreck001_1 ",
+      "source": "Print Distribution Launcher System",
+      "target": "พิมพ์ระบบปล่อยกระจายโครงสร้าง",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_Objective_Museum001 ",
+      "source": "Print Museum Stage 1",
+      "target": "พิมพ์พิพิธภัณฑ์ ขั้นที่ 1",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveMuseum001 ",
+      "source": "Print Museum Stage 1 Package",
+      "target": "พิมพ์แพ็กเกจพิพิธภัณฑ์ ขั้นที่ 1",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_Objective_Museum002",
+      "source": "Print Museum Stage 2",
+      "target": "พิมพ์พิพิธภัณฑ์ ขั้นที่ 2",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveMuseum002",
+      "source": "Print Museum Stage 2 Package",
+      "target": "พิมพ์แพ็กเกจพิพิธภัณฑ์ ขั้นที่ 2",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_TitleWreck001_1 ",
+      "source": "Print Sprint",
+      "target": "เร่งพิมพ์เต็มสูบ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveWreck003_1",
+      "source": "Print a Construction Anchor Landing Pad ",
+      "target": "พิมพ์ลานลงจอดเสาหลักก่อสร้าง ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveBiodome003-1",
+      "source": "Print an Auto-Harvester Module",
+      "target": "พิมพ์โมดูลเก็บเกี่ยวอัตโนมัติ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveBiodome001",
+      "source": "Print the Biodome Stage 1 Package",
+      "target": "พิมพ์แพ็กเกจไบโอโดม ขั้นที่ 1",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveWreck004_2",
+      "source": "Print the Megastructure from your Construction Anchor",
+      "target": "พิมพ์เมกะสตรักเจอร์จากเสาหลักก่อสร้างของคุณ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveOrbitalPlatform002",
+      "source": "Print the Orbital Platform Stage 1 Package",
+      "target": "พิมพ์แพ็กเกจแพลตฟอร์มวงโคจร ขั้นที่ 1",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveLogisticsComplex001 ",
+      "source": "Print your first Intermodal Terminal",
+      "target": "พิมพ์เทอร์มินัลขนส่งต่อเนื่องแห่งแรกของคุณ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveLogisticsComplex002",
+      "source": "Print your second Intermodal Terminal on another Planet",
+      "target": "พิมพ์เทอร์มินัลขนส่งต่อเนื่องแห่งที่สองบนดาวดวงอื่น",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_TitleBiodome003-1",
+      "source": "Push-Button Produce",
+      "target": "เก็บเกี่ยวแค่ปลายนิ้ว",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_Description_Wreck001",
+      "source": "RECOVERED TRAINING MODULE: 44501 VIRI_Infra_project01\nERROR//TRAINING ASSISTANT: ON\n \nHi, [AstroneerName]! I'm Beepy, your EXO Training Assistant. Welcome to the Interplanetary Megastructure Initiative! Let's get started!\n \nPlease deploy the Distribution Launcher System (DLS) a safe distance away from your Launch Pad to begin this module.",
+      "target": "กู้คืนโมดูลฝึกอบรม: 44501 VIRI_Infra_project01\nข้อผิดพลาด//ผู้ช่วยฝึกอบรม: เปิดใช้งาน\n \nสวัสดี [AstroneerName]! ฉันคือ Beepy ผู้ช่วยฝึกอบรมจาก EXO ของคุณ ยินดีต้อนรับสู่โครงการเมกะสตรักเจอร์ระหว่างดาว! มาเริ่มกันเลย!\n \nโปรดติดตั้งระบบปล่อยกระจายโครงสร้าง (DLS) ห่างจากลานปล่อยยานของคุณในระยะที่ปลอดภัยเพื่อเริ่มบทเรียนนี้",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_TitleWreck002",
+      "source": "Ready to Launch",
+      "target": "พร้อมปล่อยตัว",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_Description_MegaFinal001",
+      "source": "Retrieve your reward from the Launch Pad",
+      "target": "รับรางวัลของคุณจากลานปล่อยยาน",
+      "status": "reviewed"
+    },
+    {
+      "key": "Megatech_Thankyou_Description",
+      "source": "Thank you for purchasing Astroneer Megatech! Start your Megatech experience by completing the missions:\n- Forward Progress\n- Unearthed\nand to unlock even more Megatech content:\n- Take a Byte\n- Here We Go A Sampling\n- Rubberstamp\n- Materials Matters",
+      "target": "ขอบคุณที่ซื้อ Astroneer Megatech! เริ่มต้นประสบการณ์ Megatech ของคุณได้ด้วยการทำภารกิจเหล่านี้:\n- ก้าวไปข้างหน้า\n- ขุดค้นพบ\nและเพื่อปลดล็อกเนื้อหา Megatech เพิ่มเติม:\n- รับสักไบต์ไหม\n- ออกสุ่มตัวอย่างกันเถอะ\n- ประทับตรายาง\n- วัสดุคือเรื่องสำคัญ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_TitleOrbitalPlatform004",
+      "source": "The View From Here",
+      "target": "ทิวทัศน์จากเบื้องบน",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_Description_OrbitalPlatform004",
+      "source": "To complete this part of the module, please upgrade your Orbital Platform to the next stage. The Orbital Platform Stage 2 introduces many new features to your Orbital Platform, courtesy of the continued research by the Vastar Infrastructure Research Institute! VIRI: Creating the Support Structure for a Better Future, Today!",
+      "target": "เพื่อจบขั้นตอนนี้ของบทเรียน โปรดอัปเกรดแพลตฟอร์มวงโคจรของคุณเป็นขั้นถัดไป แพลตฟอร์มวงโคจร ขั้นที่ 2 จะเพิ่มฟีเจอร์ใหม่ๆ มากมายให้กับแพลตฟอร์มวงโคจรของคุณ ด้วยงานวิจัยต่อเนื่องจากสถาบันวิจัยโครงสร้างพื้นฐาน Vastar! VIRI: สร้างโครงสร้างค้ำจุนเพื่ออนาคตที่ดีกว่า ตั้งแต่วันนี้!",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_Description_Biodome001-1",
+      "source": "To utilize your Biodome to its full potential, please plant a seed. The Biodome will ensure the resulting flora experiences a full and fruitful lifecycle. Remember to harvest your crop once fully grown for maximum yield! ",
+      "target": "เพื่อให้ใช้ไบโอโดมได้เต็มประสิทธิภาพ โปรดปลูกเมล็ดพันธุ์ลงไป ไบโอโดมจะดูแลให้พืชพรรณเติบโตครบวงจรชีวิตอย่างอุดมสมบูรณ์ อย่าลืมเก็บเกี่ยวผลผลิตเมื่อโตเต็มที่เพื่อให้ได้ผลตอบแทนสูงสุด! ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveLogisticsComplex003_3",
+      "source": "Transport items from one Intermodal Terminal to another with an unmanned shuttle",
+      "target": "ขนส่งไอเทมจากเทอร์มินัลขนส่งต่อเนื่องหนึ่งไปยังอีกแห่งด้วยกระสวยไร้คนขับ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveMegaFinal002",
+      "source": "Use Firework",
+      "target": "จุดพลุสัญญาณ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_Objective_Museum002-1_4",
+      "source": "Use a Display Case Collection Perk",
+      "target": "ใช้งานโบนัสคอลเลกชันตู้จัดแสดง",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveBiodome003-2",
+      "source": "Use the Auto-Harvester Module to harvest plants",
+      "target": "ใช้โมดูลเก็บเกี่ยวอัตโนมัติในการเก็บเกี่ยวพืช",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_ObjectiveLogisticsComplex003_1",
+      "source": "Use trains to load a shuttle",
+      "target": "ใช้รถไฟลำเลียงของขึ้นกระสวยอวกาศ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_Description_Museum001-1",
+      "source": "Were you looking for more Museum facts? \nSELECT>>YES\n \nMuseums require many different things to run! You can provide donations to help the Museum grow. Why not try donating some things the Museum needs at the appropriate donation centers? ",
+      "target": "อยากรู้ข้อมูลเกี่ยวกับพิพิธภัณฑ์เพิ่มไหม? \nเลือก>>ใช่\n \nพิพิธภัณฑ์ต้องใช้สิ่งของหลากหลายในการดำเนินงาน! คุณสามารถบริจาคเพื่อช่วยให้พิพิธภัณฑ์เติบโตได้ ลองบริจาคสิ่งที่พิพิธภัณฑ์ต้องการตามศูนย์รับบริจาคที่เหมาะสมดูสิ? ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_Description_Biodome002",
+      "source": "You appear to be ready to increase your Biodome capabilities. Please print a Biodome Stage 2 unit to continue this module. ",
+      "target": "ดูเหมือนคุณจะพร้อมเพิ่มขีดความสามารถให้ไบโอโดมแล้ว โปรดพิมพ์ยูนิตไบโอโดม ขั้นที่ 2 เพื่อดำเนินการต่อในบทเรียนนี้ ",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_Description_OrbitalPlatform001",
+      "source": "You've reached a new lesson in this module! Congratulations, [AstroneerName]!\n\nTo ascend to the next stage, please retrieve the Orbital Platform Anchor from the DLS. You'll only receive one and cannot have another, so choose your placement for it carefully!",
+      "target": "คุณมาถึงบทเรียนใหม่ในหลักสูตรนี้แล้ว! ยินดีด้วย [AstroneerName]!\n\nเพื่อก้าวสู่ขั้นถัดไป โปรดรับเสาหลักแพลตฟอร์มวงโคจรจาก DLS คุณจะได้รับเพียงอันเดียวและไม่มีสำรองอีก ดังนั้นเลือกตำแหน่งติดตั้งให้รอบคอบล่ะ!",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_Description_OrbitalPlatform003",
+      "source": "You've selected>>ORBITAL PLATFORM PACKAGE LAUNCH FAQ\n \nHere's that information! \nTo launch an Orbital Platform Package, please load it into the DLS before hitting the LAUNCH button in the console. This will allow you to select a planet to send the Orbital Platform Package to.",
+      "target": "คุณเลือก>>คำถามที่พบบ่อยการปล่อยแพ็กเกจแพลตฟอร์มวงโคจร\n \nนี่คือข้อมูลนั้น! \nหากต้องการปล่อยแพ็กเกจแพลตฟอร์มวงโคจร โปรดบรรจุมันลงใน DLS ก่อนกดปุ่ม LAUNCH บนแผงควบคุม วิธีนี้จะให้คุณเลือกดาวเคราะห์ปลายทางที่จะส่งแพ็กเกจแพลตฟอร์มวงโคจรไปได้",
+      "status": "reviewed"
+    },
+    {
+      "key": "MissionData_Description_LogisticsComplex003",
+      "source": "Your Intermodal Terminal's transport efficiency score is currently 42%. This is below the recommended pass/fail value for Explorer Class Astroneers.\n\nPlease raise your efficiency score by automating your interplanetary transport process. ",
+      "target": "คะแนนประสิทธิภาพการขนส่งของเทอร์มินัลขนส่งต่อเนื่องของคุณตอนนี้อยู่ที่ 42% ซึ่งต่ำกว่าเกณฑ์ผ่านมาตรฐานสำหรับแอสโทรเนียร์ระดับนักสำรวจ\n\nโปรดเพิ่มคะแนนประสิทธิภาพโดยตั้งค่าระบบขนส่งระหว่างดาวแบบอัตโนมัติ ",
+      "status": "reviewed"
+    }
+  ]
+}
