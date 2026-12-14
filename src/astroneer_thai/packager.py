@@ -9,7 +9,7 @@ import subprocess
 from typing import Mapping
 
 from astroneer_thai.config import ProjectConfig
-from astroneer_thai.fonts import prepare_ufont_payloads
+from astroneer_thai.fonts import prepare_engine_font_payloads, prepare_ufont_payloads
 from astroneer_thai.locres import LocresDocument, compile_locres
 
 
@@ -44,8 +44,9 @@ def build_patch_pak(
     locres_out.parent.mkdir(parents=True, exist_ok=True)
     locres_out.write_bytes(locres_bytes)
 
-    # 3. Runtime Font Face (.ufont) payloads
+    # 3. Game UI (.ufont) and UE4 default EngineFonts/Slate payloads
     prepare_ufont_payloads(cfg, stage_dir / cfg.font_target_dir)
+    prepare_engine_font_payloads(cfg, stage_dir)
 
     # 4. Pack with repak as UE4.27 Pak v11 + Zlib
     cfg.dist_dir.mkdir(parents=True, exist_ok=True)

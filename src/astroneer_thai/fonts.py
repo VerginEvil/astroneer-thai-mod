@@ -21,6 +21,23 @@ UFONT_MAPPING: tuple[tuple[str, str], ...] = (
     ("fallback", "DroidSansFallback.ufont"),
 )
 
+# Default UMG TextBlock (/Engine/EngineFonts/Roboto, RobotoTiny) and Slate fallback fonts.
+ENGINE_FONT_MAPPING: tuple[tuple[str, str], ...] = (
+    ("light", "Engine/Content/EngineFonts/Faces/RobotoLight.ufont"),
+    ("regular", "Engine/Content/EngineFonts/Faces/RobotoRegular.ufont"),
+    ("bold", "Engine/Content/EngineFonts/Faces/RobotoBold.ufont"),
+    ("regular", "Engine/Content/EngineFonts/Faces/RobotoItalic.ufont"),
+    ("bold", "Engine/Content/EngineFonts/Faces/RobotoBoldItalic.ufont"),
+    ("light", "Engine/Content/EngineFonts/Faces/RobotoTiny.ufont"),
+    ("fallback", "Engine/Content/EngineFonts/Faces/DroidSansFallback.ufont"),
+    ("light", "Engine/Content/Slate/Fonts/Roboto-Light.ttf"),
+    ("regular", "Engine/Content/Slate/Fonts/Roboto-Regular.ttf"),
+    ("bold", "Engine/Content/Slate/Fonts/Roboto-Bold.ttf"),
+    ("regular", "Engine/Content/Slate/Fonts/Roboto-Italic.ttf"),
+    ("bold", "Engine/Content/Slate/Fonts/Roboto-BoldItalic.ttf"),
+    ("fallback", "Engine/Content/Slate/Fonts/DroidSansFallback.ttf"),
+)
+
 _THAI_UNASSIGNED = frozenset({0x0E3B, 0x0E3C, 0x0E3D, 0x0E3E})
 
 
@@ -104,22 +121,41 @@ def _calibrate_and_save(src: Path, dst: Path, metrics: FontMetricsConfig) -> Non
         tt.close()
 
 
-def prepare_ufont_payloads(cfg: ProjectConfig, output_dir: Path) -> list[Path]:
-    """Build and validate all four Runtime Font Face (.ufont) files for the active family."""
+def _build_role_payloads(
+    cfg: ProjectConfig,
+    mapping: tuple[tuple[str, str], ...],
+    base_dir: Path,
+) -> list[Path]:
+    """Calibrate, validate, and copy role fonts according to a relative-path mapping."""
     spec = cfg.active_font_spec
     if not spec.license_path.exists():
         raise FontError(f"Font license missing: {spec.license_path}")
 
     source_map = spec.role_paths()
-    output_dir.mkdir(parents=True, exist_ok=True)
+    built_by_role: dict[str, Path] = {}
     outputs: list[Path] = []
-    for role, target_name in UFONT_MAPPING:
-        src = source_map[role]
-        if not src.exists():
-            raise FontError(f"Source font missing for {role}: {src}")
-        dst = output_dir / target_name
-        _calibrate_and_save(src, dst, cfg.font_metrics)
-        report = audit_font_file(dst)
-        _assert_font_valid(report)
+    for role, rel_target in mapping:
+        dst = base_dir / rel_target
+        dst.parent.mkdir(parents=True, exist_ok=True)
+        if role in built_by_role:
+            shutil.copy2(built_by_role[role], dst)
+        else:
+            src = source_map[role]
+            if not src.exists():
+                raise FontError(f"Source font missing for {role}: {src}")
+            _calibrate_and_save(src, dst, cfg.font_metrics)
+            report = audit_font_file(dst)
+            _assert_font_valid(report)
+            built_by_role[role] = dst
         outputs.append(dst)
     return outputs
+
+
+def prepare_ufont_payloads(cfg: ProjectConfig, output_dir: Path) -> list[Path]:
+    """Build and validate all four game Runtime Font Face (.ufont) files."""
+    return _build_role_payloads(cfg, UFONT_MAPPING, output_dir)
+
+
+def prepare_engine_font_payloads(cfg: ProjectConfig, stage_dir: Path) -> list[Path]:
+    """Build and validate UE4 default EngineFonts (.ufont) and Slate (.ttf) payloads."""
+    return _build_role_payloads(cfg, ENGINE_FONT_MAPPING, stage_dir)

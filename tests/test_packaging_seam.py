@@ -9,7 +9,7 @@ from fontTools.ttLib import TTFont
 
 from astroneer_thai.config import load_config
 from astroneer_thai.deploy import clean_paks, deploy_pak
-from astroneer_thai.fonts import audit_font_file, thai_assigned_codepoints
+from astroneer_thai.fonts import ENGINE_FONT_MAPPING, audit_font_file, thai_assigned_codepoints
 from astroneer_thai.locres import parse_locres
 from astroneer_thai.packager import build_patch_pak
 from astroneer_thai.pak import PakReader
@@ -84,6 +84,14 @@ def test_build_patch_pak_and_unpack_verify_seam(tmp_path: Path) -> None:
         assert report.has_gsub is True
         tt = TTFont(uf_path)
         assert required_thai.issubset(tt.getBestCmap().keys())
+
+    for _, rel_engine_font in ENGINE_FONT_MAPPING:
+        ef_path = unpack_dir / rel_engine_font
+        assert ef_path.exists(), f"Missing {rel_engine_font} in unpacked _P.pak"
+        report = audit_font_file(ef_path)
+        assert report.missing_thai_codepoints == []
+        assert report.has_gpos is True
+        assert report.has_gsub is True
 
 
 def test_deploy_and_clean_only_manage_mod_pak(tmp_path: Path) -> None:

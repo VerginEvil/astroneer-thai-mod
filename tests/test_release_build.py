@@ -12,7 +12,7 @@ from astroneer_thai.catalog import (
     load_catalog,
 )
 from astroneer_thai.config import load_config
-from astroneer_thai.fonts import audit_font_file
+from astroneer_thai.fonts import ENGINE_FONT_MAPPING, audit_font_file
 from astroneer_thai.locres import parse_locres
 from astroneer_thai.packager import build_patch_pak
 from astroneer_thai.pak import PakReader
@@ -76,6 +76,12 @@ def test_release_catalog_100_percent_and_pak_roundtrip(tmp_path: Path) -> None:
         "DroidSansFallback.ufont",
     ):
         rep = audit_font_file(unpack_dir / cfg.font_target_dir / ufont)
+        assert rep.missing_thai_codepoints == []
+        assert rep.has_gpos is True
+        assert rep.has_gsub is True
+
+    for _, rel_engine_font in ENGINE_FONT_MAPPING:
+        rep = audit_font_file(unpack_dir / rel_engine_font)
         assert rep.missing_thai_codepoints == []
         assert rep.has_gpos is True
         assert rep.has_gsub is True

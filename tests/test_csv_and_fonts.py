@@ -9,7 +9,7 @@ import pytest
 from astroneer_thai.catalog import CatalogEntry, NamespaceCatalog, load_catalog, save_catalog
 from astroneer_thai.config import FontMetricsConfig, load_config
 from astroneer_thai.csv_bridge import CsvImportError, export_csv, import_csv
-from astroneer_thai.fonts import audit_font_file
+from astroneer_thai.fonts import ENGINE_FONT_MAPPING, audit_font_file
 from astroneer_thai.locres import LocresDocument, LocresEntry, StringTableEntry
 from astroneer_thai.packager import build_patch_pak
 
@@ -123,6 +123,15 @@ def test_font_switcher_kanit_and_metrics_calibration_seam(tmp_path: Path) -> Non
         "DroidSansFallback.ufont",
     ):
         report = audit_font_file(unpack_dir / cfg.font_target_dir / ufont)
+        assert report.family_name.startswith("Kanit")
+        assert report.missing_thai_codepoints == []
+        assert report.has_gpos is True
+        assert report.has_gsub is True
+        assert report.hhea_ascent == round(1100 * 1.1)
+        assert report.line_gap == 20
+
+    for _, rel_engine_font in ENGINE_FONT_MAPPING:
+        report = audit_font_file(unpack_dir / rel_engine_font)
         assert report.family_name.startswith("Kanit")
         assert report.missing_thai_codepoints == []
         assert report.has_gpos is True
