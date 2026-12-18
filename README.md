@@ -1,5 +1,7 @@
 # ASTRONEER ภาษาไทย (Thai Localization Mod)
 
+![ASTRONEER ภาษาไทย (Thai Localization Mod)](img/ASTRONEER-Thai.png)
+
 ม็อดแปลภาษาไทยสำหรับเกม **ASTRONEER (`1.45.1.0 Shipping` บน Steam)** แปลครบ **100%** (`6,450` ข้อความ / `95` หมวดหมู่) พร้อมฟอนต์ภาษาไทย **Prompt** (Light / Regular / Bold) ที่แสดงสระและวรรณยุกต์ครบถ้วนทั้งเมนู 2D และหน้าจอควบคุม 3D ในเกม
 
 ## ดาวน์โหลดม็อด (Download)
